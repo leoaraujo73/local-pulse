@@ -1,0 +1,105 @@
+LOTE lote-44 — Maranhão 2º edital (FCC) — Técnico em Gestão Previdenciária
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SPPREV"; cargo "Técnico em Gestão Previdenciária"; ano e concurso_ano 2011; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, D, A, A, D, B, E, B, E, C
+
+
+Q51 | Noções de Informática | gabarito: C | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Na hipótese de receber uma mensagem eletrônica (e-mail) e o destinatário Marcos constar em cópia oculta, isto significa, correta e especificamente, que
+A) só Marcos tem acesso à mensagem.
+B) ninguém tem acesso à mensagem.
+C) Marcos pode ler a mensagem mas não sabe quem mais tem acesso a ela.
+D) tem um anexo que não pode ser aberto.
+E) todos os anexos são suspeitos. _________________________________________________________
+assunto: Informática | tema_fino: internet e navegador | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Noções de Informática | gabarito: D | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No Word XP, a região que contém o ícone de uma impressora, cujo acionamento realiza a impressão do documento aberto é
+A) o Painel de tarefas.
+B) a Área de trabalho.
+C) a Barra de título.
+D) a Barra de ferramentas padrão.
+E) a Barra de status. _________________________________________________________
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Noções de Informática | gabarito: A | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No Word 2007, uma marca d'água pode ser inserida no documento. Tal opção está disponível na guia
+A) Layout de página.
+B) Referências.
+C) Inserir.
+D) Revisão.
+E) Geral. _________________________________________________________
+assunto: Informática | tema_fino: Word | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Noções de Informática | gabarito: A | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Os rodapés são úteis na colocação do número da página ou outras informações gerais. O padrão do Microsoft Excel XP é colocar o nome da planilha
+A) no topo e o número da página atual na base, ambos centralizados horizontalmente em relação às margens da planilha.
+B) na base e o número da página atual no topo, ambos centralizados horizontalmente em relação às margens da planilha.
+C) na base e o número da página atual no topo, ambos alinhados horizontalmente à esquerda em relação às margens da planilha.
+D) na base e o número da página atual no topo, ambos alinhados horizontalmente à direita em relação às margens da planilha.
+E) no topo e o número da página atual na base, ambos alinhados horizontalmente à direita em relação às margens da planilha. _________________________________________________________
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Noções de Informática | gabarito: D | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Uma planilha Excel 2007 apresenta o seguinte conteúdo: A B C 1 7 3 4 2 8 2 5 3 ? 8 1 A célula A1 contém a fórmula =B$1+C1 que foi propagada pela alça de preenchimento para A2 e A3. Assim, a célula com interrogação (A3) apresenta, após a propagação, o resultado
+A) 1.
+B) 2.
+C) 3.
+D) 4.
+E) 5.
+assunto: Informática | tema_fino: Excel | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Noções de Informática | gabarito: B | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No PowerPoint XP, a opção Duplicar pode ser acessada no menu
+A) Arquivo.
+B) Editar.
+C) Inserir.
+D) Exibir.
+E) Formatar. _________________________________________________________
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Noções de Informática | gabarito: E | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No PowerPoint 2007, a inserção de um novo comentário pode ser feita na guia
+A) Geral.
+B) Inserir.
+C) Animações.
+D) Apresentação de slides.
+E) Revisão. _________________________________________________________
+assunto: Informática | tema_fino: PowerPoint | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Noções de Informática | gabarito: B | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No Windows XP, a partir do botão Iniciar, é possível chegar ao Painel de controle sem a necessidade de digitação de quaisquer caracteres, mediante o acionamento da opção
+A) Arquivo.
+B) Configurações.
+C) Programas.
+D) Documentos.
+E) Executar. _________________________________________________________
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Noções de Informática | gabarito: E | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No Windows Vista, para adicionar o comando Executar no Menu Iniciar, deve-se clicar em
+A) Propriedades da Barra de Status e do Menu Iniciar acessível no Menu Arquivo, depois na guia Barra de Tarefas e, em seguida, em Adicionar.
+B) Propriedades da Barra de Status e do Menu Iniciar acessível no Painel de Controle, depois na guia Barra de Tarefas e, em seguida, em Propriedades.
+C) Propriedades da Barra de Status e do Menu Iniciar acessível no Painel de Controle, depois na guia Menu Iniciar e, em seguida, em Personalizar.
+D) Propriedades da Barra de Tarefas e do Menu Iniciar acessível no Menu Arquivo, depois na guia Menu Iniciar e, em seguida, em Personalizar.
+E) Propriedades da Barra de Tarefas e do Menu Iniciar acessível no Painel de Controle, depois na guia Menu Iniciar e, em seguida, em Personalizar. _________________________________________________________
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Noções de Informática | gabarito: C | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No âmbito das URLs, considere o exemplo: protocolo://xxx.yyy.zzz.br. O domínio de topo (ou TLD, conforme sigla em inglês) utilizado para classificar o tipo de instituição, no exemplo dado acima, é o
+A) protocolo.
+B) xxx.
+C) zzz.
+D) yyy.
+E) br.
+assunto: Informática | tema_fino: internet e navegador | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

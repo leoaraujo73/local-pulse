@@ -1,0 +1,95 @@
+LOTE lote-50 — Maranhão 2º edital (FCC) — Analista em Gestão Previdenciária
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "FUNAPE/PE"; cargo "Analista em Gestão Previdenciária"; ano e concurso_ano 2017; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: B, A, E, D, E, D, E, C, B, A
+
+
+Q51 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: B | anulada: false
+ENUNCIADO: No que se refere à filiação ao plano de benefícios do Regime de Previdência Complementar do Estado de Pernambuco, o participante
+A) que for afastado temporariamente do cargo efetivo, sem receber remuneração, não pode permanecer filiado.
+B) cedido a outro órgão ou entidade da Administração pública direta ou indireta da União, Estados, Distrito Federal e Municípios, pode permanecer filiado.
+C) que for afastado temporariamente do cargo efetivo, ainda que recebendo remuneração, não pode permanecer filiado.
+D) cedido a outro órgão ou entidade da Administração pública direta ou indireta de qualquer ente, pode permanecer filiado.
+E) cedido a outro órgão ou entidade da Administração pública direta ou indireta de qualquer ente, não pode permanecer filiado.
+assunto: Previdência | tema_fino: benefícios e beneficiários | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: A | anulada: false
+ENUNCIADO: Entende-se por saldo de conta, nos termos da Lei Complementar n 257/2000 do Estado de Pernambuco, que dispõe sobre o Regime de Previdência Complementar do Estado de Pernambuco, o valor acumulado em nome do participante, com o resultado das contribuições vertidas pelo participante e pelo patrocinador,
+A) acrescido dos resultados dos investimentos e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma fixada pelo regulamento do plano de benefícios previdenciários complementares e demais despesas previstas no plano de custeio.
+B) sem acréscimo dos resultados dos investimentos, e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma fixada pelo regulamento do plano de benefícios previdenciários complementares e demais despesas previstas no plano de custeio.
+C) acrescido dos resultados dos investimentos e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma fixada pelo regulamento do plano de benefícios previdenciários complementares e demais despesas previstas no plano de custeio, limitadas a 3%.
+D) acrescido dos resultados dos investimentos e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma fixada pelo regulamento do plano de benefícios previdenciários complementares e demais despesas previstas no plano de custeio, limitadas a 2%.
+E) sem acréscimo dos resultados dos investimentos e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma fixada pelo regulamento do plano de benefícios previdenciários complementares e demais despesas previstas no plano de custeio, limitadas a 3%.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: E | anulada: false
+ENUNCIADO: No respeito do regramento constitucional da Seguridade Social o produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia
+A) familiar, desde que com empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei.
+B) de mercado, em escala de produção, independentemente de possuírem ou não empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei.
+C) familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota não superior a 8% sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei.
+D) de mercado, em escala de produção, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei.
+E) familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: D | anulada: false
+ENUNCIADO: Todos os membros da sociedade devem, em regra, contribuir para a seguridade social. Todavia, por princípio, quem tem maior capacidade financeira contribui com mais para a manutenção do sistema da Seguridade Social, e, quem tem menos, deve arcar com menos, visando ao equilíbrio entre a capacidade econômica de todos que devem contribuir e o esforço financeiro que eles necessitam para a manutenção da seguridade social, o que enseja a aplicação do princípio
+A) democrático da Seguridade Social.
+B) da universalidade de cobertura e atendimento.
+C) da uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais.
+D) da equidade na forma de participação do custeio da Seguridade Social.
+E) da distributividade na prestação dos serviços e benefícios.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: E | anulada: false
+ENUNCIADO: Considerando a Lei n 9.717/1998, que dispõe sobre regras gerais para a organização e o funcionamento dos Regimes Próprios de Previdência Social dos servidores públicos da União, dos Estados, do Distrito Federal e dos Municípios, dos militares dos Estados e do Distrito Federal, a penalidade pelo descumprimento do disposto na referida Lei pelos Estados, Distrito Federal e Municípios e pelos respectivos fundos é a
+A) suspensão das transferências obrigatórias de recursos pela União.
+B) suspensão por seis meses para receber empréstimos da União.
+C) impedimento para celebrar convênios com a União, podendo fazê-lo com empresas integrantes da sua Administração Indireta.
+D) suspensão de empréstimos e financiamentos por instituições financeiras federais, com exceção do BNDES.
+E) suspensão das transferências voluntárias de recursos pela União.
+assunto: Previdência | tema_fino: pensão por morte | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: D | anulada: false
+ENUNCIADO: A respeito do salário-família conforme previsão da Lei Complementar n 28/2000 do Estado de Pernambuco, considere: I. O salário-família será pago em dobro com relação aos filhos ou equiparados que forem definitivamente ou estiverem temporariamente, física ou mentalmente, inválidos, até o limite de 14 anos de idade. II. O salário-família será pago em dobro com relação aos filhos ou equiparados que forem definitivamente ou estiverem temporariamente, física ou mentalmente, inválidos, até o limite de 21 anos de idade. III. A falta de comunicação oportuna de fato que implique na extinção do direito ao salário-família, implicará no desconto dos pagamentos de cotas devidas com relação a outros dependentes, sem prejuízo das sanções penais cabíveis. IV. A falta de comunicação oportuna de fato que implique na extinção do direito ao salário-família, sujeitará o segurado apenas às sanções penais cabíveis, sendo vedado qualquer desconto dos pagamentos de cotas devidas com relação a outros dependentes, por se tratar de direito personalíssimo. V. O salário-família será pago em dobro com relação aos filhos ou equiparados que forem definitivamente ou estiverem temporariamente, física ou mentalmente, inválidos, sem limite de idade. Está correto o que se afirma APENAS em
+A) I e III.
+B) I e IV.
+C) II e III.
+D) III e V.
+E) IV e V.
+assunto: Previdência | tema_fino: benefícios e beneficiários | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: E | anulada: false
+ENUNCIADO: A respeito de descontos possíveis dos proventos ou dos benefícios pagos aos segurados e aos pensionistas pelos Fundos criados pela Lei Complementar n 28/2000 do Estado de Pernambuco, é correto afirmar que
+A) contribuições associativas ou sindicais, independente de autorização do segurado ou pensionista, bastando que tais entidades comprovem a sua filiação mediante ofício à FUNAPE.
+B) o valor da restituição do que tiver sido pago indevidamente, podendo o desconto ser parcelado, limitada a parcela a 30% do valor do benefício, por ser a margem consignável.
+C) as contribuições associativas, desde que autorizadas pelos segurados ou pensionistas, independendo de autorização a contribuição ao sindicato, que possui natureza tributária.
+D) o valor da restituição do que tiver sido pago indevidamente, podendo o desconto ser parcelado, limitada a parcela a 20% do valor do benefício.
+E) o valor da restituição do que tiver sido pago indevidamente, podendo ser parcelado em parcelas de até 50% do valor do benefício em caso de má-fé, devidamente comprovada.
+assunto: Previdência | tema_fino: benefícios e beneficiários | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: C | anulada: false
+ENUNCIADO: Em relação ao que prevê a legislação a respeito das regras gerais para a organização e o funcionamento dos Regimes Próprios de Previdência Social dos servidores públicos, a contribuição da União, dos Estados, do Distrito Federal e dos Municípios,
+A) incluídas suas autarquias e fundações, aos regimes próprios de previdência social a que estejam vinculados seus servidores não poderá ser inferior ao valor da contribuição do servidor ativo, nem superior ao triplo desta contribuição.
+B) com exceção de suas autarquias e fundações, aos regimes próprios de previdência social a que estejam vinculados seus servidores não poderá ser inferior ao valor da contribuição do servidor ativo, nem superior ao dobro desta contribuição.
+C) incluídas suas autarquias e fundações, aos regimes próprios de previdência social a que estejam vinculados seus servidores não poderá ser inferior ao valor da contribuição do servidor ativo, nem superior ao dobro desta contribuição.
+D) incluídas suas autarquias e fundações, aos regimes próprios de previdência social a que estejam vinculados seus servidores não poderá ser inferior ao valor da contribuição do servidor ativo, nem superior a 70% desta contribuição.
+E) com exceção de suas autarquias e fundações, aos regimes próprios de previdência social a que estejam vinculados seus servidores não poderá ser inferior ao valor da contribuição do servidor ativo, nem superior a 50% desta contribuição.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: B | anulada: false
+ENUNCIADO: O regramento constitucional do Regime Próprio de Previdência Social dos titulares de cargos efetivos da União, dos Estados, do Distrito Federal e dos Municípios dispõe que a aposentadoria por invalidez do servidor público em qualquer hipótese será
+A) proporcional ao tempo de contribuição, ainda que decorrente de acidente em serviço, moléstia profissional, doença grave, contagiosa ou incurável segundo a legislação.
+B) proporcional ao tempo de contribuição, salvo se decorrente de acidente em serviço, moléstia profissional, doença grave, contagiosa ou incurável segundo a legislação.
+C) proporcional ao tempo de serviço, ainda que decorrente de acidente em serviço, moléstia profissional, doença grave, contagiosa ou incurável segundo a legislação.
+D) com proventos integrais, desde que atingida a idade mínima de 60 anos se homem e 55 anos se mulher.
+E) com proventos integrais, desde que atingida a idade mínima de 65 anos se homem e 60 anos se mulher.
+assunto: Previdência | tema_fino: aposentadoria | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: A | anulada: false
+ENUNCIADO: De acordo com a Constituição Federal de 1988, a pensão por morte a ser paga aos dependentes do servidor falecido corresponderá ao valor da totalidade da remuneração do servidor no cargo efetivo em que se deu o falecimento,
+A) até o limite máximo estabelecido para os benefícios do regime geral de previdência social, acrescido de 70% da parcela excedente a este limite, caso em atividade na data do óbito.
+B) até o limite máximo estabelecido para os benefícios do regime geral de previdência social, acrescido de 80% da parcela excedente a este limite, caso em atividade na data do óbito.
+C) até o limite máximo estabelecido para os benefícios do regime geral de previdência social, acrescido de 50% da parcela excedente a este limite, caso em atividade na data do óbito.
+D) até o limite máximo estabelecido para os benefícios do regime geral de previdência social, acrescido de 2/3 da parcela excedente a este limite, caso em atividade na data do óbito.
+E) sem qualquer limite de teto, caso em atividade na data do óbito.
+assunto: Previdência | tema_fino: pensão por morte | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,230 @@
+LOTE lote-26 — Maranhão 2º edital (FCC) — Analista Ambiental – Bioquímico
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Bioquímico"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, A, E, B, C, A, E, B, A, B, D, D, A, B, D, E, C, C, A, C, A, B, E, A, D
+
+
+Q21 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Conforme a RDC n 306/2004, os resíduos com possível presença de agentes biológicos, que por suas características podem apresentar risco de infecção são classificados no Grupo
+A) C.
+B) E.
+C) B.
+D) A.
+E) D.
+assunto: Resíduos de serviços de saúde (RDC 306/2004) | tema_fino: Resíduos de serviços de saúde (RDC 306/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Em um riacho adjacente à uma indústria farmacêutica, foi identificado estrogênio na água. Neste caso, o correto é classificar
+A) como resíduo do Grupo B.
+B) o grupo de resíduo com base na sua concentração.
+C) como hormônio e não resíduo de saúde.
+D) como resíduo do Grupo D.
+E) como medicamento inativo e não como resíduo.
+assunto: Contaminantes emergentes na água | tema_fino: Contaminantes emergentes na água | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Na situação de um laboratório de análises clínicas dispensar, como lixo comum, uma caixa de papelão identificada como "resíduo não contagioso" contendo recipientes plásticos, vazios e lavados que foram usados para coleta de urina,
+A) houve infração sanitária, apenas, se uma análise provar que os recipientes continham micro-organismos patogênicos.
+B) não houve infração sanitária, desde que, o responsável técnico prove que os recipientes foram esterilizados antes do descarte.
+C) não houve infração sanitária, dado que, os frascos não eram material pérfuro-cortantes.
+D) não houve infração sanitária, visto que, a caixa de papelão fora fechada e identificada de modo correto.
+E) houve infração sanitária, desde que, o resíduo descartado pertença à classe A4.
+assunto: Resíduos de serviços de saúde (RDC 306/2004) | tema_fino: Resíduos de serviços de saúde (RDC 306/2004) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: No gerenciamento de Resíduos de Serviços de Saúde − RSS,
+A) a responsabilidade da farmácia hospitalar se encerra na hora em que o RSS é coletado pelas empresas contratadas.
+B) a responsabilidade da farmácia pública não termina no momento em que os resíduos são entregues às empresas responsáveis pela gestão do RSS.
+C) um hospital que contrata uma empresa para destino final do RSS está isento da responsabilidade do gerenciamento desses produtos.
+D) farmácias, desde que, não manipulem medicações não são considerados estabelecimentos geradores de RSS.
+E) distribuidores de produtos farmacêuticos que manipulam caixas fechadas de medicamentos não são considerados feradores de RSS.
+assunto: Resíduos de serviços de saúde (RDC 306/2004) | tema_fino: Resíduos de serviços de saúde (RDC 306/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Um Resíduo de Serviço de Saúde − RSS
+A) deve ser identificado como “resíduo de serviço de saúde”, sem necessidade de informação sobre o grupo de risco.
+B) não pode ser armazenado sob refrigeração até ser disponibilizado para coleta externa.
+C) pode ser armazenado temporariamente até ser disponibilizado para coleta externa.
+D) quando levado para coleta externa, pode ficar em sacos de resíduos fora de recipientes, desde que, esteja em local de piso e paredes laváveis.
+E) deve ser levado, imediatamente, ao local de armazenamento para coleta externa.
+assunto: Resíduos de serviços de saúde (RDC 306/2004) | tema_fino: Resíduos de serviços de saúde (RDC 306/2004) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Sobre tratamento de Resíduo de Serviço de Saúde − RSS é correto afirmar que
+A) os sistemas para tal finalidade devem ser objeto de licenciamento ambiental, de acordo com a Resolução CONAMA n 237/1997.
+B) deve empregar processos que não modifiquem as características dos riscos, para que o RSS não mude de grupo (RDS 306, 2004) após ser tratado.
+C) não pode ser aplicado no próprio estabelecimento gerador e deve ser realizado em outro estabelecimento.
+D) as condições de segurança, até o estabelecimento de tratamento, são de responsabilidade exclusiva do transportador do RSS.
+E) os resíduos no estado líquido devem ser encaminhados para disposição final em aterros.
+assunto: Resíduos de serviços de saúde (RDC 306/2004) | tema_fino: Resíduos de serviços de saúde (RDC 306/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Nos procedimentos de controle e de vigilância da qualidade da água para consumo humano e seu padrão de potabilidade consta que
+A) o teor máximo recomendado de cloro residual livre, em qualquer ponto do sistema de abastecimento, seja de 1 mg/L.
+B) é obrigatória a manutenção de, no mínimo, 0,1 mg/L de cloro residual livre em toda a extensão do sistema de distribuição (reservatório e rede).
+C) no caso de fluoretação, para prevenção de cáries, não existem valores recomendados máximos para concentração de íon fluoreto.
+D) do ponto de vista radiológico, valores de concentração de atividade que não excedem 0,5 Bq/L para beta total indicam potabilidade da amostra.
+E) o cloro residual livre é aquele presente na forma elementar dissolvida ou, como ácido hipocloroso, ou mesmo como íon hipoclorito.
+assunto: Qualidade da água | tema_fino: Portaria 2.914/2011 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A atuação do Bioquímico em análises de amostras ambientais dá suporte para diversas atividades do setor público, previstas em legislação. Considere as assertivas abaixo. I. Gerar dados para Relatório de Qualidade Ambiental sobre a situação qualitativa e quantitativa dos Recursos Hídricos de domínio do Estado, atividade prevista na Lei Estadual n 8.149 de 15 de junho de 2004. Política Estadual de Recursos Hídricos, o Sistema de Gerenciamento Integrado de Recursos Hídricos. II. Analisar amostras de esgotos e demais resíduos líquidos, sólidos ou gasosos gerados após outorga de direito de uso de o o recurso hídrico, atividade prevista no Decreto n 27.845, de 18 de novembro de 2011 que Regulamenta a Lei n 8.149, de 15 de junho de 2004, que institui a Política Estadual de Recursos Hídricos, o Sistema de Gerenciamento Integrado de Recursos Hídricos, com relação às águas superficiais. III. Analisar, continuamente, a qualidade química e bacteriológica das águas subterrâneas, atividade prevista no Decreto o o o n 28.008 de 30/01/2012 que Regulamenta a Lei n 8.149, de 15 de junho de 2004 e a Lei n 5.405, de 08 de abril de 1992. IV. Fornecer resultados de análises microbiológicas e físico-químicas de amostras ambientais, para subsidiar estudos de impacto ambiental e respectivos relatórios, atividade prevista na Lei Estadual n 5.405 de 08 de abril de 1992. Está correto o que se afirma em:
+A) I e II, apenas.
+B) I, II, III e IV.
+C) I, III e IV, apenas.
+D) III e IV, apenas.
+E) I e IV, apenas.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Segundo a Portaria do Ministério da Saúde n 2.914, de 12 de dezembro de 2011,
+A) para os parâmetros ferro e manganês são permitidos valores superiores ao VMPs estabelecidos, desde que, não ultrapassem 2,4 e 0,4 mg/L, respectivamente.
+B) o padrão de turbidez da água é um teste exigido por lei nas situações em que os indicadores microbiológicos indicam que a amostra está não conforme.
+C) a interpretação dos resultados, obtidos nos testes de turbidez de água, não deve levar em conta o tratamento destinado à amostra analisada.
+D) na análise de turbidez, são aceitos 10% (dez por cento) de valores superiores ao VMP − Valor Máximo Permitido.
+E) a análise de cianotoxina em água indica amostra não conforme, pois não há valor máximo permitido para essa substância.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: As diretrizes nacionais para o saneamento básico, prevê que
+A) a responsabilidade do prestador dos serviços públicos, no que se refere ao controle da qualidade da água para consumo humano, resulta em economia aos cofres públicos porque dispensa a vigilância da qualidade da água por parte da autoridade de saúde pública.
+B) o Ministério da Saúde definirá os parâmetros e padrões de potabilidade da água, bem como estabelecerá os procedimentos e responsabilidades relativos ao controle e vigilância da qualidade da água para consumo humano.
+C) o documento de cobrança, relativo à remuneração pela prestação de serviços de saneamento básico ao usuário final, não precisa conter informações mensais sobre a qualidade da água entregue aos consumidores, pois são dados técnicos.
+D) constituem serviço público as ações e serviços de saneamento básico de responsabilidade privada, incluindo o manejo de resíduos de responsabilidade do gerador.
+E) as coletas de amostras e as análises de efluentes líquidos e em corpos hídricos devem ser realizadas apenas por laboratórios acreditados pelo Instituto Nacional de Metrologia, Normalização e Qualidade Industrial − INMETRO.
+assunto: Saneamento | tema_fino: esgoto e efluentes | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Os resíduos sólidos
+A) não são passíveis de logística reversa, desde que, são considerados poluentes de meio ambiente.
+B) são classificados quanto à periculosidade e, portanto, excluem resíduos domiciliares.
+C) não incluem os resíduos de serviços de instituições de saúde.
+D) são matérias, substâncias, objetos ou bens descartados resultantes de atividades humanas em sociedade.
+E) são passíveis de reciclagem, mas não de utilização para minimizar a poluição ambiental.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Para sistemas ou soluções alternativas coletivas de abastecimento de água para consumo humano, supridos por manancial superficial e subterrâneo, as análises devem ser de acordo com parâmetros exigidos nas legislações específicas, sendo correto afirmar que
+A) o cloro residual livre é estável por 12 h e a amostra coletada pode ser mantida sob temperatura ambiente e analisada por método colorimétrico de N, N-dietil-p-fenilenediamina.
+B) recomenda-se a análise de clorofila-a no manancial, com frequência anual, como indicador de potencial aumento da densidade de cianobactérias.
+C) os métodos eletrométricos para determinação de oxigênio dissolvido são exclusivos para análise, diretamente, no corpo d’água, não podendo ser executado com amostras coletadas em recipientes.
+D) dentro do padrão organoléptico de potabilidade, estão previstos valores máximos permitidos de muitos compostos, incluindo amônia e surfactantes, além de limite de intensidade de gosto e odor.
+E) a água potável deve estar em conformidade com o padrão organoléptico de potabilidade e, no sistema de distribuição, seu pH deve ficar na faixa de 6,0 a 7,5.
+assunto: Qualidade da água | tema_fino: Portaria 2.914/2011 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A amostragem é considerada um fator crítico em todo o processo analítico e é recomendada a adoção de procedimentos que consigam detectar interferências no processo de coleta. Considere as assertivas abaixo. I. A incerteza é obtida por meio do desvio padrão relativo que é calculado pela diferença relativa entre resultados de duplicatas de testes. II. Um branco de campo é um controle usado para a verificação de contaminações ambientais que podem ser adicionadas às amostras durante os procedimentos de coleta. III. A duplicata de amostras é usada para medir a precisão e repetitividade dos procedimentos de coleta e a variação, entre os resultados das duplicatas (R1 e R2), é calculada com a fórmula [ (R1 − R2) / (R1 + R2 / 2) ] × 100. IV. Para determinar a incerteza da amostragem, metodologias baseadas na replicação dos procedimentos de amostragem, ou réplica de amostras que consideram que os analitos podem variar em função do tempo e do espaço, são os mais recomendados. Está correto o que se afirma em
+A) I, II, III e IV.
+B) I, II e III, apenas.
+C) II e IV, apenas.
+D) I e IV, apenas.
+E) I, III e IV, apenas.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A ISO9001 é uma norma internacional que estabelece requisitos para o Sistema de Gestão da Qualidade de uma organização. Muitas empresas possuem certificação nessa Norma que tem como um dos objetivos
+A) realizar treinamentos mensais.
+B) fornecer bens e serviços de acordo com o especificado pelo cliente.
+C) dar conformidade ao produto, de acordo com as especificações do fornecedor.
+D) melhorar as condições ambientais de trabalho relacionadas à saúde ocupacional.
+E) implantar um sistema de gestão da qualidade sem a participação da alta administração.
+assunto: Qualidade laboratorial | tema_fino: ISO 9001/17025 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A ISO 17025 especifica os requisitos gerais para a competência de laboratórios de ensaio, segundo a qual os laboratórios acreditados devem
+A) usar métodos de ensaios apropriados e atualizados, efetuar a estimativa da incerteza de medição e usar mecanismos para minimizar a geração de resíduos.
+B) usar métodos de ensaios apropriados e atualizados, participar em ensaios de proficiência e usar mecanismos para minimizar a geração de resíduos.
+C) usar padrões e materiais de referência como mecanismo para garantir a rastreabilidade de medição, participar em ensaios de proficiência e usar mecanismos para minimizar a geração de resíduos.
+D) usar métodos de ensaios apropriados e atualizados, usar padrões e materiais de referência como mecanismo para garantir a rastreabilidade de medição e participar em ensaios de proficiência.
+E) efetuar a estimativa da incerteza de medição, usar padrões e materiais de referência como mecanismo para garantir a rastreabilidade de medição e usar mecanismos para minimizar a geração de resíduos.
+assunto: Qualidade laboratorial | tema_fino: ISO 9001/17025 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Segundo a Portaria 2.914/2011, quando a média geométrica anual, de Unidades Formadoras de Colônia − UFC de Escherichia coli no ponto de captação de água, for igual ou maior a
+A) 10.000 UFC/100 mL, deve ser efetuado o monitoramento de cianobactérias.
+B) 1.000 UFC/100 mL, deve ser efetuado o monitoramento de vírus entéricos.
+C) 1.000 UFC/100 mL, deve ser efetuado o monitoramento de protozoários patogênicos, de vírus entéricos e de cianobactérias.
+D) 10.000 UFC/100 mL, deve ser efetuado o monitoramento de cianobactérias e recomendado monitoramento de protozoários patogênicos.
+E) 1.000 UFC/100 mL, deve ser efetuado o monitoramento de protozoários patogênicos.
+assunto: Qualidade da água | tema_fino: Portaria 2.914/2011 | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Um dos procedimentos que devem ser adotados para coleta de amostras de água para exames microbiológicos é
+A) coleta antes de quaisquer outros tipos de ensaio ou determinação de campo, preenchimento completo dos frascos com amostra e transporte ao laboratório sob refrigeração.
+B) uso de frascos estéreis, coleta antes de quaisquer outros tipos de ensaio ou determinação de campo e congelamento da amostra para transporte ao laboratório.
+C) uso de frascos estéreis, coleta antes de quaisquer outros tipos de ensaio ou determinação de campo e transporte da amostra ao laboratório sob refrigeração.
+D) uso de frascos estéreis, preenchimento completo do frasco e congelamento para transporte ao laboratório.
+E) preenchimento até 3/4 da capacidade do frasco com a amostra e congelamento para transporte ao laboratório.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O órgão ambiental estadual identificou, durante processo rotineiro de monitoramento da qualidade de água de rio, aumento excessivo da concentração de metais e parâmetros orgânicos. Diante dos resultados obtidos o órgão iniciou um processo de avaliação das fontes de poluição, localizadas ao longo do corpo d’água, para localizar os responsáveis pela elevação da concentração dos poluentes. Para que a investigação se dê de modo correto, a amostragem deverá ser
+A) no desemboque dos efluentes de possíveis fontes de poluição no corpo d’água e à jusante de sua localização, após a zona de mistura.
+B) somente no desemboque dos efluentes de possíveis fontes de poluição no corpo d’água.
+C) no desemboque dos efluentes de possíveis fontes de poluição, à montante e à jusante de sua localização, após a zona de mistura.
+D) única e próxima da nascente do corpo d’água que represente seu valor referencial, no desemboque dos efluentes de possíveis fontes de poluição e à jusante de sua localização, após a zona de mistura.
+E) somente à montante e à jusante, do desemboque dos efluentes de possíveis fontes de poluição.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A técnica de membrana filtrante é, amplamente, utilizada nas análises de amostras de água para a detecção de coliformes totais e termotolerantes. Uma determinada amostra de água apresentou 40 colônias com brilho verde metálico no meio ágar mENDO LES. Vinte dessas colônias foram submetidas ao ensaio confirmativo no caldo lauril triptose com púrpura de bromocresol. Das 20 colônias, 18 apresentaram resultado positivo no caldo lactosado verde brilhante bile e 12 apresentaram resultado positivo no caldo EC. O resultado final, em unidades formadoras de colônia por 100 mL (UFC/100 mL) de coliformes totais e termotolerantes, respectivamente, foi:
+A) 36 e 24.
+B) 18 e 12.
+C) 20 e 10.
+D) 40 e 40.
+E) 40 e 20.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Danos ambientais foram observados no solo de uma determinada região ripariana, que sofre com descargas de esgoto doméstico não tratado. O Ministério Público recomendou que o órgão ambiental efetuasse monitoramento de diferentes parâmetros, incluindo quantificar os coliformes termotolerantes em solo e recomendou que os resultados fossem expressos em número mais provável por grama de sólidos totais (NMP/g ST). Uma amostra piloto foi encaminhada ao laboratório e os resultados obtidos foram 25% de sólidos totais e 540.000 número mais provável de coliformes termotolerantes por 100 gramas (NMP/100 g). O resultado final em NMP/g ST foi
+A) 540.000.
+B) 13.500.000.
+C) 21.600.
+D) 135.000.
+E) 216.
+assunto: Saneamento | tema_fino: esgoto e efluentes | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A coloração de Gram é uma ferramenta auxiliar importante na identificação de bactérias. Para essa técnica é correto afirmar que
+A) a composição da parede celular das bactérias Gram positivas determina a fixação do corante cristal violeta/lugol, que não é removido pela ação do álcool/acetona.
+B) a morfologia das culturas bacterianas determina a coloração diferencial, em que os cocos são Gram positivas e os bacilos são Gram negativas.
+C) o uso do contra-corante, após a lavagem com etanol, determina a coloração vermelha das bactérias Gram-positivas.
+D) a coloração diferencial é determinada pela ação conjunta do corante e contra-corante nas estruturas celulares internas, resultando em coloração roxa para bactérias Gram positivas e vermelha para Gram negativas.
+E) a membrana citoplasmática define a cor roxa ou vermelha da célula bacteriana.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: O cultivo microbiano em laboratórios é feito, usualmente, através de meios de cultura. É correto afirmar que meios
+A) diferenciais são utilizados para recuperar micro-organismos estressados e promover seu crescimento.
+B) seletivos favorecem o crescimento de determinados micro-organismos e inibem o crescimento de outros micro-organismos.
+C) enriquecidos com sangue, permitem diferenciar grupos de bactérias com base nas suas características biológicas.
+D) ágar nutriente é ideal para crescimento de micro-organismos fastidiosos.
+E) de transporte permitem a visualização de halos de hemólise.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Com relação à biossegurança, os laboratórios de Microbiologia são classificados de acordo com as operações realizadas, as prováveis vias de contaminação e as atividades do laboratório. Um laboratório que executa análises de amostras de água para pesquisar a presença de indicadores microbiológicos, bactérias patogênicas, vírus entéricos e protozoários patogênicos possui nível de segurança biológico
+A) 5.
+B) 1.
+C) 3.
+D) 4.
+E) 2.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Os métodos utilizados dos ensaios químicos têm se aprimorado devido ao uso de instrumentos de medição cada vez mais sensíveis e precisos, gerando aumento da confiabilidade dos resultados analíticos. Contudo, esse desenvolvimento exige uma série de práticas de controle. São consideradas ferramentas de controle de qualidade:
+A) Verificação da curva de calibração, amostras replicatas, testes positivos e negativos da presença do analito e ensaios interlaboratoriais.
+B) Sistema de Gestão de Qualidade − SGQ, amostras replicatas e verificação das curvas de calibração.
+C) Ensaios interlaboratorias e Sistema de Gestão da Qualidade − SGQ.
+D) Testes positivos e negativos da presença do analito e Procedimentos Operacionais Padronizados − POP.
+E) Verificação da curva de calibração, testes positivos e negativos da presença do analito e Procedimentos Operacionais Padronizados − POP.
+assunto: Qualidade laboratorial | tema_fino: ISO 9001/17025 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Um dos controles de qualidade sobre o funcionamento adequado da autoclave é o uso de indicadores biológicos. Os resultados que demonstram a eficiência do processo de esterilização são
+A) coloração roxa, pela técnica de Gram, nos esporos submetidos à autoclavação.
+B) crescimento de esporos e ausência de crescimento de formas não esporuladas de bactérias submetidas à autoclavação.
+C) ausência de crescimento de fungos submetidos à autoclavação.
+D) ausência de crescimento de formas não esporuladas e esporuladas de bactérias submetidas à autoclavação.
+E) coloração vermelha, pela técnica de Gram, nos esporos submetidos à autoclavação.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

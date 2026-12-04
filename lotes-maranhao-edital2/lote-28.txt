@@ -1,0 +1,230 @@
+LOTE lote-28 — Maranhão 2º edital (FCC) — Analista Ambiental – Biólogo
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Biólogo"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, A, C, D, B, A, B, C, E, A, D, D, E, C, A, D, B, D, B, A, E, E, C, D, A
+
+
+Q21 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: A ligação de um fragmento de DNA (inserto) com outra molécula de DNA (vetor) formando uma molécula de DNA recombinante é uma das fases da técnica de
+A) produção de enzimas de restrição.
+B) reação em cadeia da polimerase.
+C) clonagem molecular.
+D) eletroforese em gel de agarose.
+E) transformação celular.
+assunto: Biologia | tema_fino: genética e biotecnologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O curador de coleções biológicas tem, entre suas funções, que
+A) preservar e catalogar espécimes e definir formas de acesso e disponibilização de informação.
+B) relacionar os espécimes depositados com os fatores abióticos do ambiente de coleta.
+C) publicar mapas de distribuição e dispersão das espécies baseados em depósitos ao longo do tempo.
+D) coordenar as pesquisas de profissionais que utilizam as coleções sob sua responsabilidade.
+E) avaliar as tendências da biodiversidade a partir da variação do depósito de espécimes.
+assunto: Biologia | tema_fino: genética e biotecnologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Um diagnóstico ambiental realizado em três fragmentos florestais (A, B e C) resultou nas informações constantes abaixo. A B C Área (hectares) 520 512 100 Riqueza de espécie arbóreas 187 181 163 Presença de exóticas arbóreas sim não sim Grau de isolamento médio baixo alto Forma O fragmento mais adequado para o estabelecimento de uma unidade de conservação ambiental é o
+A) B devido, preponderantemente, ao fato de não contar com a presença de espécies exóticas.
+B) A devido à maior área e número de espécies em comparação aos outros dois fragmentos florestais.
+C) B devido ao baixo grau de isolamento e menor efeito de borda, apesar da menor área e riqueza que o A.
+D) A devido à maior área que compensa o fato de ocorrerem espécies exóticas e o grau médio de isolamento.
+E) C devido à riqueza relativamente alta e ao efeito de borda mais baixo em função de sua forma quase circular.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Segundo o Decreto Estadual n 28.549/2012, que regulamenta a Lei Estadual n 9.279/2010, que institui a Política de Educação Ambiental e o Sistema Estadual de Educação Ambiental no Estado do Maranhão, compete à Secretaria de Estado do Meio Ambiente e Recursos Naturais − SEMA I. exigir e orientar os setores licenciadores e os empreendedores a realizarem a educação ambiental no processo de licenciamento ambiental, assim como no planejamento e na execução de obras, atividades e processos produtivos. II. fomentar, promover e desenvolver a educação ambiental de forma transversal no currículo e na gestão escolar e integrála como prática educativa contínua e permanente, sem criação de disciplina específica para tal fim. III. incentivar a dimensão da educação ambiental no Conselho Estadual de Recursos Hídricos, Câmara Estadual de Compensação Ambiental e Conselho Estadual de Educação Escolar Indígena e em outros conselhos afins. IV. oportunizar a participação dos diversos setores da sociedade na elaboração das políticas de educação ambiental, possibilitando condições para que indígenas, quilombolas e outras comunidades tradicionais possam contribuir com suas propostas. Está correto o que se afirma em
+A) III e IV, apenas.
+B) II e III, apenas.
+C) I e III, apenas.
+D) I e IV, apenas.
+E) I, II, III e IV.
+assunto: Territórios quilombolas | tema_fino: Territórios quilombolas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: O principal fator limitante para espécies da zona mesolitoral de um costão rochoso é
+A) a ocorrência de dessecação.
+B) a variação do nível de água.
+C) o aquecimento corpóreo.
+D) a submersão contínua.
+E) a exposição contínua.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Em uma comunidade biótica, a dominância de uma espécie exótica invasora resulta tanto de atributos de sua população como do ambiente, exemplificados, respectivamente, por
+A) taxa reprodutiva líquida elevada e ausência de competidores fortes.
+B) crescimento populacional exponencial e capacidade de dispersão alta.
+C) natalidade elevada e alta resistência à invasão.
+D) capacidade de suporte elevada e área ampla.
+E) baixa resiliência e nichos ecológicos numerosos.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Os três biomas que ocorrem no Estado do Maranhão, e que estão representados no Parque Nacional dos Lençóis Maranhenses, são:
+A) Amazônia, Cerrado e Manguezal.
+B) Amazônia, Caatinga e Cerrado.
+C) Amazônia, Cerrado e Restinga.
+D) Caatinga, Cerrado e Manguezal.
+E) Caatinga, Cerrado e Restinga.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Como resultado do desmatamento de uma área florestada por madeireiras observa-se
+A) compactação do solo e consequente queda do escoamento superficial de água.
+B) liberação imediata de carbono estocado na biomassa para a atmosfera.
+C) desarranjo da teia alimentar detrítica em seus ambientes aquáticos.
+D) sucessão primária devido ao surgimento de novo espaço para colonização.
+E) erosão do solo e consequente aumento da recarga de aquíferos subterrâneos.
+assunto: Flora e desmatamento | tema_fino: Flora e desmatamento | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Nos riachos de segunda ordem, e com alta similaridade de condições físicas, de áreas mais preservadas de uma Unidade de Conservação − UC de proteção integral foram encontrados valores de oxigênio dissolvido da ordem de 8 mg/L, com exceção de um deles no qual tais valores estavam na faixa de 5 a 6 mg/L. Considerando a Resolução CONAMA n 357/2005, esta faixa foi considerada
+A) inadequada, pois tais valores impedem seu enquadramento na classe 1 que deve ocorrer em ambientes protegidos.
+B) adequada, por estar dentro da faixa de valores que ocorrem em ambientes naturais enquadrados na classe especial.
+C) inadequada, por estar abaixo do valor mínimo exigido de 6 mg/L para seu enquadramento na classe 1.
+D) adequada, por estar acima do valor mínimo exigido de 5 mg/L resultando em seu enquadramento na classe 2.
+E) inadequada, em relação às condições naturais de riachos similares desta UC, sujeitos ao enquadramento na classe especial.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O sucesso do emprego de técnicas de recuperação em duas áreas degradadas, após 20 anos da manipulação, pode ser avaliado ao compará-las com uma área próxima de ecossistema conservado, por meio das variáveis apresentadas no quadro abaixo. Ecossistema Conservado Área A Área B Produtividade primária (kg/hectare/ano) 3.000 1.720 2.880 Riqueza de espécies arbóreas 670 665 650 Diversidade de Shannon de espécies 5,41 2,33 4,89 arbóreas Equitatividade de espécies arbóreas 0,93 0,22 0,89 Densidade de indivíduos arbóreos 25.300 17.600 23.850 (ind./hectare) Com base nos resultados, considera-se que a maior tendência à restauração da condição original foi observada na Área
+A) B, conforme demonstram os valores das variáveis relacionadas à estrutura e funcionamento próximos ao original.
+B) A, conforme demonstram os valores de riqueza de espécies mais próximos ao original.
+C) A, embora a diversidade tenha sido reduzida principalmente em função dos menores valores de densidade.
+D) B, conforme demonstra o valor da produtividade primária, indicadora da estrutura do ecossistema.
+E) B, conforme demonstra o valor de diversidade, indicadora do funcionamento do ecossistema.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A gestão de uma unidade de conservação é guiada pelo seu plano de manejo que deve
+A) estabelecer as atividades socioeconômicas das comunidades do entorno.
+B) estabelecer os objetivos prioritários da criação da unidade de conservação.
+C) implantar o zoneamento estabelecido na criação da unidade de conservação.
+D) estabelecer normas específicas para o uso dos recursos da zona de amortecimento.
+E) normatizar as diretrizes de desenvolvimento estabelecidas na criação da unidade.
+assunto: Unidades de conservação | tema_fino: gestão e plano de manejo | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Quanto aos processos de tratamento de esgoto é correto afirmar que
+A) o retorno de lodo, no sistema de lodo ativados, diminui a carga microbiana no reator.
+B) a formação de flocos ocorre na fase logarítmica de crescimento das bactérias.
+C) o sistema de lodos ativados, por ser compacto, consome menos energia elétrica.
+D) a fotossíntese é a principal fonte de oxigênio em lagoas de estabilização facultativas.
+E) a fase final do tratamento secundário de esgoto consiste na remoção de patógenos.
+assunto: Saneamento | tema_fino: esgoto e efluentes | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Uma empresa de mineração foi autuada por descartar rejeitos perigosos em um lixão clandestino. Considere as afirmações abaixo. I. Não houve disposição final ambientalmente adequada dos rejeitos que deveriam ter sido distribuídos de maneira ordenada em aterro adequado. II. Os rejeitos deveriam ter sido sujeitos a destinação final ambientalmente adequada, o que inclui o processo de reciclagem. III. A empresa está sujeita às penas previstas na Lei de Crimes Ambientais por dar disposição final ambientalmente inadequada a resíduos perigosos. As afirmações que podem ser utilizadas para a aplicação da autuação são:
+A) I, II e III.
+B) I, apenas.
+C) I e II, apenas.
+D) II e III, apenas.
+E) I e III, apenas.
+assunto: Lei 9.605/1998 | tema_fino: Crimes ambientais | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Um dos fatores que interferem na fertilidade do solo é a
+A) granulometria, uma vez que os solos arenosos têm menor capacidade de reter nutrientes devido à sua maior porosidade.
+B) capacidade de troca catiônica que é relacionada à retenção de elementos minerais por cargas elétricas positivas das argilas.
+C) microbiota que, ao decompor a matéria orgânica dos horizontes O e A, promove a liberação de nutrientes inorgânicos.
+D) capacidade de campo, uma medida da concentração de nutrientes disponíveis diretamente para as plantas.
+E) permeabilidade, uma vez que esta é diretamente proporcional à capacidade do solo de reter água e nutrientes.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Se encontramos a distância de 15 cm entre os pontos A e B de um mapa, cuja escala é 1:100.000, a distância real corresponde a
+A) 15 Km.
+B) 150 Km.
+C) 1.500 Km.
+D) 1,5 Km.
+E) 15.000 Km.
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Considere as afirmações abaixo. I. A avaliação de riscos ambientais é um processo que visa estimar a probabilidade de um ambiente ser alterado em função da exposição a agentes estressores variados. II. A caracterização de risco é a primeira fase da avaliação de riscos ambientais, sendo composta por estimativa e descrição do risco. III. Entre os agentes estressores sujeitos à avaliação de riscos estão substâncias químicas, alteração do uso do solo, doenças, espécies invasoras e alterações climáticas. IV. A descrição do risco combina informações sobre perfis e efeitos de exposição. Está correto o que se afirma em
+A) II, III e IV, apenas.
+B) I, II e III, apenas.
+C) I, II e IV, apenas.
+D) I e III, apenas.
+E) I, II, III e IV.
+assunto: Estatuto da Cidade e planejamento urbano | tema_fino: Estatuto da Cidade e planejamento urbano | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: São características dos processos de produção, determinantes nas normas para o licenciamento para implantação, operação e ampliação de estabelecimentos industriais, conforme a Lei n 6.803/1980 − Zoneamento industrial em áreas críticas de poluição:
+A) zonas saturadas; dispor de áreas de proteção ambiental para minimizar os efeitos de poluição; risco de explosão e incêndios.
+B) emissão de gases, vapores, ruídos, vibrações e radiações; riscos de explosão, incêndios e vazamentos; horários de atividade.
+C) zonas não saturadas; emissão de gases, vapores, ruídos, vibrações e radiações; possuir anéis verdes no entorno.
+D) áreas com alta capacidade de assimilação de efluentes; disponibilidade de redes de energia elétrica; áreas verdes.
+E) manutenção de zonas de serviços permanentes de segurança ao meio ambiente; riscos de explosão; vazamento de efluentes.
+assunto: Topografia | tema_fino: locação de obra | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A instância local do sistema unificado de atenção à sanidade agropecuária, conforme Lei n 8.171/1991 sobre a Política Agrícola, dará na sua jurisdição plena atenção à sanidade, com a participação da comunidade organizada, tratando de atividades como:
+A) fixação de normas referentes a campanhas de controle e erradicação de pragas e doenças; representação em fóruns internacionais sobre defesa agropecuária; vigilância sanitária.
+B) vigilância do trânsito interestadual de plantas e animais; coordenação das ações de epidemiologia; controle da rede de diagnóstico e dos profissionais de sanidade credenciados.
+C) aprovação dos métodos de diagnóstico e dos produtos de uso veterinário e agronômico; manutenção dos sistemas de informação epidemiológica; realização de estudos de epidemiologia.
+D) cadastro de propriedades e de profissionais de sanidade atuantes; inventário das populações animais e vegetais e das doenças diagnosticadas; educação e vigilância sanitária.
+E) coordenação das ações de educação sanitária; participação em projetos de erradicação de doenças; cadastro das casas de comércio de produtos de uso agronômico e veterinário.
+assunto: Lei 8.171/1991 | tema_fino: Política Agrícola | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Com relação ao esgotamento sanitário e energia elétrica, a infraestrutura básica dos parcelamentos de solo situados nas Zonas Habitacionais de Interesse Social − ZHIS, declaradas por lei, de que trata a Lei n 6.766/1979, sobre o parcelamento do solo urbano, é exigido que
+A) a rede de coleta de esgoto e a de energia elétrica já estejam implantadas e com instalação domiciliar.
+B) o esgotamento sanitário, assim como a energia elétrica domiciliar, já possuam soluções.
+C) a rede de energia elétrica esteja implantada e instalada e se tenham soluções para o esgotamento sanitário.
+D) o esgotamento sanitário esteja implantado e instalado e se tenham soluções para a energia elétrica domiciliar.
+E) o esgotamento sanitário e a energia elétrica domiciliar estejam implantados, mesmo sem estarem instalados.
+assunto: Estatuto da Cidade e planejamento urbano | tema_fino: Estatuto da Cidade e planejamento urbano | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Todo imóvel rural deve manter área com cobertura de vegetação nativa, a título de Reserva Legal, sem prejuízo da aplicação das normas sobre as Áreas de Preservação Permanente, observados os seguintes percentuais
+A) 80%, em imóveis situados em área de florestas na Amazônia Legal.
+B) 60%, em imóveis situados em área de Cerrado.
+C) 35%, em imóveis situados em área de Campos gerais.
+D) 40%, em imóveis situados em área de Restinga.
+E) 70%, em imóveis situados em área de Mata Atlântica.
+assunto: APP (Res. CONAMA 303/2002) | tema_fino: APP (Res. CONAMA 303/2002) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: De acordo com a Lei n 9.985/2000, que institui o Sistema Nacional de Unidades de Conservação da Natureza, zonas de amortecimento são:
+A) As áreas com limites definidos pelo Poder Público, onde haverá manutenção dos ecossistemas livres de alterações causadas por interferência humana, admitindo apenas o uso indireto de atributos naturais.
+B) As porções de ecossistemas naturais ou seminaturais, ligando unidades de conservação, possibilitando o fluxo de genes e movimento da biota, facilitando a dispersão de espécies e recolonização de áreas degradadas.
+C) Os setores em uma unidade de conservação com objetivos de manejo e normas específicas, estabelecendo meios e condições para que todos os objetivos da unidade sejam alcançados de forma harmônica.
+D) Os espaços territoriais e seus recursos ambientais, incluindo as águas jurisdicionais, com características naturais relevantes, legalmente instituídos pelo Poder Público, com objetivos de conservação e limites definidos.
+E) O entorno de uma unidade de conservação, onde as atividades humanas estão sujeitas a normas e restrições específicas, com o propósito de minimizar os impactos negativos sobre a unidade.
+assunto: Lei 9.985/2000 | tema_fino: SNUC | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: As Delegacias Regionais de Meio Ambiente – DREMAs, conforme estabelecido pelo Art. 15º, da Lei estadual n 5.405/1992 − Código Estadual de Proteção ao Meio Ambiente-MA, possuem a finalidade de
+A) normatizar procedimentos para áreas críticas ou em vias de saturação, visando proteção ao meio ambiente.
+B) decidir, em grau de recurso, sobre as implicações de impactos ambientais sobre projetos públicos e privados.
+C) estabelecer normas de proteção aos recursos hídricos, superficiais e de subsolo, em todo território estadual.
+D) coordenar e articular os diferentes órgãos e conselhos, atendendo a demanda socioeconômica.
+E) viabilizar a integração dos planos, projetos e obras setoriais a serem implantados na região.
+assunto: Lei 5.405/1992 | tema_fino: Código de Meio Ambiente (MA) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Considere as afirmações abaixo com relação aos objetivos da Lei n 6.938/1981, que dispõe sobre a Política Nacional do Meio Ambiente: I. A fiscalização, controle e análise de projetos visando a preservação ou recuperação de recursos ambientais. II. A instauração e determinação dos procedimentos de Licenciamento Ambiental para o funcionamento de estabelecimentos utilizadores de recursos ambientais. III. O desenvolvimento de pesquisas e de tecnologias nacionais orientadas para o uso racional dos recursos ambientais. IV. A compatibilização do desenvolvimento socioeconômico com a preservação da qualidade do meio ambiente e do equilíbrio ecológico. Está correto o que se afirma em
+A) I e II, apenas.
+B) I e III, apenas.
+C) III e IV, apenas.
+D) I, II e IV, apenas.
+E) I, II, III e IV.
+assunto: Metodologia de pesquisa | tema_fino: Metodologia de pesquisa | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Os valores da Taxa de Controle e Fiscalização Ambiental − TCFA, para efeito de controle e fiscalização das atividades poteno cialmente poluidoras e utilizadoras de recursos naturais, de que trata a Lei n 10.165/2000, são calculados mediante análise dos estabelecimentos, fundamentalmente quanto às características das atividades em termos de:
+A) GU − Grau de Utilização de Recursos Naturais; PP − Potencial de Poluição; área utilizada para o empreendimento.
+B) GU − Grau de Utilização de Recursos Naturais; PP − Potencial de Poluição; porte medido em lucro bruto anual da empresa.
+C) GU − Grau de Reutilização de Recursos Naturais; PP – Potencial de Poluição; porte medido em patrimônio da empresa.
+D) GU − Grau de Utilização de Recursos Naturais; PP − Potencial de Poluição; porte medido em receita bruta anual da empresa.
+E) GU − Grau de Reutilização de Recursos Naturais; PP − Potencial de Poluição; área utilizada e tipo de exploração.
+assunto: TCFA | tema_fino: Taxa de Controle e Fiscalização Ambiental | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Segundo o Decreto n 6.514/2008, que trata das Infrações e Sanções administrativas ao Meio Ambiente, a multa será acrescida de R$ 1.000,00 por hectare ou fração de material quando o dano ambiental se der em detrimento de vegetação
+A) primária ou secundária em estágio avançado ou médio de regeneração do bioma Mata Atlântica.
+B) primária em estágio avançado de regeneração dos biomas Mata Atlântica, Cerrado e Caatinga.
+C) primária ou secundária em estágio avançado ou médio de regeneração do bioma Pampas.
+D) secundária em estágio avançado ou médio de regeneração do bioma Mata Atlântica e Manguezal.
+E) secundária em estágio avançado de regeneração dos biomas Mata Pluvial, Amazônia e Restinga.
+assunto: Decreto 6.514/2008 | tema_fino: Infrações e sanções ambientais | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

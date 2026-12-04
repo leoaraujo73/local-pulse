@@ -1,0 +1,50 @@
+LOTE lote-08 — Maranhão 2º edital (FCC) — Fiscal Estadual Agropecuário – Médico Veterinário
+5 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Fiscal Estadual Agropecuário – Médico Veterinário"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: B, E, C, D, B
+
+
+Q56 | Defesa Agropecuária – Medicina Veterinária | gabarito: B | anulada: false
+ENUNCIADO: A preocupação no Brasil com a qualidade dos alimentos de origem animal, como o leite e seus derivados surge na segunda metade do século XX e, até os dias de hoje, é observada com atenção em todos os Estados brasileiros. A base das Normas higiênicoo sanitárias e tecnológicas para leite e produtos lácteos. De acordo com a Portaria n 4, 3 de janeiro de 1978, NÃO considera, principalmente,
+A) que a expedição atende um fluxograma operacional em relação à fabricação do produto do estabelecimento, com necessidade de controle físico-químico.
+B) o funcionamento das instalações, sua localização adequada e próxima a um curso d’água intermitente para receber as águas residuais tratadas.
+C) a evolução do parque industrial de laticínios.
+D) os aspectos de saúde pública diretamente relacionados com a higiene do pessoal, instalações, dependências e equipamentos dos estabelecimentos de laticínios sob Inspeção Federal.
+E) a importância do controle de qualidade sobre as matérias-primas, produtos e subprodutos de laticínios.
+assunto: Defesa agropecuária | tema_fino: inspeção de leite e derivados | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Defesa Agropecuária – Medicina Veterinária | gabarito: E | anulada: false
+ENUNCIADO: A Portaria n 210, de 10 de novembro de 1998, aprova em seu artigo 1º, o Regulamento Técnico da Inspeção Tecnológica e Higiênico-Sanitária de Carne de Aves. Este regulamento compreende
+A) destinos e critérios de julgamento em aves; adoção de ações mínimas de biossegurança, definidas pelo Programa Nacional de Sanidade Avícola, nos estabelecimentos avícolas comerciais.
+B) inspeção tecnológica e higiênico-sanitária de carne de aves; armazenamento e transporte de matérias-primas e produtos acabados; estabelecimento de requisitos de higiene (saneamento dos estabelecimentos).
+C) esquema de trabalho do serviço de inspeção federal nos matadouros de aves; manejo pré-abate e abate humanitário; programa de autocontrole em bem-estar animal.
+D) movimento mensal de destinação das aves abatidas passadas pela inspeção final; sistema de combate às pragas; armazenamento de substâncias perigosas.
+E) instalações e equipamentos relacionados com a técnica de inspeção ante mortem e post mortem; higiene do ambiente da inspeção ante mortem e post mortem; anexo inspeção post mortem.
+assunto: Defesa agropecuária | tema_fino: inspeção de carne de aves | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Defesa Agropecuária – Medicina Veterinária | gabarito: C | anulada: false
+ENUNCIADO: A Portaria MAPA n 368, de 4 de setembro de 1997, aprovou
+A) o Protocolo de Ouro Preto.
+B) a Resolução MERCOSUL/GMC n 91/1993.
+C) o Regulamento Técnico sobre as Condições Higiênico-Sanitárias e de Boas Práticas de Fabricação para Estabelecimentos Elaboradores/Industrializadores de Alimentos.
+D) a Decisão n 4/1991 do Conselho do Mercado Comum.
+E) o Codex Alimentarius − Código Internacional Recomendado de Boas Práticas: Princípios Gerais de Higiene dos Alimentos.
+assunto: Defesa agropecuária | tema_fino: boas práticas de fabricação (BPF) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Defesa Agropecuária – Medicina Veterinária | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a Instrução Normativa MAPA, n 3, de 17 de janeiro de 2000, os métodos de insensibilização para o abate humanitário dos animais classificam-se em:
+A) método elétrico: pneumático atordoador; tanger com choque elétrico; uso da choupa; sangria (veia jugular e carótida), sem estados de atordoamento ou insensibilização.
+B) monitoramento da posição dos eletrodos no caso de insensibilização elétrica; intervalos de tempo entre a contenção e o fim da insensibilização e entre a insensibilização e a sangria; seção das artérias carótidas e/ou do tronco bicarótico.
+C) método de insensibilização através de pequeno golpe no crânio: efetuado com eficácia, de modo a resultar num estado de consciência imediata; sangria; do cérebro, para identificar o efeito da ação mecânica.
+D) método mecânico percussivo penetrativo ou não penetrativo; elétrico ou eletronarcose; exposição à atmosfera controlada com dióxido de carbono ou com mistura de dióxido de carbono e gases do ar, para levar a estados de atordoamento ou insensibilização.
+E) operação de sangria: os animais não devem ser tratados com crueldade; os animais não podem ser estressados desnecessariamente; a sangria deve ser a mais rápida e completa possível; as contusões na carcaça devem ser mínimas; o método de sangria deve ser higiênico, econômico e seguro para os operadores.
+assunto: Defesa agropecuária | tema_fino: abate humanitário (insensibilização) | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Defesa Agropecuária – Medicina Veterinária | gabarito: B | anulada: false
+ENUNCIADO: Dentre outros, são princípios estabelecidos no Decreto Estadual n 30.388, de 15 de outubro de 2014:
+A) Aplicar preceitos do bem-estar animal no carregamento antes e durante o transporte, na quarentena, e no abate; e executar programas de combate à fraude nos produtos de origem animal.
+B) Ter foco de atuação na qualidade sanitária dos produtos finais; promover a preservação da saúde humana e ambiental, promover o processo educativo permanente e continuado para todos os atores da cadeia produtiva; sustentabilidade e geração de emprego e renda no campo.
+C) Executar o programa de controle de resíduos de produtos de uso veterinário e contaminantes em produtos de origem animal; elaborar e executar programas de combate à fraude nos produtos de origem animal nos locais especificados.
+D) A produção de origem animal com o respectivo registro nos estabelecimentos da agroindústria familiar, de pequeno porte ou artesanal.
+E) A inclusão de uma nova classificação à principal quando o estabelecimento possuir mais de uma atividade.
+assunto: Defesa agropecuária | tema_fino: legislação estadual (Decreto 30.388/2014-MA) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

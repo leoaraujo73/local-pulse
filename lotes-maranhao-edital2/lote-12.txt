@@ -1,0 +1,230 @@
+LOTE lote-12 — Maranhão 2º edital (FCC) — Técnico de Fiscalização Agropecuária
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Técnico de Fiscalização Agropecuária"; ano e concurso_ano 2018; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, C, B, A, B, D, C, B, E, C, D, A, A, B, D, E, B, D, A, A, E, C, C, E, A
+
+
+Q29 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: A Constituição Federal de 1988, em seu artigo 5º, estabelece direitos e garantias fundamentais aos cidadãos residentes no Brasil. Um destes direitos é a
+A) livre associação profissional ou sindical desde que o Estado autorize e monitore as atividades.
+B) liberdade de crença ou religião e livre exercício de cultos permitidos pelas autoridades competentes.
+C) indenização por dano material ou moral no caso da vida privada, da honra ou da imagem serem atingidas.
+D) livre manifestação do pensamento, sendo garantido o anonimato.
+E) capacidade para propor ação popular destinada a denunciar abusos de poder ou conduta do poder judiciário.
+assunto: Direito Constitucional | tema_fino: direitos e garantias fundamentais (art. 5º) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: Considere as seguintes afirmações: I. Manter conduta compatível com a moralidade administrativa, guardando sigilo sobre assuntos da repartição. II. Propor horário de trabalho que atenda simultaneamente a natureza do serviço e suas necessidades particulares. III. Residir no local onde exercer o cargo ou, mediante autorização, em localidade vizinha, se não houver inconveniente para o serviço. De acordo a Lei n 6.107, de 27 de julho de 1994 − que Dispõe sobre o Estatuto dos Servidores Públicos Civis do Estado do Maranhão e dá outras providências, está correto o que se afirma APENAS em
+A) I e II.
+B) I.
+C) I e III.
+D) II e III.
+E) III.
+assunto: Direito Administrativo | tema_fino: servidores públicos (deveres, Lei 6.107/1994) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Defesa Agropecuária – Técnico | gabarito: B | anulada: false
+ENUNCIADO: A Instrução Normativa n 33, de 24 de agosto de 2016, que aprova a Norma Técnica para a utilização do Certificado Fitossanitário de Origem − CFO e do Certificado Fitossanitário de Origem Consolidado − CFOC, considera como Unidade de Produção Padrão:
+A) A área contínua, de tamanho variável e identificada por um ponto georreferenciado, que representa a espécie a ser explorada.
+B) A área contínua, de tamanho variável e identificada por um ponto georreferenciado, plantada com a mesma espécie, cultivar, clone e estádio fisiológico, sob os mesmos tratos culturais e controle fitossanitário.
+C) A área plantada com a mesma espécie, em que poderão ser agrupados para a caracterização de uma unidade de produção tantos talhões descontínuos, de um mesmo produto, desde que a soma dos talhões agrupados não exceda a 20 hectares.
+D) A área plantada com a mesma espécie, em que talhões descontínuos de um mesmo produto que possuam área igual ou superior a 20 hectares deverão constituir unidades de produção individualizadas.
+E) Uma unidade que pode ser beneficiadora, processadora ou embaladora, a partir da qual saem partidas provenientes de lotes consolidados de plantas, partes de vegetais ou produtos de origem vegetal certificadas.
+assunto: Fitossanidade | tema_fino: Certificado Fitossanitário de Origem (IN 33/2016) | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Defesa Agropecuária – Técnico | gabarito: A | anulada: false
+ENUNCIADO: O Certificado Fitossanitário de Origem − CFO e o Certificado Fitossanitário de Origem Consolidado − CFOC são os documentos emitidos na origem para atestar a condição fitossanitária da
+A) partida de plantas e partes de vegetais de acordo com as normas de defesa sanitária vegetal do Ministério da Agricultura, Pecuária e Abastecimento.
+B) chegada de plantas e partes de vegetais de acordo com as normas de defesa sanitária vegetal do Ministério da Agricultura, Pecuária e Abastecimento.
+C) partida de plantas e partes de vegetais conforme as normas de defesa sanitária de vegetais orgânicos do Ministério da Agricultura, Pecuária e Abastecimento.
+D) chegada de plantas e partes de vegetais segundo as normas de defesa sanitária de agroquímicos do Ministério da Agricultura, Pecuária e Abastecimento.
+E) partida de plantas e produtos de origem vegetal de acordo com as normas internacionais de defesa sanitária do Ministério da Agricultura, Pecuária e Abastecimento.
+assunto: Fitossanidade | tema_fino: Certificado Fitossanitário de Origem (IN 33/2016) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Defesa Agropecuária – Técnico | gabarito: B | anulada: false
+ENUNCIADO: A Permissão de Trânsito de Vegetais − PTV:
+A) Servirá apenas para trânsito de plantas ou de produtos vegetais envolvendo o transporte interno rodoviário.
+B) Serve para subsidiar a emissão do Certificado Fitossanitário.
+C) Somente poderá ser emitida e assinada por um Engenheiro de Minas.
+D) Não serve para subsidiar a emissão do Certificado Fitossanitário de Reexportação.
+E) Não é documento oficial e pode ser impresso pelo interessado em qualquer computador.
+assunto: Fitossanidade | tema_fino: Permissão de Trânsito de Vegetais (PTV) | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Defesa Agropecuária – Técnico | gabarito: D | anulada: false
+ENUNCIADO: Sobre o trânsito de frutas hospedeiras da mosca da carambola (Bactrocera carambolae), é correto afirmar:
+A) O transporte das frutas hospedeiras do Estado do Amapá para outras Unidades da Federação não precisa ser realizado em recipiente lacrado.
+B) Comprovou-se que não existe possibilidade de a praga adaptar-se a espécies de frutas nativas e outras espécies de importância econômica.
+C) A dispersão da praga pode trazer danos apenas para o mercado interno, sendo que o mercado externo de frutas foi imunizado.
+D) A mosca da carambola tem hospedeiros nos estados da Região Norte do Brasil.
+E) Caso seja comprovada alguma infestação por mosca das frutas, independentemente da espécie, apenas a carga contaminada pela praga deverá ser destruída.
+assunto: Fitossanidade | tema_fino: mosca-da-carambola | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Defesa Agropecuária – Técnico | gabarito: C | anulada: false
+ENUNCIADO: A Instrução Normativa SDA n 9, de 9 de março de 2011, proíbe a saída de frutas frescas de espécies hospedeiras da mosca da carambola (Bactrocera carambolae), com exceção das espécies Citrus I e Citrus   do Estado  II I para quaisquer II Unidades Federativas. Preenche correta e respectivamente as lacunas I, II e III:
+A) desidratada − reticulata − do Mato Grosso
+B) reticulata − sinensis − de Roraima
+C) aurantium − paradisi − de Roraima
+D) aurantium − sinensis − do Acre
+E) medica − silenciosa − de Roraima
+assunto: Fitossanidade | tema_fino: mosca-da-carambola | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Defesa Agropecuária – Técnico | gabarito: B | anulada: false
+ENUNCIADO: A Instrução Normativa SDA n 9, de 9 de março de 2011, dispõe que os Fiscais Federais Agropecuários do Ministério da Agricultura, Pecuária e Abastecimento − MAPA lotados nos portos, aeroportos e postos de fronteira deverão realizar ações de
+A) fiscalização para autorizar o transporte de frutas hospedeiras de moscas das frutas provenientes de outros países nos quais a praga da mosca da carambola ocorra e nas saídas do Estado de Rondônia.
+B) fiscalização para impedir o transporte de frutas hospedeiras de moscas das frutas provenientes de outros países nos quais a praga da mosca da carambola ocorra e nas saídas do Estado de Roraima.
+C) fiscalização para regularizar o transporte de frutas hospedeiras de moscas das frutas provenientes de outros países nos quais a praga da mosca carambola ocorra e nas saídas do Estado de Roraima.
+D) averiguação para possibilitar o transporte de frutas hospedeiras de moscas das frutas provenientes de outros países nos quais a praga da mosca carambola ocorra e nas saídas do Estado de Sergipe.
+E) fiscalização para permitir o transporte de frutas hospedeiras de moscas das leguminosas provenientes de outros países nos quais a praga da mosca da carambola ocorra e nas saídas do Estado de Roraima.
+assunto: Fitossanidade | tema_fino: mosca-da-carambola | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Defesa Agropecuária – Técnico | gabarito: E | anulada: false
+ENUNCIADO: A Embrapa Florestas fez a detecção e o registro de entrada da vespa-da-madeira (Sirex noctilio) no país em 1988, a qual se tornou a principal praga para as florestas de Pinus sp., tanto no Brasil como em outros países da América do Sul. Diante dessa conjuntura, a Portaria n 125, de 3 de agosto de 1998, é concernente
+A) aos inimigos da vespa-da-madeira, como os parasitoides da ordem Hymenoptera como a Ibalia leucospoides, Rhyssa sp. e Megarhyssa sp., que podem auxiliar no controle biológico desse inseto, associado ao manejo correto dos povoamentos, com a utilização de espaçamentos e desbastes adequados.
+B) ao monitoramento dos níveis de ataque de Sirex noctilio em plantios de Pinus taeda e eficiência dos inimigos naturais e de outras técnicas de controle biológico.
+C) à utilização de nematoide Deladenus siricidicola (Nematoda: Neotylenchidae) no controle biológico de Sirex noctilio (Hymenoptera: siricidae), praga de Pinus spp.
+D) aos sintomas do ataque da vespa-da-madeira que são: respingos de resina; amarelecimento da copa; orifícios de emergência; em madeira desdobrada são encontradas galerias escavadas pelas larvas e manchas azuladas provocadas pelo fungo inoculado pelas fêmeas.
+E) à restrição do trânsito de madeira bruta, serrada e beneficiada de Pinus entre os estados de ocorrência da praga e destes para as demais unidades da Federação, obrigando que as partidas sejam certificadas mediante declaração adicional, ou de Certificado Fitossanitário de Origem, constando que o material está livre de Sirex noctilio, tanto na fase adulta como na imatura.
+assunto: Engenharia florestal | tema_fino: vespa-da-madeira (Sirex noctilio) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Defesa Agropecuária – Técnico | gabarito: C | anulada: false
+ENUNCIADO: Considerando a Portaria n 125, de 3 de agosto de 1998, foi desenvolvido pela Embrapa Florestas, em 1989, o Programa de Manejo Integrado de Sirex noctilio, constituindo-se no primeiro programa de MIP, empregando diferentes técnicas de monitoramento e controle de uma praga florestal no Brasil (EMBRAPA, 2009). Devido ao seu alto poder de dispersão natural (de 30 a 50 km por ano), entre as medidas de controle temos restrições no transporte de madeira das áreas atacadas para áreas onde ainda não tenha sido detectada a sua presença. Desse modo, algumas das estratégias específicas para contenção dessa praga, no programa citado, são:
+A) estabelecimento de medidas quarentenárias para evitar a dispersão da praga para áreas indenes; melhorias das condições de manejo florestal, em especial dos desbastes; controle biológico com a introdução do ácaro Phyllocoptruta oleivora e de Pentilia egena e Azya luteipes; monitoramento, através de árvores-armadilha.
+B) estabelecimento de um intensivo programa de transferência de tecnologia, controle biológico com a introdução do nematoide Meloidogyne enterolobii; monitoramento, através de árvores-armadilha, para detecção precoce da praga em regiões próximas ao seu limite de dispersão e em áreas de fronteira.
+C) controle biológico com a introdução do nematoide Deladenus siricidicola e de um parasitoide, a vespa Ibalia leucospoides; estabelecimento de medidas quarentenárias para evitar a dispersão da praga para áreas indenes; monitoramento, através de árvores-armadilha, para detecção precoce da praga em regiões próximas ao seu limite de dispersão e em áreas de fronteira.
+D) monitoramento através de árvores-armadilha; monitoramento das estratégias de controle e mapeamento das áreas de ocorrência da praga; estabelecimento de medidas quarentenárias para evitar a dispersão da praga; controle biológico com Oncometopia facialis, Orthezia praelonga e Acrogonia virescens.
+E) monitoramento, através de árvores-armadilha, para detecção precoce da praga em regiões próximas ao seu limite de dispersão e em áreas de fronteira; monitoramento das estratégias de controle e mapeamento das áreas de ocorrência da praga; controle biológico com a introdução da bactéria Xylella fastidiosa Wells e de Crogonia gracili (Osborn), Dilobopterus costalimai Young e Oncometopia facialis (Signoret).
+assunto: Engenharia florestal | tema_fino: vespa-da-madeira (Sirex noctilio) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Defesa Agropecuária – Técnico | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a Lei n 7.802, de 11 de julho de 1989, no exercício de sua competência, a União poderá adotar as seguintes providências sobre agrotóxicos, seus componentes e afins:
+A) As responsabilidades administrativa, civil e penal pelos danos causados à saúde das pessoas e ao meio ambiente, quando a produção, comercialização, utilização, transporte e destinação de embalagens vazias de agrotóxicos, seus componentes e afins, não cumprirem o disposto na legislação pertinente, cabem, entre outras: ao profissional, quando comprovada receita errada, displicente ou indevida; ao registrante que, por dolo ou por culpa, omitir informações ou fornecer informações incorretas.
+B) Sem prejuízo das responsabilidades civil e penal cabíveis, a infração de disposições desta Lei acarretará, isolada ou cumulativamente, nos termos previstos em regulamento, independente das medidas cautelares de estabelecimento e apreensão do produto ou alimentos contaminados, a aplicação de diferentes sanções.
+C) O Poder Executivo desenvolverá ações de instrução, divulgação e esclarecimento, que estimulem o uso seguro e eficaz dos agrotóxicos, seus componentes e afins, com o objetivo de reduzir os efeitos prejudiciais para os seres humanos e o meio ambiente e de prevenir acidentes decorrentes de sua utilização imprópria.
+D) Legislar sobre a produção, registro, comércio interestadual, exportação, importação, transporte, classificação e controle tecnológico e toxicológico; controlar e fiscalizar os estabelecimentos de produção, importação e exportação; analisar os produtos agrotóxicos, seus componentes e afins, nacionais e importados; controlar e fiscalizar a produção, a exportação e a importação.
+E) Cabe ao Município legislar supletivamente sobre o uso e o armazenamento dos agrotóxicos, seus componentes e afins.
+assunto: Agrotóxicos | tema_fino: Lei 7.802/1989 | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Defesa Agropecuária – Técnico | gabarito: A | anulada: false
+ENUNCIADO: De acordo com a Lei n 7.802, de 11 de julho de 1989, em seu artigo 8º, A propaganda comercial de agrotóxicos, componentes e afins, em qualquer meio de comunicação, conterá, obrigatoriamente, clara advertência sobre os riscos do produto à saúde dos homens, animais e ao meio ambiente. Nesse sentido, algumas medidas e instruções informativas devem ser observadas rigorosamente, tais como:
+A) estímulo aos compradores e usuários para uma leitura atenta do rótulo, do folheto, ou pedir que alguém os leia para eles, se não souberem ler; não deve conter nenhuma representação visual de práticas potencialmente perigosas, tais como a manipulação ou aplicação sem equipamento protetor, o uso em proximidade de alimentos ou em presença de crianças.
+B) legislação sobre a produção, registro, comércio interestadual, exportação, importação, transporte, classificação e controle tecnológico e toxicológico; controlar e fiscalizar os estabelecimentos de produção, importação e exportação; analisar os produtos agrotóxicos, seus componentes e afins, nacionais e importados.
+C) devolução e destinação adequada de embalagens vazias de agrotóxicos, seus componentes e afins, de produtos apreendidos pela ação fiscalizadora e daqueles impróprios para utilização ou em desuso; armazenamento, transporte, reciclagem, reutilização e inutilização de embalagens vazias e produtos referidos.
+D) ações de instrução, divulgação e esclarecimento, que estimulem o uso seguro e eficaz dos agrotóxicos, seus componentes e afins, com o objetivo de reduzir os efeitos prejudiciais para os seres humanos e o meio ambiente e de prevenir acidentes decorrentes de sua utilização imprópria.
+E) os agrotóxicos, seus componentes e afins, só poderão ser produzidos, exportados, importados, comercializados e utilizados, se previamente registrados em órgão federal, de acordo com as diretrizes e exigências dos órgãos federais responsáveis pelos setores da saúde, do meio ambiente e da agricultura.
+assunto: Agrotóxicos | tema_fino: Lei 7.802/1989 | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Defesa Agropecuária – Técnico | gabarito: A | anulada: false
+ENUNCIADO: Os agrotóxicos, seus componentes e afins, de acordo com definição do artigo 2 da Lei n 7.802, de 11 de julho de 1989, só poderão ser produzidos, exportados, importados, comercializados e utilizados se previamente registrados em órgão federal, de acordo com as diretrizes e exigências dos órgãos federais responsáveis pelos setores da saúde, do meio ambiente e da agricultura. Desse modo, está correto o que consta em:
+A) a criação do registro especial temporário para agrotóxicos, seus componentes e afins, quando se destinarem à pesquisa e à experimentação; entidades públicas e privadas de ensino, assistência técnica e pesquisa poderão realizar experimentação e pesquisas, e poderão fornecer laudos no campo da agronomia, toxicologia, resíduos, química e meio ambiente.
+B) a pesquisa, a experimentação, a produção, a embalagem e rotulagem, o transporte, o armazenamento, a comercialização, a propaganda comercial, a utilização, a importação, a exportação, o destino final dos resíduos e embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, serão regidos por esta Lei.
+C) legitimidade para requerer o cancelamento ou a impugnação, em nome próprio, do registro de agrotóxicos e afins, arguindo prejuízos ao meio ambiente, à saúde humana e dos animais; entidades legalmente constituídas para defesa dos interesses difusos relacionados à proteção do consumidor, do meio ambiente e dos recursos naturais.
+D) usuários de agrotóxicos, seus componentes e afins deverão efetuar a devolução das embalagens vazias dos produtos aos estabelecimentos comerciais em que foram adquiridos, de acordo com as instruções previstas nas respectivas bulas, no prazo de até um ano, contado da data de compra, ou prazo superior, se autorizado pelo órgão registrante, podendo a devolução ser intermediada por postos ou centros de recolhimento, desde que autorizados e fiscalizados pelo órgão competente.
+E) quando o produto não for fabricado no País, assumirá a responsabilidade a pessoa física ou jurídica responsável pela importação e, tratando-se de produto importado submetido a processamento industrial ou a novo acondicionamento, caberá ao órgão registrante defini-la.
+assunto: Agrotóxicos | tema_fino: Lei 7.802/1989 | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Defesa Agropecuária – Técnico | gabarito: B | anulada: false
+ENUNCIADO: Considere: I A implantação do Programa Nacional de Erradicação e Prevenção da Febre Aftosa − PNEFA no Brasil é uma ação estratégica e necessária, passando por mudanças que afetaram a produção pecuária, indústria, e o comércio, melhorando a condição sanitária em relação à doença. II O Brasil é grande exportador de bovinos e suínos, atingindo novos mercados que são mais exigentes em relação à condição sanitária para febre aftosa. O país precisa demonstrar cada vez mais eficácia em seu processo de erradicação da febre aftosa e no atendimento aos requisitos sanitários acordados com seus parceiros comerciais. É correto afirmar:
+A) As duas assertivas são coerentes e complementares.
+B) As duas assertivas são descontínuas e incoerentes.
+C) A primeira assertiva é introdutória e a segunda assertiva é explicativa.
+D) A segunda assertiva é elucidativa e a primeira assertiva é expressa.
+E) As duas assertivas dizem respeito ao mesmo tema.
+assunto: Defesa agropecuária | tema_fino: PNEFA (febre aftosa) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Defesa Agropecuária – Técnico | gabarito: D | anulada: false
+ENUNCIADO: Os objetivos principais do Programa Nacional de Erradicação e Prevenção da Febre Aftosa − PNEFA são: I. Criar e manter condições sustentáveis para garantir o status de país livre da febre aftosa. II. Ampliar as zonas livres sem vacinação, protegendo o patrimônio pecuário nacional. III. Gerar o máximo de benefícios aos atores envolvidos com a questão da febre aftosa e à sociedade brasileira. IV. Fortalecer, exclusivamente, as medidas de tratamento da febre aftosa em todo o país. V. Incentivar a participação comunitária nos diagnósticos da febre aftosa. Está correto o que se afirma APENAS em
+A) III, IV e V.
+B) I, IV e V.
+C) II, III e V.
+D) I, II e III.
+E) I, II e V.
+assunto: Defesa agropecuária | tema_fino: PNEFA (febre aftosa) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Defesa Agropecuária – Técnico | gabarito: E | anulada: false
+ENUNCIADO: Uma das principais doenças infecciosas que acometem equídeos mundialmente é provocada por vírus, transmitida por meio do sangue de um animal infectado, picada de insetos hematófagos ou por agulhas, leite, placenta (transmissão congênita), sêmen (acasalamento) e pelo soro imune [...], sendo também conhecida como Febre dos Pântanos ou ‘Swamp Fever’, Malária Equina, AIDS do cavalo, Mal do Cochilo. Diante deste quadro, a Instrução Normativa MAPA n 45, de 15 de junho de 2004, refere-se à aprovação das Normas para a Prevenção e o Controle da
+A) influenza equina.
+B) rinopneumonite equina.
+C) encefalomielite equina.
+D) rhodococcus equina.
+E) anemia infecciosa equina.
+assunto: Defesa agropecuária | tema_fino: anemia infecciosa equina | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Defesa Agropecuária – Técnico | gabarito: B | anulada: false
+ENUNCIADO: A Instrução Normativa n 24, de 5 de abril de 2004, é respectiva a uma doença infectocontagiosa dos equídeos e que pode ser transmitida aos seres humanos e a outros animais, sendo que o seu diagnóstico e controle são fiscalizados por várias instâncias dos órgãos públicos oficiais de defesa e vigilância sanitária através de suas instruções, no âmbito do Programa Nacional de Sanidade de Equídeos − PNSE do MAPA. Também, trata-se, portanto, de uma doença de notificação obrigatória pela Organização Mundial de Saúde Animal − OIE. Esta doença é denominada
+A) Carbúnculo sintomático ou peste de manqueira, causado pela bactéria Clostridium septicum.
+B) Mormo ou Lamparão, causada pela bactéria Burkholderia mallei.
+C) Carbúnculo hemático, causado pela bactéria Bacillus anthracis.
+D) Encefalite equina, falsa raiva, peste-de-cegar e doença de Aujesky.
+E) Gurma ou garrotilho, causada pela bactéria Streptococcus cusequi.
+assunto: Defesa agropecuária | tema_fino: mormo | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Defesa Agropecuária – Técnico | gabarito: D | anulada: false
+ENUNCIADO: A Instrução Normativa n 47, de 18 de junho de 2004, refere-se à aprovação do Regulamento Técnico do Programa Nacional de Sanidade Suídea, destinando sua aplicação ao controle sanitário a ser realizado nos estabelecimentos de criação de suídeos que desenvolvam atividades relacionadas com a produção, reprodução, comercialização, distribuição de suídeos e material de multiplicação de origem suídea, bem como impedir a introdução de doenças exóticas e controlar ou erradicar aquelas existentes no país. Entre as competências do Departamento de Defesa Animal − DDA está
+A) todo médico veterinário, proprietário, transportador de animais ou qualquer outro cidadão que tenha conhecimento de suspeita da ocorrência de doença de suídeos de notificação obrigatória deverá comunicar imediatamente o fato ao serviço veterinário oficial, com a suspensão imediata da movimentação, a qualquer título, de suídeos, seus produtos e subprodutos existentes no estabelecimento.
+B) todos os estabelecimentos de criação de suídeos deverão ser cadastrados pelas Secretarias de Estado de Agricultura ou autoridades de defesa sanitária animal competentes nos Estados e no Distrito Federal, de acordo com instruções e modelo nacional padronizado estabelecidos pelo DDA.
+C) a comercialização e distribuição, no Território Nacional, de suídeos destinados à reprodução, assim como a sua participação em exposições, feiras e leilões, somente será permitida àqueles procedentes de granjas certificadas sanitariamente pelo Ministério da Agricultura, Pecuária e Abastecimento − MAPA.
+D) normatizar, implementar, controlar e avaliar a execução das atividades do Programa Nacional de Sanidade Suídea, com vistas à vigilância, à profilaxia, ao controle e à erradicação de doenças que afetam o plantel nacional de suídeos, definir critérios para adoção de técnicas de diagnóstico, para a importação e utilização de insumos e imunobiológicos.
+E) a operação realizada pelo serviço veterinário oficial quando se confirma a ocorrência de doença emergencial ou em erradicação e que consiste em sacrificar todos os animais do rebanho, enfermos, contatos e contaminados, e, se preciso, outros rebanhos que foram expostos ao contágio por contato direto ou indireto com o agente patogênico, com a destruição das carcaças, por incineração ou enterramento.
+assunto: Defesa agropecuária | tema_fino: PNSS (sanidade suídea) | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Defesa Agropecuária – Técnico | gabarito: A | anulada: false
+ENUNCIADO: No âmbito do Programa Nacional de Sanidade Avícola, a Instrução Normativa n 17, de 7 de abril de 2006, aprovou o Plano Nacional de Prevenção da Influenza Aviária e de Controle e Prevenção da Doença de Newcastle em todo o território nacional. Deste modo, a Coordenação de Produtos Veterinários do Departamento de Fiscalização de Insumos Pecuários − CPV/DFIP
+A) controlará e supervisionará a distribuição de vacinas para Influenza Aviária e Doença de Newcastle, no que se refere à quantidade de vacinas produzidas e importadas e a quantidade desses insumos distribuídos por UF; e o mapa de distribuição de vacinas registradas deverá ser entregue pelas empresas produtoras e importadoras, trimestralmente à CPV/DFIP, que será responsável pelo encaminhamento ao Departamento de Saúde Animal − DSA.
+B) definirá os parâmetros de equivalência de status sanitário e de níveis de eficiência na execução de atividades dos serviços de defesa sanitária animal, referentes ao Plano Nacional de Prevenção da Influenza Aviária e de Controle e Prevenção da Doença de Newcastle.
+C) organizará, com periodicidade mínima anual, estudo de vigilância ativa para a Influenza Aviária e Doença de Newcastle, abrangendo as UF que dispuserem de cadastro georreferenciado, em formato eletrônico, atualizado continuamente, junto à Coordenação de Sanidade Avícola, do DAS, sendo que farão parte da população amostrada: aves comerciais de corte, aves de postura comercial, aves domésticas de criações não comerciais e aves migratórias.
+D) implementar e operacionalizar o Plano Nacional de Prevenção da Influenza Aviária e de Controle e Prevenção da Doença de Newcastle, com base em critérios geopolíticos, dividindo o país em regiões, sendo realizadas auditorias periódicas, conforme critérios definidos em normas complementares, naquelas Unidades da Federação que aderirem ao plano.
+E) coordenará as ações que visem à determinação da situação epidemiológica da região em relação à Influenza Aviária e Doença de Newcastle no Brasil, mediante a realização de inquéritos epidemiológicos anuais, mantendo atualizado o marco legal de ações para combate à Influenza Aviária e Doença de Newcastle e os manuais de atuação do PNSA referentes aos procedimentos operacionais e atividades de campo e de emergência sanitária.
+assunto: Defesa agropecuária | tema_fino: PNSA (influenza aviária e doença de Newcastle) | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Defesa Agropecuária – Técnico | gabarito: A | anulada: false
+ENUNCIADO: A Instrução Normativa n 16, de 8 de maio de 2008, visando ao fortalecimento da cadeia produtiva apícola, por meio de ações o o de vigilância e defesa sanitária animal, considera em seu artigo 1º, parágrafo 3º, ações para a prevenção, diagnóstico, controle e erradicação de doenças e pragas que causam danos à cadeia produtiva relacionada à apicultura, tais como: I. Educação sanitária. II. Estudos epidemiológicos. III. Controle do trânsito. IV. Cadastramento, fiscalização e certificação sanitária. V. Intervenção imediata quando da suspeita ou ocorrência de doença ou praga de notificação obrigatória. Estas medidas são atividades
+A) do Programa Nacional de Sanidade Apícola.
+B) do Sistema de Vigilância Epidemiológica para Doenças das Abelhas.
+C) do Sistema Mundial de Informação Zoossanitária da Organização Mundial de Saúde Animal.
+D) das Câmaras Estaduais Setoriais e Temáticas do MAPA.
+E) do Instrutivo de Informes Epidemiológicos Mensais.
+assunto: Defesa agropecuária | tema_fino: sanidade apícola | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Defesa Agropecuária – Técnico | gabarito: E | anulada: false
+ENUNCIADO: Considere: I Determina que máquinas, veículos transportadores e implementos agrícolas provenientes de outras Unidades da Federação só poderão ingressar em território maranhense acompanhados de Anotação de Responsabilidade Técnica − ART, informando que foram submetidos a lavagem e desinfestação com produto químico. Entretanto, II não há necessidade de eliminação de partículas de solo e outros resíduos que possam conter cistos, material propagativo de plantas invasoras capazes de disseminar pragas nas lavouras do Estado do Maranhão. É correto afirmar:
+A) As duas frases são incompletas e equivocadas.
+B) As duas frases são corretas, sendo a segunda justificativa verdadeira da primeira.
+C) As duas frases são corretas, mas nada apresentam entre si.
+D) A primeira frase é falsa e a segunda frase é parcialmente verdadeira.
+E) A primeira frase é correta e a segunda frase é falsa.
+assunto: AGED-MA | tema_fino: Atestado de Desinfestação (Portaria 681/2017) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Defesa Agropecuária – Técnico | gabarito: C | anulada: false
+ENUNCIADO: A Portaria AGED-MA n 638, de 19 de agosto de 2011, refere-se à expansão expressiva da sojicultura em várias regiões do Maranhão, sua relevância socioeconômica, e também registra que a manutenção de áreas permanentes e contínuas destes cultivos e a presença de plantas voluntárias de soja mantêm o inóculo do fungo ativo. Visando prevenir e controlar a Phakopsora pachyrhizi, conforme o Programa Nacional de Controle da Ferrugem Asiática da Soja, no âmbito das medidas técnicas, o período de ausência de plantas vivas é uma estratégia adicional no manejo da ferrugem asiática da soja, objetivando reduzir as quantidade de uredosporos no ambiente durante a entressafra, reduzindo a possibilidade de incidência precoce da ferrugem. Este período é denominado de
+A) janela ideal de semeadura
+B) época da colheita.
+C) vazio sanitário vegetal.
+D) grupos de maturidade.
+E) ponte verde.
+assunto: AGED-MA | tema_fino: vazio sanitário vegetal | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Defesa Agropecuária – Técnico | gabarito: C | anulada: false
+ENUNCIADO: De acordo com a Lei n 8.521, de 30 de novembro de 2006, mediante identificação funcional, quando no exercício das funções relativas às ações de inspeção e fiscalização de produtos agrotóxicos, é conferido o poder de polícia administrativa à
+A) Comissão Técnica de Assessoramento para Agrotóxicos.
+B) Secretaria de Estado do Meio Ambiente e Recursos Naturais.
+C) Agência Estadual de Defesa Agropecuária do Maranhão.
+D) Fiscalização, Controle e Inspeção de Defesa Agropecuária.
+E) Secretaria de Estado de Saúde.
+assunto: Agrotóxicos | tema_fino: Lei estadual 8.521/2006-MA | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Defesa Agropecuária – Técnico | gabarito: E | anulada: false
+ENUNCIADO: Entre as competências da Agência Estadual de Defesa Agropecuária do Maranhão, conforme o Decreto n 23.118, de 29 de maio de 2007, está:
+A) autorizar a devolução das embalagens vazias de agrotóxicos e afins e respectivas tampas, no prazo de até 1 ano contado da data da compra, cabendo aos fabricantes de agrotóxicos e afins o recolhimento, o armazenamento, o transporte e a destinação final das embalagens vazias devolvidas pelos usuários.
+B) estabelecer diretrizes e exigências de dados e informações para registro de empresa e de prestador de serviços, cadastro de agrotóxicos e afins destinados à higienização, desinfecção e desinfestação de ambientes domiciliares, públicos ou coletivos e aqueles cujo destino seja o tratamento de água e o uso em campanhas de saúde pública.
+C) estabelecer diretrizes e exigências para o registro inicial de estabelecimento formulador e embalador de agrotóxicos e afins; desenvolver ações educativas de divulgação e de esclarecimento, que assegurem a conservação dos recursos ambientais quando da utilização de agrotóxicos e afins, também quando da destinação final de resíduos e embalagens vazias de agrotóxicos e afins.
+D) o armazenamento de agrotóxicos e afins obedece à legislação federal e às instruções fornecidas pelo fabricante, no rótulo, na bula, ou juntamente com a embalagem, incluindo as especificações e os procedimentos a serem adotados no caso de acidente, derramamento ou vazamento do produto.
+E) estabelecer diretrizes e exigências de dados e informações para registro de empresa e de prestador de serviços, cadastro de agrotóxicos e afins destinados ao uso nos setores de produção agropecuária, no transporte, no armazenamento e beneficiamento de produtos agrícolas, nas pastagens, nas agroindústrias e na proteção de florestas plantadas; orientar e fiscalizar o destino adequado dos resíduos e das embalagens vazias de agrotóxicos e afins.
+assunto: AGED-MA | tema_fino: competências (Decreto 23.118/2007) | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Defesa Agropecuária – Técnico | gabarito: A | anulada: false
+ENUNCIADO: De acordo com a Portaria AGED-MA n 681, de 4 de setembro de 2017, em seu artigo 6 : O transportador e/ou proprietário que não esteja portando os documentos fitossanitários exigidos para o trânsito de máquinas, veículos transportadores e implementos agrícolas no Estado do Maranhão ou não se submeter às exigências da referida Portaria estará sujeito a I. aplicação de penalidades previstas na legislação estadual. II. imposição do procedimento de lavagem e desinfestação da máquina ou implemento agrícola. III. notificação ao infrator exigindo retorno imediato ao seu ponto de origem, quando oriundo de outra UF. Está correto o que se afirma em
+A) I, II e III.
+B) I e III, apenas.
+C) I e II, apenas.
+D) II, apenas.
+E) III, apenas.
+assunto: AGED-MA | tema_fino: Atestado de Desinfestação (Portaria 681/2017) | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

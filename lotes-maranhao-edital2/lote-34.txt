@@ -1,0 +1,86 @@
+LOTE lote-34 — Maranhão 2º edital (FCC) — Analista Ambiental – Engenheiro Civil
+9 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Engenheiro Civil"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, C, E, B, A, D, B, E, A
+
+
+Q47 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Sobre a avaliação de imóveis urbanos pode-se afirmar que o
+A) imóvel serviente é o que impõe restrição a um imóvel por servidão.
+B) vício oculto é o decorrente de falha de projeto, de execução ou do material aplicado.
+C) valor depreciável é a diferença entre o custo de reprodução da benfeitoria e o seu valor residual.
+D) imóvel paradigma é aquele livre de ônus, encargos, foros ou pensões.
+E) domínio direto indica o direito real de posse sobre imóvel alheio mediante pagamento de renda anual.
+assunto: Avaliação de imóveis | tema_fino: Avaliação de imóveis | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Pode-se afirmar que
+A) laudo é a apuração das causas de um determinado evento.
+B) perícia é o documento elaborado por peritos habilitados concluindo sobre valor de um bem ou direito.
+C) arbitramento é a tomada de decisão entre alternativas decorrentes de aspectos subjetivos.
+D) exame é a descrição objetiva e minuciosa dos elementos constituintes de um fato constatado, após exame circunstanciado.
+E) vistoria é a inspeção de pessoa, bem ou móvel para verificar fatos ou circunstâncias concernentes à uma causa.
+assunto: Engenharia civil | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A norma ABNT NBR-10897:2014 especifica no seu item 5.3.4 que tubos de X, unidos por Y [...], podem ser utilizados em sistemas de proteção contra incêndio por chuveiros automáticos para ocupações de risco W até pressões de Z MPa e em temperaturas ambientes de T °C. As letras X, Y, W, Z e T do texto devem ser substituídas, respectivamente, por
+A) CPVC − conexões soldadas − ordinário do Grupo I − 1,21 − 60.
+B) PPR − conexões a termofusão − ordinário do Grupo I − 2,4 − 260.
+C) PVC − conexões soldadas − leve − 0,6 − 70.
+D) PEX − conexões metálicas do tipo anel deslizante − ordinário do Grupo II − 1,21 − 90.
+E) CPVC − conexões soldadas − leve − 1,21 − 65.
+assunto: Proteção contra incêndio (NBR 10897) | tema_fino: Proteção contra incêndio (NBR 10897) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: O estoque de chuveiros automáticos sobressalentes para sistemas de proteção contra incêndio deve incluir todos os modelos instalados na edificação, devendo ser composto, no mínimo, por: X1 chuveiros para sistemas com até X2 chuveiros automáticos; Y1 chuveiros para sistemas com X2 + 1 a Y2 chuveiros automáticos; e Z1 chuveiros para sistemas com mais de Y2 chuveiros automáticos. Os valores de X1, X2, Y1, Y2 e Z1, são, respectivamente,
+A) 10 − 350 − 20 − 500 − 30.
+B) 6 − 300 − 12 − 1000 − 24.
+C) 5 − 250 − 10 − 500 − 25.
+D) 20 − 500 − 40 − 1500 − 60.
+E) 30 − 600 − 50 − 1200 − 100.
+assunto: Proteção contra incêndio (NBR 10897) | tema_fino: Proteção contra incêndio (NBR 10897) | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Considere as seguintes situações relativas à execução de serviços de construção de uma escola pública estadual: I. o Engenheiro representante da empresa contratada solicita receber o valor referente a um projeto executivo mais detalhado de fundações, julgado por ele como necessário para a qualidade da obra, mesmo não estando previsto no Plano de Execução dos Serviços. II. o Engenheiro da contratada reclamou seu recebimento imediato justificando que inicialmente o Engenheiro Fiscal aprovou a medição do piso do pátio, o qual correspondia à última das etapas a ser entregue, com base nos relatórios periódicos que lhe foram enviados, porém não fora paga a medição alegando em comunicação oficial posterior que deveriam ser substituídos alguns pisos que soavam “oco” quando se andava sobre os mesmos. III. após resolvida a troca dos pisos, houve nova reclamação da contratada, dessa vez relativa ao recebimento de valor a menos do que o discriminado nas quantidades do Caderno de Encargos, mesmo sendo efetivamente quantificado e corroborado esse valor no local, rigorosamente conforme as planilhas de orçamento anexas ao contrato e respectivo critério de medição e pagamento, o qual foi plenamente atendido. IV. o Engenheiro Fiscal identificou, em nova verificação antes do Recebimento Definitivo, que estava pendente a aprovação junto ao Corpo de Bombeiros e a exigiu antes de integralizar a última parcela. V. o Engenheiro da contratada foi obrigado ainda a apresentar certidão negativa de débitos junto ao INSS antes de ser efetuado o Recebimento Definitivo. Neste caso, o Engenheiro
+A) Fiscal deveria ter liberado o valor correto discriminado no Caderno de Encargos referente ao piso do pátio, considerando que foram cumpridos seus requisitos, não sendo adequado o seu pagamento parcial em tais condições.
+B) da contratada não deveria ser cobrado a apresentar certidão negativa junto ao INSS para que fosse atestado o Recebimento Definitivo, visto que cumpriu todas as etapas.
+C) Fiscal não podia exigir a aprovação junto ao Corpo de Bombeiros, pois isso é de responsabilidade do proprietário da obra.
+D) Fiscal não poderia ter aprovado a medição do piso do pátio antes e depois ter solicitado a troca dos que soavam “oco”.
+E) Fiscal deve aprovar projetos adicionais que forem feitos pela contratada desde que garantam a qualidade da obra.
+assunto: Execução de obras | tema_fino: Execução de obras | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Desenvolvendo um desenho em computador utilizando o AutocadTM, versão 2017 em inglês, ao se digitar no teclado
+A) DIST<Enter> desenha-se uma reta a partir de um ponto e do valor de distância digitado.
+B) RAD<Enter> seleciona-se um arco ou círculo e obtem-se a informação da distância entre os mesmos, sem cotá-lo.
+C) ANG<Enter> desenha-se um ângulo definido.
+D) DIST<Enter> selecionam-se dois pontos de um desenho e obtém-se a informação da distância entre os mesmos, sem cotá-los.
+E) RAD<Enter> altera-se para radianos a medida dos ângulos.
+assunto: Desenho assistido por computador (AutoCAD) | tema_fino: Desenho assistido por computador (AutoCAD) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Na Gestão do Sistema de Manutenção de Edificações,
+A) a infraestrutura material, técnica, financeira e de recursos humanos deve ser implementada ao longo do tempo, conforme as necessidades de cada tipo de manutenção efetuada.
+B) deve-se preservar o desempenho previsto em projeto ao longo do tempo, minimizando a depreciação patrimonial.
+C) a manutenção rotineira é definida pela rotina de inspeções efetuadas a ciclos mensais ou anuais.
+D) a manutenção corretiva é usada para corrigir problemas que poderão acontecer em um futuro próximo e foram detectados antecipadamente na manutenção rotineira.
+E) a manutenção preventiva deve substituir plenamente a rotineira e a corretiva, visto que as mesmas perdem o sentido com sua implantação.
+assunto: Manutenção de edificações | tema_fino: Manutenção de edificações | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Com relação à certificação Procel para edificações públicas, considere as afirmações abaixo. I. A edificação concebida de forma eficiente desde a etapa de projeto permite melhores resultados com menores investimentos, podendo chegar a 50% de economia. II. O Selo Procel Edificações é outorgado somente na etapa de projeto, válido até a finalização da obra. III. A Etiquetagem de Edificações − PBE Edifica − é utilizada como referência pela Certificação AQUA para edificações residenciais e não residenciais. IV. Para se obter o Selo Procel Edificações, em edificação pública, deve-se apresentar avaliação de, ao menos, dois dos três sistemas individuais, a saber: envoltória, iluminação e condicionamento de ar, bem como os pré-requisitos gerais. V. O Relatório de Inspeção da Edificação Construída é enviado pelo proprietário para o Procel para verificar se as características de desempenho permanecem válidas após a conclusão da obra de construção. Está correto o que se afirma APENAS em
+A) III, IV e V.
+B) I, II e IV.
+C) II, IV e V.
+D) I, III e IV.
+E) I, III e V.
+assunto: Recursos hídricos | tema_fino: outorga e gestão (Leis 9.433/1997 e 8.149/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: De acordo com os critérios para concessão do Selo Procel o proprietário da edificação pública deverá comprovar que a edificação atende aos seguintes critérios: apresentar EqNumEnv1 ≥ X, EqNumDPI2 ≥ Y e EqNumCA3 ≥ Z, caso a inspeção seja feita pelo método prescritivo descrito no RTQ-C; apresentar pontuação total (PT) ≥ W, caso a inspeção seja feita pelo método de simulação descrito no RTQ-C. Os valores de X, Y, Z e W são, respectivamente:
+A) 4,5 − 4,5 − 4,5 − 5,0.
+B) 5,0 − 5,0 − 5,0 − 6,0.
+C) 4,5 − 5,0 − 6,0 − 5,0.
+D) 35 − 45 − 55 − 65.
+E) 60 − 60 − 60 − 60.
+assunto: Eficiência energética | tema_fino: Selo Procel | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

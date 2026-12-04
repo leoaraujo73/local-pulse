@@ -1,0 +1,230 @@
+LOTE lote-18 — Maranhão 2º edital (FCC) — Assistente de Trânsito
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-MA"; cargo "Assistente de Trânsito"; ano e concurso_ano 2018; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: E, A, C, D, E, C, E, C, A, C, E, A, D, E, E, C, A, A, B, D, B, A, C, B, C
+
+
+Q28 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Em determinado Município, foi implementado programa de melhoria de acesso da população aos serviços de transporte coletivo prestados em seu território, compreendendo, entre outras, as seguintes medidas: gratuidade dos transportes coletivos urbanos aos maiores de 65 anos; exigência de que os veículos de transporte coletivo garantam acesso adequado às pessoas portadoras de deficiência, nos termos da legislação federal editada na matéria; e acesso aos alunos da rede pública de educação básica a programa suplementar de transporte, por meio de tarifa diferenciada. À luz da Constituição Federal,
+A) não são cabíveis quaisquer dessas medidas, uma vez que as políticas públicas em matéria de transporte coletivo de passageiros, ainda que prestado nos limites territoriais do Município, são de competência do respectivo Estado.
+B) são cabíveis as medidas referentes à acessibilidade de veículos de transporte coletivo e ao acesso dos educandos da rede pública a programa suplementar de transporte, apenas.
+C) são cabíveis as medidas referentes à gratuidade aos maiores de 65 anos e ao acesso dos educandos da rede pública a programa suplementar de transporte, apenas.
+D) são cabíveis as medidas referentes à gratuidade aos maiores de 65 anos e à acessibilidade de veículos de transporte coletivo, apenas.
+E) são cabíveis todas as medidas referidas.
+assunto: Direito Constitucional | tema_fino: direitos sociais | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Considere as seguintes situações hipotéticas envolvendo membros do Poder Judiciário: I. Juiz que, após um ano e meio de exercício da função, perde o cargo, mediante deliberação do tribunal a que está vinculado. II. Juiz que, por motivo de interesse público, contrariamente à sua vontade, é removido da comarca em que exerce suas funções, por decisão da maioria absoluta do respectivo tribunal, assegurada ampla defesa. III. Desembargador que, dois anos após o afastamento do cargo por aposentadoria, exerce advocacia no tribunal do qual se afastou. É compatível com a Constituição Federal o que consta APENAS em
+A) I e II.
+B) II e III.
+C) I e III.
+D) I.
+E) II.
+assunto: Direito Constitucional | tema_fino: Poder Judiciário | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: A segurança viária, nos termos da Constituição Federal,
+A) compreende a educação, engenharia e fiscalização de trânsito, bem como a execução de atividades de polícia judiciária e apuração de infrações penais em matéria de trânsito, além de outras atribuídas em lei aos agentes de trânsito.
+B) compete, no âmbito dos Municípios, às guardas municipais, que poderão cumular com essa outras atividades destinadas à proteção de bens, serviços, instalações municipais e de polícia ostensiva e preservação da ordem pública.
+C) é exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas, competindo, no âmbito dos Estados, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito.
+D) compreende atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente, de competência, no âmbito da União, das polícias rodoviária e ferroviária federal.
+E) compete, no âmbito da União, à polícia federal, instituída por lei como órgão permanente, organizado e estruturado em carreira.
+assunto: Direito Constitucional | tema_fino: segurança viária (art. 144) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: Após um acidente sofrido por um pedestre quando passava perto das instalações de uma obra que estava sendo realizada por uma concessionária de serviço público, foi ajuizada ação de indenização pela vítima, julgada procedente. Fixada a indenização e não paga voluntariamente pela empresa, o autor da ação, vítima, que pretende receber o montante a que faz jus,
+A) poderá executar a sentença, cujo pagamento se dará mediante a expedição de precatório, por se tratar de concessionária de serviço público, empresa integrante da Administração indireta.
+B) deverá requerer a penhora de quaisquer bens da empresa, inclusive das receitas decorrentes da concessão de serviço público, não incidindo qualquer responsabilidade sobre o poder concedente.
+C) deverá pleitear do poder concedente a quitação do débito, mediante a expedição de precatório, considerando a inadimplência da concessionária de serviço público.
+D) deverá executar a sentença, que poderá demandar a penhora de bens da concessionária, não sendo possível alcançar aqueles que estiverem afetados à prestação do serviço público.
+E) poderá requerer a execução dos bens da concessionária de serviço público, cuja alienação forçada deverá se dar mediante licitação no caso de serem atingidos bens adquiridos durante a vigência do contrato e concessão.
+assunto: Direito Administrativo | tema_fino: responsabilidade civil do Estado | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: Joaquim é servidor público federal e exerce suas funções no setor de recursos humanos de um Ministério, dentre as quais a confecção de certidões de tempo de serviço para fins de aposentadoria e licenças. Foi apresentada denúncia anônima imputando ao servidor a confecção de certidões com informações falsas, gerando a suspeita de que diversos servidores teriam se beneficiado indevidamente da aquisição de tempo para fins de aposentadoria. Esse cenário,
+A) pode ensejar a condenação de Joaquim por ato de improbidade, independentemente de ter agido com dolo, elemento subjetivo dispensável para fins de tipificação da conduta na modalidade que gera enriquecimento ilícito.
+B) pode ensejar responsabilização por infração disciplinar, mas não configura ato de improbidade, pois os atos administrativos elaborados pelo servidor são nulos, desprovidos de efeitos jurídicos.
+C) enseja responsabilidade administrativa do servidor e de todos os beneficiados pelas certidões falsas, bem como configura ato de improbidade desses envolvidos, desde que se trate de servidores públicos concursados.
+D) acarreta a nulidade dos atos administrativos editados e, consequentemente, de todos os direitos adquiridos pelos beneficiados pelo conteúdo das certidões, não podendo ser processados por ato de improbidade, diante da autoria imputada ao autor dos documentos.
+E) pode vir a ensejar a tipificação de ato de improbidade pelo autor das certidões, bem como pelos demais servidores que se beneficiaram dos atos, sem prejuízo da possibilidade de responsabilização administrativa dos mesmos.
+assunto: Direito Administrativo | tema_fino: servidores públicos (certidão de tempo de serviço) | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: A Administração pública pretende instalar uma nova escola em determinado município, tendo localizado o terreno adequado para tanto, que não está à venda. O contrato a ser celebrado com a pessoa jurídica de direito privado que providenciará a construção do prédio,
+A) também poderá incluir nas obrigações da contratada a aquisição da área indicada pelo poder público, o que poderá se implementar mediante desapropriação, conforme autorizado pela Lei n 8.666, de 21 de junho de 1993.
+B) deverá obrigatoriamente ser precedido de licitação, salvo no caso de pessoa jurídica sem fins lucrativos, diante da configuração de hipótese expressa de dispensa do certame.
+C) deverá considerar que a aquisição da área tenha sido providenciada pelo poder público contratante, já que inexiste previsão legal para que os contratos regidos pela Lei n 8.666, de 21 de junho de 1993, deleguem ao privado os poderes para efetivação de desapropriação.
+D) poderá delegar ao contratado a desapropriação ou compra da área, desde que esta se dê mediante licitação, o que acarretará vantajosidade para o poder público contratante, não sendo legalmente permitida a aquisição direta.
+E) pode, alternativamente, prever que a aquisição da área, por compra e venda ou desapropriação, poderá ser realizada tanto pelo contratante quanto pelo contratado.
+assunto: Direito Administrativo | tema_fino: licitações e contratos (Lei 8.666/1993) | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: O acesso aos cargos públicos efetivos depende de aprovação em concurso público de provas ou de provas e títulos. O servidor estável, ocupante de cargo efetivo, uma vez demitido,
+A) poderá submeter-se a novo concurso público para ingresso no antigo cargo que ocupava, dispensado o cumprimento de estágio probatório.
+B) será reconduzido ao cargo anteriormente ocupado, caso demonstre judicialmente a nulidade da decisão que o demitiu.
+C) não poderá retornar ao cargo anteriormente ocupado, pois, ainda que reconduzido ou reintegrado, deverá ser investido em novo cargo, para exercer funções distintas.
+D) será ressarcido de todas as vantagens inerentes ao cargo que ocupava, apenas se obtiver a invalidação da demissão pela via judicial, tendo em vista que administrativamente não é possível restabelecer o vínculo funcional extinto.
+E) poderá ser reintegrado ao cargo, caso fique demonstrada e seja decidida, em sede de processo administrativo ou judicial, a nulidade da decisão de demissão.
+assunto: Direito Constitucional | tema_fino: servidores públicos (estabilidade) | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: Considerando que ao ente político responsável pelo ensino público incumbe disponibilizar aos alunos o uniforme completo para frequentar as aulas, a aquisição
+A) poderá ser contratada diretamente, dispensado procedimento de licitação em razão dos bens fornecidos serem destinados à educação.
+B) depende de procedimento de licitação para contratação de cada item individualmente para garantir maior competição entre os potenciais interessados, vedada aquisição conjunta.
+C) pode ser contratada mediante procedimento de pregão, considerando que se inclui no requisito legal de bens e serviços comuns, passíveis de descrição objetiva.
+D) admite contratação mediante dispensa ou inexigibilidade de licitação, desde que não ultrapasse o montante de R$ 150.000,00 (cento e cinquenta mil reais).
+E) exige licitação prévia, por meio de concorrência, leilão ou pregão, podendo ser contratada a aquisição conjunta dos itens, a fim de alcançar economia de escala.
+assunto: Direito Administrativo | tema_fino: licitações e contratos (pregão) | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Administração Geral | gabarito: A | anulada: false
+ENUNCIADO: No que concerne aos tipos de decisões, aquelas denominadas “programadas” são passíveis de aplicação
+A) em situações já enfrentadas anteriormente, já que fazem parte do acervo de soluções da organização para eventos que se apresentam sempre de maneira semelhante.
+B) apenas para solução de problemas de natureza econômica ou financeira, eis que se traduzem em fórmulas prontas ou algoritmos.
+C) em situações que não comportam uma tomada de decisão propriamente dita, mas sim uma automação de processos de trabalho.
+D) apenas pelas áreas operacionais da organização, já que dizem respeito à aplicação de padrões e protocolos já fixados previamente.
+E) de caráter eminentemente racional, devendo, sempre que possível, substituir as denominadas “não programadas” que são tomadas aleatoriamente.
+assunto: Administração | tema_fino: tipos de decisão (decisões programadas) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Administração Geral | gabarito: C | anulada: false
+ENUNCIADO: Suponha que determinada organização pretenda fazer uso de ferramenta de gestão de projetos consagrada e, dentre aquelas disponíveis, tenha escolhido o método Program Evaluation and Review Technique − PERT. Pode-se dizer que, a partir da aplicação do referido método,
+A) são identificados benchmarkings (referências bem sucedidas) para a otimização das etapas do projeto.
+B) adota-se um fluxograma de áreas envolvidas no projeto e os correspondentes “pacotes de trabalho”.
+C) o tempo do projeto pode ser calculado de uma forma probabilística, a partir da ponderação das estimativas de tempo das atividades.
+D) os projetos são classificados de acordo com o custo correspondente, o que se denomina caminho crítico.
+E) o foco principal não é o tempo de conclusão do projeto, mas sim a gestão de pessoas.
+assunto: Administração | tema_fino: gestão de projetos (PERT) | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Administração Geral | gabarito: E | anulada: false
+ENUNCIADO: Suponha que determinado órgão da Administração pública do Estado do Maranhão, no afã de implementar uma ação estratégica definida a partir de ampla consulta pública e que, de fato, beneficiou um enorme contingente de cidadãos, tenha extrapolado significativamente os custos adequados à sua consecução. Verificou-se que a ação foi concluída no cronograma previsto, porém, em razão de falhas de gestão, demandou gastos adicionais com pagamento de horas-extras e aditamentos contratuais. Não obstante, ao final, atendeu aos anseios da população, beneficiando um significativo contingente de cidadãos. Diante desse cenário, pode-se concluir que a atuação do referido órgão público mostrou-se
+A) ineficaz, ineficiente e não efetiva, pois estes parâmetros somente podem ser aferidos conjuntamente, a partir do binômio resultado/custo.
+B) eficaz e eficiente, na medida em que atendeu à finalidade pública almejada, sendo despicienda a avaliação de custo.
+C) eficiente, porém não efetiva, sendo esta última uma medida exclusivamente de adequação custo-benefício da ação.
+D) efetiva e eficiente, dado que chegou ao seu termo final no tempo estimado, porém não eficaz em razão da majoração de custos.
+E) dotada de efetividade, porém carecendo de eficiência, eis que não apresentou a melhor aplicação aos insumos aplicados.
+assunto: Administração | tema_fino: eficácia, eficiência e efetividade | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Administração Geral | gabarito: A | anulada: false
+ENUNCIADO: Uma das teorias precursoras na busca da identificação dos fatores capazes de induzir a motivação foi a desenvolvida por Abraham Maslow, denominada Teoria da Hierarquia das Necessidades Humanas, a qual
+A) estratifica, em forma de pirâmide, as necessidades dos indivíduos, colocando em sua base, como as mais relevantes, aquelas ligadas à subsistência.
+B) divide os fatores motivacionais em duas categorias: objetivos, correspondentes a aspectos tangíveis, como remuneração, e subjetivos, ligados a aspectos psicológicos.
+C) divide os indivíduos em duas categorias: Tipo Y, para o qual o dispêndio de esforço para o trabalho é natural, e Tipo X, que precisa ser induzido para o trabalho.
+D) considera que existem fatores extrínsecos, que devem ser removidos, e outros, ditos intrínsecos, associados a sentimentos positivos em relação ao trabalho.
+E) considera que a motivação se dá pelo binômio medo/êxito, a partir dos fatores: realização, afiliação e poder, nessa ordem hierárquica.
+assunto: Administração | tema_fino: teorias da motivação (Maslow) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Administração Geral | gabarito: D | anulada: false
+ENUNCIADO: Entre os fundamentos de excelência considerados pela Fundação Nacional de Qualidade − FNQ se insere:
+A) planejamento estratégico: com o estabelecimento de metas e indicadores para orientarem a atuação da organização.
+B) downsizing: enxugamento, com redução de posições e redundâncias, visando a evitar o retrabalho e aumentar a produtividade.
+C) reengenharia: que corresponde ao conceito de “folha em branco”, a partir do qual novos paradigmas podem ser estabelecidos.
+D) adaptabilidade: flexibilidade e capacidade de mudança em tempo hábil, frente a novas demandas das partes interessadas e alterações no contexto.
+E) accountability: dever de responder por uma responsabilidade outorgada, prestando contas à sociedade. Atenção: As questões de número 41 a 60 estão alicerçadas no Código de Trânsito Brasileiro − CTB vigente, consideradas as alterações posteriores e principais Resoluções.
+assunto: Administração | tema_fino: gestão da qualidade (FNQ) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: O trânsito de qualquer natureza nas vias terrestres do território nacional é regido pelo Código de Trânsito Brasileiro − CTB. Nesse sentido, considere: I. Ruas e avenidas sem pavimentação. II. Caminhos e passagens. III. Estradas e rodovias com sinalização horizontal. IV. Praias abertas à circulação pública. V. Vias e áreas de estacionamento de estabelecimentos privados de uso coletivo. VI. Vias internas pertencentes aos condomínios constituídos por unidades autônomas. São classificadas como vias terrestres as que constam em
+A) I, II e VI, apenas.
+B) I, III, IV e V, apenas.
+C) II, III e IV, apenas.
+D) V e VI, apenas.
+E) I, II, III, IV, V e VI.
+assunto: CTB | tema_fino: sinalização de trânsito | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Considere: I. Conselho Nacional de Trânsito − CONTRAN. II. Juntas Administrativas de Recursos de Infrações − JARI. III. Departamento Nacional de Trânsito − DENATRAN. IV. Conselho Estadual de Trânsito − CETRAN. V. Departamento Estadual de Trânsito − DETRAN. VI. Departamento Nacional de Infraestrutura de Transportes − DNIT. VII. Departamento de Estradas de Rodagem − DER. São órgãos normativos e consultivos pertencentes ao Sistema Nacional de Trânsito os que constam APENAS em
+A) II, III e V.
+B) VI e VII.
+C) I, II, IV e V.
+D) III, VI e VII.
+E) I e IV.
+assunto: CTB | tema_fino: processo administrativo e JARI | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Considere: I. Automotor. II. Elétrico. III. De propulsão humana. IV. Particular. V. De aprendizagem. VI. De competição. São classificados quanto à categoria, os veículos que constam APENAS em
+A) I e II.
+B) I, II e III.
+C) IV e V.
+D) IV e VI.
+E) III, V e VI.
+assunto: CTB | tema_fino: classificação dos veículos (categoria) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Considere: I. Tara. II. Peso Bruto Total − PBT. III. Peso Bruto Total Combinado − PBTC. IV. Capacidade Máxima de Tração − CMT. V. Lotação. Os veículos novos e acabados de transporte de carga e os coletivos de passageiros com peso bruto total acima de 3500 quilogramas deverão conter, em local facilmente visível, as inscrições que constam em
+A) I, II, III, IV e V.
+B) II, III e IV, apenas.
+C) III e V, apenas.
+D) I, IV e V, apenas.
+E) I e II, apenas.
+assunto: CTB | tema_fino: pesos e dimensões dos veículos | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: A Carteira Nacional de Habilitação será conferida ao condutor portador de Permissão para Dirigir ao término de
+A) doze meses, desde que ele não tenha cometido nenhuma infração de natureza grave ou gravíssima ou seja reincidente em infração média.
+B) vinte e quatro meses, desde que ele não tenha cometido nenhuma infração de natureza grave ou gravíssima ou seja reincidente em infração média.
+C) dezoito meses, desde que ele não tenha cometido nenhuma infração de natureza grave ou gravíssima ou seja reincidente em infração média.
+D) dezoito meses, desde que ele não tenha cometido nenhuma infração de natureza gravíssima, grave ou média.
+E) seis meses, desde que ele não tenha cometido nenhuma infração de natureza média ou seja reincidente em infração média por uma única vez.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Para o condutor de veículo habilitar-se nas categorias indicadas no quadro abaixo, entre os requisitos previstos no CTB, ele deve satisfazer os constantes em: Categoria C Categoria D Ter idade superior a vinte e um anos. Ser habilitado, no mínimo, há um ano na categoria “B”. Ser habilitado, no mínimo, há três anos na categoria “B” ou, no
+A) Não ter cometido nenhuma infração grave ou gravíssima, ou ser mínimo, há dois anos na categoria “C”. reincidente em infrações médias durante os últimos doze meses. Não ter cometido nenhuma infração grave ou gravíssima, ou ser reincidente em infrações médias durante os últimos seis meses. Ter idade superior a vinte e um anos. Ser habilitado, no mínimo, há um ano na categoria “B”. Ser habilitado, no mínimo, há dois anos na categoria “B” ou, no
+B) Não ter cometido nenhuma infração grave ou gravíssima, ou ser mínimo, há um ano na categoria “C”. reincidente em infrações médias durante os últimos doze meses. Não ter cometido nenhuma infração grave ou gravíssima, ou ser reincidente em infrações médias durante os últimos doze meses. Ter idade superior a vinte e um anos. Ter idade superior a vinte e um anos.
+C) Não ter cometido nenhuma infração grave ou gravíssima, ou ser Não ter cometido nenhuma infração grave ou gravíssima, ou ser reincidente em infrações médias durante os últimos doze me- reincidente em infrações médias durante os últimos dezoito meses. ses. Ter idade superior a vinte e um anos. Ter idade superior a vinte anos. Ser habilitado, no mínimo, há um ano na categoria “B”. Ser habilitado, no mínimo, há um ano na categoria “B” ou, no mí
+D) nimo, há um ano na categoria “C”. Não ter cometido nenhuma infração grave ou gravíssima, ou ser reincidente em infrações graves durante os últimos dezoito me- Não ter cometido nenhuma infração grave ou gravíssima, ou ser ses. reincidente em infrações médias durante os últimos doze meses. Ter idade superior a dezoito anos. Ter idade superior a dezoito anos.
+E) Não ter cometido nenhuma infração grave ou gravíssima, ou ser Não ter cometido nenhuma infração grave ou gravíssima, ou ser reincidente em infrações graves durante os últimos dezoito me- reincidente em infrações médias durante os últimos dezoito meses. ses.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: A correspondência entre conceito e definição está corretamente estabelecida, no quadro abaixo, em: Veículo automotor de Veículo automotor de Veículo de um ou mais eixos transporte coletivo com duas rodas, dirigido que se apoia na sua unidade Via rural pavimentada capacidade para até por condutor em tratora ou é a ela ligado por vinte passageiros posição sentada meio de articulação
+A) micro-ônibus motoneta semirreboque estrada
+B) ônibus motoneta reboque rodovia
+C) micro-ônibus motocicleta reboque rodovia
+D) micro-ônibus motoneta semirreboque rodovia
+E) ônibus motocicleta semirreboque estrada
+assunto: CTB | tema_fino: classificação dos veículos (espécie e tipo) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Considere as definições: I. Peso próprio do veículo, acrescido dos pesos da carroçaria e equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, expresso em quilogramas. II. Veículo destinado ao transporte de carga com peso bruto total de até três mil e quinhentos quilogramas. III. Parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica. IV. Peso máximo que o veículo transmite ao pavimento, constituído da soma da tara mais a lotação. Considere os conceitos: a. Tara. b. Peso bruto total. c. Peso bruto total combinado. d. Lotação. e. Caminhonete. f. Camioneta. g. Ciclovia. h. Ciclofaixa. Definições e conceitos estão corretamente relacionados em
+A) Ib; IIe; IIIh; IVc.
+B) Ia; IIe; IIIh; IVb.
+C) Ib; IIf; IIIg; IVb.
+D) Id; IIf; IIIh; IVb.
+E) Ia; IIe; IIIg; IVc.
+assunto: CTB | tema_fino: sinalização de trânsito | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Os veículos para competição que tiverem alteradas quaisquer de suas características poderão circular nas vias públicas
+A) com licença especial da autoridade de trânsito, em itinerário e horário fixados.
+B) com licença especial do agente da autoridade de trânsito, em itinerários e dias fixados.
+C) com licença especial do agente da autoridade de trânsito, com batedores e em horários livres.
+D) sem licença especial da autoridade de trânsito, em itinerários e horários livres, desde que coloquem um sinalizador vermelho do lado direito do veículo.
+E) sem qualquer tipo de licença especial, bastando observar as normas gerais de circulação, conduta e sinalização existentes nas respectivas vias.
+assunto: CTB | tema_fino: sinalização de trânsito | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: A via terrestre caracterizada por interseções em nível não semaforizadas, destinada ao acesso de áreas restritas, e a via terrestre caracterizada por acessos especiais com trânsito livre, sem interseções em nível, são denominadas, respectivamente, via
+A) arterial e via de trânsito rápido.
+B) local e via arterial.
+C) local e via de trânsito rápido.
+D) local e via coletora.
+E) coletora e via de trânsito rápido.
+assunto: CTB | tema_fino: vias terrestres (classificação) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Vespasiano conduziu seu veículo até a casa de Marco Aurélio a fim de buscá-lo para assistirem a um show de música sertaneja no Rodeio Music Hall. Chegou à residência do amigo por volta das 22h15m e buzinou insistentemente para alertá-lo de sua presença. Em seguida, foi buscar a amiga Cíntia, que também ia ao mesmo show, e parou seu veículo sobre a faixa destinada ao uso de pedestres, em frente ao condomínio onde ela mora. A conduta de Vespasiano, no primeiro caso,
+A) não configura infração de trânsito e, no segundo caso, por ser pouco tempo de espera e o condutor permanecer no veículo, também não configura infração de trânsito.
+B) configura infração de trânsito leve sujeita à penalidade de multa e, no segundo caso, configura infração de trânsito leve também sujeita à penalidade de multa.
+C) configura infração de trânsito média sujeita à penalidade de multa e, no segundo caso, por ser uma parada rápida, não estará sujeita a qualquer penalidade.
+D) configura infração de trânsito média sujeita à penalidade de multa e, no segundo caso, configura infração de trânsito grave sujeita à penalidade de multa.
+E) configura infração de trânsito leve sujeita à penalidade de multa e, no segundo caso, configura infração de trânsito média sujeita à penalidade de multa.
+assunto: CTB | tema_fino: infrações graves | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: A Assistente de Trânsito Ivete, conduzindo veículo oficial, depara-se com um veículo acidentado, por provável capotamento, próximo ao bordo direito da pista da Rua do Bosque, a qual não apresentava sinalização de regulamentação de estacionamento ou parada. Ivete, imediatamente, estaciona a viatura atrás do referido veículo e desce para efetuar o atendimento de emergência, porém não liga o sistema de iluminação vermelha intermitente do veículo de fiscalização de trânsito. A conduta de Ivete
+A) não configura infração de trânsito, por ser veículo público em serviço de urgência.
+B) configura infração de trânsito leve sujeita à penalidade de multa.
+C) configura infração de trânsito média sujeita à penalidade de multa.
+D) configura infração de trânsito grave sujeita à penalidade de multa.
+E) configura infração de trânsito gravíssima sujeita à penalidade de multa e suspensão da carteira de habilitação por 6 meses por se tratar de veículo oficial.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

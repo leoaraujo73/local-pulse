@@ -1,0 +1,230 @@
+LOTE lote-31 — Maranhão 2º edital (FCC) — Analista Ambiental – Engenheiro Agrônomo
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Engenheiro Agrônomo"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, B, E, C, A, D, B, A, C, D, E, A, E, C, B, D, D, B, C, A, C, A, B, A, D
+
+
+Q21 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Considere as figuras A, B e C que representam três aparelhos digestivos. B A Esôfago Esôfago Re C Rumen t ic ulu Papo m Omasum Ceco Estômago m funcional su ma A bo Cloaca Reto Com base nas estruturas indicadas em cada figura, considere as correlações entre os aparelhos digestivos A, B, e C e os animais indicados a seguir: I. A-búfalo; B-coelho; C-pato II. A-herbívoro; B-lhama; C-cabra III. A-boi; B-muar; C-galinha IV. A-onívoro; B-herbívoro; C-coelho Está correto o que se relaciona APENAS em
+A) I e III.
+B) I e IV.
+C) III e IV.
+D) I e II.
+E) II e IV.
+assunto: Engenharia civil | tema_fino: construções e instalações | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A Legislação Federal (Lei n 9.974/2000 e Decreto n 4.074/2002) determina que a destinação correta das embalagens vazias de defensivos agrícolas cabe a todos os agentes atuantes na produção agrícola: agricultores, canais de distribuição/cooperativas, indústria fabricante e poder público. As embalagens de defensivos agrícolas são classificadas em dois grandes grupos: laváveis e não laváveis. As embalagens laváveis são rígidas (plásticas, metálicas ou de vidro) e servem para acondicionar formulações líquidas para serem diluídas em água. As embalagens plásticas rígidas vazias de defensivos agrícolas colocadas no mercado são as do tipo lavável e podem ser recicladas, desde que corretamente limpas. O Instituto Nacional de Processamento de Embalagens Vazias (Inpev) instrui que:
+A) 1. Esvaziar totalmente o conteúdo da embalagem no pulverizador. 2. Adicionar água limpa à embalagem 1/4 do seu volume. 3. Tampar bem a embalagem e agitar por 30 segundos. 4. Despejar a água da lavagem no pulverizador. 5. Repetir os itens 1 a 4 mais uma vez. 6. Não perfurar a embalagem para evitar vazamentos de restos.
+B) 1. Esvaziar totalmente o conteúdo da embalagem no pulverizador. 2. Adicionar água limpa à embalagem 1/4 do seu volume. 3. Tampar bem a embalagem e agitar por 30 segundos. 4. Despejar a água da lavagem no pulverizador. 5. Repetir os itens 1 a 4 mais duas vezes. 6. Inutilize a embalagem plástica ou metálica, perfurando o fundo.
+C) 1. Esvaziar totalmente o conteúdo da embalagem no pulverizador. 2. Encher completamente a embalagem com água limpa. 3. Tampar bem a embalagem e agitar por 30 segundos. 4. Despejar a água da lavagem no pulverizador. 5. Repetir os itens 1 a 4 mais duas vezes. 6. Não perfurar a embalagem para evitar respingos.
+D) 1. Esvaziar totalmente o conteúdo da embalagem no pulverizador. 2. Adicionar água limpa à embalagem 1/4 do seu volume. 3. Tampar bem a embalagem e agitar por 30 segundos. 4. Despejar a água da lavagem no solo a pelo menos 50 metros de coleções hídricas. 5. Repetir os itens 1 a 4 mais duas vezes. 6. Inutilize a embalagem plástica ou metálica, perfurando o fundo.
+E) 1. Esvaziar totalmente o conteúdo da embalagem no pulverizador. 2. Adicionar água limpa à embalagem 1/4 do seu volume. 3. Tampar bem a embalagem e agitar por 30 segundos. 4. Despejar a água da lavagem no solo a pelo menos 50 metros de coleções hídricas. 5. Repetir os itens 1 a 4 mais uma vez. 6. Inutilize a embalagem plástica ou metálica, perfurando o fundo.
+assunto: Imagens de satélite | tema_fino: Imagens de satélite | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Uma das opções para a produção de energia a baixo custo nas áreas rurais é o biogás. Apesar de ser conhecido há muito tempo, só mais recentemente os processos de obtenção de biogás vêm se desenvolvendo. As figuras abaixo apresentam 2 tipos de biodigestores. De Caixa de entrada he (a) h1 Tampa de inspeção Dg Sup. do solo 0,20m h2 Ds a = 0,10m Caixa de Ds H saída Biogás hg hs Tubo de PVC Di Rf 30° Rg H H/3 Parede divisória Parede divisória = H - h2 D Og H/4 (e) hf Modelo indiano Modelo chinês O modelo
+A) chinês possui gasômetro incorporado.
+B) indiano não possui gasômetro.
+C) indiano produz gás mas não produz biofertilizante.
+D) chinês não produz biofertilizante.
+E) indiano possui gasômetro incorporado.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: As técnicas de plantio impactam de diferentes formas o solo, sendo que algumas conservam mais as características físicas do solo e devem ser aplicadas. Considere as recomendações de I a V. I. Adubo verde não deve ser usado em áreas de cultivo intensivo, pois há maior uso de arado, grade em implementos para seu plantio aumenta a compactação do solo. II. Grade pesada provoca a quebra da camada compactada em subsuperfície chamada "pede-grade". III. Plantio direto é recomendado mesmo com a aplicação de herbicidas. IV. Crotalária não deve ser usada como adubo verde em lavouras de milho mecanizada, pois suas sementes se misturam aos grãos colhidos por colheitadeiras de plataforma. V. Capina com enxada rotativa deve ser evitado por facilitar a erosão devido a desagregação de partículas. São recomendações para o preparo do solo APENAS:
+A) II e IV.
+B) I e IV.
+C) III e V.
+D) I e V.
+E) I e II.
+assunto: Engenharia civil | tema_fino: construções e instalações | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Uma estação agroclimatológica tem por finalidade fornecer informações para estudar a influência do clima sobre as culturas, além de realizar observações que determinam o crescimento e desenvolvimento das culturas. O local onde é instalada deve ser representativo da região, coberto com grama rasteira, cercado com tela. Na estação se destaca o abrigo meteorológico que consiste numa caixa de madeira, pintada de branco com teto duplo, paredes e porta de venezianas, voltada para o sul. Além do termômetro de máxima, psicrômetro e termohigrômetro, no abrigo ficam
+A) evaporímetro de Piché e termômetro de mínima.
+B) anemômetro e evaporímetro de Piché.
+C) tanque classe A e termômetro de mínima.
+D) heliógrafo e termômetro de mínima.
+E) actinógrafo e termômetro de mínima.
+assunto: Agroclimatologia | tema_fino: Agroclimatologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: O conhecimento das proporções dos diferentes tamanhos de partículas em um solo é importante para o entendimento do comportamento e manejo do solo. A textura de um solo é considerada uma propriedade básica do solo e é importante para manejo de máquinas, cultivos e aplicação de herbicidas. Na tabela abaixo são fornecidos os resultados de três solos: RQ, LVA e LVdf. Características químicas e granulométricas de um Neossolo Quartzarênico (RQ), Latossolo Vermelho-Amarelo (LVA) e Latossolo Vermelho distroférrico (LVdf) pH Solo H2O C. O. Areia Silte Argila KC g kg−1 RQ 5,9 4,9 5 900 20 80 LVA 6,1 5,3 11 700 100 200 LVdf 5,5 4,5 15 180 120 700 (Rev. Bras. Ciênc. Solo. vol. 30 n. 4 Viçosa July/Aug. 2006) Utilizando a escala de Classes Texturais acima, pode-se definir os solos como: RQ LVA LVdf
+A) franco arenosa franco argilo arenosa-franco arenosa muito argilosa
+B) areia areia franca muito argilosa
+C) areia franco argilo arenosa-franco arenosa argila siltosa
+D) areia franco argilo arenosa-franco arenosa muito argilosa
+E) areia franco argilo arenosa-franco arenosa franco siltosa
+assunto: Geotecnia | tema_fino: solos e fundações | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Para uma amostragem de solos para análise de fertilidade de uma área a ser cultivada com feijão numa fazenda, deve-se
+A) separar as áreas em glebas de acordo com a variedade da cultura a ser implantada. Para cada cultura diferente coletar uma amostra composta por pelo menos 10 a 20 sub-amostras simples. As amostras simples devem ser coletadas num recipiente limpo, com o mesmo tamanho, na profundidade de 0-20 cm, muito bem misturadas.
+B) separar as áreas em glebas com características distintas de cor e textura de solo, topografia e cobertura vegetal. Para cada gleba diferente coletar uma amostra composta por pelo menos 10 a 20 sub-amostras simples. As amostras simples devem ser coletadas num recipiente limpo, com o mesmo tamanho, na profundidade de 0-20 cm, muito bem misturadas.
+C) separar as áreas em glebas com características distintas de cor e textura de solo, topografia e cobertura vegetal. Para cada gleba diferente coletar uma amostra composta por 3 sub-amostras simples de acordo com a posição do terreno (baixada, meia encosta e topo). As amostras simples devem ser coletadas num recipiente limpo, com o mesmo tamanho, na profundidade de 0-20 cm, muito bem misturadas.
+D) separar as áreas em glebas com características distintas de cor e textura de solo, topografia e cobertura vegetal. Para cada gleba diferente coletar uma amostra composta por pelo menos 10 a 20 sub-amostras simples. As amostras simples devem ser coletadas num recipiente limpo, com o mesmo tamanho, metade das sub-amostras na profundidade de 0-20 cm e a outra metade na profundidade de 0-40 cm, muito bem misturadas.
+E) separar as áreas em glebas com características distintas de cor e textura de solo, topografia e cobertura vegetal. Para cada gleba diferente coletar uma amostra composta por pelo menos 10 a 20 sub-amostras simples. As amostras simples devem ser coletadas num recipiente limpo, com o mesmo tamanho, na profundidade de 0-20 cm, tomando o cuidado de não misturar para não separar a fração arenosa da argilosa.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A principal função da embalagem é proteger o produto até o momento do seu consumo. Embalagens adequadas podem contribuir para diminuir o elevado índice de perdas pós colheita. Estima-se que 20 a 30% das hortaliças e frutas produzidas saem do campo mas não chegam ao consumidor final. As embalagens mais utilizadas são as de madeira, papelão e plástico. Suas principais características são: Madeira Papelão Plástico superfície áspera, reutilizáveis, transmitem descartáveis, recicláveis, possibilitam esreutilizáveis, recicláveis, perdoenças bacterianas e fúngicas de difícil tampas e marcas, não permitem higieni
+A) mitem lavagem e higienizahigienização, paletizáveis se submúltiplos zação, podem ser utilizadas para exção, paletizáveis. de 1,00 × 1,20 m; permitem aeração. portação, permitem aeração. superfície áspera, reutilizáveis, não trans- descartáveis, recicláveis, possibilitam esmitem doenças e por isso não necessitam tampas e marcas, podem ser reutili- reutilizáveis, recicláveis, per
+B) de higienização, diminuindo os custos záveis, não permitem higienização, po- mitem lavagem e higienizaoperacionais, paletizáveis se submúltiplos dem ser utilizadas para exportação; per- ção, paletizáveis. de 1,00 × 1,20 m; permitem aeração. mitem aeração. descartáveis, recicláveis, possibilitam essuperfície áspera, reutilizáveis, transmitem tampas e marcas, podem ser reutili- reutilizáveis, recicláveis, perdoenças bacterianas e fúngicas de difícil
+C) záveis, não permitem higienização, não mitem lavagem e higienizahigienização, paletizáveis, submúltiplos de podem ser utilizadas para exportação; ção, paletizáveis. 1,00 × 1,20 m; permitem aeração. permitem aeração. reaproveitáveis, recicláveis, possibilitam reutilizáveis, recicláveis, persuperfície áspera, reutilizáveis, transmiestampas e marcas, podem ser reutili- mitem lavagem somente tem doenças bacterianas e fúngicas de
+D) záveis, não permitem higienização, po- com água pois são dissolvidifícil higienização, paletizáveis, submúltidem ser utilizadas para exportação, per- das na higienização, paletiplos de 1,00 × 1,20 m; permitem aeração. mitem aeração. záveis; permitem aeração. reaproveitáveis, recicláveis, possibilitam superfície áspera, reutilizáveis, transmitem estampas e marcas, podem ser reutili- reutilizáveis, recicláveis, perdoenças bacterianas e fônicas de difícil
+E) záveis, não permitem higienização, po- mitem lavagem e higienizahigienização, paletizáveis, submúltiplos de dem ser utilizadas para exportação; per- ção, paletizáveis. 1,00 × 1,20 m; permitem aeração. mitem aeração.
+assunto: Embalagens agrícolas | tema_fino: Embalagens agrícolas | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Recente mapa de vegetação do Maranhão elaborado pelo IBGE − Instituto Brasileiro de Geografia e Estatística mostra que as principais formações vegetais são: Floresta Ombrófila Densa, Floresta Ombrófila Aberta, Floresta Estacional Semidecidual, Floresta Estacional Decidual, Savana e Savana-Estépica e as Áreas de Formações Pioneiras. Entre duas ou mais regiões fitoecológicas ou tipos de vegetação, existem sempre, ou pelo menos na maioria das vezes, comunidades indiferenciadas, onde as floras se interpenetram, constituindo as transições florísticas ou contatos edáficos. Esses locais são mapeados como áreas
+A) de sinúsia.
+B) core.
+C) de tensão ecológica.
+D) de ecotipo.
+E) clímax.
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Sistema de irrigação é um conjunto de equipamentos, acessórios, formas de operação e manejo que, de forma organizada, realiza o ato de irrigar culturas. Os principais sistemas podem ser: Convencional; Inundação, Mecanizado; Gotejamento; Sulcos, Elevação de lençol freático; Gotejamento subsuperficial; Microaspersão. O método ou a maneira de como irrigar pode ser: aspersão, superfície, subterrânea, localizada. Considere as afirmativas sobre os sistemas de irrigação. I. Os sistemas de sulco e inundação são os mais utilizados no método de irrigação subterrânea. II. Os sistemas gotejamento e gotejameto subsuperficial são os mais utilizados no método de irrigação subterrânea. III. Os sistemas gotejamento e microaspersão são os mais utilizados no método de irrigação localizada. IV. Os sistemas mecanizado e elevação do lençol freático são os mais utilizados no método de irrigação de superfície. V. Os sistemas convencional e mecanizados são os mais utilizados no método de irrigação por aspersão. Está correto o que se afirma APENAS em
+A) IV.
+B) I e II.
+C) V.
+D) III e V.
+E) II e IV.
+assunto: Irrigação | tema_fino: Irrigação | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A ferrugem asiática causada pelo fungo Phakopsora pachyhizi tem causado danos significativos nas lavouras de soja. Os danos no rendimento variam entre 10 a 75%, principalmente nas áreas onde o controle não é executado ou o é de forma tardia. As principais condições para estabelecimento da doença são molhamento foliar prolongado (10 h/dia), temperatura noturna entre 18 e 24 °C e chuvas frequentes. Os principais sintomas são:
+A) Sintomas surgem em reboleiras, morte da gema apical, em condições severas a planta desenvolve apenas as folhas cotiledonárias. Na fase floral formam poucas flores com baixo índice de pegamento. Baixa produção de pólen.
+B) Clorose leve a severa, com sintomas semelhantes a deficiência de Zn. Columela deformada, com presença de vasos amarelados. Amarelecimento ao longo dos vasos em folhara normais com mosqueamento de manchas amarelas pontuadas com manchas verdes. Sementes abortadas e pequenas. Ramos mais velhos afetados e possibilidade de redução do tamanho das folhas.
+C) Exudação amarelada do colmo cortado transversalmente. Estrias avermelhadas de 3 a 6 mm que acompanham longitudinalmente o comprimento das folhas, atingindo seu máximo nas folhas maduras. Clorose das folhas.
+D) Inicialmente, amarelecimento das folhas mais novas e, posteriormente, o clareamento das nervuras, enrugamento e mosaico das folhas, redução da lâmina foliar e aparecimento de estrias oleosas nos pecíolos.
+E) Nas folhas, evoluindo desde urédias isoladas à área com pronunciada coalescência, provocando amarelecimento e prematura abscisão foliar. Podem ser agrupadas em duas a cinco urédias e esporulação abundante ou formando lesões pardo avermelhadas com zero a duas urédias de esporulação esparsa.
+assunto: Fitossanidade | tema_fino: doenças e pragas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Considere: I. 6CO2 + 12NADPH2 → C6H12O6 + 12NADP + 6H2O. II. 6O2 + C6H12O6 → 6H2O + 6CO2. III. Milho, Sorgo. IV. CAM, C4 e C3. V. Rubisco. Os itens acima representam, respectivamente:
+A) Fotossíntese − Respiração − Plantas C4 − Sistemas Fotossintético − Enzima.
+B) Respiração − Sistemas Fotossintéticos − Plantas C4 − Fotossíntese − Proteína.
+C) Fotossíntese − Respiração − Plantas C3 − Sistemas Fotossintético − Enzima.
+D) Respiração − Sistemas Fotossintéticos − Plantas C4 − Fotossíntese − Descobridor da fotossíntese.
+E) Fotossíntese − Respiração − Plantas C4 − Sistemas Fotossintético − Alcaloide.
+assunto: Fisiologia vegetal | tema_fino: fotossíntese | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Calcular a Capacidade de Troca Catiônica a pH7 (CTC), Soma de Bases (SB) e Saturação de Bases (V%).
+A) CTC = 6,06; SB = 4,7; V% = 31,5
+B) CTC = 0,6; SB = 5,5; V% = 10,9
+C) CTC = 4,9; SB = 5,4; V% = 91,0
+D) CTC = 8,06; SB = 0,66; V% = 0.1
+E) CTC = 6,06; SB = 0,66; V% = 10,9
+assunto: Solos | tema_fino: fertilidade, calagem e adubação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: A Necessidade de Calagem (NC), em t/ha de CaCO3, para se conseguir uma Saturação de Bases (V%) de 70%, é de, aproximadamente,
+A) 5,40 t/ha
+B) 4,15 t/ha
+C) 3,58 t/ha
+D) 2,31 t/ha
+E) 1,75 t/ha
+assunto: Solos | tema_fino: fertilidade, calagem e adubação | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A falta ou a insuficiência de nutrientes debilita e atrasa o desenvolvimento das plantas que passam a apresentar sintomas de deficiência nutricional. A identificação visual de deficiência nutricional ajuda a diagnosticar problemas com lavouras ou plantas isoladas. Considere os sintomas de deficiência de alguns macronutrientes essenciais abaixo. I. Redução do crescimento foliar, clorose e/ou amarelecimento e queda das folhas. Sintomas aparecem primeiro nos caules e/ou nas folhas mais velhas. II. Redução do crescimento do caule e radicular, aparecimento de necroses nas folhas e pecíolos. Folhas mais velhas ficam avermelhadas. III. Malformação das folhas mais jovens, encurvamento dos ápices, clorose marginal que evolui para necrose, levando a folha a morrer da extremidade para o centro, Redução do crescimento radicular. Os sintomas acentuam-se nas partes mais jovens das plantas. Os sintomas descritos correspondem, respectivamente, a deficiências de
+A) um elemento imóvel na planta, Cálcio e um elemento imóvel na planta.
+B) Nitrogênio, Fósforo e um elemento imóvel na planta.
+C) Nitrogênio, de um elemento imóvel na planta e um elemento imóvel na planta.
+D) Nitrogênio, Fósforo e Enxofre.
+E) Nitrogênio, Iodo e Cálcio.
+assunto: Solos | tema_fino: fertilidade, calagem e adubação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: O Cálcio é um elemento importante na planta pelos seguintes fatores:
+A) é parte integrante da clorofila e está diretamente ligado ao metabolismo energético das plantas; sua carência provoca clorose internerval.
+B) tem função importante na turgidez da célula e no transporte de água; sua deficiência reduz significativamente o desenvolvimento da planta.
+C) tem função estrutural na composição das proteínas da mitocôndria; sua deficiência compromete a respiração e o desenvolvimento radicular e as folhas mais novas.
+D) tem função estrutural pois compõe os pectatos da parede celular; sua deficiência compromete o desenvolvimento radicular e as folhas mais novas.
+E) é necessário para a síntese de clorofila e atua na fixação de N das leguminosas; provoca extensa clorose foliar, mas as nervuras permanecem verdes.
+assunto: Solos | tema_fino: fertilidade, calagem e adubação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Considere as afirmativas a respeito da compostagem. I. Os fertilizantes minerais nitrogenados não podem ser adicionados em materiais orgânicos a serem compostados, pois inibem o processo de compostagem. II. A maturidade do composto ocorre quando a decomposição microbiológica se completa e a matéria orgânica é transformada em húmus. III. No processo de compostagem a energia produzida pelos microrganismos promove um incremento de temperaturas. Quando essas encontram-se superiores a 40 °C começam a predominar os microrganismos termófílicos, responsáveis pela decomposição acelerada da matéria orgânica. Nessa fase, as temperaturas ultrapassam os 55 °C, promovendo a eliminação dos microrganismos patogênicos para os humanos ou para as plantas. IV. Durante o processo de compostagem é possível observar três fases: uma primeira inicial e rápida de fitotoxicidade ou de composto cru ou imaturo, seguida de uma segunda fase de semi-cura ou bioestabilização, para atingir finalmente a terceira fase, a humificação, acompanhada da mineralização de determinados componentes da matéria orgânica. V. A relação C/N (peso em peso) ideal para a compostagem é frequentemente considerada como 4. Dois terços do carbono são liberados como dióxido de carbono que é utilizado pelos microrganismos para obter energia e o outro terço do carbono é utilizado para constituir CO2. É correto o que se afirma APENAS em
+A) II, III e V.
+B) I, IV e V.
+C) I, II e V.
+D) II, III e IV.
+E) I, II e IV.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Para a boa prática da poda é importante conhecer alguns princípios básicos de fisiologia e morfologia das plantas. A poda irá influenciar de forma marcante algumas funções como crescimento, absorção de água e nutrientes. Um dos objetivos da poda
+A) de limpeza consiste na retirada do excesso de ramos produtivos para obter o equilíbrio entre vegetação e frutificação, evitando alternâncias de safras. É realizada durante a fase produtiva das plantas.
+B) é alterar a forma natural da planta: modificar a arquitetura da planta a fim de torná-la de menor porte, proporcionando melhor iluminação e arejamento no interior da copa.
+C) de inverno (ou poda verde) é realizada durante o período de desenvolvimento vegetativo, quando as plantas se apresentam totalmente enfolhadas.
+D) de frutificação é realizada principalmente na fase de repouso fisiológico das plantas após a frutificação. Nesta operação são retirados o excesso de ramos, que estejam mal posicionados, fracos, excessivamente vigorosos ou contaminados.
+E) drástica da copa é refazer parte da copa, porém, sem alterar a arquitetura principal da planta. Exemplo: pessegueiro e goiabeira.
+assunto: Solos | tema_fino: fertilidade, calagem e adubação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Centenas de tipos de doenças vegetais são causadas por vírus de plantas. Formados por proteínas e um único ácido nucleico, geralmente RNA, afetam significativamente diferentes culturas de interesse comercial. Quanto aos vírus e sua transmissão, é correto afirmar:
+A) Não ocorre pelas sementes, pois o embrião da semente é formado livre de vírus.
+B) As partículas de vírus são ingeridas pelo insetos vetores e levadas pela hemolinfa para as glândulas salivares, onde são digeridos. Este vírus perde sua infectividade.
+C) A transmissão dos vírus pode ocorrer mecanicamente, através de insetos, fungos, nematóides, ácaros, sementes, órgãos de propagação vegetativa e pólen.
+D) Grãos de pólen não transmitem vírus, pois são excluídos do citoplasma durante a telófase.
+E) A virose pode ser controlada com fumigação e resfriamento de sementes a temperaturas abaixo de 4 °C por 5 dias.
+assunto: Fitossanidade | tema_fino: doenças e pragas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Entende-se por substrato qualquer material usado com a finalidade de servir de base para o desenvolvimento de uma planta até sua transferência para o viveiro ou área de produção, podendo ser compreendido não apenas como suporte físico, mas também como fornecedor de nutrientes para a muda em formação. É INCORRETO afirmar:
+A) A escolha do substrato não depende da espécie a ser multiplicada, pois o meio artificial do substrato não afeta o enraizamento em si.
+B) O substrato deve estar isento de propágulos (sementes ou estruturas vegetativas) de plantas invasoras, especialmente no caso de a muda oriunda desse processo ser comercializada ou levada ao campo com torrão.
+C) É aconselhável misturar areia e materiais orgânicos para melhorar a textura e propiciar melhores condições ao desenvolvimento das mudas. Em misturas, o solo e a turfa participam como retentores de umidade e nutrientes, enquanto a areia, serragem ou casca de arroz funcionam como condicionadores físicos.
+D) Para se evitar problemas com patógenos ou plantas invasoras, pode ser efetuada a esterilização do substrato. Esta pode ser feita utilizando-se fungicidas, solarização, tratamento térmico, ou agentes de controle biológico e químico, desde que recomendados pela legislação vigente.
+E) O suprimento de água deve ser adequado pela necessidade de germinação e a sensibilidade das plântulas ao déficit hídrico.
+assunto: Solos | tema_fino: fertilidade, calagem e adubação | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O tubete é um recipiente cilíndrico de plástico, com coloração escura, levemente cônico na base, internamente possuem frisos equidistantes que direcionam as raízes da planta ao fundo do tubete, evitando o enovelamento do sistema radicular. A utilização deste tipo de recipiente apresenta vantagens, EXCETO:
+A) produção de um grande número de mudas por área.
+B) podem ser reutilizados várias vezes.
+C) a muda pode ser plantada sem ser retirada do tubete, devido à sua abertura inferior.
+D) proporciona posição ergométrica para os trabalhadores no viveiro.
+E) necessita de pouco substrato por unidade.
+assunto: Agronomia | tema_fino: tema específico | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Segundo a definição da FAO, “O Manejo Integrado de Pragas − MIP é uma metodologia que emprega todos os procedimentos aceitáveis desde o ponto de vista econômico, ecológico e toxicológico, para manter as populações de organismos nocivos abaixo dos níveis economicamente aceitáveis, aproveitando, da melhor forma possível, os fatores naturais que limitam a propagação de referidos organismos.” NÃO são características do MIP:
+A) Realização das aplicações das medidas e defensivos antecipadas ao surgimento da praga, diminuindo-se as doses e evitando problemas futuros, criando-se um “calendário de aplicações mínimas”, por ser um método que induz a um emprego pequeno de praguicidas.
+B) Controle baseado em conhecimentos sobre os organismos nocivos e benéficos.
+C) A meta é estabelecer as populações de organismos daninhos a baixo nível de densidade, e não eliminá-los.
+D) É uma combinação de várias medidas de controle.
+E) Aplicação de rígidas regras de rentabilidade. Ou seja, que somente sejam implementadas medidas de controle quando o prejuízo esperado seja maior que os custos de referida medida. Isto nos leva ao conceito do parâmetro de intervenção.
+assunto: Fitossanidade | tema_fino: doenças e pragas | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A matéria orgânica (M.O.) tem o poder de influenciar as características físicas, químicas e biológica do solo. Embora a M.O. encontre-se em quantidade reduzida (~ 4%) nos solos minerais, ela tem papel fundamental na fertilidade e no aumento da produtividade vegetal. Desse modo,
+A) a matéria orgânica aumenta a fixação e insolubiliza o fósforo. Portanto, aumentando doses de matéria orgânica no solo, diminui-se a disponibilidade do nutriente para as plantas.
+B) a adubação orgânica permite abaixar a densidade do solo, tal efeito acontece devido à densidade da M.O. ser menor que a do solo (mineral) e permite que as raízes se desenvolvam bem e absorvam água e oxigênio com mais facilidade.
+C) a matéria orgânica em excesso fixa o enxofre no solo. Por esse motivo sempre deve-se fazer cobertura com sulfato de amônia após adubações orgânicas.
+D) a M.O. inibe o desenvolvimento de micorrizas, dessa interação resulta em uma melhor absorção de nutrientes pelos vegetais.
+E) manter e acrescentar a matéria orgânica no solo promove os processos de respiração e liberação de CO2 para a atmosfera, dessa forma, contribui-se para o chamado “efeito estufa”.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Horizontes do solo se distinguem do material de origem inicial, como resultado de adições, perdas, translocações e transformações de energia e matéria, que ocorrem ao longo do tempo e sob a influência dos fatores clima, organismos e relevo. Sua identificação é importante para classificação e definição de manejo. Sobre os atributos e características específicos dos horizontes diagnósticos, é INCORRETO afirmar:
+A) Horizonte B Latossólico: É um horizonte mineral subsuperficial, cujos constituintes evidenciam incremento de argila, resultante de acumulação ou concentração absoluta ou relativa decorrente de processos de iluviação e/ou formação in situ e/ou herdada do material de origem e/ou infiltração de argila ou argila mais silte, com ou sem matéria orgânica e/ou destruição de argila no horizonte A e/ou perda de argila no horizonte A por erosão diferencial.
+B) Horizonte A Antrópico: É um horizonte formado ou modificado pelo uso contínuo do solo, pelo homem, como lugar de residência ou cultivo, por períodos prolongados, com adições de material orgânico em mistura ou não com material mineral, ocorrendo, às vezes, fragmentos de cerâmicas e restos de ossos e conchas.
+C) Horizonte B textural: É um horizonte mineral subsuperficial com textura franco arenosa ou mais fina, onde houve incremento de argila, resultante de acumulação ou concentração absoluta ou relativa decorrente de processos de iluviação e/ou formação in situ e/ou herdada do material de origem e/ou infiltração de argila ou argila mais silte, com ou sem matéria orgânica e/ou destruição de argila no horizonte A e/ou perda de argila no horizonte A por erosão diferencial. O conteúdo de argila do horizonte B textural é maior que o do horizonte A.
+D) Horizonte Álbico: É um horizonte mineral comumente subsuperficial, no qual a remoção ou segregação de material coloidal mineral e orgânico progrediu a tal ponto que a cor do horizonte é determinada principalmente pela cor das partículas primárias de areia e silte e não por revestimento nessas partículas.
+E) Horizonte Plíntico: O horizonte plíntico caracteriza-se pela presença de plintita em quantidade igual ou superior a 15% (por volume) e espessura de pelo menos 15 cm.
+assunto: Solos | tema_fino: horizontes e pedologia | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: De forma geral, uma série de fatores limitantes precisam ser adequadamente ajustados para aumentar a probabilidade de sucesso das atividades agropecuárias nos solos sob cerrados. NÃO é característica típica dos solos sob cerrados:
+A) CTC extremamente baixa tanto na camada arável como nas camadas subsuperficiais.
+B) Solos extremamente ácidos com problemas de toxidez de Al.
+C) Alta capacidade de fixação de fósforo, associada, em geral, aos teores e mineralogia das argilas.
+D) Baixas taxas de infiltração de água no solo e impedimentos físicos naturais para o normal desenvolvimento das raízes na maior parte dos solos sob cerrados.
+E) Solos com teores extremamente baixos de fósforo, cálcio, magnésio, zinco, enxofre, nitrogênio e baixos em potássio, cobre e boro.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

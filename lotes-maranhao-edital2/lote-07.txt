@@ -1,0 +1,230 @@
+LOTE lote-07 — Maranhão 2º edital (FCC) — Fiscal Estadual Agropecuário – Médico Veterinário
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Fiscal Estadual Agropecuário – Médico Veterinário"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, D, E, B, A, C, A, C, E, C, A, D, B, E, B, C, E, A, C, A, A, D, E, B, D
+
+
+Q31 | Defesa Agropecuária – Medicina Veterinária | gabarito: D | anulada: false
+ENUNCIADO: Sobre o Programa Nacional de Sanidade Agrícola − PNSA, é correto afirmar:
+A) Os núcleos de reprodução de matrizes, avós ou bisavós das aves, nem sempre possuem localização geográfica adequada mas devem ter, constantemente, um médico veterinário credenciado responsável pela atividade.
+B) Os estabelecimentos avícolas que se dediquem ao comércio regional de aves não necessariamente estarão registrados pelos serviços oficiais e operarão sob a responsabilidade de um médico veterinário credenciado.
+C) Para efeito de registro e habilitação, os estabelecimentos avícolas serão classificados como: núcleo de cultura de matrizes e incubatórios de ovos inférteis, sempre com médico veterinário credenciado como responsável.
+D) As normas aprovadas serão aplicadas nos estabelecimentos avícolas que se dediquem ao comércio internacional, no nível regional do MERCOSUL (Estados-Partes), de aves de um dia e ovos férteis para incubação.
+E) Para facilitar a higiene e o controle sanitário dos núcleos de reprodução de matrizes, avós ou bisavós das aves, estes devem ter cercas de segurança com inúmeras entradas e contar com um médico veterinário credenciado.
+assunto: Defesa agropecuária | tema_fino: PNSA (sanidade avícola) | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Defesa Agropecuária – Medicina Veterinária | gabarito: D | anulada: false
+ENUNCIADO: Em 2008 foi instituído o Programa Nacional de Sanidade dos Equídeos − PNSE, no âmbito do Ministério da Agricultura, Pecuária e Abastecimento visando o fortalecimento do complexo agropecuário dos equídeos, por meio de ações de vigilância e defesa sanitária animal. O PNSE
+A) promove o controle do trânsito de aves e caprinos dentro do território brasileiro e países vizinhos.
+B) promove a educação sanitária dos animais invertebrados do complexo agropecuário brasileiro.
+C) incentiva estudos epidemiológicos relacionados à agropecuária em nível internacional.
+D) tem como objetivo prevenir, diagnosticar, controlar e erradicar doenças que possam causar danos ao complexo agropecuário dos equídeos.
+E) apenas destina-se ao cadastramento de doenças virais de notificação obrigatória nos estados nordestinos.
+assunto: Defesa agropecuária | tema_fino: PNSE (sanidade dos equídeos) | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Defesa Agropecuária – Medicina Veterinária | gabarito: E | anulada: false
+ENUNCIADO: Sobre o Programa Nacional de Erradicação e Prevenção de Febre Aftosa − PNEFA, considere: I. Desde o século XIX a febre aftosa, uma doença animal transmitida por vírus, impacta a produtividade da pecuária brasileira, notadamente os bovinos e suínos, configurando-se como uma barreira sanitária para as exportações. II. Em 1992 foi lançado o PNEFA como uma estratégia pontual com diretriz definida pela Organização Mundial de Saúde. III. O PNEFA teve bons resultados. IV. A execução do PNEFA é compartilhada entre os diferentes níveis de hierarquia do serviço veterinário oficial sem a participação do setor privado. Está correto o que se afirma APENAS em
+A) II e III.
+B) II e IV.
+C) I e IV.
+D) I e II.
+E) I e III.
+assunto: Defesa agropecuária | tema_fino: febre aftosa | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Defesa Agropecuária – Medicina Veterinária | gabarito: B | anulada: false
+ENUNCIADO: O Programa Nacional de Controle da Raiva dos Herbívoros − PNCRH busca reduzir a prevalência da doença na população de herbívoros domésticos tendo como estratégia de atuação:
+A) controle da população de herbívoros; da vacinação dos herbívoros selvagens em situações gerais; da vigilância de endemias; da educação em saúde humana.
+B) controle da população de transmissores; da vacinação dos herbívoros domésticos em situações específicas; da vigilância epidemiológica; da educação em saúde animal.
+C) descontrole da população de mamíferos; da vacinação dos herbívoros em situações de risco; da vigilância sanitária; da educação em saúde mental.
+D) ajuste da população de animais decompositores; da vacinação dos herbívoros aquáticos em situações inespecíficas; da vigilância de incidência de doenças virais; da educação em saúde animal.
+E) controle da população de transmissores; da vacinação dos herbívoros selvagens em situações gerais; da educação em saúde animal.
+assunto: Defesa agropecuária | tema_fino: raiva | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Defesa Agropecuária – Medicina Veterinária | gabarito: A | anulada: false
+ENUNCIADO: A Encefalopatia Espongiforme Bovina é uma zoonose fatal, transmissível aos humanos, com a ingestão de tecidos infectados. Foi criado o Programa Nacional de Prevenção e Vigilância da Encefalopatia Espongiforme Bovina − PNEEB, composto por subprogramas que atuam na cadeia epidemiológica. Especificamente tais subprogramas referem-se ao controle I. da importação e seu monitoramento. II. em estabelecimentos de abate de ruminantes. III. de processadores de resíduos de origem animal. IV. de alimentos para ruminantes, com fiscalização para prevenir a contaminação de alimentos destinados a esses animais com produtos de origem animal proibidos. Está correto o que se afirma em
+A) I, II, III e IV.
+B) III e IV, apenas.
+C) IV, apenas.
+D) II, apenas.
+E) III, apenas.
+assunto: Defesa agropecuária | tema_fino: EEB (encefalopatia espongiforme bovina) | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Defesa Agropecuária – Medicina Veterinária | gabarito: C | anulada: false
+ENUNCIADO: O Programa Nacional de Sanidade dos Caprinos e Ovinos − PNSCO, visando prevenir, controlar ou erradicar doenças que possam comprometer o rebanho caprino e ovino nacional, promove, dentre outras, as seguintes atividades:
+A) intervenção imediata quando da suspeita ou ocorrência de doença de notificação facultativa; fiscalização da gestão da propriedade sendo visitada.
+B) cadastramento, fiscalização e certificação ambiental de estabelecimentos; fiscalização e controle do falecimento de bovinos.
+C) educação sanitária; estudos epidemiológicos; fiscalização e controle do trânsito de caprinos e ovinos.
+D) intervenção facultativa, apenas por precaução quando da suspeita de doença de notificação; notificação de todas as propriedades com animais em tratamento orgânico.
+E) educação para prevenção de moléstias dos bovinos; estudos genéticos; prevenção de parasitose em mamíferos.
+assunto: Defesa agropecuária | tema_fino: PNSCO (sanidade de caprinos e ovinos) | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Defesa Agropecuária – Medicina Veterinária | gabarito: A | anulada: false
+ENUNCIADO: O abate de bovinos e suínos, bem como de outras espécies animais, realizado para obtenção de carne e de seus derivados, e os demais processamentos industriais da carne, são regulamentados por uma série de normas sanitárias destinadas a dar segurança alimentar aos consumidores destes produtos. Assim, os estabelecimentos do setor de carne e derivados em situação regular, trabalham sob inspeção e fiscalização contínuas dos órgãos responsáveis pela vigilância sanitária. Visando atender às exigências sanitárias e aos requisitos de qualidade atuais do mercado interno e dos principais mercados internacionais, os sistemas tradicionais de Inspeção e Controle da Qualidade, objetivam melhorias de desempenho relativas à eficiência, eficácia e relevância social na atividade de assegurar a qualidade dos alimentos, no âmbito de um sistema de gerenciamento da qualidade do processo industrial, passando a utilizar o Sistema de Análise de Perigos e Pontos Críticos de Controle − APPCC, ou Hazard Analysis and Critical Control Points − HACCP, definido como
+A) um sistema de análise que identifica perigos específicos e medidas preventivas para seu controle, objetivando a segurança do alimento, e contempla para a aplicação, nas indústrias sob Serviço de Inspeção Federal, também os aspectos de garantia da qualidade e integridade econômica, baseando-se na prevenção, eliminação ou redução dos perigos em todas as etapas da cadeia produtiva.
+B) um sistema de causas potenciais de danos inaceitáveis que possam tornar um alimento impróprio ao consumo e afetar a saúde do consumidor, ocasionar a perda da qualidade e da integridade econômica dos produtos.
+C) a avaliação sistemática de todas as etapas envolvidas na produção de um alimento específico, desde a obtenção das matérias-primas até o uso pelo consumidor final, visando estimar a probabilidade da ocorrência dos perigos, levando-se também em consideração como o produto será consumido.
+D) qualquer ponto, operação, procedimento ou etapa do processo de fabricação ou preparação do produto, onde se aplicam medidas preventivas de controle sobre um ou mais fatores, com o objetivo de prevenir, reduzir a limites aceitáveis ou eliminar os perigos para a saúde, a perda da qualidade e a fraude econômica.
+E) todas as ações planejadas e sistemáticas necessárias para prover a confiabilidade adequada de que um produto atenda aos padrões de identidade e qualidade específicos e aos requisitos estabelecidos.
+assunto: Defesa agropecuária | tema_fino: inspeção de carne (abate e APPCC) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Defesa Agropecuária – Medicina Veterinária | gabarito: C | anulada: false
+ENUNCIADO: Sobre a Padronização dos Métodos de Elaboração dos Produtos de Origem Animal, no tocante aos Regulamentos Técnicos de Identidade e Qualidade dos Produtos Lácteos aprovados por Portaria, estão disponíveis
+A) no Departamento dos Serviços à Plataforma de Cidadania Digital do Ministério da Agricultura, Pecuária e Abastecimento.
+B) no Departamento de Inspeção de Produtos de Origem Animal, subordinado à Secretaria de Defesa Agropecuária.
+C) na Coordenação de Informação Documental Agrícola, da Secretaria do Desenvolvimento Rural do Ministério da Agricultura, do Abastecimento e da Reforma Agrária.
+D) na Coordenadoria de Assistência Técnica Integral.
+E) na Agência Nacional de Vigilância Sanitária.
+assunto: Defesa agropecuária | tema_fino: inspeção de produtos lácteos (RTIQ) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Defesa Agropecuária – Medicina Veterinária | gabarito: E | anulada: false
+ENUNCIADO: Os estabelecimentos de produtos de abelhas e derivados, para fins de inspeção, fiscalização, vigilância sanitária e comércio interestadual ou internacional, são classificados em
+A) criadouros na forma de meliponários.
+B) entreposto de produtos de origem animal e casa atacadista.
+C) unidade de extração de produtos de abelhas e derivados e unidade móvel.
+D) unidade de recepção e seleção no estabelecimento processador.
+E) unidade de extração e beneficiamento de produtos de abelhas e entreposto de beneficiamento de produtos de abelhas e derivados.
+assunto: Defesa agropecuária | tema_fino: inspeção de produtos de abelhas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Defesa Agropecuária – Medicina Veterinária | gabarito: C | anulada: false
+ENUNCIADO: Para efeito da classificação conforme as características dos estabelecimentos, quanto à inspeção de ovos e seus derivados, observando-se que a designação de "ovo" é entendida como "o ovo de galinha em casca, sendo os demais acompanhados da indicação da espécie de que procedem", a categoria de "entreposto de ovos" corresponde
+A) ao local destinado ao recebimento, classificação, ovoscopia, acondicionamento, identificação e distribuição de ovos em natureza, oriundos da própria Granja produtora.
+B) ao estabelecimento destinado ao recebimento e industrialização de ovos, enquadrando-se nesta categoria os estabelecimentos construídos especificamente para a finalidade, dispondo somente de unidades de industrialização, não se dedicando a ovos in natura.
+C) ao estabelecimento destinado ao recebimento, classificação, acondicionamento, identificação e distribuição de ovos em natureza, dispondo ou não de instalações para sua industrialização. Para efeito de produção de conservas de ovos, os estabelecimentos enquadrados nesta categoria devem atender todas as disposições contidas nas presentes normas para as instalações destinadas a produção de conservas de ovos, além das seções de recepção, lavagem, classificação, ovoscopia, com as devidas particularidades adiante especificadas, como também das dependências sociais e auxiliares.
+D) a outros estabelecimentos industriais de produtos de origem animal para produção de ovos desidratados e liofilizados, desde que sejam registrados na Secretaria de Inspeção de Produto Animal − SIPA, sob regime de Inspeção Federal permanente, e suas instalações e equipamentos específicos se enquadrarem às presentes normas.
+E) ao conjunto constituído de antecâmaras de resfriamento, câmaras ou túneis de congelamento rápido, câmaras de estocagem e local para instalação de equipamento produtor de frio.
+assunto: Defesa agropecuária | tema_fino: inspeção de ovos e derivados | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Defesa Agropecuária – Medicina Veterinária | gabarito: A | anulada: false
+ENUNCIADO: Considerando que as maiores fraudes quanto à inspeção e à comercialização de pescados e derivados, ocorrem em relação às espécies de peixes, o Ministério da Agricultura, Pecuária e Abastecimento − MAPA, lançou o Manual de Inspeção para Identificação de Espécies de Peixes e Valores Indicativos de Substituições em Produtos da Pesca e Aquicultura. Este Manual traz uma inovação quanto à
+A) identificação de substituições de espécies com base na conformação dos miômeros e mioseptos.
+B) descrição de caracteres de valor indicativo de substituição também para espécies de peixes nativas comercializadas no Brasil.
+C) identificação de espécies aplicando descrições taxonômicas relacionadas ao peixe inteiro.
+D) avaliação diferencial de relevância nos cortes comerciais e espécies alvo de substituições na rotulagem.
+E) descrição de caracteres com valores indicativos de diferenciação de espécies através da inspeção visual comparativa.
+assunto: Defesa agropecuária | tema_fino: inspeção de pescados e derivados | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Defesa Agropecuária – Medicina Veterinária | gabarito: D | anulada: false
+ENUNCIADO: Conforme o Decreto n 9.013, de 29 de março de 2017, na inspeção post mortem as carcaças e os órgãos dos lagomorfos devem ser condenados, caso sejam constatados pelos médicos veterinários:
+A) animais parasitados por Coenurus cerebralis (cenurose) quando acompanhadas de caquexia.
+B) hemoglobinúria bacilar, varíola, septicemia hemorrágica e febre catarral maligna.
+C) meningite cerebroespinhal, encefalomielite infecciosa, febre tifoide, durina, mal de cadeiras, azotúria, hemoglobinúria paroxística, garrotilho e quaisquer outras doenças e alterações com lesões inflamatórias ou neoplasias malignas.
+D) lesões causadas por doenças hemorrágicas, além da ocorrência de mixomatose, tuberculose, pseudo-tuberculose, piosepticemia, toxoplasmose, espiroquetose, clostridiose e pasteurelose.
+E) erisipela que apresente múltiplas lesões de pele, artrite agravada por necrose ou quando houver sinais de efeito sistêmico.
+assunto: Defesa agropecuária | tema_fino: RIISPOA (Decreto 9.013/2017) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Defesa Agropecuária – Medicina Veterinária | gabarito: B | anulada: false
+ENUNCIADO: No Brasil, ainda prevalece a precariedade das informações relativas às falhas ou falta de registros da vigilância epidemiológica das doenças transmitidas por alimentos, criando muitas dificuldades para a investigação epidemiológica de surtos pelos médicos veterinários. Todavia, pode-se categorizar algumas doenças transmitidas por alimentos, a partir da ingestão de micro-organismos patogênicos como a Salmonella spp, Shigella spp, Yersinia enterocolitica e Campylobacter jejuni. Nestes casos especificados, trata-se da categoria de
+A) toxinfecções.
+B) infecções.
+C) intoxicações.
+D) intoxicações não bacterianas.
+E) doenças tropicais negligenciadas.
+assunto: Defesa agropecuária | tema_fino: doenças transmitidas por alimentos (DTA) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Defesa Agropecuária – Medicina Veterinária | gabarito: E | anulada: false
+ENUNCIADO: De acordo com a Instrução Normativa MAPA n 44, de 2 de outubro de 2007, nas Diretrizes Gerais para o desenvolvimento e execução das estratégias do Programa Nacional de Erradicação e Prevenção da Febre Aftosa − PNEFA, se tornam necessárias algumas ações, tais como: I. fortalecimento do sistema de vigilância em saúde animal, considerando a implantação de serviços veterinários oficiais; II. realização de análises e avaliações técnicas para caracterização epidemiológica e agro produtiva das regiões envolvidas e para definição das estratégias de erradicação do agente viral. III. intensificação da participação de outros setores públicos e privados. Estas ações concernem às medidas
+A) de controle dos procedimentos de comercialização e aplicação da vacina contra a febre aftosa.
+B) prioritárias nas zonas livres.
+C) gerais e comuns.
+D) de adoção de procedimentos para monitoramento da condição sanitária dos rebanhos susceptíveis.
+E) prioritárias nas zonas infectadas.
+assunto: Defesa agropecuária | tema_fino: febre aftosa | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Defesa Agropecuária – Medicina Veterinária | gabarito: B | anulada: false
+ENUNCIADO: Sobre as normas para a prevenção e o controle da Anemia Infecciosa Equina, é INCORRETO afirmar:
+A) As ações de campo referentes à prevenção e ao controle da Anemia Infecciosa Equina são de responsabilidade do serviço veterinário oficial de cada unidade federativa.
+B) As medidas de prevenção e controle da Anemia Infecciosa Equina serão adotadas pelo governo federal de acordo com as condições epidemiológicas gerais do país.
+C) Em cada unidade federativa deverá ser constituída, por ato do Delegado Federal de Agricultura, uma Comissão Estadual de Prevenção e Controle da Anemia Infecciosa Equina.
+D) A Comissão Estadual de Prevenção e Controle da Anemia Infecciosa Equina será constituída de 10 membros, sendo 5 titulares e 5 suplentes, entre estes um médico veterinário do Serviço de Sanidade Animal da Delegacia Federal da Agricultura, que será o coordenador.
+E) A Comissão Estadual de Prevenção e Controle da Anemia Infecciosa Equina também terá como membro um médico veterinário indicado pela Sociedade Estadual de Medicina Veterinária.
+assunto: Defesa agropecuária | tema_fino: anemia infecciosa equina | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Defesa Agropecuária – Medicina Veterinária | gabarito: C | anulada: false
+ENUNCIADO: De acordo com a Instrução Normativa n 24, de 5 de abril de 2004, que aprova as Normas de Controle e a Erradicação do Mormo, é correto afirmar:
+A) Os equídeos restantes do rebanho poderão ou não ser submetidos aos testes de diagnóstico para mormo.
+B) Haverá desinfecção das instalações sem necessidade de serviço veterinário oficial.
+C) Animais positivos serão sacrificados imediatamente, procedendo-se à incineração ou enterro dos cadáveres no próprio local.
+D) O sacrifício dos equídeos positivos será realizado por veterinário local contratado temporariamente.
+E) A interdição da propriedade será suspensa pelo serviço veterinário oficial após o sacrifício dos animais positivos.
+assunto: Defesa agropecuária | tema_fino: mormo | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Defesa Agropecuária – Medicina Veterinária | gabarito: E | anulada: false
+ENUNCIADO: De acordo com a Instrução Normativa n 47, de 18 de junho de 2004 que aprova o Regulamento Técnico de Programa Nacional de Sanidade Suídea − PNSS, é medida de importância para a segurança do rebanho suídeo brasileiro para I. manter as atividades da suinocultura, desde o produtor de grãos e as fábricas de rações, os fornecedores de insumos e equipamentos. II. conservar as agroindústrias de abate e processamento até o mercado de consumo interno que decresceu nas últimas décadas. III. manter atividades relacionadas às questões sanitárias mesmo que estas não se configurem como o principal gargalo técnico da suinocultura brasileira. IV. manter a busca de soluções que eliminem as doenças dos suínos com a formação de redes internacionais de pesquisa tecnológica. V. incentivar a transferência de tecnologia em sanidade de suínos com a implementação de laboratório de diagnóstico de doenças avícolas. Está correto o que se afirma APENAS em
+A) IV e V.
+B) I e V.
+C) II e III.
+D) III e IV.
+E) I e IV.
+assunto: Defesa agropecuária | tema_fino: PNSS (sanidade suídea) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Defesa Agropecuária – Medicina Veterinária | gabarito: A | anulada: false
+ENUNCIADO: Uma Granja de Reprodutores Suídeos certificada atende integralmente às disposições estabelecidas para a certificação no monitoramento sorológico e na sua classificação sanitária previstos na Instrução Normativa n 19 de 15 de fevereiro de 2002. São condições básicas a serem atendidas pelas granjas de reprodutores de suídeos objetivando a certificação:
+A) Estar registrada no setor competente do Ministério da Agricultura, Pecuária e Abastecimento; Possuir cadastro no Serviço Oficial da jurisdição onde esteja localizada.
+B) Adotar práticas de biossegurança para evitar a disseminação de doenças na granja somente de animais importados; Possuir assistência médico-veterinária na região.
+C) Realizar exames laboratoriais com material do rebanho de herbívoros locais; Implantar programa de limpeza e de vacinações, seguindo seus próprios protocolos.
+D) Possuir vestiário com pisos resistentes; Promover a visitação de técnicos com livre trânsito na granja.
+E) Dispor de licença do órgão ambiental federal competente para tratamento dos resíduos; Usar água de fonte para o abastecimento da granja, com reservatórios desinfetados uma vez por ano.
+assunto: Defesa agropecuária | tema_fino: PNSS (certificação de granjas de reprodutores suídeos) | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Defesa Agropecuária – Medicina Veterinária | gabarito: C | anulada: false
+ENUNCIADO: A Instrução Normativa SDA n 17, de 7 de abril de 2006, aprova no âmbito do Programa Nacional de Sanidade Avícola − PNSA, o Plano Nacional de Prevenção da Influenza Aviária e de Controle e Prevenção da Doença de Newcastle, abrangendo a atividade de definir os parâmetros de equivalência de status sanitário e de níveis de eficiência na execução de atividades dos serviços de defesa sanitária animal, sob a responsabilidade
+A) do Núcleo Internacional de Epizootias.
+B) do Departamento de Inspeção de Produtos de Origem Animal.
+C) do Departamento de Saúde Animal.
+D) da Coordenação do Sistema de Vigilância Agropecuária Internacional.
+E) da Coordenação-Geral de Apoio Laboratorial.
+assunto: Defesa agropecuária | tema_fino: PNSA (influenza aviária e doença de Newcastle) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Defesa Agropecuária – Medicina Veterinária | gabarito: A | anulada: false
+ENUNCIADO: Com o objetivo de fortalecer a cadeia produtiva apícola, mediante estratégias de ações referentes à vigilância e à defesa sanitária animal, foi instituído pelo Ministério da Agricultura, Pecuária e Abastecimento, o Programa Nacional de Sanidade Apícola − PNSAp. Tendo em vista a prevenção, diagnóstico, controle e erradicação de doenças e pragas capazes de causarem danos à cadeia produtiva apícola, conforme a Instrução Normativa n 16, de 8 de maio de 2008, o PNSAp deve promover as seguintes atividades:
+A) educação sanitária; estudos epidemiológicos; controle do trânsito; cadastramento, fiscalização e certificação sanitária; intervenção imediata quando da suspeita ou ocorrência de doença ou praga de notificação obrigatória.
+B) autorizar as importações quando as abelhas rainhas e as operárias que as acompanham não tenham apresentado, no momento de embarque, sinais clínicos de doenças contagiosas e parasitárias.
+C) aprovação do Regulamento Técnico de Identidade e Qualidade do Mel e sua classificação.
+D) expedição de Certificado Veterinário Internacional para a Exportação de Abelhas Rainhas e Produtos Apícolas aos Estados Partes.
+E) aprovar os regulamentos técnicos de identidade e qualidade de apitoxina, cera de abelha, geleia real, geleia real liofilizada, pólen apícola, própolis e extrato de própolis; incorporar ao ordenamento jurídico nacional os Requisitos Zoossanitários para a importação de abelhas rainhas e produtos apícolas destinados aos Estados Partes.
+assunto: Defesa agropecuária | tema_fino: sanidade apícola | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Defesa Agropecuária – Medicina Veterinária | gabarito: A | anulada: false
+ENUNCIADO: De acordo com a Portaria n 162, de 18 de outubro de 1994, especificamente aos bovinos e bubalinos na emissão da Guia de Trânsito Animal, com referência à febre aftosa, os médicos veterinários devem observar vários requisitos, entre os quais:
+A) vacinação, de acordo com as normas vigentes, realizada no máximo até 6 meses antes do início do certame; procedência de estabelecimento onde, nos 60 dias anteriores ao início do certame, não tenha sido constatado nenhum caso de febre aftosa, assim como nas circunvizinhanças do mesmo, nos 30 dias anteriores.
+B) prova de soro-aglutinação negativa, efetuada até 60 dias antes do início do certame, exceto para machos bovinos e bubalinos para cria, recria ou engorda, castrados ou não, cujo destino final seja o abate, ou para abate imediato; no caso de fêmeas com até 30 meses de idade, vacinadas entre 3 e 8 meses de idade com vacina B-19, o teste laboratorial pode ser substituído pelo atestado de vacinação.
+C) inoculação intradérmica efetuada até 60 dias antes do início do certame para bovinos e bubalinos com 12 meses ou mais de idade, exceto para bovinos e bubalinos para cria, recria ou engorda, cujo destino final seja o abate, ou para abate imediato.
+D) vacinação efetuada entre o mínimo de 15 dias e o máximo de 180 dias antes da data do início do certame, quando for o caso, de acordo com a situação epidemiológica da doença, procedentes de entidades controladas.
+E) procedência de estabelecimento onde, nos 60 dias anteriores ao início do certame, não tenha sido constatado nenhum caso de febre aftosa, assim como nas circunvizinhanças do mesmo, nos 30 dias anteriores.
+assunto: Defesa agropecuária | tema_fino: GTA e febre aftosa | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Defesa Agropecuária – Medicina Veterinária | gabarito: D | anulada: false
+ENUNCIADO: A proibição, em todo o território nacional, da produção, da comercialização e da utilização de produtos destinados à alimentação de ruminantes que contenham em sua composição proteínas e gorduras de origem animal foi instituída pela Instrução Normativa n 8, de 25 de março de 2004, que EXCLUI da proibição prevista na Instrução anterior, o produto
+A) ovo em pó destinado à alimentação de não ruminantes.
+B) ovo em pó destinado à alimentação de animais.
+C) orgânico em natura destinado à alimentação de ruminantes.
+D) ovo em pó destinado à alimentação de ruminantes.
+E) derivado de resíduos de suínos destinados à alimentação de ruminantes.
+assunto: Defesa agropecuária | tema_fino: alimentação de ruminantes (proibição de proteína animal) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Defesa Agropecuária – Medicina Veterinária | gabarito: E | anulada: false
+ENUNCIADO: A Instrução Normativa n 10, de 3 de março de 2017, estabelece o Regulamento Técnico do Programa Nacional de Controle e Erradicação da Brucelose e da Tuberculose Animal − PNCEBT e define os procedimentos de defesa sanitária animal a serem adotados. O Regulamento trata do diagnóstico indireto da tuberculose que usa testes alérgicos de tuberculinização intradérmica em bovinos e bubalinos. Os resultados em bovinos obedecem a Tabela Interpretação do teste cervical simples em bovinos, conforme abaixo. Características da Reação ΔB (mm) Sensibilidade Consistência Outras alterações 0 a 1,9 − − − 2,0 a 3,9 pouca dor endurecida delimitada 2,0 a 3,9 muita dor macia exsudato, necrose ≥ 4,0 − − − Sobre a interpretação dos resultados na tabela, é correto afirmar: ΔB (mm) Sensibilidade Consistência Outras alterações
+A) 0 a 1,9 – negativo 2,0 a 3,9 com pouca dor − positivo 2,0 a 3,9 com muita dor − positivo ≥ 4,0 − positivo
+B) 0 a 1,9 – inconclusivo 2,0 a 3,9 com pouca dor − inconclusivo 2,0 a 3,9 com muita dor − positivo ≥ 4,0 − positivo
+C) 0 a 1,9 – inconclusivo 2,0 a 3,9 com muita dor − inconclusivo 2,0 a 3,9 com muita dor − positivo ≥ 4,0 − positivo
+D) 0 a 1,9 − negativo 2,0 a 3,9 com pouca dor − inconclusivo 2,0 a 3,9 com muita dor − positivo ≥ 4,0 − negativo cego
+E) 0 a 1,9 − negativo 2,0 a 3,9 com pouca dor − inconclusivo 2,0 a 3,9 com muita dor − positivo ≥ 4,0 − positivo
+assunto: Defesa agropecuária | tema_fino: PNCEBT (brucelose e tuberculose) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Defesa Agropecuária – Medicina Veterinária | gabarito: B | anulada: false
+ENUNCIADO: A Instrução Normativa MPA n 4, de 4 de fevereiro de 2015, instituiu o Programa Nacional de Sanidade de Animais Aquáticos de Cultivo − Aquicultura com Sanidade, sendo que o transporte de animais aquáticos, seu material de multiplicação e matéria-prima suspeitos ou acometidos por doenças parasitárias, infecciosas ou transmissíveis, poderá ocorrer quando I. destinados ao abate em estabelecimento submetido à inspeção oficial. II. previsto em plano de contingência oficial ou legislação específica. III. destinado para diagnóstico, pesquisa científica ou tecnológica, seguido da adequada destinação dos resíduos gerados. IV. autorizada pelo Serviço Veterinário Oficial, após a realização de avaliação de risco. Essas diretrizes estão contidas no Capítulo
+A) Das Boas Práticas de Aquicultura, Profilaxia e Biosseguridade.
+B) Do Transporte Nacional.
+C) Dos Estabelecimentos de Quarentena.
+D) Da Despesca de Animais Destinados ao Abate.
+E) Da Vigilância Epidemiológica e Informação Zoossanitária.
+assunto: Defesa agropecuária | tema_fino: sanidade de animais aquáticos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Defesa Agropecuária – Medicina Veterinária | gabarito: D | anulada: false
+ENUNCIADO: Na Instrução Normativa n 50, de 24 de setembro de 2013, são doenças erradicadas ou nunca registradas no País, que requerem notificação imediata de caso suspeito ou diagnóstico laboratorial − Múltiplas Espécies:
+A) Doença de Newcastle; Laringotraqueíte não infecciosa aviária; Salmonella.
+B) Clamidiose; Doença de Nairobi; Peste dos grandes ruminantes.
+C) Encefalomielite por bactéria Nipah; Doença vesicular suína; Gastroenterite transmissível.
+D) Brucelose; Encefalite japonesa; Peste bovina.
+E) Maedi-visna; Peste equina; Condriose.
+assunto: Defesa agropecuária | tema_fino: doenças de notificação obrigatória | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,185 @@
+LOTE lote-47 — Maranhão 2º edital (FCC) — Analista em Gestão Previdenciária
+20 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SPPREV"; cargo "Analista em Gestão Previdenciária"; ano e concurso_ano 2012; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, D, E, A, A, C, E, B, C, D, C, D, D, E, B, A, B, E, C, D
+
+
+Q51 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Analise as afirmações abaixo. I. Criptografia significa os conhecimentos e técnicas empregadas para converter informações de sua forma original para outra ilegível, tal que apenas quem tenha a chave de desincriptação possa decodificá-la. II. Backup significa cópias primárias de dados, que devem ser armazenadas em disco rígido como medida de segurança contra sinistros. III. Segurança da informação refere-se aos procedimentos para a preservação de informações que um indivíduo ou organização possuam. Está correto o que se afirma APENAS em
+A) I e II.
+B) II e III.
+C) I e III.
+D) I.
+E) II.
+assunto: Conhecimentos específicos | tema_fino: gestão previdenciária | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A informação pode existir e ser manipulada de diversas maneiras, ou seja, por meio de arquivos eletrônicos, mensagens eletrônicas, internet, banco de dados, em mídias de áudio e de vídeo etc. Por princípio, a segurança deve abranger três aspectos básicos. Aquele que afirma que somente alterações, supressões e adições autorizadas pela empresa devem ser realizadas nas informações é a
+A) confidencialidade.
+B) disponibilidade.
+C) flexibilidade.
+D) integridade.
+E) funcionalidade. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: princípios | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Quando se divide um switch em partes que não se conversam diretamente cria-se uma VLAN. Há vários tipos, o mais comum é o que ao indicar qual é a VLAN os equipamentos ali colocados ficam presos àquela VLAN impossibilitando a mudança. Este tipo de VLAN denomina-se
+A) intermediação.
+B) address.
+C) autenticação.
+D) janela.
+E) porta. _________________________________________________________
+assunto: Estatística básica | tema_fino: Estatística básica | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Ao relacionar a prestação de serviço do setor público com a concepção de seus usuários como clientes, é correto afirmar que
+A) o setor público objetiva fornecer serviços otimizados em troca de impostos pagos pelos contribuintes.
+B) a concepção de clientes atendidos pelo setor público indica os avanços da privatização na cultura da área pública.
+C) a concepção de clientes servidos pelo setor público revela modelos de gestão focados na eficiência e produtividade.
+D) o setor público procura estabelecer sua comunicação com a sociedade de maneira a aproximar o cidadão e o serviço prestado.
+E) o setor público alinhado com seus clientes resulta em ações e políticas públicas mais eficientes. _________________________________________________________
+assunto: Direito Constitucional | tema_fino: princípios da Administração Pública (art. 37) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O Relatório de Gestão Fiscal (RGF) ocupa posição central para o acompanhamento das atividades financeiras do Estado, sendo que o Ministério Público e os Poderes da União devem emitir seus próprios relatórios, compostos por demonstrativos. Os demonstrativos que são apresentados indistintamente por todos os órgãos são de despesa com pessoal,
+A) da disponibilidade de caixa, de restos a pagar e de limites.
+B) da dívida consolidada líquida, de restos a pagar e da dívida líquida.
+C) da dívida consolidada líquida, de restos a pagar e de limites.
+D) da disponibilidade de caixa, da dívida consolidada líquida e de restos a pagar.
+E) de limites, da dívida consolidada líquida e da disponibilidade de caixa.
+assunto: Direito Constitucional | tema_fino: organização do Estado | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Dentre os impostos e contribuições possíveis de serem instituídos pelos governos estaduais, considere os seguintes: I. Sobre transmissão causa mortis de quaisquer bens e direitos. II. Sobre propriedade de veículos automotores. III. Sobre operações de seguros. IV. Custeio de previdência e assistência social de servidores. V. Contribuição para intervenção no domínio econômico. Está correto o que se afirma APENAS em
+A) I e III.
+B) II e V.
+C) I, II e IV.
+D) I, II e III.
+E) I, II, III e V. _________________________________________________________
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Ao considerar os gastos com pessoal de governos estaduais brasileiros, pode-se afirmar corretamente que
+A) nos gastos, constam despesas com indenizações por demissões de servidores e o limite expressa os gastos do Poder Executivo na administração direta.
+B) nos gastos, constam despesas com indenizações por demissões de servidores e o limite segue uma repartição entre os três Poderes da União.
+C) nos gastos, não são computadas despesas com inativos custeadas com recursos de fundos próprios, e o limite enquadra exclusivamente o Poder Executivo.
+D) o limite para estes gastos deve estar em uma faixa entre 50% e 60%, enfocando os gastos do Poder Executivo.
+E) o limite para estes gastos é de 60% da receita corrente líquida e segue uma repartição desse total entre Ministério Público, Poder Legislativo (incluindo tribunais de contas), Judiciário e Executivo. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Ao lidar com temas que tratam de recursos provenientes de tributos ou venda de serviços, com endividamento externo ou interno do Estado, com emissão de papel moeda ou créditos para cobertura de gastos, pode-se afirmar que se trata de
+A) déficit primário e inflação.
+B) gastos públicos e captação de recursos.
+C) receitas primárias e obrigações financeiras.
+D) déficit primário e captação de recursos.
+E) gastos públicos e obrigações financeiras.
+assunto: Administração Pública | tema_fino: funções administrativas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Em relação ao sistema tributário estadual praticado na administração pública do Estado de São Paulo, considere as seguintes afirmativas: I. A receita pública constitui-se por preços, tributos e outros ingressos de recursos. II. Os impostos têm, preferencialmente, caráter pessoal e são graduados segundo a capacidade econômica do contribuinte. III. O Estado propõe e defende a isenção de impostos sobre produtos componentes da cesta básica. IV. O Estado coordena e unifica serviços de fiscalização e arrecadação tributária, podendo delegar à União, outros Estados e Municípios, bem como deles receber encargos de administração tributária. Está correto o que se afirma em
+A) I, III e IV, apenas.
+B) I, II e IV, apenas.
+C) I, II, III e IV.
+D) II, III e IV, apenas.
+E) III e IV, apenas. _________________________________________________________
+assunto: Direito Constitucional | tema_fino: organização do Estado | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A forma de provimento de um servidor ao exercício de outro cargo, no governo do Estado de São Paulo, requerendo sua participação em cursos de formação e aperfeiçoamento em escolas do governo, é denominada
+A) lotação.
+B) transposição.
+C) promoção.
+D) acesso.
+E) aproveitamento. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q61 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: No processamento da folha de pagamento de um órgão do Estado de São Paulo, considere os seguintes procedimentos: I. A contribuição previdenciária do servidor recairá sobre vencimentos ou salários, vantagens diversas, excetuando-se a gratificação por serviço extraordinário, salário-família, entre outros. II. O décimo terceiro salário não é considerado para fins de incidência de contribuição previdenciária. III. O imposto de renda incidente sobre rendimentos de anos anteriores de um pensionista é feito na fonte, no mês do crédito ou recebimento, em separado dos demais recebimentos naquele mês. Está correto o que se afirma APENAS em
+A) II.
+B) III.
+C) I e II.
+D) I e III.
+E) II e III.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q62 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Os métodos utilizados para a avaliação de desempenho funcional permitem identificar necessidades de treinamento, facilitam o fornecimento de feedback, bem como subsidiam promoções na carreira. Os métodos usuais de avaliação de desempenho são de
+A) incidentes críticos, de escalas gráficas, de método pdca e de 360 graus.
+B) pdca, de escolha forçada, de incidentes críticos e de 360 graus.
+C) Gini, de 360 graus, de escalas gráficas e de pdca.
+D) 360 graus, de escolha forçada, de escalas gráficas e de incidentes críticos.
+E) escolha forçada, de Gini, de 360 graus e de escalas gráficas. _________________________________________________________
+assunto: Administração Pública | tema_fino: gestão de pessoas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q63 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: São características do trabalho em equipe: a supervisão identificada com
+A) controle, o desenvolvimento de autocontrole do grupo e o envolvimento de cada indivíduo na tarefa de todos.
+B) coordenação, o desenvolvimento de autocontrole individual e o envolvimento de cada indivíduo nos resultados da área.
+C) controle, o desenvolvimento de controle coletivo do grupo e o envolvimento seletivo das pessoas nas tarefas.
+D) coordenação, o desenvolvimento de autocontrole do grupo e o envolvimento de cada indivíduo na tarefa de todos.
+E) cooperação, o desenvolvimento de controle coletivo do grupo e o envolvimento consultivo nas tarefas de todos. _________________________________________________________
+assunto: Administração Pública | tema_fino: comportamento organizacional | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q64 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Considere as seguintes assertivas em relação ao papel do órgão central de recursos humanos do governo do Estado de São Paulo: I. Autorizar a abertura de concursos públicos e de processos seletivos, quando intersecretariais, observada a existência de recursos orçamentários hábeis. II. Fixar as normas e diretrizes gerais para a realização dos concursos públicos e processos seletivos. III. Prestar orientação e supervisão técnica aos órgãos setoriais na realização dos concursos públicos e processos seletivos, bem como fiscalizar tais concursos e processos. IV. Realizar diretamente concursos públicos e processos seletivos a critério da administração. Está correto o que se afirma em
+A) I, II e III, apenas.
+B) I, II e IV, apenas.
+C) II, III e IV, apenas.
+D) I, III e IV, apenas.
+E) I, II, III e IV.
+assunto: Direito Administrativo | tema_fino: orçamento e finanças públicas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q65 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Em relação ao que está estabelecido para promoção funcional no sistema de administração de pessoal do Estado de São Paulo, é correto afirmar que
+A) o mérito do funcionário ou servidor que se encontrar exercendo cargo de provimento em comissão, será avaliado por seus pares e por seu superior imediato.
+B) anualmente serão promovidos até 20% (vinte por cento) dos funcionários e servidores da mesma classe.
+C) a promoção será realizada automaticamente para grau superior, promovendo-se horizontalmente a cada 3 anos o funcionário ou servidor.
+D) não é devida a promoção que contemple o mérito, sem considerar tempo de serviço.
+E) os procedimentos, interstícios e demais condições referentes à promoção constarão de regulamento, a ser proposto pelo órgão central de recursos humanos.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q66 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A Administração Pública Direta e Indireta, inclusive as fundações instituídas ou mantidas por quaisquer dos Poderes do Estado, de acordo com o artigo 115 da Constituição do Estado de São Paulo, dentre outras, deve cumprir a seguinte norma:
+A) a criação, transformação, fusão, cisão, incorporação, privatização ou extinção das sociedades de economia mista, autarquias, fundações e empresas públicas depende de prévia aprovação da Assembleia Legislativa.
+B) o servidor e empregado público gozarão de estabilidade no cargo ou emprego desde o registro de sua candidatura para o exercício de cargo de representação sindical até 02 anos após o término do mandato, se eleito, salvo se cometer falta grave prevista em lei.
+C) a administração fazendária e seus agentes fiscais de renda, aos quais compete privativamente exercer a fiscalização de tributos estaduais, terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores, na forma da lei.
+D) a investidura em cargos ou emprego público depende de aprovação prévia em concurso público de provas e títulos acessíveis, exclusivamente, aos brasileiros que preencham os requisitos estabelecidos pela lei.
+E) a lei fixará o limite máximo e a relação de valores entre a maior e menor remuneração dos servidores públicos, observados, como limites máximos, no âmbito dos Poderes Legislativo, Executivo e Judiciário, bem como do Ministério Público os valores recebidos como remuneração a qualquer título.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q67 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A estabilidade do Servidor Público Estadual ocorre após
+A) dois anos de efetivo exercício em cargo de provimento em virtude de concurso.
+B) três anos de efetivo exercício em cargo de provimento em virtude de concurso.
+C) três anos a partir de convocação de provimento de cargo em virtude de concurso.
+D) dois anos a partir de convocação de provimento de cargo em virtude de concurso.
+E) três anos a partir de convocação e mediante avaliação de desempenho.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q68 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Sobre os direitos fundamentais é correto afirmar que
+A) a liberdade de associação é plena e ilimitada.
+B) toda e qualquer propriedade rural não será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva.
+C) mandado de segurança coletivo poderá ser proposto por qualquer partido político, sindicato, associação e entidade de classe.
+D) o estrangeiro poderá ser extraditado por crime político, dependendo de sua gravidade.
+E) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade e abuso de poder será gratuito.
+assunto: Direito Constitucional | tema_fino: direitos e garantias fundamentais | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q69 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Sobre os Direitos Sociais protegidos pela Constituição Federal, é correto afirmar que
+A) a relação de emprego é protegida, com direito a indenização compensatória, somente nos casos de dispensa sem justa causa.
+B) é assegurado o direito ao seguro desemprego, em qualquer hipótese de término da relação de trabalho.
+C) o salário é irredutível, salvo disposição em convenção ou acordo coletivo.
+D) com a aposentadoria o trabalhador perde seu direito a voto, mesmo que filiado a sindicato.
+E) o trabalhador poderá optar por fundo de garantia ou estabilidade.
+assunto: Previdência | tema_fino: aposentadoria | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q70 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a Constituição Federal, compete à União, aos Estados e ao Distrito Federal legislar concorrentemente, dentre vários assuntos, sobre:
+A) direito urbanístico, transporte, emigração e imigração.
+B) direito tributário, política de crédito, orçamento e custas dos serviços forenses.
+C) educação, cultura, população indígena e ensino.
+D) direito tributário, financeiro, penitenciário, econômico e urbanístico.
+E) água, energia, florestas, caça, pesca, fauna e conservação da natureza.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

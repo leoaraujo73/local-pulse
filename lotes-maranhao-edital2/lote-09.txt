@@ -1,0 +1,244 @@
+LOTE lote-09 — Maranhão 2º edital (FCC) — Fiscal Estadual Agropecuário – Médico Veterinário/Engenheiro Agrônomo/Engenheiro Florestal (bloco comum)
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Fiscal Estadual Agropecuário – Médico Veterinário/Engenheiro Agrônomo/Engenheiro Florestal (bloco comum)"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, B, E, D, C, A, C, D, A, E, B, B, A, D, A, B, D, E, E, C, C, E, B, D, E
+
+
+Q1 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Paisagens e riquezas Se pudéssemos viajar por diferentes estradas do país, e em diferentes épocas, ficaríamos espantados com a variedade de plantações com que nos depararíamos. Ao longo de algumas poucas incursões minhas pelo interior de minha região, fui encontrando mares de cana, de algodão, de laranjeiras, de café, de soja, de milho e sei lá quantos mais cultivos, espelhando ciclos econômicos os mais variados. Com frequência, essas paisagens vegetais faziam parceria com instalações industriais, deixando clara a proeminência do agronegócio em nosso país. Como sou sentimental, não me rejo apenas pelo aspecto econômico dos bons negócios; deixo-me envolver pela sedução poética que os quadros exercem sobre mim. Lembro-me, por exemplo, da melancolia com que vi desaparecem os algodoais, que regularmente floresciam com suas vestes brancas, para darem lugar ao verdor da cana mais prosaica, que viraria álcool. “O Brasil se dá ao luxo de plantar seu combustível”, diziam, não sem razão, os nacionalistas mais entusiasmados. O fato é que nosso país está habilitado a explorar e produzir uma inimaginável gama de riquezas, a partir da diversidade de suas terras, de seus climas, de seus relevos. Por conta dessas variações, são múltiplas também as atividades pecuárias e as industriais, que a elas se atrelam. O lugar-comum de que o Brasil é um país generosamente atendido em suas formações naturais confirma-se com as paisagens tão variadas que desfilam diante do viajante. É desafio nosso cultivar, processar e distribuir com empenho os produtos dessa riqueza disponível. (Percival de Holanda, inédito)
+ENUNCIADO: A pluralidade das plantações que se oferecem a um viajante nos diferentes espaços e épocas do nosso país tem sua razão de ser indicada no seguinte segmento do texto:
+A) essas paisagens vegetais faziam parceria com instalações industriais (1 parágrafo)
+B) deixando clara a proeminência do agronegócio em nosso país (1 parágrafo)
+C) espelhando ciclos econômicos os mais variados. (1 parágrafo)
+D) não me rejo apenas pelo aspecto econômico dos bons negócios (2 parágrafo)
+E) O Brasil se dá ao luxo de plantar seu combustível (2 parágrafo)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: ABSOLUTO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Paisagens e riquezas Se pudéssemos viajar por diferentes estradas do país, e em diferentes épocas, ficaríamos espantados com a variedade de plantações com que nos depararíamos. Ao longo de algumas poucas incursões minhas pelo interior de minha região, fui encontrando mares de cana, de algodão, de laranjeiras, de café, de soja, de milho e sei lá quantos mais cultivos, espelhando ciclos econômicos os mais variados. Com frequência, essas paisagens vegetais faziam parceria com instalações industriais, deixando clara a proeminência do agronegócio em nosso país. Como sou sentimental, não me rejo apenas pelo aspecto econômico dos bons negócios; deixo-me envolver pela sedução poética que os quadros exercem sobre mim. Lembro-me, por exemplo, da melancolia com que vi desaparecem os algodoais, que regularmente floresciam com suas vestes brancas, para darem lugar ao verdor da cana mais prosaica, que viraria álcool. “O Brasil se dá ao luxo de plantar seu combustível”, diziam, não sem razão, os nacionalistas mais entusiasmados. O fato é que nosso país está habilitado a explorar e produzir uma inimaginável gama de riquezas, a partir da diversidade de suas terras, de seus climas, de seus relevos. Por conta dessas variações, são múltiplas também as atividades pecuárias e as industriais, que a elas se atrelam. O lugar-comum de que o Brasil é um país generosamente atendido em suas formações naturais confirma-se com as paisagens tão variadas que desfilam diante do viajante. É desafio nosso cultivar, processar e distribuir com empenho os produtos dessa riqueza disponível. (Percival de Holanda, inédito)
+ENUNCIADO: Num texto orientado para informações objetivas, pode haver observações que vão além da pura objetividade ou constatação de fatos, tal como ocorre com ambos os segmentos indicados em
+A) Se pudéssemos viajar por diferentes estradas do país / faziam parceria com instalações industriais (1 parágrafo)
+B) a melancolia com que vi desaparecerem / darem lugar ao verdor da cana mais prosaica (2 parágrafo)
+C) floresciam com suas vestes brancas / diziam (...) os nacionalistas mais entusiasmados (2 parágrafo)
+D) nosso país está habilitado a explorar / produzir (...) a partir da diversidade de suas terras (3 parágrafo)
+E) paisagens tão variadas que desfilam / são múltiplas também as atividades pecuárias (3 parágrafo)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Paisagens e riquezas Se pudéssemos viajar por diferentes estradas do país, e em diferentes épocas, ficaríamos espantados com a variedade de plantações com que nos depararíamos. Ao longo de algumas poucas incursões minhas pelo interior de minha região, fui encontrando mares de cana, de algodão, de laranjeiras, de café, de soja, de milho e sei lá quantos mais cultivos, espelhando ciclos econômicos os mais variados. Com frequência, essas paisagens vegetais faziam parceria com instalações industriais, deixando clara a proeminência do agronegócio em nosso país. Como sou sentimental, não me rejo apenas pelo aspecto econômico dos bons negócios; deixo-me envolver pela sedução poética que os quadros exercem sobre mim. Lembro-me, por exemplo, da melancolia com que vi desaparecem os algodoais, que regularmente floresciam com suas vestes brancas, para darem lugar ao verdor da cana mais prosaica, que viraria álcool. “O Brasil se dá ao luxo de plantar seu combustível”, diziam, não sem razão, os nacionalistas mais entusiasmados. O fato é que nosso país está habilitado a explorar e produzir uma inimaginável gama de riquezas, a partir da diversidade de suas terras, de seus climas, de seus relevos. Por conta dessas variações, são múltiplas também as atividades pecuárias e as industriais, que a elas se atrelam. O lugar-comum de que o Brasil é um país generosamente atendido em suas formações naturais confirma-se com as paisagens tão variadas que desfilam diante do viajante. É desafio nosso cultivar, processar e distribuir com empenho os produtos dessa riqueza disponível. (Percival de Holanda, inédito)
+ENUNCIADO: Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:
+A) Ao longo de algumas poucas incursões minhas (1 parágrafo) = à medida que eu descortinava.
+B) espelhando ciclos econômicos (1 parágrafo) = simulando rotações da economia.
+C) faziam parceria com instalações (1 parágrafo) = duplicavam-se em empreendimentos funcionais.
+D) não me rejo apenas pelo aspecto econômico (2 parágrafo) = não me seduz o tino comercial.
+E) habilitado a explorar e produzir (3 parágrafo) = apto a tirar proveito e a criar.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: ABSOLUTO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Paisagens e riquezas Se pudéssemos viajar por diferentes estradas do país, e em diferentes épocas, ficaríamos espantados com a variedade de plantações com que nos depararíamos. Ao longo de algumas poucas incursões minhas pelo interior de minha região, fui encontrando mares de cana, de algodão, de laranjeiras, de café, de soja, de milho e sei lá quantos mais cultivos, espelhando ciclos econômicos os mais variados. Com frequência, essas paisagens vegetais faziam parceria com instalações industriais, deixando clara a proeminência do agronegócio em nosso país. Como sou sentimental, não me rejo apenas pelo aspecto econômico dos bons negócios; deixo-me envolver pela sedução poética que os quadros exercem sobre mim. Lembro-me, por exemplo, da melancolia com que vi desaparecem os algodoais, que regularmente floresciam com suas vestes brancas, para darem lugar ao verdor da cana mais prosaica, que viraria álcool. “O Brasil se dá ao luxo de plantar seu combustível”, diziam, não sem razão, os nacionalistas mais entusiasmados. O fato é que nosso país está habilitado a explorar e produzir uma inimaginável gama de riquezas, a partir da diversidade de suas terras, de seus climas, de seus relevos. Por conta dessas variações, são múltiplas também as atividades pecuárias e as industriais, que a elas se atrelam. O lugar-comum de que o Brasil é um país generosamente atendido em suas formações naturais confirma-se com as paisagens tão variadas que desfilam diante do viajante. É desafio nosso cultivar, processar e distribuir com empenho os produtos dessa riqueza disponível. (Percival de Holanda, inédito)
+ENUNCIADO: Está clara, coesa e correta a redação deste livre comentário sobre o texto:
+A) É tamanha a diversidade de paisagens em nosso país, onde se reflete ao longo do tempo, em registro dos motivos econômicos que àquela se liga.
+B) Cada viajante reaje a seu modo diante dos quadros naturais que percorre, cada um deles proporcionando-o um tipo de sentimento, de acordo com a sua personalidade.
+C) É cada vez mais patente e vantajoso que tanto a indústria quanto a agricultura se deem as mãos afim de somar forças em seus respectivos campos de negócio.
+D) Lamenta o autor que os brancos algodoais que floresciam na paisagem tenham dado lugar aos canaviais, que ele considera mais prosaicos, ou menos poéticos.
+E) A frase citada à propósito do álcool, remonta ao tempo onde a crise energética petrolífera insitou nosso país a buscar novas alternativas, em vista de sua escassez.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Paisagens e riquezas Se pudéssemos viajar por diferentes estradas do país, e em diferentes épocas, ficaríamos espantados com a variedade de plantações com que nos depararíamos. Ao longo de algumas poucas incursões minhas pelo interior de minha região, fui encontrando mares de cana, de algodão, de laranjeiras, de café, de soja, de milho e sei lá quantos mais cultivos, espelhando ciclos econômicos os mais variados. Com frequência, essas paisagens vegetais faziam parceria com instalações industriais, deixando clara a proeminência do agronegócio em nosso país. Como sou sentimental, não me rejo apenas pelo aspecto econômico dos bons negócios; deixo-me envolver pela sedução poética que os quadros exercem sobre mim. Lembro-me, por exemplo, da melancolia com que vi desaparecem os algodoais, que regularmente floresciam com suas vestes brancas, para darem lugar ao verdor da cana mais prosaica, que viraria álcool. “O Brasil se dá ao luxo de plantar seu combustível”, diziam, não sem razão, os nacionalistas mais entusiasmados. O fato é que nosso país está habilitado a explorar e produzir uma inimaginável gama de riquezas, a partir da diversidade de suas terras, de seus climas, de seus relevos. Por conta dessas variações, são múltiplas também as atividades pecuárias e as industriais, que a elas se atrelam. O lugar-comum de que o Brasil é um país generosamente atendido em suas formações naturais confirma-se com as paisagens tão variadas que desfilam diante do viajante. É desafio nosso cultivar, processar e distribuir com empenho os produtos dessa riqueza disponível. (Percival de Holanda, inédito)
+ENUNCIADO: Há construção na voz passiva e pleno atendimento das normas de concordância verbal na frase:
+A) Dá-se ao agronegócio, com toda a razão, os estímulos que cabem para fazê-lo prosperar e, com isso, alavancarem novas oportunidades de emprego na região.
+B) Na esteira dos aspectos econômicos de novos empreendimentos ocorrem, eventualmente, o efeito de mudanças outras, que o interesse comercial acaba por estimular.
+C) Os campos brancos de algodão acabaram por dar lugar aos campos verdes da cana, mudança que não foi bem absorvida pelos sentimentos poéticos do autor.
+D) Também as atividades pecuárias se desenvolvem muito, caso as estimulem uma sequência de negócios proporcionada por alguma instalação industrial voltada para esse setor.
+E) Basta que se viajem por este país tão diversificado para que as pessoas se deem conta da nossa enorme riqueza natural, à espera de novos empreendimentos que suscitam.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Paisagens e riquezas Se pudéssemos viajar por diferentes estradas do país, e em diferentes épocas, ficaríamos espantados com a variedade de plantações com que nos depararíamos. Ao longo de algumas poucas incursões minhas pelo interior de minha região, fui encontrando mares de cana, de algodão, de laranjeiras, de café, de soja, de milho e sei lá quantos mais cultivos, espelhando ciclos econômicos os mais variados. Com frequência, essas paisagens vegetais faziam parceria com instalações industriais, deixando clara a proeminência do agronegócio em nosso país. Como sou sentimental, não me rejo apenas pelo aspecto econômico dos bons negócios; deixo-me envolver pela sedução poética que os quadros exercem sobre mim. Lembro-me, por exemplo, da melancolia com que vi desaparecem os algodoais, que regularmente floresciam com suas vestes brancas, para darem lugar ao verdor da cana mais prosaica, que viraria álcool. “O Brasil se dá ao luxo de plantar seu combustível”, diziam, não sem razão, os nacionalistas mais entusiasmados. O fato é que nosso país está habilitado a explorar e produzir uma inimaginável gama de riquezas, a partir da diversidade de suas terras, de seus climas, de seus relevos. Por conta dessas variações, são múltiplas também as atividades pecuárias e as industriais, que a elas se atrelam. O lugar-comum de que o Brasil é um país generosamente atendido em suas formações naturais confirma-se com as paisagens tão variadas que desfilam diante do viajante. É desafio nosso cultivar, processar e distribuir com empenho os produtos dessa riqueza disponível. (Percival de Holanda, inédito)
+ENUNCIADO: Se pudéssemos viajar por diferentes estradas do país (...), ficaríamos espantados com a variedade de plantações com que nos depararíamos. (1 parágrafo) A frase acima continuará correta caso se substituam os elementos sublinhados, na ordem dada, por:
+A) atônitos diante da / que avistaríamos
+B) perplexos mediante a / em que assistiríamos
+C) aturdidos com cuja / de que testemunharíamos
+D) surpresos na / de cujas daríamos conta
+E) pasmos porquanto a / nas quais nos confrontaríamos Atenção: As questões de números 7 a 11 referem-se ao texto seguinte. Explicar ou compreender? Muitas coisas podemos explicar sem, propriamente, compreender. Mas a pessoa humana, em sua dimensão mais íntima e profunda, só pode ser compreendida, jamais explicada. Posso explicar, segundo a lei da gravidade, a queda de uma pedra do décimo andar de um edifício. A pedra está totalmente sujeita à lei da gravidade, que a determina por inteiro, de modo a permitir uma explicação cabal desse fenômeno físico, dentro do princípio estrito da causalidade mecânica. Se, entretanto, um homem desesperado atira-se desse mesmo andar, o fato passa a pertencer a nível fenomênico inteiramente distinto. Posso explicar a queda do seu corpo pela mesma lei da gravitação, mas, nessa medida, estou a assimilá-lo à pedra, e meu juízo é apenas o de um físico interessado na queda dos corpos. Se quero interpretar o seu gesto, tenho que compreendê-lo em seu significado, tenho que aceitá-lo em sua irredutível integridade. Será sempre um ato significativo, pleno de interioridade; uma resposta criadora da vontade, embora destrutiva, de uma liberdade pessoal acuada, frente a uma situação interna insuportável. Se a pessoa humana é explicada, e não compreendida, destroem-se sua escolha e sua liberdade e, assim, degrada-se a sua história existencial. Sem liberdade interior não há história a ser compreendida, só fenômenos mecânicos. O homem, como pessoa, é um permanente emergir da necessidade, e essa emergência transcendente constitui o seu projeto como ser-no-mundo − projeto que não se pode explicar, mas que se deve buscar compreender. (Adaptado de: PELLEGRINO, Hélio. Lucidez embriagada. São Paulo: Planeta, 2004, p. 28-29)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: ABSOLUTO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Explicar ou compreender? Muitas coisas podemos explicar sem, propriamente, compreender. Mas a pessoa humana, em sua dimensão mais íntima e profunda, só pode ser compreendida, jamais explicada. Posso explicar, segundo a lei da gravidade, a queda de uma pedra do décimo andar de um edifício. A pedra está totalmente sujeita à lei da gravidade, que a determina por inteiro, de modo a permitir uma explicação cabal desse fenômeno físico, dentro do princípio estrito da causalidade mecânica. Se, entretanto, um homem desesperado atira-se desse mesmo andar, o fato passa a pertencer a nível fenomênico inteiramente distinto. Posso explicar a queda do seu corpo pela mesma lei da gravitação, mas, nessa medida, estou a assimilá-lo à pedra, e meu juízo é apenas o de um físico interessado na queda dos corpos. Se quero interpretar o seu gesto, tenho que compreendê-lo em seu significado, tenho que aceitá-lo em sua irredutível integridade. Será sempre um ato significativo, pleno de interioridade; uma resposta criadora da vontade, embora destrutiva, de uma liberdade pessoal acuada, frente a uma situação interna insuportável. Se a pessoa humana é explicada, e não compreendida, destroem-se sua escolha e sua liberdade e, assim, degrada-se a sua história existencial. Sem liberdade interior não há história a ser compreendida, só fenômenos mecânicos. O homem, como pessoa, é um permanente emergir da necessidade, e essa emergência transcendente constitui o seu projeto como ser-no-mundo − projeto que não se pode explicar, mas que se deve buscar compreender. (Adaptado de: PELLEGRINO, Hélio. Lucidez embriagada. São Paulo: Planeta, 2004, p. 28-29)
+ENUNCIADO: Diferentemente do que constitui uma explicação, a compreensão do gesto de uma pessoa humana se dá quando se
+A) qualifica uma ação produzida por força das circunstâncias físicas que a determinam.
+B) percebe que o ato foi produzido pelo sujeito de modo absolutamente involuntário.
+C) reconhecem os motivos íntimos que levaram o sujeito a agir de determinado modo.
+D) valoriza esse gesto como um fenômeno decorrente de uma pressão externa.
+E) constatam os impulsos mecânicos que levaram alguém a expandir seus desejos.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Explicar ou compreender? Muitas coisas podemos explicar sem, propriamente, compreender. Mas a pessoa humana, em sua dimensão mais íntima e profunda, só pode ser compreendida, jamais explicada. Posso explicar, segundo a lei da gravidade, a queda de uma pedra do décimo andar de um edifício. A pedra está totalmente sujeita à lei da gravidade, que a determina por inteiro, de modo a permitir uma explicação cabal desse fenômeno físico, dentro do princípio estrito da causalidade mecânica. Se, entretanto, um homem desesperado atira-se desse mesmo andar, o fato passa a pertencer a nível fenomênico inteiramente distinto. Posso explicar a queda do seu corpo pela mesma lei da gravitação, mas, nessa medida, estou a assimilá-lo à pedra, e meu juízo é apenas o de um físico interessado na queda dos corpos. Se quero interpretar o seu gesto, tenho que compreendê-lo em seu significado, tenho que aceitá-lo em sua irredutível integridade. Será sempre um ato significativo, pleno de interioridade; uma resposta criadora da vontade, embora destrutiva, de uma liberdade pessoal acuada, frente a uma situação interna insuportável. Se a pessoa humana é explicada, e não compreendida, destroem-se sua escolha e sua liberdade e, assim, degrada-se a sua história existencial. Sem liberdade interior não há história a ser compreendida, só fenômenos mecânicos. O homem, como pessoa, é um permanente emergir da necessidade, e essa emergência transcendente constitui o seu projeto como ser-no-mundo − projeto que não se pode explicar, mas que se deve buscar compreender. (Adaptado de: PELLEGRINO, Hélio. Lucidez embriagada. São Paulo: Planeta, 2004, p. 28-29)
+ENUNCIADO: Articulam-se como uma causa e seu efeito, nesta ordem, os seguintes segmentos:
+A) Muitas coisas podemos explicar / sem, propriamente, compreender (1 parágrafo)
+B) Posso explicar a queda do seu corpo / pela mesma lei da gravitação (1 parágrafo)
+C) uma resposta criadora da vontade / de uma liberdade pessoal acuada (1 parágrafo)
+D) destroem-se sua escolha e sua liberdade / degrada-se a sua história existencial (2 parágrafo)
+E) projeto que não se pode explicar / mas que se deve buscar compreender (2 parágrafo)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Explicar ou compreender? Muitas coisas podemos explicar sem, propriamente, compreender. Mas a pessoa humana, em sua dimensão mais íntima e profunda, só pode ser compreendida, jamais explicada. Posso explicar, segundo a lei da gravidade, a queda de uma pedra do décimo andar de um edifício. A pedra está totalmente sujeita à lei da gravidade, que a determina por inteiro, de modo a permitir uma explicação cabal desse fenômeno físico, dentro do princípio estrito da causalidade mecânica. Se, entretanto, um homem desesperado atira-se desse mesmo andar, o fato passa a pertencer a nível fenomênico inteiramente distinto. Posso explicar a queda do seu corpo pela mesma lei da gravitação, mas, nessa medida, estou a assimilá-lo à pedra, e meu juízo é apenas o de um físico interessado na queda dos corpos. Se quero interpretar o seu gesto, tenho que compreendê-lo em seu significado, tenho que aceitá-lo em sua irredutível integridade. Será sempre um ato significativo, pleno de interioridade; uma resposta criadora da vontade, embora destrutiva, de uma liberdade pessoal acuada, frente a uma situação interna insuportável. Se a pessoa humana é explicada, e não compreendida, destroem-se sua escolha e sua liberdade e, assim, degrada-se a sua história existencial. Sem liberdade interior não há história a ser compreendida, só fenômenos mecânicos. O homem, como pessoa, é um permanente emergir da necessidade, e essa emergência transcendente constitui o seu projeto como ser-no-mundo − projeto que não se pode explicar, mas que se deve buscar compreender. (Adaptado de: PELLEGRINO, Hélio. Lucidez embriagada. São Paulo: Planeta, 2004, p. 28-29)
+ENUNCIADO: Deve-se entender que a afirmação o fato passa a pertencer a nível fenomênico inteiramente distinto (1 parágrafo) é feita em oposição ao que se indica em
+A) A pedra está totalmente sujeita à lei da gravidade
+B) a pessoa humana (...) só pode ser compreendida
+C) tenho que compreendê-lo em seu significado
+D) uma resposta criadora da vontade
+E) um permanente emergir da necessidade
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Explicar ou compreender? Muitas coisas podemos explicar sem, propriamente, compreender. Mas a pessoa humana, em sua dimensão mais íntima e profunda, só pode ser compreendida, jamais explicada. Posso explicar, segundo a lei da gravidade, a queda de uma pedra do décimo andar de um edifício. A pedra está totalmente sujeita à lei da gravidade, que a determina por inteiro, de modo a permitir uma explicação cabal desse fenômeno físico, dentro do princípio estrito da causalidade mecânica. Se, entretanto, um homem desesperado atira-se desse mesmo andar, o fato passa a pertencer a nível fenomênico inteiramente distinto. Posso explicar a queda do seu corpo pela mesma lei da gravitação, mas, nessa medida, estou a assimilá-lo à pedra, e meu juízo é apenas o de um físico interessado na queda dos corpos. Se quero interpretar o seu gesto, tenho que compreendê-lo em seu significado, tenho que aceitá-lo em sua irredutível integridade. Será sempre um ato significativo, pleno de interioridade; uma resposta criadora da vontade, embora destrutiva, de uma liberdade pessoal acuada, frente a uma situação interna insuportável. Se a pessoa humana é explicada, e não compreendida, destroem-se sua escolha e sua liberdade e, assim, degrada-se a sua história existencial. Sem liberdade interior não há história a ser compreendida, só fenômenos mecânicos. O homem, como pessoa, é um permanente emergir da necessidade, e essa emergência transcendente constitui o seu projeto como ser-no-mundo − projeto que não se pode explicar, mas que se deve buscar compreender. (Adaptado de: PELLEGRINO, Hélio. Lucidez embriagada. São Paulo: Planeta, 2004, p. 28-29)
+ENUNCIADO: Se quero interpretar o seu gesto, tenho que compreendê-lo em seu significado, tenho que aceitá-lo em sua irredutível integridade. A frase acima ganha nova e correta redação, mantendo-se seu sentido essencial, na seguinte versão:
+A) Desejando-se explicar tal gesto, há de se compreender-lhe com o sentido íntegro em que se interpreta, no qual se resguarda.
+B) Seu gesto, para mim interpretá-lo, devo entender no seu sentido integral, razão pela qual tenho de aceitá-lo irredutivelmente.
+C) A menos que queira compreender seu gesto, ao interpretar-lhe com integridade, devo aceitar-lhe a forma irredutível a que se deu.
+D) Para interpretar, ainda que de modo irredutivelmente íntegro, devo compreender o significado de seu gesto, por conseguinte aceitando-o.
+E) Uma vez que aceite seu gesto em sua cabal integridade, impondo-me compreender o seu significado, habilito-me a interpretá-lo.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Explicar ou compreender? Muitas coisas podemos explicar sem, propriamente, compreender. Mas a pessoa humana, em sua dimensão mais íntima e profunda, só pode ser compreendida, jamais explicada. Posso explicar, segundo a lei da gravidade, a queda de uma pedra do décimo andar de um edifício. A pedra está totalmente sujeita à lei da gravidade, que a determina por inteiro, de modo a permitir uma explicação cabal desse fenômeno físico, dentro do princípio estrito da causalidade mecânica. Se, entretanto, um homem desesperado atira-se desse mesmo andar, o fato passa a pertencer a nível fenomênico inteiramente distinto. Posso explicar a queda do seu corpo pela mesma lei da gravitação, mas, nessa medida, estou a assimilá-lo à pedra, e meu juízo é apenas o de um físico interessado na queda dos corpos. Se quero interpretar o seu gesto, tenho que compreendê-lo em seu significado, tenho que aceitá-lo em sua irredutível integridade. Será sempre um ato significativo, pleno de interioridade; uma resposta criadora da vontade, embora destrutiva, de uma liberdade pessoal acuada, frente a uma situação interna insuportável. Se a pessoa humana é explicada, e não compreendida, destroem-se sua escolha e sua liberdade e, assim, degrada-se a sua história existencial. Sem liberdade interior não há história a ser compreendida, só fenômenos mecânicos. O homem, como pessoa, é um permanente emergir da necessidade, e essa emergência transcendente constitui o seu projeto como ser-no-mundo − projeto que não se pode explicar, mas que se deve buscar compreender. (Adaptado de: PELLEGRINO, Hélio. Lucidez embriagada. São Paulo: Planeta, 2004, p. 28-29)
+ENUNCIADO: Classificam-se como sujeito (S) e complemento (C) da mesma forma verbal os termos destacados em
+A) Uma pessoa complexa (S) só pode ser compreendida (C), jamais explicada.
+B) A transcendência (S) constitui o seu projeto (C) como ser-no-mundo.
+C) Pode-se explicar a lei da gravidade (C) pelos princípios da Física (S).
+D) Sem liberdade interior (C) não há história (S) a ser compreendida.
+E) A queda de um homem desesperado (S) não é equivalente (C) à de uma pedra.
+assunto: Língua Portuguesa | tema_fino: análise sintática (sujeito e complemento) | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: [Sobre a amizade] Entre parentes, a natureza dispôs com efeito uma espécie de amizade; mas ela não é de uma resistência a toda prova. Assim, a amizade vale mais que o parentesco, em razão de o parentesco poder se esvaziar de toda afeição, ao passo que a amizade não: retire-se a afeição, e não haverá mais amizade digna desse nome, mas o parentesco sempre subsiste. (Adaptado de: CÍCERO. Saber envelhecer. Trad. de Paulo Neves. Porto Alegre: L&PM, 1997, p. 85)
+ENUNCIADO: Conferindo-se bem o sentido de todas as expressões do texto, resulta que a ideia central é a de que a amizade
+A) não é de uma resistência a toda prova porque, ao contrário do parentesco, ela não supõe um vínculo permanente.
+B) vale mais que o parentesco porque ela depende da intensidade e duração de uma afeição real.
+C) fragiliza-se com o tempo, também em razão de o parentesco poder se esvaziar de toda afeição.
+D) não haverá mais, digna desse nome, no caso de se confundir com uma simples condição de parentesco.
+E) ocorre com intensidade máxima entre parentes, conforme a natureza dispôs.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: [Sobre a amizade] Entre parentes, a natureza dispôs com efeito uma espécie de amizade; mas ela não é de uma resistência a toda prova. Assim, a amizade vale mais que o parentesco, em razão de o parentesco poder se esvaziar de toda afeição, ao passo que a amizade não: retire-se a afeição, e não haverá mais amizade digna desse nome, mas o parentesco sempre subsiste. (Adaptado de: CÍCERO. Saber envelhecer. Trad. de Paulo Neves. Porto Alegre: L&PM, 1997, p. 85)
+ENUNCIADO: Mantêm-se, em linhas gerais, a correção e o sentido do texto, caso se substitua o elemento sublinhado por aquele que se indica entre parênteses em:
+A) a natureza dispôs com efeito uma espécie de amizade (efetivamente um tipo).
+B) mas ela não é de uma resistência a toda prova (consistente a revelia).
+C) a amizade vale mais que o parentesco (mais preferível do que).
+D) em razão de o parentesco poder se esvaziar de toda afeição (vier a se debilitar em).
+E) retire-se a afeição, e não haverá mais amizade (conquanto não exista).
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: [Sobre a amizade] Entre parentes, a natureza dispôs com efeito uma espécie de amizade; mas ela não é de uma resistência a toda prova. Assim, a amizade vale mais que o parentesco, em razão de o parentesco poder se esvaziar de toda afeição, ao passo que a amizade não: retire-se a afeição, e não haverá mais amizade digna desse nome, mas o parentesco sempre subsiste. (Adaptado de: CÍCERO. Saber envelhecer. Trad. de Paulo Neves. Porto Alegre: L&PM, 1997, p. 85)
+ENUNCIADO: (...) retire-se a afeição, e não haverá mais amizade digna desse nome, mas o parentesco sempre subsiste. Alterando-se as formas verbais sublinhadas na frase acima, manter-se-á uma correta articulação temporal entre elas caso sejam substituídas, respectivamente, por:
+A) fosse retirada − não terá havido − subsistiu
+B) venha a retirar-se − não haveria − subsistirá
+C) retiremos − não haja − subsistira
+D) retirássemos − não haveria − subsistiria
+E) retirou-se − tem havido − subsista
+assunto: Língua Portuguesa | tema_fino: flexão verbal (tempos e modos) | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Noções de Informática | gabarito: A | anulada: false
+ENUNCIADO: Uma agência recebe o sinal da internet via cabo de fibra ótica em um modem, que está ligado a um dispositivo que funciona como um ponto de encontro, distribuindo o sinal da internet para todos os computadores e permitindo que eles se comuniquem por cabos de rede. Nesta situação, esse dispositivo é:
+A) switch.
+B) web server.
+C) firewall.
+D) hub USB.
+E) dmz server.
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Noções de Informática | gabarito: B | anulada: false
+ENUNCIADO: Um Fiscal Agropecuário recebe de seu gestor, por e-mail, um arquivo no formato RAR e um arquivo no formato ZIP. Ambos são arquivos
+A) de dados, que precisarão de um software gerenciador de banco de dados para serem abertos.
+B) compactados, que precisarão de softwares como WinRAR e Winzip para serem descompactados.
+C) de imagens, que poderão ser abertos por aplicativos nativos do Windows como o Paint.
+D) compactados, que só poderão ser abertos por meio do aplicativo Winzip do Windows.
+E) de dados que contêm vírus, pois estes formatos são os preferidos por hackers para espalhar malware.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Noções de Informática | gabarito: D | anulada: false
+ENUNCIADO: Um Fiscal Agropecuário irá desenvolver o organograma do departamento onde trabalha, de forma a deixar claros os níveis hierárquicos, utilizando o Microsoft Word 2010 em português. Ele terá que utilizar no documento do Word um elemento gráfico
+A) ClipArt, disponível no grupo Design da guia Ilustrações.
+B) Fluxograma, disponível no grupo Design da guia Página Inicial.
+C) criado em outro software, pois o Word não dá suporte para a criação de organogramas.
+D) SmartArt, disponível a partir do grupo Ilustrações da guia Inserir.
+E) WordArt, disponível a partir do grupo Design da guia Inserir.
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Noções de Informática | gabarito: E | anulada: false
+ENUNCIADO: Um Fiscal Agropecuário desenvolveu a planilha abaixo, onde constam hipoteticamente o controle da primeira etapa de vacinação contra a febre aftosa em algumas cidades do Maranhão, utilizando o Microsoft Excel 2010, em português. A B C D E 1 CIDADE ESTOQUE CHEGADA SAÍDA SALDO 2 Jatobá 1500 500 200 1800 3 São Luís 4800 1300 1000 5100 4 Colinas 1100 300 190 1210 5 TOTAL 7400 2100 1390 8110 Na célula E2 foi utilizada uma fórmula que foi arrastada para as células E3 e E4, realizando os cálculos automaticamente. A fórmula utilizada foi
+A) =(B2;C2)-D2
+B) =CALCULAR(B2+C2-D2)
+C) =SOMA(B2:C2-D2)
+D) =[B2+(C2-D2)]
+E) =SOMA(B2;C2)-D2
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Noções de Informática | gabarito: E | anulada: false
+ENUNCIADO: O campo para pesquisar programas e arquivos da área de trabalho do Windows 7, em português, permite localizar rapidamente ferramentas e recursos do Windows, sem a necessidade de procurá-los nos menus. Uma ferramenta que pode ser localizada e acessada por meio desse campo abrirá uma tela onde será possível gerenciar os processos em execução, encerrar programas problemáticos e verificar quanto do processador e da memória estão sendo utilizados. Trata-se da ferramenta conhecida como
+A) Gerenciador de Dispositivos.
+B) Painel de Controle.
+C) Central de Gerenciamento.
+D) Central Administrativa.
+E) Gerenciador de Tarefas.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Noções de Informática | gabarito: C | anulada: false
+ENUNCIADO: Após utilizar o Google Chrome, em português, em um computador de uso público na organização, um Fiscal Agropecuário resolveu limpar o histórico de navegação da última hora de uso do navegador. Ele poderá selecionar que tipo de dado deseja limpar na janela que se abre após clicar no ícone da ferramenta para personalizar e controlar o Google Chrome, que fica no canto superior direito da tela, selecionando a opção
+A) Limpar dados de navegação e clicando na opção Cache do navegador.
+B) Configurações e clicando na opção Limpar dados de navegação.
+C) Mais ferramentas e clicando na opção Limpar dados de navegação.
+D) Configurações e clicando na opção Excluir dados armazenados.
+E) Histórico de navegação e clicando na opção Dados armazenados.
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Noções de Informática | gabarito: C | anulada: false
+ENUNCIADO: Redes Wi-Fi públicas estão disponíveis em muitos lugares, como cafés, hotéis e aeroportos. Acessar essas redes representa riscos de segurança para as informações pessoais. Uma solução segura para acesso a redes Wi-Fi públicas é
+A) utilizar smartphones com sistema operacional que seja imune à ataques de hackers.
+B) usar o navegador no modo anônimo, impedindo assim que um hacker intercepte os dados.
+C) utilizar uma solução de Virtual Private Network (VPN) para garantir a privacidade e o anonimato.
+D) adotar um sistema de comunicação via bluetooth, que garante segurança usando criptografia assimétrica.
+E) habilitar o firewall do sistema operacional do dispositivo que será usado para acessar a rede.
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Atualidades e Conhecimentos do Maranhão | gabarito: E | anulada: false
+ENUNCIADO: Leia a notícia abaixo. Uma vitória histórica e importante para os trabalhadores e a população brasileira. O Supremo Tribunal Federal − STF confirmou na quarta-feira (29/11/2017) o banimento total do produto − fibra cancerígena − em todo o país. Por 7 votos a 2, está proibida a extração, industrialização, comercialização e a distribuição da fibra tipo crisotila, usada na fabricação de produtos destinados à construção. A decisão inédita do STF não permite nem o Congresso Nacional aprovar outra lei para o uso do produto. (Disponível em: http://justificando.cartacapital.com.br) O conteúdo da notícia refere-se à proibição do
+A) chumbo, produto adicionado às peças cerâmicas e tintas.
+B) zinco, componente principal de calhas e telhas especiais.
+C) amianto, produto adicionado para aumentar a durabilidade do cimento.
+D) zinco, importante na produção e tintas e ferragens.
+E) amianto, importante na fabricação de telhas e caixas d’água.
+assunto: Atualidades | tema_fino: notícias nacionais (STF/amianto) | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: O artigo 5 da Constituição Federal é claro no que se refere ao direito à informação. Considere: I. Há informações cujo sigilo é imprescindível à segurança da sociedade e, portanto, podem ser negadas. II. Os órgãos públicos são responsáveis por fornecer informações para interesses individuais dentro de prazos nunca superiores a 48 horas. III. As informações são asseguradas a todos, independente do pagamento de taxas ou quaisquer outros ônus. Está correto o que se afirma APENAS em
+A) I.
+B) I e III.
+C) I e II.
+D) II.
+E) II e III.
+assunto: Direito Constitucional | tema_fino: direitos e garantias fundamentais (art. 5º) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Atualidades e Conhecimentos do Maranhão | gabarito: D | anulada: false
+ENUNCIADO: Sobre as condições climáticas do Maranhão, é correto afirmar que
+A) em consequência das baixas latitudes e das fracas altitudes, as temperaturas médias anuais do estado variam entre 27 e 29 °C.
+B) devido ao efeito da continentalidade, as amplitudes térmicas anuais são maiores no litoral e pouco significativas no interior.
+C) em decorrência das características físicas (vegetação, relevo, maritimidade) há pequena variação anual da umidade relativa do ar.
+D) a distribuição das precipitações médias anuais evoluem de SE para NW onde é possível atingir valores acima de 2500 mm.
+E) a dinâmica atmosférica do estado sofre a influência do revezamento entre as massas de ar tropical atlântica e tropical continental.
+assunto: Atualidades | tema_fino: Maranhão (geografia, economia e história) | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Atualidades e Conhecimentos do Maranhão | gabarito: E | anulada: false
+ENUNCIADO: O arroz no Maranhão é um produto de grande importância em vários aspectos, com destaque social, devido seu importante papel na segurança alimentar, e econômico, pelo seu potencial de geração de renda. Uma das características da orizicultura maranhense é
+A) que a produtividade média do arroz no estado é semelhante à média nacional que está em torno de 4.500 kg/ha.
+B) cerca de 30% dos 217 municípios do estado apresentam cultivos e produção de arroz.
+C) que as microrregiões Sudeste e Sul do estado são as que mais se destacam na produção.
+D) a grande concentração dos cultivos do produto no leste, principalmente nas proximidades do rio Parnaíba.
+E) que a quase a totalidade do arroz produzido vem de propriedades com menos de 50 ha e com baixa produtividade. a
+assunto: Atualidades | tema_fino: Maranhão (geografia, economia e história) | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

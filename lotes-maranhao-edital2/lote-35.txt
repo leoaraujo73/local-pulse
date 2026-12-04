@@ -1,0 +1,230 @@
+LOTE lote-35 — Maranhão 2º edital (FCC) — Analista Ambiental – Geoprocessamento
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Geoprocessamento"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, D, A, C, A, E, B, E, B, D, B, E, B, D, A, D, C, E, B, A, C, D, D, C, A
+
+
+Q21 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: A distância em linha reta entre as cidades de São Luis (MA) e Codó (MA) é de aproximadamente 220 quilômetros. Em um mapa planimétrico do Estado do Maranhão essa distância corresponde a 2,2 centímetros. A escala desse mapa é de
+A) 1:100.000.
+B) 1:1.000.000.
+C) 1:10.000.000.
+D) 1:10.000.
+E) 1:1.000.
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A vegetação tem, na região espectro eletromagnético do visível, um pico de reflectância. Com base nessa afirmação, a faixa do espectro eletromagnético que corresponde a esse pico de reflectância é:
+A) Infravermelho Médio.
+B) Vermelho.
+C) Infravermelho Próximo.
+D) Verde.
+E) Infravermelho Termal.
+assunto: Flora e desmatamento | tema_fino: Flora e desmatamento | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Um analista de geoprocessamento necessitou, em um projeto, transformar dados vetorizados do Município de Barreirinhas (MA) para valores de pixel. Esta transformação é denominada de
+A) rasterização.
+B) digitalização.
+C) digitação.
+D) compressão.
+E) vetorização.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O satélite SPOT 5 foi lançado ao espaço em 2002 sob a responsabilidade do Centre National d'Etudes Spatiales − CNES da França com um sensor capaz de obter imagens de média resolução espacial. Com relação às suas principais características:
+A) Apresenta resolução radiométrica igual a 16 bits.
+B) Possui 2 Instrumentos High-Resolution Geometric − HRG que imageiam com 10 m de resolução em Pancromático e 5 m em "supermode".
+C) Os instrumentos High-Resolution Geometric − HRG podem imagear igualmente em modo multiespectral em 4 bandas (faixa espectral da luz verde, vermelho, infravermelho próximo e infravermelho médio).
+D) Opera apenas na faixa espectral do visível.
+E) Possui apenas um único instrumento High-Resolution Strereoscopic − HRS com capacidade de imageamento com visada lateral, permitindo a produção de pares estereoscópicos.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A forma e o tamanho de um elipsoide bem como sua posição relativa ao geoide definem o sistema geodésico, também designado por datum geodésico. O datum geodésico pode ser topocêntrico, isto é, o ponto de origem está em um local onde o geoide e o elipsoide se encontram na superfície terrestre ou geocêntrico, onde o ponto de origem coincide com o centro de massa da Terra. A partir dessas informações, é datum topocêntrico:
+A) SAD 69 e Córrego Alegre.
+B) SAD 69 e SIRGAS 2000.
+C) Córrego Alegre e SIRGAS 2000.
+D) SAD 69 e WGS 84.
+E) SIRGAS 2000 e WGS 84.
+assunto: Geodésia e GNSS | tema_fino: Geodésia e GNSS | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: O índice de nomenclatura das cartas do mapeamento sistemático do Brasil pode auxiliar o usuário de produtos cartográficos a identificar uma folha topográfica que faz parte de uma série cartográfica. Além disso, o usuário pode determinar em qual folha está representado um ponto de coordenadas coletadas em campo. O índice de nomenclatura das cartas do mapeamento sistemático do Brasil representada na escala de 1:25.000 é:
+A) SA 23-Y-C-VI.
+B) SA 23-2-A-II-4.
+C) SA 23-V-B-III-2-SO-B.
+D) SA 23-V-B-IV-2-SE-B-IV.
+E) SA 23-Y-C-VI-3-NE.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Satélites que detêm sensores com maior sensibilidade para captar pequenas diferenças de radiação eletromagnética apresentam maior poder de contraste e de discriminação dos alvos nas imagens, isto é, possui uma melhor resolução radiométrica, a qual está associada a quantidade de bits utilizada para cada pixel. O satélite com maior resolução radiométrica é
+A) Landsat 7.
+B) Ikonos.
+C) SCD 1.
+D) SPOT 5.
+E) CBERS.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Um analista de geoprocessamento necessita realizar análises espaciais de proximidade e de vizinhança em um SIG. Para isso, ele deverá utilizar a estrutura
+A) poligonal.
+B) raster.
+C) matricial.
+D) digital.
+E) vetorial.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Através de um SIG, é possível fazer o monitoramento do avanço de pastagens sobre a Floresta Amazônica. Esse monitoramento é obtido através do formato
+A) poligonal.
+B) raster.
+C) isogonal.
+D) vetorial.
+E) digital.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Segundo Carlos Alberto Steffen do Instituto Nacional de Pesquisas Espaciais − INPE, as imagens construídas com a banda infravermelha podem ter uma quantidade muito maior de informações temáticas que as convencionais (de cores naturais). A imagem produzida desta forma tem as formas e textura esperadas, entretanto, as cores não correspondem à nossa experiência visual e por isso esse tipo de imagem é denominada
+A) Hillshade.
+B) MAX-VER.
+C) Overlay.
+D) Falsa-cor.
+E) Rubber sheeting.
+assunto: Imagens de satélite | tema_fino: Imagens de satélite | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: O sistema de coordenadas Universal Transversa de Mercator − UTM é regido por funções matemáticas que possibilitam a sua representação em um plano bidimensional. Com relação ao sistema de coordenadas UTM,
+A) o mundo é dividido em 60 fusos, onde cada um se estende por 3° de longitude.
+B) para cada fuso é associado um sistema cartesiano métrico de referência.
+C) a quadrícula do sistema de coordenadas UTM pode assumir valores negativos em seus extremos.
+D) é representado por uma projeção secante e cônica de Mercator.
+E) é usado preferencialmente entre as latitudes 80°N e 84°S.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A utilização de ferramentas computacionais para a análise e modelagem espacial do relevo é comumente realizada por inúmeros pesquisadores no Brasil, especialmente a partir da disponibilização dos dados do radar Shuttle Radar Topography Mission − SRTM, o qual tem por objetivo o fornecimento de informações altimétricas da superfície terrestre. Sobre SRTM, é correto afirmar que
+A) os dados referentes à América do Sul foram disponibilizados na resolução espacial de 1 arco de segundo (~ 90 m), no sistema de coordenadas Lat/Long e Datum WGS84.
+B) no Brasil, os dados SRTM foram disponibilizados em uma grade regular de 10 metros.
+C) faz parte do conjunto de produtos disponibilizados pelo LANDSAT 5.
+D) a estrutura de dados disponibilizada está no formato vetorial.
+E) gerou um modelo digital de elevação de aproximadamente 80% do Globo terrestre entre as latitudes 54°S e 60°N.
+assunto: Modelagem do terreno e geoprocessamento | tema_fino: Modelagem do terreno e geoprocessamento | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A altitude determinada utilizando um receptor GNSS não está relacionada ao nível médio do mar, isto é, ao geoide, mas a um elipsoide de referência com dimensões específicas. Portanto, é necessário conhecer a diferença entre as superfícies do geoide e do elipsóide, para que se possa obter a altitude acima do nível médio do mar. Desta forma, existe um grande interesse por um modelo de ondulação geoidal brasileiro cada vez mais preciso para aplicações nas áreas de mapeamento e engenharia. O geoide é limitado por uma superfície equipotencial definida
+A) pelo campo magnético terrestre.
+B) pelo campo gravitacional terrestre.
+C) pelo campo elétrico terrestre.
+D) pela pressão atmosférica.
+E) pela radiação eletromagnética.
+assunto: Geodésia e GNSS | tema_fino: Geodésia e GNSS | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: As informações produzidas a partir de diferentes tipos de sensores tem sido melhor aproveitadas com o emprego de métodos de Processamento Digital de Imagens − PDI. Um destes métodos é a fusão de imagens que combina imagens de diferentes características espectrais e espaciais para sintetizar uma nova imagem. A fusão de imagens de satélites tem por objetivo
+A) somar uma ou mais imagens orbitais georreferenciadas, formando assim uma única imagem com as mesmas informações.
+B) combinar imagens multiespectrais de alta resolução espacial com imagens pancromáticas de baixa resolução espacial.
+C) adequar as imagens de satélite, a partir de pontos de coleta em campo e bases cartográficas de alta precisão, para obter uma imagem com melhor resolução.
+D) obter uma imagem aprimorada, ou seja, com maior resolução espacial, possibilitando assim discriminar melhor os objetos na superfície terrestre.
+E) construir uma imagem de baixa resolução espacial para a generalização de alvos.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O NDVI − Índice da Diferença de Vegetação Normalizado é obtido por meio de uma técnica de processamento digital de imagens que consiste na razão normalizada entre a diferença das reflectividades das bandas no infravermelho próximo e no vermelho pela soma dessas mesmas refletividades. Quanto maior for o valor do NDVI, maior será a densidade da cobertura vegetal. Bandas Alvo Vermelho Infravermelho próximo A 50 150 B 45 210 C 40 170 D 35 190 E 30 180 Com base nos valores digitais listados na tabela acima,
+A) o alvo B possui cobertura vegetal mais densa que o alvo A e o alvo C.
+B) o alvo D é o que possui a cobertura vegetal menos densa dentre os alvos analisados.
+C) os alvos A e C possuem coberturas vegetais similares em densidade.
+D) a cobertura vegetal do alvo D é mais densa que a do alvo E.
+E) o alvo A é o que possui a cobertura vegetal mais densa dentre os alvos analisados.
+assunto: Flora e desmatamento | tema_fino: Flora e desmatamento | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Nas aplicações de sensoriamento remoto é recorrente o uso de mosaicos com duas ou mais imagens de satélites, e neste processo, normalmente as imagens tem entre si uma distribuição de brilho variada, devido a serem de datas diferentes, ou mesmo, por sofrerem variações das condições atmosféricas de uma imagem para outra. Nesse caso, para se ter um mosaico com aparência de brilho mais homogênea, é preciso realizar uma transformação nas imagens a fim de resolver as variações de brilho do mosaico. Essa tarefa é denominada de
+A) função raiz quadrada.
+B) expansão linear por saturação.
+C) expansão gaussiana.
+D) expansão por equalização.
+E) máxima verossimilhança.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O sistema de distribuição de água de um município geralmente é ilustrado por linhas em SIG. Essas linhas são representadas topologicamente como os arcos de um grafo orientado, e os demais componentes estão concentrados em seus nós. Em Geoprocessamento, o serviço de distribuição de água representa um exemplo de tipo de dado denominado
+A) imagem.
+B) raster.
+C) rede.
+D) temático.
+E) cadastral.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: As técnicas de filtragem são transformações da imagem pixel a pixel, que não dependem apenas do nível de cinza de um determinado pixel, mas também do valor dos níveis de cinza dos pixels vizinhos. Os filtros usados para realçar certas características presentes na imagem, tais como bordas, linhas curvas ou manchas, mas que enfatizam o ruído existente na imagem são do tipo
+A) Gabor.
+B) Passa-baixa.
+C) Laplaciano.
+D) Gaussiano.
+E) Passa-alta.
+assunto: Modelagem do terreno e geoprocessamento | tema_fino: Modelagem do terreno e geoprocessamento | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Um Modelo Numérico de Terreno − MNT é uma representação matemática computacional da distribuição de um fenômeno espacial que ocorre dentro de uma região da superfície terrestre. Com relação ao MNT,
+A) não é usado para análises de corte-aterro para projeto de estradas e barragens.
+B) o processo de geração de um modelo numérico de terreno pode ser dividido em 2 etapas: a primeira é a aquisição das amostras ou amostragem e a segunda é a geração do modelo propriamente dito ou interpolação.
+C) só pode ser representado por equações analíticas jamais por uma rede (grade) de pontos.
+D) não pode ser obtido a partir de pontos coletados em campo.
+E) não serve para representar dados geofísicos.
+assunto: Modelagem do terreno e geoprocessamento | tema_fino: Modelagem do terreno e geoprocessamento | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Sobre os interpoladores para geração de grades regulares:
+A) Quando se faz uso de todas as amostras para interpolar cada ponto da grade, diz-se que a interpolação é global.
+B) No cálculo da interpolação local, o valor de cota de cada elemento da grade é estimado a partir de uma quantidade preestabelecida de amostras vizinhas mais distantes do elemento.
+C) Um modelo de grade regular retangular só pode ser gerado a partir de um conjunto de amostras regularmente espaçadas jamais por um conjunto de amostras irregularmente espaçadas.
+D) Para a geração de grades regulares pode-se utilizar os interpoladores por media móvel como, por exemplo, a Krigagem.
+E) As grades regulares geradas por superfícies de tendência são determinadas por um ajuste polinomial dos dados, através de um processo de regressão simples entre os valores do atributo e as localizações geográficas.
+assunto: Modelagem do terreno e geoprocessamento | tema_fino: Modelagem do terreno e geoprocessamento | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O sistema de coordenadas Universal Transversa de Mercator − UTM é uma das mais utilizadas no mundo para trabalhos científicos. O Brasil apresenta oito Zonas UTM, sendo que o Meridiano Central de cada Zona UTM é representado por linha imaginária que divide a Zona UTM ao meio. As Zonas UTM que cobrem o território do Estado do Maranhão e seus respectivos Meridianos Centrais são:
+A) 23 e 24 / 45°W e 39°W.
+B) 23 e 24 / 39°W e 45°W.
+C) 22, 23 e 24 / 51°W, 45°W e 39°W.
+D) 22 e 23 / 51°W e 45°W.
+E) 22, 23 e 24 / 39°W, 45°W e 51°W.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: O satélite IKONOS foi lançado em setembro de 1999 com um sensor capaz de obter imagens de alta resolução espacial. Dentre as suas principais características:
+A) Não possui a capacidade de produção de pares estereoscópicos.
+B) A resolução radiométrica é de 10 bits.
+C) Não possui capacidade de imageamento com visada lateral.
+D) Permite mapeamentos em escalas maiores do que o sensor CBERS-2B HRV.
+E) Opera na faixa espectral do infravermelho termal.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: O Geodatabase é um banco de dados que armazena informações espaciais e de atributos. As informações espaciais e de atributos podem ser relacionadas por meio de identificadores comuns chamados de
+A) dados alfanuméricos.
+B) contigência.
+C) algoritmos.
+D) geocódigos.
+E) operadores algébricos.
+assunto: Geodatabase e SIG | tema_fino: Geodatabase e SIG | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Os mapas são divididos em 3 tipos de documentos: topográfico, temático e especial. É correto afirmar:
+A) Os mapas temáticos são documentos cartográficos que tem por objetivo mostrar temas relacionados a saúde, os quais são voltados a interesses comuns em diversas aplicações.
+B) As cartas topográficas referem-se aos documentos cartográficos produzidos em escalas muito pequenas que visem à representação da superfície do terreno e sua ocupação.
+C) O mapa topográfico é o principal, pois sobre ele assentam-se informações de temas específicos, tais como vegetação, geologia, sistemas ferroviários etc.
+D) Os mapas especiais são semelhantes aos temáticos, entretanto fornecem informações para diversas aplicações simultaneamente.
+E) A união de um mapa base com um tema gera um mapa topográfico, o qual é de grande auxilio para os gestores públicos no planejamento urbano e rural.
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Mosaicos, fotocartas e cartas imagens, embora possuindo uma legenda, a exemplo dos outros documentos cartográficos, não explicitam com o mesmo detalhe dos mapas de linhas os alvos imageados, daí a importância de se estabelecer convenções para serem utilizadas na cartografia e facilitar a leitura de qualquer pessoa. Com base nas convenções cartográficas básicas, é correto afirmar:
+A) As áreas sujeitas a inundação são representadas por área com fundo tracejado em azul, enquanto que, os brejos ou pântanos são semelhantes as áreas sujeitas a inundação, porém é incorporada a vegetação também na cor azul.
+B) Rodovias são representadas nas cores vermelha ou vermelha e branca, enquanto que o relevo na cor mostarda.
+C) Ferrovias são representadas pela cor amarela.
+D) A cobertura vegetal é representada pela cor verde, enquanto que, os brejos ou pântanos pela cor verde musgo.
+E) Os limites internacionais, estaduais e municipais são representados pela cor preta, enquanto que, as propriedades rurais pela cor marrom.
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

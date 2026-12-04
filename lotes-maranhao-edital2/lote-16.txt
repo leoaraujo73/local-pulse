@@ -1,0 +1,185 @@
+LOTE lote-16 — Maranhão 2º edital (FCC) — Analista de Trânsito
+20 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-MA"; cargo "Analista de Trânsito"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, A, C, E, A, B, D, C, E, B, A, D, E, B, A, A, C, E, D, A
+
+
+Q51 | Engenharia de Tráfego | gabarito: D | anulada: false
+ENUNCIADO: Para o cálculo de capacidade de vias utiliza-se o Fator Horário de Pico, que representa
+A) a porcentagem da ducentésima hora mais carregada do ano em relação ao Volume Médio Viário.
+B) a distribuição no sentido do fluxo horário para a hora de pico.
+C) a porcentagem da quinquagésima hora mais carregada do ano em relação ao Volume Médio Viário.
+D) a relação entre o volume da hora pico e o valor do período de quinze minutos com o maior fluxo de tráfego dentro da hora de pico.
+E) o ajuste da sazonalidade da hora pico ao longo do dia.
+assunto: Engenharia de tráfego | tema_fino: capacidade de vias (Fator Horário de Pico) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Engenharia de Tráfego | gabarito: A | anulada: false
+ENUNCIADO: Nos estudos de tráfego desenvolvidos para implantação de uma nova interseção, em uma determinada rodovia, foram realizadas pesquisas de tráfego no local previsto para a nova interseção. Para determinação do fator de expansão sazonal, visando ao cálculo do Volume Médio Diário − VMD, coletaram-se dados na praça de pedágio existente mais próxima ao local da futura interseção, conforme quadro a seguir. Mês VMD (veic/dia) Mês VMD (veic/dia) Janeiro 10.300 Julho 6.550 Fevereiro 9.700 Agosto 7.600 Março 8.200 Setembro 8.150 Abril 7.900 Outubro 8.450 Maio 8.150 Novembro 8.900 Junho 9.300 Dezembro 10.000 Sabendo que as pesquisas de tráfego foram elaboradas no mês de dezembro, o fator de expansão sazonal a ser adotado em tais pesquisas, para determinação do Volume Médio Diário − VMD, é
+A) 0,86
+B) 1,16
+C) 0,16
+D) 0,14
+E) 1,08
+assunto: Engenharia de tráfego | tema_fino: pesquisas de tráfego | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Engenharia de Tráfego | gabarito: C | anulada: false
+ENUNCIADO: A curva de divisão modal abaixo representa os dados resultantes de uma pesquisa referente ao padrão de viagens em determinada área: Modelo Simplificado de Divisão Modal Considerando um total de 4.000 viagens e o incremento na renda da região, onde a relação carros/residência aumente de 0,4 para 0,9, admitindo uma taxa de ocupação de 20 passageiros por ônibus e 1,5 pessoas por carro, a diferença do número de ônibus, entre os dois cenários, é
+A) 150.
+B) 70.
+C) 80.
+D) 100.
+E) 120.
+assunto: Engenharia de tráfego | tema_fino: divisão modal | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Engenharia de Tráfego | gabarito: E | anulada: false
+ENUNCIADO: As interseções em níveis diferentes possuem maior capacidade para o trânsito direto, igualável à capacidade das vias fora da interseção, e oferecem maior segurança que as interseções em nível pela ausência de conflitos. Abaixo, à esquerda estão descritas algumas interseções em níveis diferentes. À direita estão relacionadas as figuras das interseções. Descrição Figura 1. I. Diamante Simples 2. II. Trevo Parcial (dois quadrantes) 3. III. Trombeta IV. Giratório 4. A correlação correta entre a descrição e a figura é:
+A) I-4, II-3, III-1, IV-2
+B) I-1, II-4, III-2, IV-3
+C) I-4, II-1, III-3, IV-2
+D) I-3, II-2, III-1, IV-4
+E) I-2, II-3, III-1, IV-4
+assunto: Engenharia de tráfego | tema_fino: interseções | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Engenharia de Tráfego | gabarito: A | anulada: false
+ENUNCIADO: Na interseção de duas vias não semaforizada, o comprimento de armazenamento pode ser calculado com base no número médio de veículos que chegam na interseção na hora de pico. Considerando o tempo de espera de dois minutos, para a conversão à esquerda de 100 carros de passeio, por hora, nessa interseção, o comprimento mínimo necessário de armazenamento é, em metros,
+A) 30.
+B) 15.
+C) 50.
+D) 75.
+E) 10.
+assunto: Engenharia de tráfego | tema_fino: interseções (comprimento de armazenamento) | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: A velocidade com que os pedestres atravessam uma via varia de 0,8 m/s a 1,8 m/s. Para fins de projeto, para uma proporção de 40% de idosos (> 65 anos), a velocidade com que os pedestres atravessam uma via em nível é da ordem de, em m/s,
+A) 0,8.
+B) 1,0.
+C) 0,9.
+D) 1,2.
+E) 1,4.
+assunto: CTB | tema_fino: circulação de veículos e pedestres | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Engenharia de Tráfego | gabarito: D | anulada: false
+ENUNCIADO: Para fins de análise econômica de duplicação de um trecho de uma determinada rodovia, é necessário que se faça distinção entre os vários tipos de tráfego, uma vez que os benefícios resultantes da implantação do projeto de duplicação serão diferentes conforme a ocorrência de cada tipo. O tráfego induzido é aquele
+A) constituído por viagens criadas pelas obras realizadas no trecho.
+B) que já utiliza determinado trecho, independentemente da realização ou não do investimento.
+C) que, por razão das melhorias introduzidas em um trecho, é desviado de outras rotas para o trecho em questão.
+D) criado por modificações socioeconômicas da região de influência do trecho.
+E) que já utiliza determinado trecho, adicionando-se as viagens criadas pelas obras realizadas nesse trecho.
+assunto: Engenharia de tráfego | tema_fino: análise econômica de rodovias | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Para efeito de análise de capacidade, as rodovias pavimentadas com duas faixas e dois sentidos de tráfego são divididas em duas classes. A Classe I compreende: I. Rodovias nas quais os motoristas esperam poder trafegar com velocidades relativamente elevadas. II. Rotas de trabalho diário. III. Rodovias turísticas e recreacionais, que passam por terreno de topografia acidentada. IV. Rodovias que servem áreas de desenvolvimento moderado. Está correto o que consta APENAS em
+A) II e IV.
+B) I e IV.
+C) I e II.
+D) I e III.
+E) II e III.
+assunto: CTB | tema_fino: velocidade máxima | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Velocidade é, dentre as características essenciais do tráfego, uma das mais complexas para se definir. Assume várias formas, de acordo com o tipo de tempo que é utilizado (em movimento, total etc.) e a base espacial sobre a qual é calculada. Velocidade diretriz é a velocidade
+A) abaixo da qual trafegam 85% dos veículos.
+B) média dos veículos de uma determinada via, quando apresenta volumes baixos de tráfego e não há imposição de restrições quanto às suas velocidades, nem por interação veicular nem por regulamentação do trânsito.
+C) em um trecho de uma via, determinada pela razão do comprimento do trecho pelo tempo médio gasto em percorrê-lo, incluindo o tempo em que, eventualmente, os veículos estejam parados.
+D) instantânea de um veículo quando passa por um determinado ponto ou seção da via.
+E) selecionada para fins de projeto, da qual se derivam os valores mínimos de determinadas características físicas diretamente vinculadas à operação e ao movimento dos veículos.
+assunto: CTB | tema_fino: velocidade máxima | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Engenharia de Tráfego | gabarito: B | anulada: false
+ENUNCIADO: Considere um trecho de rodovia de pista simples, com a seguinte frota: Volume Médio Diário Fator de Veículo Tipo Veículo de Veículos Pesados USACE 2C Caminhão médio 200 3,567 3C Caminhão Pesado 300 8,827 2S3 Semi-reboque 100 12,867 Pelo método USACE, adotando-se a taxa de crescimento de 0% ao ano e período de 20 anos, o número “N” é:
+A) 3,4 × 107
+B) 1,7 × 107
+C) 1,7 × 106
+D) 8,5 × 107
+E) 1,3 × 105
+assunto: Engenharia de tráfego | tema_fino: volume de tráfego e fator de veículo | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q61 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Polos geradores de tráfego são empreendimentos que atraem ou produzem grande número de viagens, causando reflexos negativos na circulação viária e em seu entorno imediato, e, em certos casos, prejudicando a acessibilidade de toda a região, além de agravar as condições de segurança de veículos e pedestres. Qualquer que seja a estruturação formal do roteiro para elaboração de estudos de impacto de polos geradores de tráfego, é importante que sejam desenvolvidos segundo os seguintes planos distintos de análise: I. Análise dos impactos sobre as vias de acesso e adjacentes ao empreendimento em função das prováveis ocorrências de congestionamentos e de pontos críticos de circulação e segurança viárias, pela redução ou esgotamento de sua capacidade de tráfego e assimetria entre oferta e demanda de vagas de estacionamento. II. Análise dos aspectos ambientais relacionados à localização, instalação, operação e ampliação de uma atividade ou empreendimento, apresentado como subsídio para a análise da licença requerida, tais como: relatório ambiental, plano e projeto de controle ambiental, relatório ambiental preliminar, diagnóstico ambiental, plano de manejo, plano de recuperação de área degradada e análise preliminar de risco. III. Análise do projeto arquitetônico do empreendimento no que diz respeito às características geométricas e de localização dos acessos, vias internas de circulação, raios horizontais e declividades em rampas e acessos, bem como ao dimensionamento, arranjo funcional e suficiência das vagas de estacionamento e de carga e descarga de veículos, entre outros aspectos. Está correto o que se afirma em
+A) I e III, apenas.
+B) III, apenas.
+C) II, apenas.
+D) I e II, apenas.
+E) I, II e III.
+assunto: CTB | tema_fino: circulação de veículos e pedestres | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q62 | Engenharia de Tráfego | gabarito: D | anulada: false
+ENUNCIADO: A função de custos definida para estimativa dos impactos econômicos dos acidentes nas rodovias brasileiras é composta de quatro grupos de componentes de custos relativos: às pessoas, aos veículos, à via e ao ambiente onde ocorre o acidente e ao envolvimento de instituições públicas com o acidente. Além dos danos materiais aos veículos, os custos associados aos veículos são, exclusivamente, os de
+A) remoção/pátio e danos à propriedade pública.
+B) perda de carga e reposição.
+C) remoção/pátio e reposição.
+D) perda de carga, remoção/pátio e reposição.
+E) perda de carga, reposição e danos à propriedade pública.
+assunto: Engenharia de tráfego | tema_fino: custos de acidentes | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q63 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: A Velocidade de Fluxo Livre em rodovias de pista simples corresponde a fluxos de até 200 ucp/h e deve ser obtida por pesquisa de campo por meio de uma amostra de pelo menos 100 veículos. Se não for viável a medição da velocidade no campo, adota-se determinado Valor Básico de Velocidade de Fluxo livre − BVFL e ajusta-o pelo fator de ajustamento I. para veículos pesados. II. de larguras de faixa e de acostamento. III. de larguras de faixa. IV. para o número de acessos. Está correto o que consta APENAS em
+A) I e IV.
+B) I e III.
+C) II e III.
+D) III e IV.
+E) II e IV.
+assunto: CTB | tema_fino: velocidade máxima | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q64 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: No nível de serviço D, nas rodovias de quatro ou mais faixas de tráfego,
+A) a presença dos outros veículos já é sentida, mas os motoristas têm liberdade de realizar manobras menores. Eventuais interferências do fluxo são facilmente absorvidas, embora seja perceptível a queda do nível nesses locais.
+B) a habilidade para manobrar é severamente restringida devido a congestionamento do tráfego. A velocidade é reduzida pelo volume crescente. Apenas distúrbios muito pequenos podem ser absorvidos sem que se formem extensas filas.
+C) a influência da densidade do tráfego na operação torna-se mais visível. A habilidade para manobrar dentro da corrente de tráfego é claramente afetada pelos outros veículos. Pequenas interferências podem provocar a formação de filas.
+D) a operação fica próxima à capacidade. Os veículos operam com o mínimo de espaçamento para manter o fluxo uniforme. Eventuais distúrbios não podem ser absorvidos rapidamente, provocando a formação de filas.
+E) o fluxo opera forçado ou em colapso. Ocorre quando o fluxo de veículos que chega supera o que sai, ou quando a demanda excede a capacidade da via.
+assunto: CTB | tema_fino: velocidade máxima | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q65 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Veículos trafegando em velocidade reduzida, especialmente em decorrência de rampas ascendentes, restringem as características operacionais dos demais veículos. Esta restrição pode ser suavizada aumentando as oportunidades de ultrapassagem, implantando terceiras faixas em rampas ascendentes. Em geral, a implantação de uma terceira faixa deve ser considerada quando: I. O volume horário de veículos na faixa de subida ultrapassa 100 veículos por hora. II. O trecho em subida tem nível de serviço D ou E. III. Prevê-se uma redução de velocidade de pelo menos 15 km/h para os veículos pesados. IV. Prevê-se uma redução de velocidade de pelo menos 25 km/h para os veículos pesados. Está correto o que consta APENAS em
+A) III.
+B) II.
+C) IV.
+D) I e III.
+E) II e IV. Legislação Institucional
+assunto: CTB | tema_fino: velocidade máxima | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q66 | Legislação Institucional | gabarito: A | anulada: false
+ENUNCIADO: Considere: I. Ambulância de hospitais da rede pública de saúde. II. Veículos dos corpos de diplomatas acreditados junto ao governo brasileiro. III. Veículos nacionais com mais de vinte anos. IV. Veículos estrangeiros com mais de quinze anos. De acordo com a Constituição do Estado do Maranhão, o imposto sobre propriedade de veículos automotores NÃO incidirá nos veículos indicados APENAS em
+A) I, II e III.
+B) I, II e IV.
+C) I e II.
+D) III e IV.
+E) II, III e IV.
+assunto: Legislação institucional | tema_fino: Constituição do MA (IPVA: não incidência) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q67 | Legislação Institucional | gabarito: C | anulada: false
+ENUNCIADO: Considere as seguintes situações hipotéticas envolvendo servidores públicos civis do Estado do Maranhão: I. Marta é colocada à disposição do Estado de São Paulo. II. Jaqueline é colocada à disposição do Governo Federal. III. Hortência foi transferida a seu pedido do Município de Tutoia para o Município de Santa Inês. De acordo com a Lei Estadual n 6.107, de 27 de julho de 1994, a ajuda de custo
+A) será concedida apenas na hipótese II.
+B) será concedida em todas as hipóteses.
+C) não será concedida em nenhuma das hipóteses.
+D) será concedida apenas na hipótese III.
+E) será concedida apenas na hipótese I.
+assunto: Legislação institucional | tema_fino: Estatuto dos Servidores (Lei 6.107/1994): cessão | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q68 | Legislação Institucional | gabarito: E | anulada: false
+ENUNCIADO: Segundo o Decreto n 20.242, de 26 de janeiro de 2004, que aprova o Regimento do Departamento Estadual de Trânsito − DETRAN-MA, o Conselho de Administração
+A) terá suas decisões consignadas em portarias devidamente numeradas e assinadas por todos os seus membros.
+B) é um órgão de orientação, deliberação superior consultivo e fiscalizador, composto por nove membros.
+C) reunir-se-á ordinariamente uma vez a cada três meses e, extraordinariamente, quando convocado pelo seu Presidente ou pela maioria de seus membros.
+D) funcionará com a presença mínima de dois terços de seus membros e suas deliberações serão tomadas por maioria de votos dos Conselheiros, sendo que, em caso de empate, caberá ao Diretor Geral do DETRAN-MA, como membro nato, o desempate.
+E) possui entre os seus membros o Gerente de Estado de Segurança Pública, que é o presidente nato.
+assunto: Legislação institucional | tema_fino: Regimento do DETRAN-MA (Decreto 20.242/2004) | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q69 | Legislação Institucional | gabarito: D | anulada: false
+ENUNCIADO: Conforme Decreto n 20.242, de 26 de janeiro de 2004, que aprova o Regimento do Departamento Estadual de Trânsito − DETRAN-MA, compete à Divisão de Execução Orçamentária, entre outras atribuições,
+A) acompanhar a execução orçamentária e financeira dos convênios celebrados.
+B) preparar o recolhimento de saldos remanescentes de adiantamentos.
+C) manter registro e controle dos adiantamentos concedidos, controlando prazos e analisando as prestações de contas, relacionando os funcionários que estiverem em alcance e comunicar à Contadoria Geral do Estado.
+D) elaborar pedidos de abertura de créditos adicionais.
+E) preparar e encaminhar à Subgerência da Contadoria Geral do Estado − GEPLAN as relações de restos a pagar e de despesas de exercícios anteriores.
+assunto: Legislação institucional | tema_fino: Regimento do DETRAN-MA (Decreto 20.242/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q70 | Legislação Institucional | gabarito: A | anulada: false
+ENUNCIADO: Segundo a Lei Estadual n 9.664, de 17 de julho de 2012, que dispõe sobre o Plano Geral de Carreira e Cargos dos Servidores da Administração Direta, Autárquica e Fundacional do Poder Executivo Estadual − PGCE, na constituição dos Grupos do PGCE, os Subgrupos Processamento Judiciário e Gestão Governamental integram
+A) os Grupos Segurança e Estratégico, respectivamente.
+B) o Grupo Estratégico.
+C) o Grupo Segurança.
+D) os Grupos Administração Geral e Segurança, respectivamente.
+E) o Grupo Administração Geral.
+assunto: Legislação institucional | tema_fino: PGCC (Lei 9.664/2012) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

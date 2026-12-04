@@ -1,0 +1,242 @@
+LOTE lote-17 — Maranhão 2º edital (FCC) — Assistente de Trânsito
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-MA"; cargo "Assistente de Trânsito"; ano e concurso_ano 2018; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, A, E, B, D, A, B, C, E, D, D, A, B, E, A, E, C, C, B, B, D, D, B, B, A
+
+
+Q1 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Percursos Não há dúvida de que uma linha reta é o caminho mais curto entre dois pontos. Mas ninguém pode afirmar que seja também o melhor, o mais indicado, o mais proveitoso, por ser mais alegre, mais bonito ou mais surpreendente. Quem caminha pelas cidades sabe que há trajetos e trajetos: uns para a pressa, outros para animar o espírito. Numa época em que a velocidade se tornou uma espécie de paradigma geral, vale a pena experimentar alternativas para o nosso modo de atravessar os espaços e o tempo. Imagino quantos motoristas presos num congestionamento não sonharão em abandonar o carro, ou quantos passageiros em deixar o ônibus, e sair à toa e a pé em busca de novos caminhos, desistindo de se submeter à ditadura do relógio e dos compromissos. Se ninguém faz isso, o desejo de libertação existe para todos. As grandes cidades, em vez de oferecerem espaços de circulação ou acolhimento, impõem-nos caminhos intransitáveis, paralisantes. Nosso estilo de vida levou-nos aos impasses urbanos que impositivamente configuram nossa rotina. Dizia o poeta espanhol António Machado que o caminho se faz caminhando, que os caminhantes é que traçam e qualificam seu destino. Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. (Hermínio Toledo, inédito)
+ENUNCIADO: Representa-se uma forte contradição da vida moderna entre as seguintes afirmações do texto:
+A) uma linha reta é o caminho mais curto entre dois pontos / ninguém pode afirmar que seja também o melhor (1 parágrafo)
+B) Quem caminha pelas cidades sabe que há trajetos e trajetos / vale a pena experimentar alternativas (1 parágrafo)
+C) a velocidade se tornou uma espécie de paradigma geral (1 parágrafo) / motoristas presos num congestionamento (2 parágrafo)
+D) Nosso estilo de vida levou-nos aos impasses urbanos / que impositivamente configuram nossa rotina (2 parágrafo)
+E) o desejo de libertação existe para todos (2 parágrafo) / os caminhantes é que traçam e qualificam seu destino (3 parágrafo)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Percursos Não há dúvida de que uma linha reta é o caminho mais curto entre dois pontos. Mas ninguém pode afirmar que seja também o melhor, o mais indicado, o mais proveitoso, por ser mais alegre, mais bonito ou mais surpreendente. Quem caminha pelas cidades sabe que há trajetos e trajetos: uns para a pressa, outros para animar o espírito. Numa época em que a velocidade se tornou uma espécie de paradigma geral, vale a pena experimentar alternativas para o nosso modo de atravessar os espaços e o tempo. Imagino quantos motoristas presos num congestionamento não sonharão em abandonar o carro, ou quantos passageiros em deixar o ônibus, e sair à toa e a pé em busca de novos caminhos, desistindo de se submeter à ditadura do relógio e dos compromissos. Se ninguém faz isso, o desejo de libertação existe para todos. As grandes cidades, em vez de oferecerem espaços de circulação ou acolhimento, impõem-nos caminhos intransitáveis, paralisantes. Nosso estilo de vida levou-nos aos impasses urbanos que impositivamente configuram nossa rotina. Dizia o poeta espanhol António Machado que o caminho se faz caminhando, que os caminhantes é que traçam e qualificam seu destino. Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. (Hermínio Toledo, inédito)
+ENUNCIADO: O autor do texto parece referendar a afirmação atribuída ao poeta espanhol António Machado, pois ambos
+A) repudiam os caminhos que configuram autoritariamente o espaço de nossa circulação pelo mundo.
+B) desconsideram a alternativa imaginária de um caminho mais prazeroso do que o traçado de uma linha reta.
+C) se deixam atrair pela possibilidade de atravessar os espaços e o tempo de modo a configurar uma rotina.
+D) consideram que é possível conciliar a rota dos caminhos impostos com aquela que anima o nosso espírito.
+E) acreditam que os congestionamentos induzem-nos a esquecer a ditadura dos relógios e dos compromissos.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Percursos Não há dúvida de que uma linha reta é o caminho mais curto entre dois pontos. Mas ninguém pode afirmar que seja também o melhor, o mais indicado, o mais proveitoso, por ser mais alegre, mais bonito ou mais surpreendente. Quem caminha pelas cidades sabe que há trajetos e trajetos: uns para a pressa, outros para animar o espírito. Numa época em que a velocidade se tornou uma espécie de paradigma geral, vale a pena experimentar alternativas para o nosso modo de atravessar os espaços e o tempo. Imagino quantos motoristas presos num congestionamento não sonharão em abandonar o carro, ou quantos passageiros em deixar o ônibus, e sair à toa e a pé em busca de novos caminhos, desistindo de se submeter à ditadura do relógio e dos compromissos. Se ninguém faz isso, o desejo de libertação existe para todos. As grandes cidades, em vez de oferecerem espaços de circulação ou acolhimento, impõem-nos caminhos intransitáveis, paralisantes. Nosso estilo de vida levou-nos aos impasses urbanos que impositivamente configuram nossa rotina. Dizia o poeta espanhol António Machado que o caminho se faz caminhando, que os caminhantes é que traçam e qualificam seu destino. Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. (Hermínio Toledo, inédito)
+ENUNCIADO: Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:
+A) uma espécie de paradigma geral (1 parágrafo) = um tipo de princípio irredutível.
+B) experimentar alternativas (1 parágrafo) = habilitar revezamentos.
+C) desistindo de se submeter (2 parágrafo) = renunciando a prevalecer.
+D) impositivamente configuram (2 parágrafo) = articulam de modo positivo.
+E) uso mais desfrutável (3 parágrafo) = utilização mais aprazível.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Percursos Não há dúvida de que uma linha reta é o caminho mais curto entre dois pontos. Mas ninguém pode afirmar que seja também o melhor, o mais indicado, o mais proveitoso, por ser mais alegre, mais bonito ou mais surpreendente. Quem caminha pelas cidades sabe que há trajetos e trajetos: uns para a pressa, outros para animar o espírito. Numa época em que a velocidade se tornou uma espécie de paradigma geral, vale a pena experimentar alternativas para o nosso modo de atravessar os espaços e o tempo. Imagino quantos motoristas presos num congestionamento não sonharão em abandonar o carro, ou quantos passageiros em deixar o ônibus, e sair à toa e a pé em busca de novos caminhos, desistindo de se submeter à ditadura do relógio e dos compromissos. Se ninguém faz isso, o desejo de libertação existe para todos. As grandes cidades, em vez de oferecerem espaços de circulação ou acolhimento, impõem-nos caminhos intransitáveis, paralisantes. Nosso estilo de vida levou-nos aos impasses urbanos que impositivamente configuram nossa rotina. Dizia o poeta espanhol António Machado que o caminho se faz caminhando, que os caminhantes é que traçam e qualificam seu destino. Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. (Hermínio Toledo, inédito)
+ENUNCIADO: A expressão uns para a pressa, outros para animar o espírito refere-se aos trajetos que
+A) constituem, complementando-se e ligando-se entre si, as vias de maior movimento nas grandes cidades.
+B) ilustram, respectivamente, o traçado mais urgente de uma linha reta e aquele que se cumpre de modo mais proveitoso.
+C) dizem respeito, na ordem dada, aos cidadãos mais responsáveis e àqueles que se distraem de suas obrigações.
+D) especificam os dois tipos de planejamento viário que usualmente são aplicados nos grandes centros urbanos.
+E) esclarecem, em ambos os casos, o que no texto se conceitua como ditadura do relógio e impasses urbanos.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Percursos Não há dúvida de que uma linha reta é o caminho mais curto entre dois pontos. Mas ninguém pode afirmar que seja também o melhor, o mais indicado, o mais proveitoso, por ser mais alegre, mais bonito ou mais surpreendente. Quem caminha pelas cidades sabe que há trajetos e trajetos: uns para a pressa, outros para animar o espírito. Numa época em que a velocidade se tornou uma espécie de paradigma geral, vale a pena experimentar alternativas para o nosso modo de atravessar os espaços e o tempo. Imagino quantos motoristas presos num congestionamento não sonharão em abandonar o carro, ou quantos passageiros em deixar o ônibus, e sair à toa e a pé em busca de novos caminhos, desistindo de se submeter à ditadura do relógio e dos compromissos. Se ninguém faz isso, o desejo de libertação existe para todos. As grandes cidades, em vez de oferecerem espaços de circulação ou acolhimento, impõem-nos caminhos intransitáveis, paralisantes. Nosso estilo de vida levou-nos aos impasses urbanos que impositivamente configuram nossa rotina. Dizia o poeta espanhol António Machado que o caminho se faz caminhando, que os caminhantes é que traçam e qualificam seu destino. Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. (Hermínio Toledo, inédito)
+ENUNCIADO: É clara, coesa e correta a redação deste livre comentário sobre o texto.
+A) Tem motoristas que quando presos no trânsito congestionado chegam a sonhar em abandonar o carro, deixando-lhe no meio da pista e prosseguindo à pé.
+B) Acaba sendo um mal hábito as pessoas se acostumarem a pegarem o carro para irem a qualquer lugar, inclusive àqueles que lhe são bem próximos.
+C) Já é um lugar comum, dizer que a linha reta é o caminho mais próximo por que as pessoas parece não levar em conta de que outros podem ser mais desfrutáveis.
+D) O poeta referido no texto lembra-nos, num poema seu, que somos todos responsáveis pelos caminhos que devemos abrir e passar a percorrer.
+E) Tornando-se uma espécie de paradigma universal, a moderna velocidade nos impregna de urgências de cuja falta de sentido nem a todos costumam ocorrer.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Percursos Não há dúvida de que uma linha reta é o caminho mais curto entre dois pontos. Mas ninguém pode afirmar que seja também o melhor, o mais indicado, o mais proveitoso, por ser mais alegre, mais bonito ou mais surpreendente. Quem caminha pelas cidades sabe que há trajetos e trajetos: uns para a pressa, outros para animar o espírito. Numa época em que a velocidade se tornou uma espécie de paradigma geral, vale a pena experimentar alternativas para o nosso modo de atravessar os espaços e o tempo. Imagino quantos motoristas presos num congestionamento não sonharão em abandonar o carro, ou quantos passageiros em deixar o ônibus, e sair à toa e a pé em busca de novos caminhos, desistindo de se submeter à ditadura do relógio e dos compromissos. Se ninguém faz isso, o desejo de libertação existe para todos. As grandes cidades, em vez de oferecerem espaços de circulação ou acolhimento, impõem-nos caminhos intransitáveis, paralisantes. Nosso estilo de vida levou-nos aos impasses urbanos que impositivamente configuram nossa rotina. Dizia o poeta espanhol António Machado que o caminho se faz caminhando, que os caminhantes é que traçam e qualificam seu destino. Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. (Hermínio Toledo, inédito)
+ENUNCIADO: Ao ser flexionada uma forma verbal na voz passiva, respeitou-se plenamente a concordância com seu sujeito na frase:
+A) Não são oferecidas a um motorista preso no trânsito algumas alternativas viáveis, ainda que muito menos rápidas.
+B) Caminhadas sem pressa oferecem-nos momentos e espaços de revelação, mesmo em lugares há muito familiares.
+C) É bastante famosa a bela passagem dos versos a que se aludiram, do grande poeta António Machado.
+D) Por que não tomar os mais alegres ou surpreendentes, entre todos os caminhos de nossas idas ou regressos?
+E) Sempre nos surpreenderão, em nossos longos deslocamentos pela cidade, o tempo gasto em meio aos congestionamentos.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: ABSOLUTO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Percursos Não há dúvida de que uma linha reta é o caminho mais curto entre dois pontos. Mas ninguém pode afirmar que seja também o melhor, o mais indicado, o mais proveitoso, por ser mais alegre, mais bonito ou mais surpreendente. Quem caminha pelas cidades sabe que há trajetos e trajetos: uns para a pressa, outros para animar o espírito. Numa época em que a velocidade se tornou uma espécie de paradigma geral, vale a pena experimentar alternativas para o nosso modo de atravessar os espaços e o tempo. Imagino quantos motoristas presos num congestionamento não sonharão em abandonar o carro, ou quantos passageiros em deixar o ônibus, e sair à toa e a pé em busca de novos caminhos, desistindo de se submeter à ditadura do relógio e dos compromissos. Se ninguém faz isso, o desejo de libertação existe para todos. As grandes cidades, em vez de oferecerem espaços de circulação ou acolhimento, impõem-nos caminhos intransitáveis, paralisantes. Nosso estilo de vida levou-nos aos impasses urbanos que impositivamente configuram nossa rotina. Dizia o poeta espanhol António Machado que o caminho se faz caminhando, que os caminhantes é que traçam e qualificam seu destino. Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. (Hermínio Toledo, inédito)
+ENUNCIADO: A flexão das formas verbais e a articulação entre seus tempos e modos estão plenamente adequadas na frase:
+A) Quem caminhasse pelas grandes cidades virá a constatar que elas contessem muitas surpresas.
+B) Numa época em que a velocidade se impuser de forma ainda mais drástica, valerá a pena buscar alternativas.
+C) Se ninguém vir a buscar caminhos alternativos, nenhuma possibilidade real de libertação seria explorada.
+D) Nosso estilo de vida levará-nos a impasses urbanos que dificilmente encontrariam alguma forma de solução.
+E) A convicção do poeta acena para a criação nossa de caminhos próprios, da qual advisse um novo prazer de viver.
+assunto: Língua Portuguesa | tema_fino: flexão verbal (tempos e modos) | tipo_distrator: ABSOLUTO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Percursos Não há dúvida de que uma linha reta é o caminho mais curto entre dois pontos. Mas ninguém pode afirmar que seja também o melhor, o mais indicado, o mais proveitoso, por ser mais alegre, mais bonito ou mais surpreendente. Quem caminha pelas cidades sabe que há trajetos e trajetos: uns para a pressa, outros para animar o espírito. Numa época em que a velocidade se tornou uma espécie de paradigma geral, vale a pena experimentar alternativas para o nosso modo de atravessar os espaços e o tempo. Imagino quantos motoristas presos num congestionamento não sonharão em abandonar o carro, ou quantos passageiros em deixar o ônibus, e sair à toa e a pé em busca de novos caminhos, desistindo de se submeter à ditadura do relógio e dos compromissos. Se ninguém faz isso, o desejo de libertação existe para todos. As grandes cidades, em vez de oferecerem espaços de circulação ou acolhimento, impõem-nos caminhos intransitáveis, paralisantes. Nosso estilo de vida levou-nos aos impasses urbanos que impositivamente configuram nossa rotina. Dizia o poeta espanhol António Machado que o caminho se faz caminhando, que os caminhantes é que traçam e qualificam seu destino. Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. (Hermínio Toledo, inédito)
+ENUNCIADO: Essa convicção deveria inspirar não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano, mas todos aqueles que sentem seu compromisso com os rumos e o andamento da civilização. Caso se dê uma outra correta e coerente redação à frase acima, iniciando-se por Todos aqueles que sentem seu compromisso com os rumos e andamentos da civilização, deverá seguir-se:
+A) deveriam inspirar essa convicção, além dos responsáveis diretos pelo uso mais desfrutável do espaço urbano.
+B) deveriam inspirar-se não apenas nos responsáveis diretos pelo uso mais desfrutável do espaço urbano com essa convicção.
+C) deveriam ser inspirados por essa convicção, e não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano.
+D) e não apenas os responsáveis pelo uso mais desfrutável do espaço urbano, inspirariam-se nessa convicção.
+E) e não apenas os responsáveis diretos pelo uso mais desfrutável do espaço urbano inspirariam essa devida convicção. Atenção: Considere o texto abaixo para responder às questões de números 9 a 12. [Viagem sem volta] Uma das nossas contradições fundamentais é a gente desejar viver na cidade grande e levar no inconsciente a intenção de criar em torno de nós a aldeia natal. Sabemos que a tranquilidade e a solidariedade da vila são imprescindíveis à respiração normal do psiquismo; mesmo assim, no dia de cumprir nosso destino enfiamos as roupas melhorzinhas e partimos para a cidade, onde as aflições são certas, mas podem vir misturadas com um novo prazer, com uma alegria inédita. Movidos por essa sensualidade das experiências novas e desafiadoras é que trocamos a paz preguiçosa e angelical da nossa província pelo festival demoníaco da metrópole. Pensará o jovem: “a terra de meu pai está cansada para as batatas...” E é assim que tantos partem para os grandes centros, agravando a poluição humana e deixando preocupado o ministro da Agricultura. (Adaptado de: CAMPOS, Paulo Mendes. O mais estranho dos países. São Paulo, Companhia das Letras, 2013, p. 104)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: [Viagem sem volta] Uma das nossas contradições fundamentais é a gente desejar viver na cidade grande e levar no inconsciente a intenção de criar em torno de nós a aldeia natal. Sabemos que a tranquilidade e a solidariedade da vila são imprescindíveis à respiração normal do psiquismo; mesmo assim, no dia de cumprir nosso destino enfiamos as roupas melhorzinhas e partimos para a cidade, onde as aflições são certas, mas podem vir misturadas com um novo prazer, com uma alegria inédita. Movidos por essa sensualidade das experiências novas e desafiadoras é que trocamos a paz preguiçosa e angelical da nossa província pelo festival demoníaco da metrópole. Pensará o jovem: “a terra de meu pai está cansada para as batatas...” E é assim que tantos partem para os grandes centros, agravando a poluição humana e deixando preocupado o ministro da Agricultura. (Adaptado de: CAMPOS, Paulo Mendes. O mais estranho dos países. São Paulo, Companhia das Letras, 2013, p. 104)
+ENUNCIADO: O tema do texto prende-se a relações de contraste, tal como a que se representa, por exemplo, entre os segmentos
+A) viver na cidade grande / onde as aflições são certas (1 parágrafo)
+B) levar no inconsciente / criar em torno de nós a aldeia natal (1 parágrafo)
+C) cumprir nosso destino / partimos para a cidade (1 parágrafo)
+D) sensualidade das experiências novas / partem para os grandes centros (2 parágrafo)
+E) a paz preguiçosa / festival demoníaco da metrópole (2 parágrafo)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: [Viagem sem volta] Uma das nossas contradições fundamentais é a gente desejar viver na cidade grande e levar no inconsciente a intenção de criar em torno de nós a aldeia natal. Sabemos que a tranquilidade e a solidariedade da vila são imprescindíveis à respiração normal do psiquismo; mesmo assim, no dia de cumprir nosso destino enfiamos as roupas melhorzinhas e partimos para a cidade, onde as aflições são certas, mas podem vir misturadas com um novo prazer, com uma alegria inédita. Movidos por essa sensualidade das experiências novas e desafiadoras é que trocamos a paz preguiçosa e angelical da nossa província pelo festival demoníaco da metrópole. Pensará o jovem: “a terra de meu pai está cansada para as batatas...” E é assim que tantos partem para os grandes centros, agravando a poluição humana e deixando preocupado o ministro da Agricultura. (Adaptado de: CAMPOS, Paulo Mendes. O mais estranho dos países. São Paulo, Companhia das Letras, 2013, p. 104)
+ENUNCIADO: Ao se considerar que muitos partem para a experiência de uma alegria inédita, enfatiza-se a circunstância de que
+A) a vida na metrópole não deixa de ser, de qualquer modo, um prolongamento da paz preguiçosa e angelical da província.
+B) o festival demoníaco que identifica o modo de vida na metrópole impede o desfrute de algum novo prazer.
+C) o prazer do novo acabará por eliminar de vez a suspeita de que nos grandes centros as aflições são certas.
+D) tal descoberta ocorre em meio a experiências outras, como a da poluição humana proporcionada pelos grandes centros.
+E) essa busca ilusória acarretará, entre outras consequências, prejuízos para a qualidade de vida nas pequenas cidades.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: [Viagem sem volta] Uma das nossas contradições fundamentais é a gente desejar viver na cidade grande e levar no inconsciente a intenção de criar em torno de nós a aldeia natal. Sabemos que a tranquilidade e a solidariedade da vila são imprescindíveis à respiração normal do psiquismo; mesmo assim, no dia de cumprir nosso destino enfiamos as roupas melhorzinhas e partimos para a cidade, onde as aflições são certas, mas podem vir misturadas com um novo prazer, com uma alegria inédita. Movidos por essa sensualidade das experiências novas e desafiadoras é que trocamos a paz preguiçosa e angelical da nossa província pelo festival demoníaco da metrópole. Pensará o jovem: “a terra de meu pai está cansada para as batatas...” E é assim que tantos partem para os grandes centros, agravando a poluição humana e deixando preocupado o ministro da Agricultura. (Adaptado de: CAMPOS, Paulo Mendes. O mais estranho dos países. São Paulo, Companhia das Letras, 2013, p. 104)
+ENUNCIADO: É correto considerar que no segmento
+A) levar no inconsciente a intenção, o termo sublinhado exerce a mesma função sintática que o elemento sublinhado em Movidos por essa sensualidade.
+B) enfiamos as roupas melhorzinhas, o termo sublinhado está empregado de modo irônico, com o sentido contrário, portanto.
+C) onde as aflições são certas, o termo sublinhado pode ser corretamente substituído por aonde.
+D) são imprescindíveis à respiração normal, uma alteração adequada, mediante o uso de um pronome, ocorrerá com lhe são imprescindíveis.
+E) trocamos a paz preguiçosa (...) pelo festival, uma redação substitutiva do segmento sublinhado deverá ser trocamos-lhe.
+assunto: Língua Portuguesa | tema_fino: análise sintática | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: [Viagem sem volta] Uma das nossas contradições fundamentais é a gente desejar viver na cidade grande e levar no inconsciente a intenção de criar em torno de nós a aldeia natal. Sabemos que a tranquilidade e a solidariedade da vila são imprescindíveis à respiração normal do psiquismo; mesmo assim, no dia de cumprir nosso destino enfiamos as roupas melhorzinhas e partimos para a cidade, onde as aflições são certas, mas podem vir misturadas com um novo prazer, com uma alegria inédita. Movidos por essa sensualidade das experiências novas e desafiadoras é que trocamos a paz preguiçosa e angelical da nossa província pelo festival demoníaco da metrópole. Pensará o jovem: “a terra de meu pai está cansada para as batatas...” E é assim que tantos partem para os grandes centros, agravando a poluição humana e deixando preocupado o ministro da Agricultura. (Adaptado de: CAMPOS, Paulo Mendes. O mais estranho dos países. São Paulo, Companhia das Letras, 2013, p. 104)
+ENUNCIADO: Observam-se plenamente a correta ortografia e a adequada pontuação na redação do seguinte comentário sobre o texto:
+A) O autor da crônica não deixa de ajuizar, é certo, os prejuízos eventualmente causados pelo êxodo dos jovens, que comumente aspiram a viver nos grandes centros.
+B) O cronista parece acreditar que os jovens se ezasperam, frequentemente, com a monotonia que se institue no quotidiano das suas pacatas aldeias.
+C) A agricultura é um dos segmentos econômicos que se dão mau pelo fato de prevalescer, entre os jovens, a necessidade de assessar os grandes centros.
+D) Em vez de se aceitarem como meros expectadores da vida que passa, muitos jovens embuem-se, de uma obrigação radical, e partem para a metrópole.
+E) A monotonia destitue a vida do grande encantamento que há naquilo que ao nos surprender, traz consigo o prazer insubstituível das experiências reveladoras.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Raciocínio Lógico-Matemático | gabarito: B | anulada: false
+ENUNCIADO: Quando um motorista é multado no Brasil, ele recebe uma pontuação de acordo com a gravidade da infração cometida. Se o motorista atinge 20 ou mais pontos em um período de um ano, então sua habilitação é suspensa. A tabela abaixo mostra a quantidade de pontos correspondente a cada tipo de infração. Gravidade da infração Pontos Gravíssima 7 Grave 5 Média 4 Leve 3 Um motorista recebeu 6 multas em um período inferior a um ano e, mesmo assim, não teve sua habilitação suspensa. Em relação à gravidade das infrações cometidas por esse motorista, é correto concluir que
+A) necessariamente todas elas foram leves.
+B) uma delas pode ter sido média, mas não mais do que uma.
+C) duas delas podem ter sido médias, mas não mais do que duas.
+D) uma delas pode ter sido grave, mas não mais do que uma.
+E) duas delas podem ter sido graves, mas não mais do que duas.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: INVERSAO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Raciocínio Lógico-Matemático | gabarito: E | anulada: false
+ENUNCIADO: Um trecho de uma rodovia, do quilômetro 75 ao quilômetro 141, terá o asfalto renovado. Por isso, deverão ser fixadas placas de sinalização informando os motoristas sobre as obras. Será colocada uma placa no início e outra no final do trecho. As demais serão posicionadas de forma que a distância entre duas placas consecutivas seja sempre de 3 quilômetros. Nessas condições, o número total de placas de sinalização que deverão ser encomendadas pelo órgão competente é igual a
+A) 21.
+B) 20.
+C) 22.
+D) 24.
+E) 23.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Raciocínio Lógico-Matemático | gabarito: A | anulada: false
+ENUNCIADO: Os assistentes de trânsito de um município foram divididos em três grupos (A, B e C) para otimizar sua atuação nas quatro regiões da cidade (Norte, Sul, Leste e Oeste). Cada grupo deverá atuar em duas ou três regiões e cada região deverá receber assistentes de exatamente dois grupos. Em relação à distribuição, ficou decidido que os assistentes do: − grupo A deverão atuar em apenas duas regiões; − grupo B não deverão atuar na região Norte; − grupo C não deverão atuar na região Leste. Dessa forma, as regiões onde os assistentes do grupo A deverão atuar são:
+A) Norte e Leste.
+B) Norte e Oeste.
+C) Sul e Leste.
+D) Sul e Oeste.
+E) Oeste e Leste.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: CONCEITO_VIZINHO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Raciocínio Lógico-Matemático | gabarito: E | anulada: false
+ENUNCIADO: Em relação a todos os agentes de trânsito de uma cidade, 40% possuem diploma de curso superior e 15% pretendem se aposentar nos próximos dois anos. Sabe-se ainda que os agentes com diploma de curso superior que pretendem se aposentar nos próximos dois anos representam 10% do total de agentes. Dessa forma, o percentual de agentes de trânsito dessa cidade que não possuem diploma de curso superior nem pretendem se aposentar nos próximos dois anos é igual a
+A) 35%.
+B) 40%.
+C) 45%.
+D) 50%.
+E) 55%.
+assunto: Matemática | tema_fino: porcentagem e matemática financeira | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Raciocínio Lógico-Matemático | gabarito: C | anulada: false
+ENUNCIADO: De acordo com a legislação de trânsito, se um motorista dirigir com a habilitação vencida há mais de 30 dias, então ele terá cometido uma infração gravíssima. A partir dessa informação, conclui-se que, necessariamente,
+A) se um motorista tiver cometido uma infração gravíssima, então ele dirigiu com a habilitação vencida há mais de 30 dias.
+B) se um motorista não dirigiu com a habilitação vencida há mais de 30 dias, então ele não cometeu qualquer infração gravíssima.
+C) se um motorista não tiver cometido qualquer infração gravíssima, então ele não dirigiu com a habilitação vencida há mais de 30 dias.
+D) se uma infração de trânsito é classificada como gravíssima, então ela se refere a dirigir com a habilitação vencida há mais de 30 dias.
+E) se uma infração de trânsito não se refere a dirigir com a habilitação vencida há mais de 30 dias, então ela não pode ser classificada como gravíssima.
+assunto: RLM | tema_fino: lógica proposicional | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Raciocínio Lógico-Matemático | gabarito: C | anulada: false
+ENUNCIADO: Em cada ciclo, um semáforo permanece verde por 70 segundos, depois amarelo por 5 segundos e, finalmente, vermelho por 35 segundos. Enquanto o semáforo está vermelho, um orientador de trânsito deve posicionar uma bandeira com a indicação “Pare” em frente à faixa de pedestres, voltada aos motoristas. Exatamente um segundo antes das 17 horas, o semáforo iniciou um novo ciclo, ficando verde. Dessa forma, o número de vezes que o orientador teve de posicionar sua bandeira em frente à faixa de pedestres no período das 17 às 17h30 foi igual a
+A) 14.
+B) 15.
+C) 16.
+D) 17.
+E) 18.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Raciocínio Lógico-Matemático | gabarito: B | anulada: false
+ENUNCIADO: No almoxarifado do departamento de trânsito há 10 talões de formulários, sendo 7 do tipo azul e 3 do tipo preto. Os talões estão embalados sem identificação, não sendo possível diferenciar os azuis dos pretos. Um assistente, precisando sair a campo com um talão de formulários do tipo azul, pegou n talões no almoxarifado sem identificar sua cor. Para que se possa afirmar com toda certeza que o assistente pegou pelo menos um talão azul, o valor de n deve ser igual, no mínimo, a
+A) 3.
+B) 4.
+C) 5.
+D) 6.
+E) 7.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Noções de Informática | gabarito: B | anulada: false
+ENUNCIADO: O usuário de um computador com sistema operacional Windows 7 armazenou o arquivo Relatório Anual.docx na pasta Documentos da sua pasta de arquivos pessoais. Para facilitar o acesso a esse arquivo, o usuário decidiu criar um Atalho para esse arquivo na Área de Trabalho. Para isso ele deve, supondo o mouse em sua configuração padrão, selecionar o arquivo Relatório Anual.docx na pasta Documentos, arrastá-lo para a Área de Trabalho e soltá-lo, mantendo pressionados simultaneamente durante essa ação o botão esquerdo do mouse e a tecla
+A) Shift.
+B) Alt.
+C) Ctrl.
+D) Tab.
+E) Esc.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Noções de Informática | gabarito: D | anulada: false
+ENUNCIADO: O sistema operacional Windows 7, por padrão, está configurado para realizar a reprodução automática em todas as mídias e dispositivos, o que é um ponto vulnerável para a intrusão de vírus e malwares. Assim, e para melhorar a segurança do computador, pode-se desativar a reprodução automática acessando, a partir do Painel de Controle,
+A) Ferramentas Administrativas, Configuração do Sistema e desabilitar o item Usar Reprodução Automática em todas as mídias e dispositivos.
+B) Gerenciador de Dispositivos, Controladores USB e desabilitar o item Reprodução Automática de mídia removível.
+C) Ferramentas Administrativas, Gerenciamento de Reprodução Automática e desabilitar o item Reprodução Automática de mídia removível.
+D) Programas Padrão, Alterar configurações de Reprodução Automática e desabilitar o item Usar Reprodução Automática em todas as mídias e dispositivos.
+E) Programas e Recursos, Ativar ou desativar recursos do Windows e desabilitar o item Reprodução Automática em todas as mídias e dispositivos.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Noções de Informática | gabarito: D | anulada: false
+ENUNCIADO: Atualmente, o acesso à internet é realizado por meio de uma estrutura composta tipicamente por um provedor de acesso à internet, um Modem/roteador de acesso ao provedor, um AccessPoint/roteador sem fio Wi-Fi (802.11g) e um computador portátil. Com relação à comunicação Wi-Fi, é correto afirmar que
+A) utilizar o WEP é mais seguro que a comunicação por cabo de par trançado.
+B) permite o acesso à internet, mas não à intranet.
+C) possui velocidade de transmissão maior que um cabo de par trançado Categoria 5.
+D) opera na frequência de 2,4 GHz, ou seja, micro-ondas.
+E) opera na mesma frequência dos telefones sem fio, ou seja, 900 MHz.
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Noções de Informática | gabarito: B | anulada: false
+ENUNCIADO: O navegador para a internet Google Chrome, em sua versão mais atual, está instalado no disco C: de um computador com sistema operacional Windows 7. Ao fazer um download de um arquivo utilizando o Chrome, por padrão, o arquivo será armazenado na pasta:
+A) C:\Área de Trabalho\<nome de usuário>\Downloads.
+B) C:\Usuários\<nome de usuário>\Downloads.
+C) C:\<nome de usuário>\Área de Trabalho\Downloads.
+D) C:/home/<nome de usuário>/Downloads.
+E) C:\<nome de usuário>\Documentos\Downloads.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Lei estadual que institua região metropolitana constituída por agrupamento de municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum, será
+A) incompatível com a Constituição Federal, por se tratar de matéria de competência legislativa privativa da União.
+B) compatível com a Constituição Federal, desde que se trate de lei complementar.
+C) incompatível com a Constituição Federal, por se tratar de matéria de competência legislativa privativa dos Municípios.
+D) compatível com a Constituição Federal, por se tratar de matéria de competência legislativa concorrente de União, Estados e Distrito Federal.
+E) compatível com a Constituição Federal, desde que haja lei complementar federal que autorize os Estados a legislarem sobre a matéria.
+assunto: Direito Constitucional | tema_fino: organização do Estado (região metropolitana) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: A realização de reunião de pessoas, em via pública, para manifestar apoio ou repúdio à adoção de determinada política pública, é assegurada pela Constituição Federal, desde que
+A) pacífica, sem armas e que não frustre outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente, não dependendo de autorização.
+B) pacífica e sem armas, mediante autorização prévia da autoridade competente.
+C) para fins lícitos, vedada a de caráter paramilitar, sendo ademais vedada a interferência estatal em seu funcionamento.
+D) haja lei municipal que autorize a realização de reuniões no local escolhido.
+E) pacífica, sem armas e realizada durante o dia, mediante autorização judicial.
+assunto: Direito Constitucional | tema_fino: direitos e garantias fundamentais (direito de reunião) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

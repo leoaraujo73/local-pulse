@@ -1,0 +1,196 @@
+LOTE lote-53 — Maranhão 2º edital (FCC) — Analista Previdenciário – Administrativa/Economia (bloco comum)
+20 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "MANAUSPREV"; cargo "Analista Previdenciário – Administrativa/Economia (bloco comum)"; ano e concurso_ano 2021; esfera Municipal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: E, B, A, D, E, B, D, B, A, C, C, B, A, C, E, C, B, B, C, A
+
+
+Q1 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Eduardo Giannetti. A ciência destrói o seu passado. Os clássicos da literatura científica, como os tratados hipocráticos, o Le Monde de Descartes ou a Philosophia Botanica de Lineu, foram obras que marcaram época, mas que a passagem do tempo reduziu à condição de peças de antiquário e objeto de interesse restrito a especialistas em história da ciência. Nenhum cientista que se preze aprende o seu ofício destrinchando os clássicos de sua disciplina. Com a filosofia é diferente. Os clássicos da literatura filosófica, como os diálogos platônicos, as Meditações de Descartes ou o Leviatã de Hobbes, são obras que parecem dotadas do dom da eterna juventude. Embora também se prestem à lupa antiquária do historiador de ideias, elas conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações. A filosofia, como a arte, não enterra o seu passado. A diferença, é certo, resulta em parte da ausência de um critério bem definido de progresso na história da filosofia. Mas não é só. A consciência da nossa ignorância cresce de mãos dadas com o avanço do saber científico. Como observa com certa malícia Adam Smith na Teoria dos Sentimentos Morais, ao comentar a dificuldade de refutar conclusivamente teorias no campo da ética, a progressividade das ciências naturais também reflete a sua maior vulnerabilidade e propensão ao erro. (GIANNETTI, Eduardo. O elogio do vira-lata e outros ensaios. São Paulo: Companhia das Letras, 2018)
+ENUNCIADO: De acordo com o autor,
+A) a diferença entre ciência e filosofia restringe-se à ausência de um critério bem fundamentado do que seja progresso.
+B) a ausência de um critério bem definido do que seja progresso acabou por extrapolar o âmbito da filosofia, contaminando a literatura científica.
+C) a literatura filosófica, ao assumir de forma irrestrita a ideia de progressividade, acabou por alcançar o rigor e a consistência característicos da ciência.
+D) o avanço do saber científico acabará por resgatar a contribuição decisiva dos clássicos da literatura científica.
+E) a ausência de uma concepção rigorosa de progressividade no âmbito da filosofia é uma razão pela qual obras filosóficas parecem resistir à passagem do tempo.
+assunto: Interpretação de texto | tema_fino: Interpretação de texto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Eduardo Giannetti. A ciência destrói o seu passado. Os clássicos da literatura científica, como os tratados hipocráticos, o Le Monde de Descartes ou a Philosophia Botanica de Lineu, foram obras que marcaram época, mas que a passagem do tempo reduziu à condição de peças de antiquário e objeto de interesse restrito a especialistas em história da ciência. Nenhum cientista que se preze aprende o seu ofício destrinchando os clássicos de sua disciplina. Com a filosofia é diferente. Os clássicos da literatura filosófica, como os diálogos platônicos, as Meditações de Descartes ou o Leviatã de Hobbes, são obras que parecem dotadas do dom da eterna juventude. Embora também se prestem à lupa antiquária do historiador de ideias, elas conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações. A filosofia, como a arte, não enterra o seu passado. A diferença, é certo, resulta em parte da ausência de um critério bem definido de progresso na história da filosofia. Mas não é só. A consciência da nossa ignorância cresce de mãos dadas com o avanço do saber científico. Como observa com certa malícia Adam Smith na Teoria dos Sentimentos Morais, ao comentar a dificuldade de refutar conclusivamente teorias no campo da ética, a progressividade das ciências naturais também reflete a sua maior vulnerabilidade e propensão ao erro. (GIANNETTI, Eduardo. O elogio do vira-lata e outros ensaios. São Paulo: Companhia das Letras, 2018)
+ENUNCIADO: Embora também se prestem à lupa antiquária do historiador de ideias, elas conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações. (2 parágrafo) Considerando o contexto, este trecho pode ser reescrito, sem prejuízo para o seu sentido, do seguinte modo:
+A) As obras científicas, por se prestarem também à lupa antiquária do historiador de ideias, conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações.
+B) As obras filosóficas, ainda que também se prestem à lupa antiquária do historiador de ideias, conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações.
+C) As ideias do historiador, não obstante também se prestem à sua lupa antiquária, conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações.
+D) As obras científicas, posto que também se prestam à lupa antiquária do historiador de ideias, conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações.
+E) As obras filosóficas, na medida em que também se prestam à lupa antiquária do historiador de ideias, conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações.
+assunto: Gramática | tema_fino: reescrita e correção | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Eduardo Giannetti. A ciência destrói o seu passado. Os clássicos da literatura científica, como os tratados hipocráticos, o Le Monde de Descartes ou a Philosophia Botanica de Lineu, foram obras que marcaram época, mas que a passagem do tempo reduziu à condição de peças de antiquário e objeto de interesse restrito a especialistas em história da ciência. Nenhum cientista que se preze aprende o seu ofício destrinchando os clássicos de sua disciplina. Com a filosofia é diferente. Os clássicos da literatura filosófica, como os diálogos platônicos, as Meditações de Descartes ou o Leviatã de Hobbes, são obras que parecem dotadas do dom da eterna juventude. Embora também se prestem à lupa antiquária do historiador de ideias, elas conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações. A filosofia, como a arte, não enterra o seu passado. A diferença, é certo, resulta em parte da ausência de um critério bem definido de progresso na história da filosofia. Mas não é só. A consciência da nossa ignorância cresce de mãos dadas com o avanço do saber científico. Como observa com certa malícia Adam Smith na Teoria dos Sentimentos Morais, ao comentar a dificuldade de refutar conclusivamente teorias no campo da ética, a progressividade das ciências naturais também reflete a sua maior vulnerabilidade e propensão ao erro. (GIANNETTI, Eduardo. O elogio do vira-lata e outros ensaios. São Paulo: Companhia das Letras, 2018)
+ENUNCIADO: Considerando o contexto em que se insere, está empregada em sentido depreciativo a seguinte expressão:
+A) peças de antiquário (1 parágrafo).
+B) espíritos vivos (2 parágrafo).
+C) dom da eterna juventude (2 parágrafo).
+D) novas gerações (2 parágrafo).
+E) campo da ética (3 parágrafo).
+assunto: Vocabulário | tema_fino: sentido contextual | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Eduardo Giannetti. A ciência destrói o seu passado. Os clássicos da literatura científica, como os tratados hipocráticos, o Le Monde de Descartes ou a Philosophia Botanica de Lineu, foram obras que marcaram época, mas que a passagem do tempo reduziu à condição de peças de antiquário e objeto de interesse restrito a especialistas em história da ciência. Nenhum cientista que se preze aprende o seu ofício destrinchando os clássicos de sua disciplina. Com a filosofia é diferente. Os clássicos da literatura filosófica, como os diálogos platônicos, as Meditações de Descartes ou o Leviatã de Hobbes, são obras que parecem dotadas do dom da eterna juventude. Embora também se prestem à lupa antiquária do historiador de ideias, elas conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações. A filosofia, como a arte, não enterra o seu passado. A diferença, é certo, resulta em parte da ausência de um critério bem definido de progresso na história da filosofia. Mas não é só. A consciência da nossa ignorância cresce de mãos dadas com o avanço do saber científico. Como observa com certa malícia Adam Smith na Teoria dos Sentimentos Morais, ao comentar a dificuldade de refutar conclusivamente teorias no campo da ética, a progressividade das ciências naturais também reflete a sua maior vulnerabilidade e propensão ao erro. (GIANNETTI, Eduardo. O elogio do vira-lata e outros ensaios. São Paulo: Companhia das Letras, 2018)
+ENUNCIADO: Considere os seguintes trechos do texto. I. Nenhum cientista que se preze aprende o seu ofício destrinchando os clássicos de sua disciplina. (1o parágrafo) II. Embora também se prestem à lupa antiquária do historiador de ideias, elas conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações. (2 parágrafo) III. A filosofia, como a arte, não enterra o seu passado. (2o parágrafo) IV. A consciência da nossa ignorância cresce de mãos dadas com o avanço do saber científico. (3o parágrafo) Estão empregadas em sentido figurado as expressões sublinhadas em
+A) I e II, apenas.
+B) I e III, apenas.
+C) II e IV, apenas.
+D) II, III e IV, apenas.
+E) I, II, III e IV.
+assunto: Gramática | tema_fino: semântica | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Eduardo Giannetti. A ciência destrói o seu passado. Os clássicos da literatura científica, como os tratados hipocráticos, o Le Monde de Descartes ou a Philosophia Botanica de Lineu, foram obras que marcaram época, mas que a passagem do tempo reduziu à condição de peças de antiquário e objeto de interesse restrito a especialistas em história da ciência. Nenhum cientista que se preze aprende o seu ofício destrinchando os clássicos de sua disciplina. Com a filosofia é diferente. Os clássicos da literatura filosófica, como os diálogos platônicos, as Meditações de Descartes ou o Leviatã de Hobbes, são obras que parecem dotadas do dom da eterna juventude. Embora também se prestem à lupa antiquária do historiador de ideias, elas conseguem de algum modo driblar o tempo e falar diretamente aos espíritos vivos das novas gerações. A filosofia, como a arte, não enterra o seu passado. A diferença, é certo, resulta em parte da ausência de um critério bem definido de progresso na história da filosofia. Mas não é só. A consciência da nossa ignorância cresce de mãos dadas com o avanço do saber científico. Como observa com certa malícia Adam Smith na Teoria dos Sentimentos Morais, ao comentar a dificuldade de refutar conclusivamente teorias no campo da ética, a progressividade das ciências naturais também reflete a sua maior vulnerabilidade e propensão ao erro. (GIANNETTI, Eduardo. O elogio do vira-lata e outros ensaios. São Paulo: Companhia das Letras, 2018)
+ENUNCIADO: Nenhum cientista que se preze aprende o seu ofício destrinchando os clássicos de sua disciplina. (1 parágrafo) O termo a que o pronome relativo da frase acima se refere é:
+A) obras.
+B) época.
+C) especialistas.
+D) ciência.
+E) cientista.
+assunto: Gramática | tema_fino: pronome | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: A beleza total A beleza de Gertrudes fascinava todo mundo e a própria Gertrudes. Os espelhos pasmavam diante de seu rosto, recusando-se a refletir as pessoas da casa e muito menos as visitas. Não ousavam abranger o corpo inteiro de Gertrudes. Era impossível, de tão belo, e o espelho do banheiro, que se atreveu a isto, partiu-se em mil estilhaços. A moça já não podia sair à rua, pois os veículos paravam à revelia dos condutores, e estes, por sua vez, perdiam toda a capacidade de ação. Houve um engarrafamento monstro, que durou uma semana, embora Gertrudes houvesse voltado logo para casa. O Senado aprovou lei de emergência, proibindo Gertrudes de chegar à janela. A moça vivia confinada num salão em que só penetrava sua mãe, pois o mordomo se suicidara com uma foto de Gertrudes sobre o peito. Gertrudes não podia fazer nada. Nascera assim, este era o seu destino fatal: a extrema beleza. E era feliz, sabendo-se incomparável. Por falta de ar puro, acabou sem condições de vida, e um dia cerrou os olhos para sempre. Sua beleza saiu do corpo e ficou pairando, imortal. O corpo já então enfezado de Gertrudes foi recolhido ao jazigo, e a beleza de Gertrudes continuou cintilando no salão fechado a sete chaves. (ANDRADE, Carlos Drummond de. Contos plausíveis. São Paulo: Companhia das Letras, 2012)
+ENUNCIADO: No conto, o narrador caracteriza a postura de Gertrudes em relação à própria beleza como
+A) apática.
+B) resignada.
+C) melancólica.
+D) ressentida.
+E) desiludida.
+assunto: Interpretação de texto | tema_fino: Interpretação de texto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: A beleza total A beleza de Gertrudes fascinava todo mundo e a própria Gertrudes. Os espelhos pasmavam diante de seu rosto, recusando-se a refletir as pessoas da casa e muito menos as visitas. Não ousavam abranger o corpo inteiro de Gertrudes. Era impossível, de tão belo, e o espelho do banheiro, que se atreveu a isto, partiu-se em mil estilhaços. A moça já não podia sair à rua, pois os veículos paravam à revelia dos condutores, e estes, por sua vez, perdiam toda a capacidade de ação. Houve um engarrafamento monstro, que durou uma semana, embora Gertrudes houvesse voltado logo para casa. O Senado aprovou lei de emergência, proibindo Gertrudes de chegar à janela. A moça vivia confinada num salão em que só penetrava sua mãe, pois o mordomo se suicidara com uma foto de Gertrudes sobre o peito. Gertrudes não podia fazer nada. Nascera assim, este era o seu destino fatal: a extrema beleza. E era feliz, sabendo-se incomparável. Por falta de ar puro, acabou sem condições de vida, e um dia cerrou os olhos para sempre. Sua beleza saiu do corpo e ficou pairando, imortal. O corpo já então enfezado de Gertrudes foi recolhido ao jazigo, e a beleza de Gertrudes continuou cintilando no salão fechado a sete chaves. (ANDRADE, Carlos Drummond de. Contos plausíveis. São Paulo: Companhia das Letras, 2012)
+ENUNCIADO: O termo que qualifica o substantivo, conferindo a ele ideia de inexorabilidade, compõe a seguinte expressão:
+A) beleza total (título).
+B) capacidade de ação (2 parágrafo).
+C) lei de emergência (3 parágrafo).
+D) destino fatal (4 parágrafo).
+E) extrema beleza (4 parágrafo).
+assunto: Gramática | tema_fino: classes gramaticais | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: A beleza total A beleza de Gertrudes fascinava todo mundo e a própria Gertrudes. Os espelhos pasmavam diante de seu rosto, recusando-se a refletir as pessoas da casa e muito menos as visitas. Não ousavam abranger o corpo inteiro de Gertrudes. Era impossível, de tão belo, e o espelho do banheiro, que se atreveu a isto, partiu-se em mil estilhaços. A moça já não podia sair à rua, pois os veículos paravam à revelia dos condutores, e estes, por sua vez, perdiam toda a capacidade de ação. Houve um engarrafamento monstro, que durou uma semana, embora Gertrudes houvesse voltado logo para casa. O Senado aprovou lei de emergência, proibindo Gertrudes de chegar à janela. A moça vivia confinada num salão em que só penetrava sua mãe, pois o mordomo se suicidara com uma foto de Gertrudes sobre o peito. Gertrudes não podia fazer nada. Nascera assim, este era o seu destino fatal: a extrema beleza. E era feliz, sabendo-se incomparável. Por falta de ar puro, acabou sem condições de vida, e um dia cerrou os olhos para sempre. Sua beleza saiu do corpo e ficou pairando, imortal. O corpo já então enfezado de Gertrudes foi recolhido ao jazigo, e a beleza de Gertrudes continuou cintilando no salão fechado a sete chaves. (ANDRADE, Carlos Drummond de. Contos plausíveis. São Paulo: Companhia das Letras, 2012)
+ENUNCIADO: O narrador recorre a um eufemismo no seguinte trecho:
+A) Os espelhos pasmavam diante de seu rosto (1 parágrafo)
+B) um dia cerrou os olhos para sempre (4 parágrafo)
+C) partiu-se em mil estilhaços (1 parágrafo)
+D) os veículos paravam à revelia dos condutores (2 parágrafo)
+E) o mordomo se suicidara com uma foto (3 parágrafo)
+assunto: Interpretação de texto | tema_fino: Interpretação de texto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: A beleza total A beleza de Gertrudes fascinava todo mundo e a própria Gertrudes. Os espelhos pasmavam diante de seu rosto, recusando-se a refletir as pessoas da casa e muito menos as visitas. Não ousavam abranger o corpo inteiro de Gertrudes. Era impossível, de tão belo, e o espelho do banheiro, que se atreveu a isto, partiu-se em mil estilhaços. A moça já não podia sair à rua, pois os veículos paravam à revelia dos condutores, e estes, por sua vez, perdiam toda a capacidade de ação. Houve um engarrafamento monstro, que durou uma semana, embora Gertrudes houvesse voltado logo para casa. O Senado aprovou lei de emergência, proibindo Gertrudes de chegar à janela. A moça vivia confinada num salão em que só penetrava sua mãe, pois o mordomo se suicidara com uma foto de Gertrudes sobre o peito. Gertrudes não podia fazer nada. Nascera assim, este era o seu destino fatal: a extrema beleza. E era feliz, sabendo-se incomparável. Por falta de ar puro, acabou sem condições de vida, e um dia cerrou os olhos para sempre. Sua beleza saiu do corpo e ficou pairando, imortal. O corpo já então enfezado de Gertrudes foi recolhido ao jazigo, e a beleza de Gertrudes continuou cintilando no salão fechado a sete chaves. (ANDRADE, Carlos Drummond de. Contos plausíveis. São Paulo: Companhia das Letras, 2012)
+ENUNCIADO: O narrador relata uma série de eventos ocorridos no passado. Um evento anterior a esse tempo passado está indicado pela forma verbal sublinhada em
+A) A moça vivia confinada num salão em que só penetrava sua mãe, pois o mordomo se suicidara com uma foto de Gertrudes sobre o peito. (3 parágrafo)
+B) A beleza de Gertrudes fascinava todo mundo e a própria Gertrudes. (1 parágrafo)
+C) Era impossível, de tão belo, e o espelho do banheiro, que se atreveu a isto, partiu-se em mil estilhaços. (1 parágrafo)
+D) A moça já não podia sair à rua, pois os veículos paravam à revelia dos condutores, e estes, por sua vez, perdiam toda a capacidade de ação. (2 parágrafo)
+E) Por falta de ar puro, acabou sem condições de vida, e um dia cerrou os olhos para sempre. (4 parágrafo)
+assunto: Gramática | tema_fino: verbo e flexão | tipo_distrator: ABSOLUTO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: A beleza total A beleza de Gertrudes fascinava todo mundo e a própria Gertrudes. Os espelhos pasmavam diante de seu rosto, recusando-se a refletir as pessoas da casa e muito menos as visitas. Não ousavam abranger o corpo inteiro de Gertrudes. Era impossível, de tão belo, e o espelho do banheiro, que se atreveu a isto, partiu-se em mil estilhaços. A moça já não podia sair à rua, pois os veículos paravam à revelia dos condutores, e estes, por sua vez, perdiam toda a capacidade de ação. Houve um engarrafamento monstro, que durou uma semana, embora Gertrudes houvesse voltado logo para casa. O Senado aprovou lei de emergência, proibindo Gertrudes de chegar à janela. A moça vivia confinada num salão em que só penetrava sua mãe, pois o mordomo se suicidara com uma foto de Gertrudes sobre o peito. Gertrudes não podia fazer nada. Nascera assim, este era o seu destino fatal: a extrema beleza. E era feliz, sabendo-se incomparável. Por falta de ar puro, acabou sem condições de vida, e um dia cerrou os olhos para sempre. Sua beleza saiu do corpo e ficou pairando, imortal. O corpo já então enfezado de Gertrudes foi recolhido ao jazigo, e a beleza de Gertrudes continuou cintilando no salão fechado a sete chaves. (ANDRADE, Carlos Drummond de. Contos plausíveis. São Paulo: Companhia das Letras, 2012)
+ENUNCIADO: A frase que pode ser transposta para a voz passiva está em:
+A) Os espelhos pasmavam diante de seu rosto (1 parágrafo).
+B) A moça já não podia sair à rua (2 parágrafo).
+C) O Senado aprovou lei de emergência (3 parágrafo).
+D) os veículos paravam à revelia dos condutores (2 parágrafo).
+E) o mordomo se suicidara com uma foto de Gertrudes (3 parágrafo).
+assunto: Gramática | tema_fino: verbo e flexão | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: A beleza total A beleza de Gertrudes fascinava todo mundo e a própria Gertrudes. Os espelhos pasmavam diante de seu rosto, recusando-se a refletir as pessoas da casa e muito menos as visitas. Não ousavam abranger o corpo inteiro de Gertrudes. Era impossível, de tão belo, e o espelho do banheiro, que se atreveu a isto, partiu-se em mil estilhaços. A moça já não podia sair à rua, pois os veículos paravam à revelia dos condutores, e estes, por sua vez, perdiam toda a capacidade de ação. Houve um engarrafamento monstro, que durou uma semana, embora Gertrudes houvesse voltado logo para casa. O Senado aprovou lei de emergência, proibindo Gertrudes de chegar à janela. A moça vivia confinada num salão em que só penetrava sua mãe, pois o mordomo se suicidara com uma foto de Gertrudes sobre o peito. Gertrudes não podia fazer nada. Nascera assim, este era o seu destino fatal: a extrema beleza. E era feliz, sabendo-se incomparável. Por falta de ar puro, acabou sem condições de vida, e um dia cerrou os olhos para sempre. Sua beleza saiu do corpo e ficou pairando, imortal. O corpo já então enfezado de Gertrudes foi recolhido ao jazigo, e a beleza de Gertrudes continuou cintilando no salão fechado a sete chaves. (ANDRADE, Carlos Drummond de. Contos plausíveis. São Paulo: Companhia das Letras, 2012)
+ENUNCIADO: As palavras podem mudar de classe gramatical sem sofrer modificação em sua forma. A este processo de enriquecimento vocabular pela mudança de classe das palavras dá-se o nome de derivação imprópria. (Celso Cunha. Gramática essencial, 2013. Adaptado.) Verifica-se um exemplo de derivação imprópria no seguinte trecho:
+A) Não ousavam abranger o corpo inteiro (1 parágrafo).
+B) A moça já não podia sair à rua (2 parágrafo).
+C) Houve um engarrafamento monstro (2 parágrafo).
+D) A moça vivia confinada num salão (3 parágrafo).
+E) Sua beleza saiu do corpo (4 parágrafo).
+assunto: Gramática | tema_fino: classes gramaticais | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: O cronista dirige-se explicitamente a seu leitor no seguinte trecho:
+A) Ora, conquanto não se achem as vidas perdidas, importa conhecer as causas da perda, quando escapam à ação da lei ou da autoridade. (2 parágrafo)
+B) Não sei se te lembras do acontecimento: tais são os casos de sangue destes dias que é natural vir o fastio e ir-se a memóo ria. (2 parágrafo)
+C) Vou dar-te a última prova de amizade... É impossível mais tolerar a vida por tua causa; deixando eu de existir, você deixa de sofrer. (3 parágrafo)
+D) Você é uma mocinha de dezesseis anos, vizinha, dizem que bonita, amiga da morta. (3 parágrafo)
+E) Os tempos, desde a antiguidade, têm ouvido suspiros desses, mas não são últimos. (5 parágrafo)
+assunto: Interpretação de texto | tema_fino: Interpretação de texto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: Retoma uma expressão mencionada anteriormente no texto o termo sublinhado em:
+A) nem sempre se sabe quem é que as leva (2 parágrafo).
+B) importa conhecer as causas da perda (2 parágrafo).
+C) a filha aprendia a fazer flores (2 parágrafo).
+D) ainda que a pessoa fosse pobre (3 parágrafo).
+E) esta amiga que se mata para que a outra não padeça (4 parágrafo).
+assunto: Interpretação de texto | tema_fino: Interpretação de texto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: Considere os seguintes trechos da crônica. I. Não tenho perdido nada, nem por furto, nem por outra via; deixo de recorrer aos préstimos do anunciante, mas aproveito esta coluna para recomendá-los aos meus amigos e leitores. (1 parágrafo) II. Os tempos, desde a antiguidade, têm ouvido suspiros desses, mas não são últimos. Que a morte de uma trouxesse a da outra, voluntária e terrível, não seria comum, mas confirmaria a amizade. (5 parágrafo) III. Quem eu quisera ouvir sobre isto era o ex-secreta de Londres e de New York, onde a polícia pode ser que penetre além do delito e suas provas, e passeie na alma da gente, como tu, por tua casa. (5 parágrafo) Verifica-se o emprego de vírgula para assinalar a elipse de um verbo em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+assunto: Gramática | tema_fino: pontuação | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: Em Ora, conquanto não se achem as vidas perdidas, importa conhecer as causas da perda, quando escapam à ação da lei ou da autoridade. (2 parágrafo), a oração sublinhada expressa, em relação à oração que a sucede, ideia de
+A) condição.
+B) consequência.
+C) causa.
+D) proporção.
+E) concessão.
+assunto: Interpretação de texto | tema_fino: Interpretação de texto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Raciocínio Lógico-Matemático | gabarito: C | anulada: false
+ENUNCIADO: Ao longo de um mês, uma vinícola produz seis lotes de um vinho. Os lotes são numerados sequencialmente de 1 a 6, conforme vão sendo fabricados, o que quer dizer que o primeiro a ser fabricado é o lote 1, depois o lote 2 e assim sucessivamente até o lote 6. Para a venda dos lotes, o setor responsável deve sempre vender primeiro os lotes em estoque que foram fabricados mais recentemente. Se os seis lotes foram vendidos nesse mês, uma ordem das vendas que NÃO atende às orientações da empresa é 2 − 3 −1 − 4 − 5 − 6
+A) ⎯⎯ ⎯ ⎯ ⎯ ⎯ ⎯ ⎯→ 1− 2 − 3 − 5 − 4 − 6
+B) ⎯⎯ ⎯ ⎯ ⎯ ⎯ ⎯ ⎯→ 1− 3 − 5 − 6 − 2 − 4
+C) ⎯⎯ ⎯ ⎯ ⎯ ⎯ ⎯ ⎯→ 1− 2 − 3 − 4 − 5 − 6
+D) ⎯⎯ ⎯ ⎯ ⎯ ⎯ ⎯ ⎯→ 6 − 5 − 4 − 3 − 2 −1
+E) ⎯⎯ ⎯ ⎯ ⎯ ⎯ ⎯ ⎯→
+assunto: Sequências e padrões | tema_fino: Sequências e padrões | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Raciocínio Lógico-Matemático | gabarito: B | anulada: false
+ENUNCIADO: O algarismo da unidade de milhar do resultado da potência ( 777 ...77    ) 2 é igual a 100 a lg arismos
+A) 9.
+B) 1.
+C) 3.
+D) 7.
+E) 0.
+assunto: Aritmética | tema_fino: Aritmética | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Raciocínio Lógico-Matemático | gabarito: B | anulada: false
+ENUNCIADO: Considerando que a proposição “Todos os advogados já leram a Constituição” seja verdadeira, Rui conclui que: I. se André leu a Constituição, então ele é advogado; II. se Bernardo não leu a constituição, então ele não é advogado; III. se Cléber não é advogado, então ele não leu a constituição. Das conclusões de Rui, APENAS
+A) I está correta.
+B) II está correta.
+C) III está correta.
+D) I e III estão corretas.
+E) II e III estão corretas.
+assunto: Lógica proposicional | tema_fino: Lógica proposicional | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Raciocínio Lógico-Matemático | gabarito: C | anulada: false
+ENUNCIADO: Um fabricante vende, à vista, um grande rolo de fio elétrico para um comerciante por R$ 1.800,00 com a garantia de que o comerciante poderia devolver o que não conseguisse vender no prazo de um mês recuperando o valor correspondente ao fio 19 devolvido. No mês vigente da transação, o comerciante conseguiu vender do que havia comprado, tendo faturado 20 R$ 1.983,60 por essa venda. Com a devolução da quantidade de fio que não conseguiu vender e considerando efetivamente apenas o valor que ele gastou com o fio, após feita a devolução, e o valor da venda, o comerciante teve um lucro total na operação de compra e venda do fio elétrico de
+A) 12%.
+B) 15%.
+C) 16%.
+D) 18%.
+E) 19%.
+assunto: Matemática | tema_fino: problemas de idade | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Raciocínio Lógico-Matemático | gabarito: A | anulada: false
+ENUNCIADO: O segurança do bloco A de uma empresa precisa registrar sua digital em um equipamento de 16 em 16 minutos. Nesse mesmo equipamento, o segurança do bloco B precisa registrar sua digital de 48 em 48 minutos. Se os dois seguranças registraram juntos suas digitais às 9h15 e terminam seu expediente de trabalho às 16h30, o último horário do expediente que eles irão registrar juntos suas digitais no equipamento será às
+A) 16h27.
+B) 15h55.
+C) 16h11.
+D) 16h19.
+E) 15h39.
+assunto: Aritmética | tema_fino: MMC/MDC | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 

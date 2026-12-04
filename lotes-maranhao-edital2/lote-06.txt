@@ -1,0 +1,50 @@
+LOTE lote-06 — Maranhão 2º edital (FCC) — Fiscal Estadual Agropecuário – Engenheiro Florestal
+5 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Fiscal Estadual Agropecuário – Engenheiro Florestal"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, B, B, E, D
+
+
+Q56 | Defesa Agropecuária – Engenharia Florestal | gabarito: D | anulada: false
+ENUNCIADO: A Portaria MAPA n 1.177, de 22 de dezembro de 2014, estabelece em seu artigo 11-A: Ficam priorizadas as análises técnicas dos pleitos dos produtos agrotóxicos e afins aplicáveis no controle, supressão ou erradicação da praga Helicoverpa armigera enquanto vigente a emergência fitossanitária. No âmbito da referida Portaria, há a necessidade de requerer a habilitação para controle emergencial da praga quarentenária, no uso do agrotóxico com o ingrediente ativo
+A) Chlorantraniliprole.
+B) Indoxacarb.
+C) Chlorfenapyr.
+D) Emamectin Benzoate.
+E) Bacillus thuringiensis.
+assunto: Fitossanidade | tema_fino: Helicoverpa armigera (uso emergencial) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Defesa Agropecuária – Engenharia Florestal | gabarito: B | anulada: false
+ENUNCIADO: A Portaria MAPA n 1.177, de 22 de dezembro de 2014 estabelece normas para o uso emergencial de agrotóxicos para controle, supressão ou erradicação da praga Helicoverpa armigera. A autorização de uso emergencial destes agrotóxicos deve obedecer às várias etapas, sendo correto afirmar:
+A) Comprovar registro do produto em pelo menos 3 países membros da Organização para Cooperação e Desenvolvimento Econômico.
+B) As empresas interessadas em importar produtos para atender às necessidades do estado de emergência fitossanitária poderão requerer, paralelamente, junto ao setor competente da Secretaria de Defesa Agropecuária − DAS do Ministério da Agricultura, Pecuária e Abastecimento − MAPA, a solicitação emergencial temporária para importação do produto de interesse.
+C) Para adquirir o produto e prescrever a aplicação do produto, o Responsável Técnico deve entregar à empresa autorizada a comercializar o produto uma segunda via do pedido de habilitação, uma cópia do comunicado e apresentar, em duas vias, prescrição de uso dos produtos indicados na referida Portaria.
+D) Elaborar um plano de segurança e controle no transporte, armazenamento, aplicação e eliminação de resíduos e sobras ao final da vigência do estado de emergência fitossanitária, e destinação final das embalagens vazias, devidamente aprovado pelo Órgão Estadual ou Distrital de Defesa Agropecuária.
+E) Responsabilidade da Vigilância fitossanitária para realização dos levantamentos para detecção, delimitação e monitoramento das pragas quarentenárias presentes, delimitando a área de ocorrência e a sua importância econômica.
+assunto: Fitossanidade | tema_fino: Helicoverpa armigera (uso emergencial) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Defesa Agropecuária – Engenharia Florestal | gabarito: B | anulada: false
+ENUNCIADO: A Portaria n 165, de 23 de março de 2012 classifica o fungo Fusarium guttiforme, tendo o abacaxizeiro seu principal hospedeiro como praga prioritária para o Estado
+A) do Paraná.
+B) do Maranhão.
+C) de Santa Catarina.
+D) do Espírito Santo.
+E) do Sergipe.
+assunto: Fitossanidade | tema_fino: fusariose do abacaxi | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Defesa Agropecuária – Engenharia Florestal | gabarito: E | anulada: false
+ENUNCIADO: De acordo com o Decreto Estadual n 23.118, de 29 de maio de 2007, que regulamente a Lei n 8.521, de 30 de novembro de 2006, considere: I. O manejo integrado é um conjunto de práticas agronômicas baseadas no manejo das populações de pragas, patógenos e plantas invasoras. II. As práticas agronômicas do manejo integrado visam minimizar a utilização de agrotóxico, manter a população dos agentes abaixo do nível de dano econômico. III. As práticas agronômicas do manejo buscam viabilizar a conservação do equilíbrio do agroecossistema, com maior produção e menor custo. IV. O manejo integrado é feito, exclusivamente, no pós-colheita para maximizar os benefícios do agrotóxico. V. O manejo integrado é um conjunto de práticas agrárias que procura distribuir melhor as embalagens e resíduos de fertilizantes. Está correto o que se afirma APENAS em
+A) II e V.
+B) I e II.
+C) I e III.
+D) IV e V.
+E) I, II e III.
+assunto: Fitossanidade | tema_fino: manejo integrado de pragas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Defesa Agropecuária – Engenharia Florestal | gabarito: D | anulada: false
+ENUNCIADO: A Portaria AGED-MA n 638, de 19 de agosto de 2011, encontra-se fundamentada no Programa Nacional de Controle da Ferrugem Asiática da Soja, do Ministério da Agricultura, Pecuária e Abastecimento − MAPA, visto que a cultura da soja (Glycine max) apresenta-se como uma atividade socioeconômica de relevância para várias regiões produtivas do estado, embora os focos da praga da Ferrugem Asiática (Phakopsora pachyrhizi) representem um agravo severo na propagação do patógeno, exigindo medidas fitossanitárias, técnicas e administrativas visando a prevenção, controle e erradicação. Deste modo, os produtores autorizados ficam obrigados a seguir, rigorosamente, as medidas de controle da Ferrugem Asiática da Soja estabelecidas oficialmente
+A) pelo Escritório Regional da Agência Estadual de Defesa Agropecuária do Maranhão.
+B) pela Assistência Técnica e Extensão Rural.
+C) pela Agência Estadual de Defesa Agropecuária do Maranhão.
+D) pela Empresa Brasileira de Pesquisa Agropecuária.
+E) pelo Comitê Estadual do Controle da Ferrugem Asiática da Soja.
+assunto: Fitossanidade | tema_fino: ferrugem asiática da soja | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

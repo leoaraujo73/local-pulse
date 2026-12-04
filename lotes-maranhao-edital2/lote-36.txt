@@ -1,0 +1,68 @@
+LOTE lote-36 — Maranhão 2º edital (FCC) — Analista Ambiental – Geoprocessamento
+7 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Geoprocessamento"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: E, C, B, B, E, A, D
+
+
+Q49 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Instantaneous Field of View − IFOV é uma propriedade da
+A) Fotogrametria.
+B) Resolução Espectral.
+C) Resolução Radiométrica.
+D) Estereoscopia.
+E) Resolução Espacial.
+assunto: Geoprocessamento | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Sobre os métodos de classificação digital de imagens em sensoriamento remoto:
+A) O classificador ISODATA é um método de classificação supervisionada.
+B) A classificação supervisionada requer pouca ou nenhuma participação do analista no processo de classificação da imagem.
+C) O classificador ISODATA fundamenta-se no princípio de que todos os agrupamentos encontrados na imagem devem ser compactos, com todos os pixels agrupados em volta da média, ocupando uma região esférica no espaço.
+D) O classificador não supervisionado paralelepípedo tem esse nome porque em um espaço de dados bidimensional (duas bandas), os valores dos pixels de cada classe de treinamento são estimados por um limite superior e um limite inferior de valores digitais, que são identificados como as dimensões das bordas do paralelepípedo.
+E) O classificador por máxima verossimilhança (MaxVer) considera a ponderação das distâncias entre as medianas dos valores dos pixels das classes, utilizando parâmetros estatísticos.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: O Sistema de Informação Geográfica − SIG é uma ferramenta que vem sendo utilizada cada vez mais pelos órgãos públicos e privados, pois permitem trabalhar as informações de forma sistemática e auxiliam na gestão e tomada de decisão, porém NÃO é capaz de
+A) processar e analisar imagens de satélites e mapas analógicos.
+B) executar levantamentos batimétricos.
+C) visualizar e imprimir dados geográficos em vários formatos.
+D) armazenar e analisar dados tabulares e georreferenciados.
+E) gerar mapas a partir de métodos de interpolação.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Sobre arquivos Vetoriais, considere as afirmações abaixo. I. preserva relacionamentos topológicos. II. não perdem qualidade ao serem ampliados. III. não apresenta eficiência de armazenamento quando comparado a arquivos matriciais. IV. é indicado para estudo de redes espaciais. Esta correto o que se afirma APENAS em
+A) II e III.
+B) I, II e IV.
+C) I e II.
+D) I, III e IV.
+E) II, III e IV.
+assunto: Geoprocessamento | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Um especialista em geoprocessamento foi contratado para trabalhar com o software ArcGIS 10.1 em um projeto de mapeamento de Áreas de Preservação Permanente − APP’s ao longo dos cursos de água do Estado do Maranhão. Para isso, ele utilizou uma ferramenta do ArcGIS 10.1 para gerar automaticamente a APP ao longo do curso de água de um rio pequeno. Essa ferramenta é conhecida como
+A) Extract.
+B) Overlay.
+C) Watershed.
+D) Clip.
+E) Buffer.
+assunto: APP (Res. CONAMA 303/2002) | tema_fino: APP (Res. CONAMA 303/2002) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Em uma atividade de mapeamento de um parque público com imagens do satélite LANDSAT 7 com resolução espacial de 30 metros, verificou-se que a área do parque equivale a 5 pixels, ou seja, em m2, é igual a
+A) 4.500.
+B) 900.
+C) 1.800.
+D) 3.600.
+E) 9.000.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Na tabela abaixo, constam 4 pontos com suas respectivas coordenadas coletadas em campo no sistema UTM. Esses pontos se referem a uma área retangular presente em uma zona urbana. Ponto E (m) N (m) P1 651.000 7.844.000 P2 651.000 7.843.000 P3 652.000 7.843.000 P4 652.000 7.844.000 De acordo com a tabela, a área dessa quadra é
+A) 0,5 hectare.
+B) 0,1 hectare.
+C) 10 hectares.
+D) 100 hectares.
+E) 5 hectares.
+assunto: Geoprocessamento e cartografia | tema_fino: Geoprocessamento e cartografia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

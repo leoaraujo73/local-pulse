@@ -1,0 +1,230 @@
+LOTE lote-37 — Maranhão 2º edital (FCC) — Analista Ambiental – Geógrafo
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Geógrafo"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: E, A, C, B, A, D, D, E, A, C, B, C, E, A, C, C, C, B, C, B, E, C, E, A, B
+
+
+Q21 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Considere os mapas e as afirmações abaixo. Os mapas 1, 2, 3 representam as três principais divisões regionais propostas pelo Instituto Brasileiro de Geografia − IBGE ao longo do século XX. Foram oficializadas nos anos de 1942, 1970 e 1990. I. A primeira divisão regional oficial do Brasil de 1942 baseia-se no conceito de grandes regiões naturais utilizando-se de características fisiográficas consideradas mais estáveis ao longo do tempo em comparação às “regiões humanas”. II. A divisão regional de 1970 baseia-se nos processos econômicos. A urbanização do território, as migrações internas, o crescimento demográfico no período pós-guerra, oriundo da metropolização de São Paulo, Rio de Janeiro e de outras capitais de estado tornam muito mais complexa a rede urbana nacional. As “regiões naturais” não mais explicariam um território cada vez mais urbanizado e tecnificado. III. A influência macro-política nacional em 1990 com a ascensão de governos de matriz neoliberal reverte a possibilidade de implementação das conquistas sociais consubstanciadas na Constituição Federal de 1988. As políticas voltadas para a “liberalização da economia”, a ideologia do business, fomentou ainda mais a competitividade territorial e a “guerra dos lugares” na formação socioespacial brasileira. Foram propostas mesorregiões e microrregiões que passaram, então, a ter denominação de geográficas. Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) I e II, apenas.
+E) I, II e III.
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Carl Sauer (1889-1975) é a principal referência no desenvolvimento da Geografia Cultural norte-americana, centrada na denominada Escola de Berkeley, da qual foi o líder. Seus herdeiros são ainda extremamente ativos. Um dos marcos importantes desenvolvido por Sauer remete a crítica ao determinismo ambiental, enfatizando o papel da cultura como determinação, desse modo, substitui o determinismo ambiental pelo determinismo cultural, que pode ser entendido como
+A) o conjunto de criações humanas que desempenha papel de determinação, podendo a cultura ser vista como entidade supraorgânica.
+B) a cultura como única e o seu desenvolvimento reprodutível, ou seja uma perspectiva calcada no historicismo.
+C) o conjunto de significados elaborados e reelaborados pelos diferentes grupos sociais a respeito das diversas esferas da vida.
+D) a cultura como um contexto, isto é, reflexo, meio e condição das diferenças socioculturais, não sendo nem determinante nem determinada.
+E) a cultura não se enquadra nem na perspectiva historicista de evolução, nem em um modelo evolucionista no qual todos os grupos reproduzem as mesmas etapas.
+assunto: Geografia cultural | tema_fino: Geografia cultural | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Segundo o Estatuto da Cidade,
+A) cabe aos municípios a integração da gestão de recursos hídricos com a gestão ambiental e a avaliação de impactos ambientais.
+B) o plano diretor deve promover, de forma participativa, a elaboração e implantação das diretrizes envolvendo ações de diagnóstico, monitoramento e controle ambiental, visando integrar o poder público, a sociedade organizada e a iniciativa privada.
+C) o plano diretor, aprovado pela Câmara Municipal, obrigatório para cidades com mais de vinte mil habitantes, é o instrumento básico da política de desenvolvimento e de expansão urbana.
+D) o planejamento urbano deve promover a harmonização com as políticas públicas de ordenamento territorial e desenvolvimento regional sustentável.
+E) a educação ambiental deve ser uma política específica dos municípios para desenvolver o ordenamento territorial urbano.
+assunto: Estatuto da Cidade e planejamento urbano | tema_fino: Estatuto da Cidade e planejamento urbano | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: São áreas com alto potencial social. Estão dotadas de infraestrutura suficiente para o desenvolvimento das atividades agrícolas, agropecuárias, florestais, industriais e minerárias consolidadas, sobretudo atendidas por vias de acesso e escoamento da produção consolidada. O custo de oportunidade da preservação da vegetação nativa se tornou excessivamente elevado para garantir a conservação destas áreas fora das APP’s ou reserva legal. A aptidão agrícola predominantemente é considerada boa. Apresenta vulnerabilidade natural à erosão predominantemente baixa. (http://www.seplan.ma.gov.br/) As diretrizes compatíveis com a vulnerabilidade natural a erosão considerando as características descritas na zona do Macrozoneamento Ecológico e Econômico do Estado do Maranhão são:
+A) Áreas prioritárias para estudos complementares e mais detalhados para avaliação mais criteriosa das características socioeconômicas e ecológicas, e subsídio a destinação mais adequada desta área.
+B) Desenvolvimento das atividades primárias nas áreas desmatadas ou convertidas para outros usos agropecuário ou agrícola, com práticas adequadas e manejo no uso dos recursos naturais, especialmente o solo, preservando os remanescentes de vegetação natural.
+C) Atividades das comunidades tradicionais e indígenas podem ser fomentadas, mas carecem de ordenamento, organização, controle e desenvolvimento e políticas públicas e investimentos devem ser controlados e direcionados levando em conta as limitações e fragilidades ambientais locais.
+D) Garantir a integridade do ecossistema e áreas prioritárias para estudos complementares e mais detalhados para avaliação mais criteriosa das características socioeconômicas e ecofisiológicas.
+E) O desmatamento incremental deve ser criterioso e evitado, de forma a manter as características naturais no entorno de áreas de florestas de manguezais e trata-se também de áreas onde o pagamento por serviços ambientais deve ser intensificados favorecendo os moradores locais.
+assunto: Código Florestal | tema_fino: Reserva Legal (Lei 12.651/2012) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O setor imobiliário turístico expandiu-se nas últimas décadas nas áreas litorâneas do Nordeste. Essa expansão possui relevância econômica, mas gera significativos impactos territoriais, sociais e ambientais. Essa expansão pode ser explicada por:
+A) Criação de políticas públicas para implantação de infraestrutura urbana voltada à promoção do turismo; as estratégias do mercado imobiliário modificadas pela entrada de capital estrangeiro e o controle estatal da produção do território através dos planos de desenvolvimento regional.
+B) Ação eficiente das políticas de ordenamento territorial; a especulação imobiliária e a intensa propaganda na mídia nacional internacional sobre as paisagens de destaque no litoral nordestino.
+C) O processo de urbanização e de concentração da população urbana no zona costeira; a redistribuição da população em função da pobreza e o enriquecimento dos empresários nacionais do setor imobiliário.
+D) O plano real e valorização da moeda brasileira que permitiu investimentos no setor imobiliário; ação dos empresários nacionais no turismo e o crescimento vegetativo da população.
+E) As mudanças estruturais na economia e na sociedade brasileira a partir da década de 30 do século 20; a mão de obra que vem se qualificando no setor de turismo e os grandes eventos internacionais realizados nas últimas décadas.
+assunto: Turismo e expansão urbana | tema_fino: Turismo e expansão urbana | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Considere o diagrama abaixo. Etapas do zoneamento ecológico-econômico e do ordenamento territorial, que configuram o processo abrangente de gestão territorial filtros Poder Participação político social T e r r i t ó r i o Ordenamento territorial Unidades de Legislação conservação, Código Florestal, atual Terras indígenas etc. Z E E Potencialidades socioeconômicas Zonas EcológicoVulnerabilidade econômicas natural O ordenamento territorial, é
+A) a classificação de ambientes segundo suas múltiplas características sociais e ambientais.
+B) um conjunto de conceitos, métodos e técnicas que, atuando sobre bases de dados georreferenciados, por computação eletrônica, propicia a geração de análises e sínteses.
+C) uma metodologia gerencial que permite estabelecer a direção a ser seguida pela organização, visando maior grau de interação com o ambiente.
+D) a vontade de corrigir os desequilíbrios de um espaço nacional ou regional e constitui um dos principais campos de intervenção da Geografia aplicada.
+E) a ciência, técnica e a arte de expressar graficamente, por meio de mapas e cartas, o conhecimento humano da superfície da Terra.
+assunto: Código Florestal | tema_fino: Reserva Legal (Lei 12.651/2012) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Muitos ambientalistas, a imprensa e os meios de comunicação, e a sociedade em geral usam o termo consumismo para caracterizar uma prática social contemporânea que relaciona os desejos de consumo de mercadorias em excesso, “numa crescente propensão ao consumo de bens ou serviços, em geral supérfluos, em razão do seu significado simbólico (prazer, sucesso, felicidade), frequentemente atribuído pelos meios de comunicação de massa” (www.http://conscienciaeconsumo.com.br/artigos/ Acessado em 15 de agosto 2016) De acordo com o texto acima, considere: I. Os indivíduos projetam suas peculiaridades emocionais nas mercadorias e, em seguida, adquirem-nas como se fizessem parte de seu caráter permanente. II. Hoje os indivíduos reconhecem-se e sentem-se bem interiormente quando cobertos de objetos e marcas, através dos quais conseguem se ver e se identificar, como se estivessem reduzidos a uma embalagem. III. As propagandas, ao igualarem produtos e consumidores, colocam estes últimos sempre em vantagem frente aos superpoderes dos objetos, indicando a decisão que se deve tomar para obter a felicidade no mundo capitalista. Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) I e II, apenas.
+E) I, II e III.
+assunto: Embalagens agrícolas | tema_fino: Embalagens agrícolas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: No sul do Maranhão observou-se, nas últimas décadas, uma intensa transformação territorial e segundo Santos, 1996:244 a região é “um espaço nacional da econômica internacional”. Esta frase se refere ao fato
+A) da ascenção do capital internacional na industrialização regional.
+B) da sojicultora ter promovido a instalação de novos empreendimentos e da queda do crescimento demográfico.
+C) da ampliação de pesquisa e tecnologia em zootecnia auxiliada por satélites.
+D) da utilização de maquinário moderno, computadores de última geração a baixo custo e sistema de telefonia.
+E) das empresas de sojicultura se tornarem mais competitivas no setor de commodities agrícolas.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O Estado do Maranhão, tal qual a Amazônia, foi e continua sendo alvo de uma série de políticas de ordenação e uso do território as quais iniciaram-se ainda no regime colonial e que, no transcorrer do século XX principalmente nos Governos militares, intensificaram-se na medida em que foram sendo definidas as respectivas “vocações” territoriais, as quais buscaram articular-se a um projeto nacional de desenvolvimento e tornar a economia competitiva no mercado global. (ROMÃO et al. Revista Geográfica de América Central Número Especial EGAL, 2011. Costa Rica II. Semestre 2011 pp. 1-16) Considerando que as intervenções Estatais influem nas novas territorializações e promovem ao mesmo tempo desterritorialização o projeto que articulou uma política nacional à formação territorial do Estado do Maranhão no século XX, foi a
+A) implantação, no município de Alcântara de um centro de alta tecnologia de lançamento de foguetes que provocou a desterritorialização de comunidades quilombolas e tradicionais.
+B) implantação do Porto de Itaqui na baía de São Marcos que provocou um forte investimento em melhorias urbanas atraindo setores sociais de alta renda para a região.
+C) implantação da ferrovia Norte-Sul que promoveu um choque negativo na porosidade territorial e facilitou a relação com o exterior incentivando a exportação de commodities agrícolas.
+D) expansão das rodovias que levou a região da Baixada Maranhense a falência do modelo agroexportador e confinou essa região ao contato apenas com as localidades mais próximas, configurando um ambiente de marasmo.
+E) expansão de todas as infraestruturas territoriais, que promoveram somente o setor de exportação não trazendo nenhum benefício social.
+assunto: Globalização e território | tema_fino: Globalização e território | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Em relação a organização espacial da cidade de São Luís do Maranhão:
+A) O espaço urbano e sua paisagem expressam-se fragmentados e interligados por políticas territoriais urbanas.
+B) A cidade possui um amplo segmento da população que se organizou a partir dos princípios constitucionais como: moradia, saúde, segurança e dignidade.
+C) A cidade possui uma organização trivial das cidades subdesenvolvidas, na qual a divisão do território urbano, se dá pela definição de periferia e centro.
+D) São Luís é uma cidade em harmonia que se processa evidenciando um antagonismo dada a intensidade e veloz metamorfose urbana que não reflete a sua história.
+E) São Luís é uma cidade segregada mas nas últimas décadas vem experimentando uma forte transformação territorial para reduzir as desigualdades sociais.
+assunto: Geografia urbana | tema_fino: São Luís (MA) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Considere a figura abaixo. A evolução da área plantada da lavoura temporária no Maranhão (1990-2005) * Tradicionalmente consumidos pela população local e que representam a sua base alimentar (arroz, mandioca e feijão) (IBGE, Produção Agrícola Municipal) Nas últimas décadas verificou-se no Estado do Maranhão um processo intenso de substituição das lavouras destinadas aos alimentos básicos, tais como o arroz, em detrimento à expansão do agronegócio sojicultor. O aumento da cultura de soja se deve, dentre outros fatores
+A) à “ajuda” estatal às empresas cooperativistas de comunidades tradicionais que sempre viveram na região sul-maranhense.
+B) à adoção de incentivos fiscais favoráveis à exportação por parte do estado.
+C) ao crescimento na produção de soja em outras regiões do Brasil.
+D) à aceleração da mesorregião Sul do Maranhão em detrimento do Leste, em função da sua produtividade.
+E) à produção de soja ser muito antiga nesta microrregião e sempre ter obtido significativos ganhos de produtividade em relação a outras regiões do Estado.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: É um dos ‘hotspots’ para a conservação da biodiversidade mundial. Nos últimos 35 anos mais da metade dos seus 2 milhões de Km2 originais foram cultivados com pastagens plantadas e culturas anuais. Possui uma rica flora com mais de 7.000 espécies, com alto nível de endemismo. As taxas de desmatamento têm sido historicamente elevadas e o esforço de conservação do bioma é ainda pequeno com apenas 2,2% da área legalmente protegida. Diversas espécies animais e vegetais estão ameaçadas de extinção e estima-se que 20% das espécies ameaçadas ou endêmicas não ocorram nas áreas legalmente protegidas. (Adaptado de: Klink e MACHADO, 2005:147) Trata-se do Bioma
+A) Caatinga.
+B) Campos Sulinos.
+C) Cerrado.
+D) Floresta Estacional Semi-Decidual.
+E) Amazônico.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A globalização vem redefinindo as novas formas de territorialização. As novas territorialidades emergentes no final do século XX foram marcadas por processos econômicos, sociais e culturais. Segundo Haesbaert (2007:48), geógrafo estudioso deste assunto, entre as características que regem a emergência das novas-antigas territorialidades tem-se, inseridas nos processos de globalização/mundialização os seguintes aspectos: I. Formação simultânea de uma elite globalizada vis a vis a uma enorme massa de excluídos que buscam reconstruir seus territórios. II. Fortalecimento dos processos de âmbito local frente ao regional e ao nacional. III. Aparecimento de vínculos complexos de ordem concomitantemente local e global. IV. Recrudescimento de regionalismos e nacionalismos de ordem político-cultural. V. Constituição de novas modalidades político-institucionais reguladoras do território, tais como entidades supranacionais e organizações não-governamentais. Está correto o que se afirma em
+A) I, II e III, apenas.
+B) II, III e IV, apenas.
+C) III, IV e V, apenas.
+D) I, II, IV e V, apenas.
+E) I, II, III, IV e V.
+assunto: Globalização e território | tema_fino: Globalização e território | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O sistema de cidades constitui o arcabouço econômico, político, institucional e sociocultural de um país. A rede urbana é um conjunto de aglomerações produzindo bens e serviços junto com uma rede de infraestrutura de suporte e com os fluxos que, através desses instrumentos e intercâmbio, circulam entre as aglomerações. (Milton Santos. Da totalidade ao lugar, 2005). No quadro urbano total a função das cidades locais está no Centro
+A) funcional, mas não dinâmico da região circundante.
+B) gerador de produtos diversificados.
+C) provedor de novas tecnologias.
+D) dinamizador de capitais.
+E) impulsionador das atividades industriais.
+assunto: Geografia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O padrão de urbanização brasileiro imprimiu às metrópoles pelo menos duas fortes características associadas ao modo predominante de “fazer cidade”: apresentam componentes de “insustentabilidade” vinculados aos processos de expansão e transformação urbana e proporcionam baixa qualidade de vida a parcelas significativas da população (GROSTEIN, 2001:13). Esse padrão criou a cidade
+A) central com atributos de urbanidade e a cidade encrave com as diferenças socioambientais.
+B) propriamente dita com infraestrutura e o subúrbio que concentra a maior parte da população em bairros dormitório.
+C) formal, que concentra os investimentos públicos e a cidade informal, que cresce exponencialmente na ilegalidade urbana.
+D) planejada com condomínios, shopping-center e a cidade desorganizada com espaços não urbanizados de favelas.
+E) rica com as construções mais abastadas e provida de serviços e a cidade pobre sem infraestrutura nenhuma.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: São princípios da Política Nacional de Meio Ambiente:
+A) A proteção de áreas ameaçadas de degradação e a garantia de democratização das informações ambientais.
+B) O controle e zoneamento das atividades potencial ou efetivamente poluidoras e o desenvolvimento sustentável.
+C) Planejamento e fiscalização do uso dos recursos ambientais e recuperação de áreas degradadas.
+D) O reconhecimento e o respeito à pluralidade e à diversidade individual e cultural e o direito da sociedade à informação e ao controle social.
+E) A proibição de sua utilização, perseguição, destruição, caça ou apanha de animais silvestres e proibição do desmatamento da Mata Atlântica.
+assunto: Desenvolvimento sustentável | tema_fino: Eco-92 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Tradicionalmente, a gestão ambiental pública no Brasil, no que se refere aos processos produtivos, vem priorizando a abordagem de “Comando & Controle” − C&C. Essa abordagem se baseia
+A) na integração dos fatores ambientais (água, ar, solo, fatores bióticos e sociais).
+B) no desenvolvimento de ações globais, lidando com as atividades impactantes de forma integrada.
+C) na criação de dispositivos e exigências legais (comando) e de mecanismos para garantir o seu cumprimento (controle).
+D) no cumprimento de padrões de emissão e de qualidade ambiental, através de medidas corretivas de controle de poluição, também chamadas de “fim de tubo”.
+E) na fiscalização ostensiva dos padrões de qualidade ambiental estabelecidas pelas normas técnicas vigentes.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Dentre outras proposições do geógrafo brasileiro Aziz Nacib Ab Saber em seu livro “Previsão de Impactos (2006:27), prever impactos em relação a um projeto de qualquer tipo, destinado a uma determinada região e a um sítio ou gleba particular, é uma operação técnico-científica essencialmente multidisciplinar, de grande importância para os países (...). Primeiro porque revela o nível de esclarecimento atingido pela organização espacial de seu território. E, num segundo nível, porque é também um bom uso dos instrumentos legais para garantir previamente um razoável quadro de qualidade ambiental e ordenamento territorial. Considerando os estudos de impactos ambientais,
+A) desastres como os de rompimento de barragens, cuja prevenção e solução estariam centradas no conhecimento técnicocientífico, são imprevisíveis e inevitáveis.
+B) prever impactos significa aplicar uma vacina contra as resultantes de um uso incorreto de tecnologias ou de falsas argumentações científicas.
+C) predizer impactos envolve avaliação das possíveis cadeias de consequências de qualquer projeto.
+D) incertezas reais e fabricadas pelo uso incorreto das tecnologias são inevitáveis e difíceis de prever.
+E) os procedimentos metodológicos para previsão de impactos em diferentes projetos guardam características semelhantes e envolvem variáveis padronizadas.
+assunto: Geografia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Web Map Server − WMS define um serviço para a produção de mapas dinâmicos na web. Assim, suas representações são geradas
+A) no formato raster.
+B) no formato vetorial.
+C) nos formatos raster e vetorial.
+D) no formato PDF.
+E) no formato web.
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Considere a figura abaixo. O esquema acima apresenta as principais alterações da biosfera em áreas urbanizadas (Fonte: Cavalheiro, F. Urbanização e alterações Ambientais, 1995). Analisando os efeitos sobre os fatores bióticos e abióticos e sobre os diferentes ambientes, as consequências relacionadas aos fatores abióticos são
+A) ilha de calor, urbanização e monocultura.
+B) chuva ácida, enchentes e movimentos de massa.
+C) aquecimento global, espécies exóticas, desertificação.
+D) vendaval, chuva ácida, alterações na paisagem.
+E) movimentos de massa, estiagem, espécies exóticas.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: As características espectrais dos materiais da superfície da terra apresentam reflectância que variam com o comprimento de onda, sendo possível o registro gráfico ao longo do espectro eletromagnético. Os gráficos abaixo descrevem as propriedades radiométricas de alguns materiais, conhecidas como assinatura espectral, constituindo um padrão para a identificação dos alvos de estudo por sensoriamento remoto. (IBGE. Introdução ao Processamento Digital de Imagens, 2001) Gráfico 1 Gráfico 2 Gráfico 3 Os Gráficos 1, 2 e 3 das curvas com os alvos, representam, respectivamente:
+A) vegetação − concreto − água.
+B) água − vegetação − concreto.
+C) concreto − vegetação − água.
+D) vegetação − água − concreto.
+E) concreto − água − vegetação.
+assunto: Sensoriamento remoto | tema_fino: satélites e sensores | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O Plano de Manejo de Unidade de Conservação é um documento técnico em que são estabelecidos o zoneamento e normas para o uso da área e manejo dos recursos naturais, inclusive a implantação das estruturas físicas necessárias à gestão da Unidade. Dentre os propósitos norteadores do Plano de Manejo, NÃO se enquadra no documento:
+A) O Plano de Manejo deve abranger a área da Unidade de Conservação, sua Zona de Amortecimento e os Corredores Ecológicos.
+B) A classificação de zonas na Unidade de Conservação é feita segundo os graus de intervenção.
+C) Áreas urbanas já estabelecidas na zona de amortecimento estão incluídas no Plano de Manejo.
+D) Um dos objetivos do Plano de Manejo é promover a integração socioeconômica das comunidades do entorno com a Unidade de Conservação.
+E) O Plano de Manejo deve ser elaborado no prazo máximo de 5 anos a partir da criação da Unidade de Conservação.
+assunto: Unidades de conservação | tema_fino: gestão e plano de manejo | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: As Áreas de Preservação Permanente − APP consistem em espaços territoriais legalmente protegidos, ambientalmente frágeis e vulneráveis, podendo ser públicas ou privadas, urbanas ou rurais, cobertas ou não por vegetação nativa (MMA). Considere as assertivas a respeito dos serviços ambientais prestados pelas APPs: I. A proteção dos corpos d'água, evitando enchentes, poluição das águas e assoreamento dos rios. II. Preservar o fluxo gênico da fauna e da flora. III. A proteção do solo prevenindo a ocorrência de desastres associados ao uso e ocupação inadequados de encostas e topos de morro. IV. Assegurar o bem-estar das populações humanas. Está correto o que se afirma em
+A) I e II, apenas.
+B) I, III e IV, apenas.
+C) II, III e IV, apenas.
+D) II e IV, apenas.
+E) I, II, III e IV.
+assunto: APP (Res. CONAMA 303/2002) | tema_fino: APP (Res. CONAMA 303/2002) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A respeito dos conceitos relacionados à Fitogeografia,
+A) biota é a associação da fauna e flora em uma determinada área.
+B) conservação ex situ é a conservação dos componentes dentro do seu habitat.
+C) espécie endêmica é aquela que ocorre em diversas regiões ou áreas geográficas.
+D) flora é o conjunto vegetacional de uma dada região em um certo tempo.
+E) resiliência é a capacidade de resistência a perturbações de uma comunidade.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: ... é uma estrutura elementar de organização do território. Mostram estruturas ou dinâmicas e exprimem como as sociedades organizam ou produzem seu espaço em função de recursos disponíveis e necessidades a serem atendidas. (MARTINELLI, Marcelo. Mapas de Geografia e Cartografia Tematica) A descrição acima indica uma proposta utilizada na Cartografia Temática conhecida como
+A) método coroplético.
+B) corema.
+C) método isarítmico.
+D) cartografia de síntese.
+E) método de fluxos.
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

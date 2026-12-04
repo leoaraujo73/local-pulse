@@ -1,0 +1,238 @@
+LOTE lote-20 — Maranhão 2º edital (FCC) — Agente Estadual de Trânsito
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-SP"; cargo "Agente Estadual de Trânsito"; ano e concurso_ano 2019; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, A, D, B, E, C, A, D, A, C, B, D, A, E, B, C, E, E, B, D, E, A, B, C, D
+
+
+Q1 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: O paradoxo da promessa Em que circunstâncias alguém se exalta e defende com ardor uma opinião? “Ninguém sustenta fervorosamente que 7 x 8 = 56, pois se pode demonstrar que isso é uma verdade”, observa Bertrand Russel. O ânimo persuasivo só recrudesce e lança mão das artes e artimanhas da retórica apaixonada quando se trata de incutir opiniões que são duvidosas ou demonstravelmente falsas. O mesmo vale para o ato de prometer alguma coisa. O simples fato de que uma promessa precisa ser feita com toda a ênfase indica a existência de dúvida quanto à sua concretização. Só prometemos acerca do que exige um esforço extra da vontade. E quanto mais solene ou enfática a promessa – “Te juro, meu amor, agora é pra valer!” – mais duvidosa ela é: protesting too much (‘proclamar excessivo’), como dizem os ingleses. “Só os deuses podem prometer, porque são imortais”, adverte o poeta. (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 26)
+ENUNCIADO: Deve-se entender, segundo a fundamentação apresentada no texto, que uma promessa
+A) produz seus efeitos toda vez que formulada com recursos de uma retórica vibrante.
+B) terá cumprimento à medida que seu sujeito tenha vontade de cumpri-la.
+C) costuma indicar não o seu cumprimento, mas a dificuldade de efetivação dele.
+D) é por vezes tão frágil em si mesma que os próprios deuses não têm como cumpri-la.
+E) vale muitas vezes mais do que uma opinião que não possa ser comprovada.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: O paradoxo da promessa Em que circunstâncias alguém se exalta e defende com ardor uma opinião? “Ninguém sustenta fervorosamente que 7 x 8 = 56, pois se pode demonstrar que isso é uma verdade”, observa Bertrand Russel. O ânimo persuasivo só recrudesce e lança mão das artes e artimanhas da retórica apaixonada quando se trata de incutir opiniões que são duvidosas ou demonstravelmente falsas. O mesmo vale para o ato de prometer alguma coisa. O simples fato de que uma promessa precisa ser feita com toda a ênfase indica a existência de dúvida quanto à sua concretização. Só prometemos acerca do que exige um esforço extra da vontade. E quanto mais solene ou enfática a promessa – “Te juro, meu amor, agora é pra valer!” – mais duvidosa ela é: protesting too much (‘proclamar excessivo’), como dizem os ingleses. “Só os deuses podem prometer, porque são imortais”, adverte o poeta. (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 26)
+ENUNCIADO: Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:
+A) se exalta e defende com ardor (1 parágrafo) = arrebata-se e sustenta com paixão.
+B) ânimo persuasivo só recrudesce (1 parágrafo) = intenção retórica só se arrefece.
+C) lança mão das artes e artimanhas (1 parágrafo) = exclui a força artesanal convincente.
+D) dúvida quanto à sua concretização (2 parágrafo) = projeção da fé em sua efetividade.
+E) quanto mais solene ou enfática (2 parágrafo) = tanto mais sincera quanto consciente.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: O paradoxo da promessa Em que circunstâncias alguém se exalta e defende com ardor uma opinião? “Ninguém sustenta fervorosamente que 7 x 8 = 56, pois se pode demonstrar que isso é uma verdade”, observa Bertrand Russel. O ânimo persuasivo só recrudesce e lança mão das artes e artimanhas da retórica apaixonada quando se trata de incutir opiniões que são duvidosas ou demonstravelmente falsas. O mesmo vale para o ato de prometer alguma coisa. O simples fato de que uma promessa precisa ser feita com toda a ênfase indica a existência de dúvida quanto à sua concretização. Só prometemos acerca do que exige um esforço extra da vontade. E quanto mais solene ou enfática a promessa – “Te juro, meu amor, agora é pra valer!” – mais duvidosa ela é: protesting too much (‘proclamar excessivo’), como dizem os ingleses. “Só os deuses podem prometer, porque são imortais”, adverte o poeta. (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 26)
+ENUNCIADO: Está clara e correta a redação deste livre comentário sobre o texto:
+A) Têm muitas pessoas que creem poder ter uma promessa qualquer garantia de que venha a cumpri-la.
+B) São justamente aqueles que mais prometem quem menos cumprem o que prometeram com ânimo tão susceptível.
+C) Ainda quando se ponham em promessas todo o ardor, visto que nem assim mesmo se possam garanti-las.
+D) Até mesmo as promessas de amor soam tão mais duvidosas quanto maior a ênfase com que se fazem.
+E) Não cabem aos humanos tentar prometer tudo aquilo com que só os deuses se podem encarregar.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: O paradoxo da promessa Em que circunstâncias alguém se exalta e defende com ardor uma opinião? “Ninguém sustenta fervorosamente que 7 x 8 = 56, pois se pode demonstrar que isso é uma verdade”, observa Bertrand Russel. O ânimo persuasivo só recrudesce e lança mão das artes e artimanhas da retórica apaixonada quando se trata de incutir opiniões que são duvidosas ou demonstravelmente falsas. O mesmo vale para o ato de prometer alguma coisa. O simples fato de que uma promessa precisa ser feita com toda a ênfase indica a existência de dúvida quanto à sua concretização. Só prometemos acerca do que exige um esforço extra da vontade. E quanto mais solene ou enfática a promessa – “Te juro, meu amor, agora é pra valer!” – mais duvidosa ela é: protesting too much (‘proclamar excessivo’), como dizem os ingleses. “Só os deuses podem prometer, porque são imortais”, adverte o poeta. (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 26)
+ENUNCIADO: Há ocorrência de forma verbal na voz passiva e pleno atendimento às normas de concordância na frase:
+A) Não são em todas as circunstâncias que a gente é capaz de defender as opiniões que emitem com segurança.
+B) As artes e as artimanhas que sejam propagadas com ênfase podem indicar a insegurança de quem delas se vale.
+C) São paradoxais as promessas feitas com tanta ênfase, que parece apontar, de fato, para sua fragilidade.
+D) Quando alguém enuncia verdades incontestáveis não precisam lançar mão de qualquer esforço para prová-las.
+E) Mesmo nas declarações de amor podem haver promessas que, por conta de sua ênfase, não se poderá cumprir.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: O paradoxo da promessa Em que circunstâncias alguém se exalta e defende com ardor uma opinião? “Ninguém sustenta fervorosamente que 7 x 8 = 56, pois se pode demonstrar que isso é uma verdade”, observa Bertrand Russel. O ânimo persuasivo só recrudesce e lança mão das artes e artimanhas da retórica apaixonada quando se trata de incutir opiniões que são duvidosas ou demonstravelmente falsas. O mesmo vale para o ato de prometer alguma coisa. O simples fato de que uma promessa precisa ser feita com toda a ênfase indica a existência de dúvida quanto à sua concretização. Só prometemos acerca do que exige um esforço extra da vontade. E quanto mais solene ou enfática a promessa – “Te juro, meu amor, agora é pra valer!” – mais duvidosa ela é: protesting too much (‘proclamar excessivo’), como dizem os ingleses. “Só os deuses podem prometer, porque são imortais”, adverte o poeta. (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 26)
+ENUNCIADO: É adequado o emprego de ambos os elementos sublinhados na frase:
+A) As promessas de que não cumprimos são aquelas à quem emprestamos a maior ênfase.
+B) A ênfase com cuja ele se exprime não faz ninguém confiar nada ao que ele diga.
+C) A frase de Bertrand Russel na qual o autor se refere é uma verdade onde ninguém duvida.
+D) A frase que a tradução está entre parênteses expressa uma denúncia para os excessos do amor.
+E) A sinceridade é um sentimento em que não cabe exagero, nada conspira contra sua força. Atenção: Para responder às questões de números 6 a 8, baseie-se no texto abaixo. Da alegria Fico comovido toda vez que ouço o finalzinho da música que Chico Buarque escreveu para a filha recém-nascida, dizendo o seu melhor desejo: “... e que você seja da alegria sempre uma aprendiz...” Haverá coisa maior que se possa desejar? Acho que não. E penso que Beethoven concordaria: ao final de sua maior obra, a Nona Sinfonia, o que o coral canta são versos da “Ode à alegria” de Schiller. Já o filósofo Nietzsche não se envergonhava de tratar desse assunto de tão pouca respeitabilidade acadêmica (em nossas escolas a alegria não é tópico de nenhum currículo), ele dizia que o nosso único pecado original é a falta de alegria. (Adaptado de: ALVES, Rubem. Tempus fugit. São Paulo: Paulus, 1990, p. 41)
+assunto: Língua Portuguesa | tema_fino: emprego de elementos (coesão) | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Da alegria Fico comovido toda vez que ouço o finalzinho da música que Chico Buarque escreveu para a filha recém-nascida, dizendo o seu melhor desejo: “... e que você seja da alegria sempre uma aprendiz...” Haverá coisa maior que se possa desejar? Acho que não. E penso que Beethoven concordaria: ao final de sua maior obra, a Nona Sinfonia, o que o coral canta são versos da “Ode à alegria” de Schiller. Já o filósofo Nietzsche não se envergonhava de tratar desse assunto de tão pouca respeitabilidade acadêmica (em nossas escolas a alegria não é tópico de nenhum currículo), ele dizia que o nosso único pecado original é a falta de alegria. (Adaptado de: ALVES, Rubem. Tempus fugit. São Paulo: Paulus, 1990, p. 41)
+ENUNCIADO: Ao valorizar o sentimento da alegria, o autor do texto lembra que
+A) as considerações teóricas que o ensino superior já teceu sobre esse tema estão há muito sendo negligenciadas.
+B) o fato de ela ser um tópico de currículo escolar não a torna mais importante do que quando expressa por Beethoven.
+C) ela nunca foi prestigiada como um tema a ser seriamente considerado em qualquer programa escolar.
+D) Beethoven e Nietzsche manifestaram posições inteiramente controversas sobre esse polêmico sentimento.
+E) a “Ode à alegria”, de Schiller, foi uma obra cujo sentido Beethoven acabou por contestar em sua Nona Sinfonia.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Da alegria Fico comovido toda vez que ouço o finalzinho da música que Chico Buarque escreveu para a filha recém-nascida, dizendo o seu melhor desejo: “... e que você seja da alegria sempre uma aprendiz...” Haverá coisa maior que se possa desejar? Acho que não. E penso que Beethoven concordaria: ao final de sua maior obra, a Nona Sinfonia, o que o coral canta são versos da “Ode à alegria” de Schiller. Já o filósofo Nietzsche não se envergonhava de tratar desse assunto de tão pouca respeitabilidade acadêmica (em nossas escolas a alegria não é tópico de nenhum currículo), ele dizia que o nosso único pecado original é a falta de alegria. (Adaptado de: ALVES, Rubem. Tempus fugit. São Paulo: Paulus, 1990, p. 41)
+ENUNCIADO: Ele não se envergonhava de tratar desse assunto tão desprestigiado. Uma nova e aceitável redação da frase acima, em que se mantenham sua correção e seu sentido básico, será:
+A) Sendo tão depreciado esse assunto, nem por isso se envergonhava ao tratar dele.
+B) Ainda que fosse um assunto controverso, ele não se envergonharia de tratá-lo.
+C) Em que pese envergonhar-se, ele chegou a tratar desse assunto sem interesse.
+D) Nunca se mostrava intimidado pelo fato de desprestigiar esse assunto.
+E) Ao se redimir de um assunto cujo prestígio era pouco, nem por isso se embaraçava.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: ABSOLUTO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Da alegria Fico comovido toda vez que ouço o finalzinho da música que Chico Buarque escreveu para a filha recém-nascida, dizendo o seu melhor desejo: “... e que você seja da alegria sempre uma aprendiz...” Haverá coisa maior que se possa desejar? Acho que não. E penso que Beethoven concordaria: ao final de sua maior obra, a Nona Sinfonia, o que o coral canta são versos da “Ode à alegria” de Schiller. Já o filósofo Nietzsche não se envergonhava de tratar desse assunto de tão pouca respeitabilidade acadêmica (em nossas escolas a alegria não é tópico de nenhum currículo), ele dizia que o nosso único pecado original é a falta de alegria. (Adaptado de: ALVES, Rubem. Tempus fugit. São Paulo: Paulus, 1990, p. 41)
+ENUNCIADO: No período E penso que Beethoven concordaria, a oração sublinhada exerce a mesma função sintática que a oração grifada em:
+A) Escreveria sobre a alegria se fosse capaz.
+B) Mesmo que tente, não consigo ser alegre.
+C) Eles resolveram se unir para compor uma grande sinfonia.
+D) O compositor não previu que faria tanto sucesso.
+E) Seria preferível que você continuasse a compor.
+assunto: Língua Portuguesa | tema_fino: análise sintática (funções) | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Matemática e Raciocínio Lógico | gabarito: A | anulada: false
+ENUNCIADO: Um automóvel faz metade do percurso de uma viagem a uma velocidade média de 80 km/h e a outra metade a 120 km/h de velocidade média. A velocidade média desenvolvida pelo automóvel durante a totalidade do percurso da viagem é, em km/h, de
+A) 96.
+B) 112.
+C) 104.
+D) 108.
+E) 100.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Matemática e Raciocínio Lógico | gabarito: C | anulada: false
+ENUNCIADO: Em uma festa, se Carlos está acompanhado ou está feliz, canta e dança. Se, na última festa em que esteve, não dançou, então Carlos, necessariamente,
+A) não estava acompanhado, mas estava feliz.
+B) estava acompanhado, mas não estava feliz.
+C) não estava acompanhado, nem feliz.
+D) não cantou.
+E) cantou.
+assunto: RLM | tema_fino: lógica proposicional | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Matemática e Raciocínio Lógico | gabarito: B | anulada: false
+ENUNCIADO: Uma pesquisa sobre meio de transporte utilizado pelos funcionários de uma empresa para ir ao trabalho apresentou os seguintes resultados: 50% do total de funcionários utilizam trem ou ônibus ou ambos, e, desses, 50% utilizam trem, e 60%, ônibus; 25% do total de funcionários utilizam apenas seu próprio automóvel; 15% do total de funcionários vão ao trabalho, exclusivamente, a pé; os demais funcionários, em um total de 18, utilizam outro meio de transporte para ir ao trabalho. O número de funcionários que utilizam tanto trem quanto ônibus para ir ao trabalho é igual a
+A) 12.
+B) 9.
+C) 6.
+D) 3.
+E) 15.
+assunto: Matemática | tema_fino: porcentagem e matemática financeira | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Noções de Informática | gabarito: D | anulada: false
+ENUNCIADO: Um Agente de Trânsito precisa adquirir um equipamento para conectar vários computadores em uma Local Area Network − LAN, de forma que os dados vindos do computador de origem somente sejam repassados por esse equipamento ao computador de destino e não a todos os computadores da rede. O equipamento que realiza essa função é um
+A) modem.
+B) firewall.
+C) hub.
+D) switch.
+E) backbone.
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Noções de Informática | gabarito: A | anulada: false
+ENUNCIADO: No Microsoft Outlook 2010, em português, as mensagens de e-mail excluídas da Caixa de Entrada são depositadas na pasta Mensagens Excluídas. Para eliminar todas as mensagens da pasta Mensagens Excluídas de uma só vez, liberando o espaço ocupado por elas, deve-se
+A) clicar com o botão direito do mouse sobre o nome da pasta Mensagens Excluídas e selecionar a opção Esvaziar Pasta.
+B) selecionar a pasta Mensagens Excluídas e pressionar a tecla Delete.
+C) clicar com o botão direito do mouse sobre o nome da pasta Mensagens Excluídas e selecionar a opção Excluir Pasta.
+D) selecionar a pasta Mensagens Excluídas e pressionar a combinação de teclas Ctrl + Alt + Delete.
+E) selecionar a pasta Mensagens Excluídas, clicar na guia Ferramentas e na opção Limpar Pasta.
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Noções de Informática | gabarito: E | anulada: false
+ENUNCIADO: Considere a planilha abaixo, criada no Microsoft Excel 2010, em português. A B C D E 1 Art. Chamada da Infração Valor Gravidade Pontos 2 162, I Dirigir veículo sem possuir CNH R$ 880,41 Gravíssima 7 3 181, XI Estacionar em fila dupla R$ 195,23 Grave 5 4 181, IX Estacionar o veículo em garagem R$ 130,16 Média 4 5 181, V Estacionar o veículo na pista R$ 293,47 Gravíssima 7 6 R$ 1.173,88 (Baseado na tabela disponível em: https://doutormultas.com.br/tabela-multas-atualizada/) Na célula C6 foi digitada uma fórmula para somar apenas os valores das multas gravíssimas. A fórmula digitada foi:
+A) =SOMA(D2:D5;"Gravíssima";C2:C5)
+B) =SE((D2:D5)="Gravíssima";SOMA(C2;C5))
+C) =SOMASE(D2;D5:"Gravíssima":C2;C5)
+D) =SE(D2:D5;"=Gravíssima";SOMA(C2;C5))
+E) =SOMASE(D2:D5;"Gravíssima";C2:C5)
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: No sistema albergado pelo ordenamento brasileiro, haverá exercício de controle de constitucionalidade pelo poder
+A) Legislativo, em caráter preventivo, na hipótese de sustação de lei delegada do Poder Executivo que exorbite dos limites da delegação legislativa.
+B) Legislativo, na hipótese de não aprovação de medida provisória, por atendimento dos pressupostos constitucionais pertinentes.
+C) Executivo, em caráter repressivo ou a posteriori, quando do veto do Presidente da República a projeto de lei, por entendêlo inconstitucional, no todo ou em parte.
+D) Judiciário, de forma preventiva, nos julgamentos realizados pelos tribunais em observância à cláusula de reserva de plenário.
+E) Legislativo, em caráter repressivo ou a posteriori, na hipótese de não aprovação de projeto de lei pela Comissão de Constituição e Justiça de qualquer uma de suas casas.
+assunto: Direito Constitucional | tema_fino: controle de constitucionalidade | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: À luz do que dispõe a Constituição Federal de 1988 acerca da ordem econômica e financeira,
+A) não se pode estabelecer tratamento favorecido para empresas de pequeno porte, ainda que sejam constituídas sob as leis brasileiras e que tenham sua sede e administração no País, sob pena de ofensa ao princípio da livre concorrência.
+B) como agente normativo e regulador da atividade econômica, o Estado exercerá, na forma da lei, as funções de fiscalização, incentivo e planejamento, todos determinantes tanto para o setor público como para o privado.
+C) a ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar a todos existência digna, conforme os ditames da justiça social, e deverá observar, dentre outros princípios, a defesa do meio ambiente.
+D) o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços se sujeitará ao regime jurídico próprio dos órgãos da Administração pública, inclusive quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários.
+E) fere a livre iniciativa, bem como a livre concorrência, qualquer interferência estatal com o intuito de reprimir o abuso do poder econômico que vise à dominação dos mercados, à eliminação da concorrência ou ao aumento arbitrário dos lucros, cabendo ao próprio mercado tal controle.
+assunto: Direito Constitucional | tema_fino: ordem econômica e finanças públicas | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Segundo o que dispõe a Constituição Federal de 1988 acerca das Finanças Públicas e do Orçamento,
+A) os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, independentemente de autorização legislativa.
+B) o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais são leis de iniciativa conjunta dos Poderes Executivo, Legislativo e Judiciário.
+C) os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados de forma privativa pelo Senado Federal, na forma de seu regimento interno.
+D) a lei de diretrizes orçamentárias compreenderá as metas e prioridades da Administração pública federal para período coincidente com o do mandato do Presidente da República.
+E) cabe à lei complementar dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do plano plurianual, da lei de diretrizes orçamentárias e da lei orçamentária anual.
+assunto: Direito Constitucional | tema_fino: ordem econômica e finanças públicas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: Uma autarquia estadual realizou pregão presencial para substituição de carpete e aquisição de determinada extensão de piso de madeira para suas unidades que contam com grande fluxo de pessoas diariamente. Exigiu no edital a apresentação de amostra do piso, a fim de aferir sua espessura e durabilidade, diante da razão e finalidade da aquisição. No dia do pregão, houve comparecimento de apenas um interessado, o que permite
+A) concluir ser dispensável a apresentação de amostra, considerando que o licitante será, invariavelmente, o contratado para o fornecimento.
+B) presumir que a licitação foi frustrada, já que o pregão exige, obrigatoriamente, competição entre os interessados.
+C) a contratação direta do licitante, revogando-se o pregão instaurado, desde que a amostra levada pelo mesmo seja aprovada sob o ponto de vista técnico.
+D) declarar deserta a licitação, cabendo à autarquia reiniciar procedimento de contratação, sendo, em razão de sua natureza jurídica, prescindível novo certame.
+E) o prosseguimento do pregão, com a classificação do licitante caso apresente lance em consonância com os critérios do edital, exigindo-se, então, a apresentação da amostra para, se aprovada, declará-lo vencedor.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: O Chefe do Executivo de um estado federado editou decreto alterando a composição de um órgão colegiado para fins de reduzir seu número de integrantes. O decreto passou a exigir, ainda, que as decisões do referido colegiado fossem submetidas ao titular da secretaria à qual está vinculado, para homologação. O ato normativo editado
+A) excede os limites de competência do Chefe do Executivo, invadindo matéria reservada à lei, já que os decretos do Executivo apenas podem explicitar normais legais, não lhes sendo conferido conteúdo autônomo.
+B) pode ser considerado expressão do poder normativo, demonstrado que a alteração se insere em matéria de organização administrativa, sem ensejar aumento de despesas ou extinção de órgãos públicos.
+C) é aderente ao texto constitucional que disciplina o poder normativo do Executivo, ao qual somente é vedado implementar o aumento de despesas, do que não tratou o caso concreto.
+D) se insere na competência regulamentar do Chefe do Executivo, pois se limitou a extinguir cargos, aquém de matéria de organização administrativa, para a qual seria obrigatória edição de lei.
+E) viola a competência normativa do Poder Executivo, considerando que os órgãos colegiados inseridos na organização administrativa exercem competência jurisdicional e autônoma, submetendo-se apenas ao controle do Poder Legislativo.
+assunto: Direito Administrativo | tema_fino: poder normativo (decretos) | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: Uma rodovia estadual, cuja exploração é feita mediante contrato de concessão de serviço público, foi cenário de um grave acidente: um veículo particular transitava por uma faixa de rolamento quando o motorista perdeu o controle da direção ao passar por um buraco existente na pista em função de obras de reparo em curso. As vítimas, que afirmaram a inexistência de qualquer sinalização na rodovia para advertir os motoristas sobre os reparos em curso e sobre os buracos existentes, sofreram danos físicos e materiais de grande monta. Essas vítimas
+A) devem buscar indenização direta, integral e exclusivamente da concessionária, sujeita à responsabilidade objetiva pura, não sendo relevante perquirir sobre excludentes de responsabilidade.
+B) devem buscar reparo para os danos morais e materiais junto ao poder concedente, tendo em vista que se trata de rodovia de propriedade pública, cabendo apenas direito de regresso em face da concessionária.
+C) podem ser ressarcidas pela concessionária de serviço público que explorava a rodovia, desde que comprovada sua negligência, imprudência ou imperícia na condução das obras de manutenção.
+D) podem deduzir pleito indenizatório em face da concessionária de serviço público e do poder concedente, ambos respondendo sob a modalidade objetiva de responsabilidade, ainda que aquelas sejam dotadas de personalidade jurídica de direito privado.
+E) podem apresentar ação de indenização sob a modalidade de responsabilidade objetiva em face da concessionária de serviço público, tendo em vista que o vínculo jurídico formado com o contrato de concessão de serviço público confere à empresa natureza jurídica de direito público.
+assunto: Direito Administrativo | tema_fino: responsabilidade civil do Estado (concessão) | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Quanto ao curso preventivo de reciclagem, considere: I. Poderá optar por participar, o condutor que exerce atividade remunerada, habilitado na categoria C, D ou E, sempre que, no período de 1 ano, atingir 14 pontos. II. Só poderá ser realizado uma vez a cada período de 24 meses, contado da data de conclusão do último curso preventivo de reciclagem. III. Poderá optar por participar, o condutor que, possuindo uma soma de pontos por infrações inferior a 14 pontos, no período de 12 meses, seja uma vez mais autuado, dentro desse período, e a soma dos pontos das infrações seja superior a 14, porém não ultrapasse os 20 pontos. Está correto o que consta APENAS de
+A) I e III.
+B) I e II.
+C) II.
+D) II e III.
+E) I.
+assunto: CTB | tema_fino: habilitação e categorias da CNH | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Ocorrendo uma infração prevista na legislação de trânsito, lavrar-se-á auto de infração, do qual constará: I. o prontuário do condutor, sempre que possível. II. identificação do órgão ou entidade e da autoridade ou agente autuador ou equipamento que comprovar a infração. III. valor da multa, valendo esta como notificação do cometimento da infração. Está correto o que consta APENAS de
+A) I e II.
+B) II.
+C) II e III.
+D) I e III.
+E) I.
+assunto: CTB | tema_fino: infrações em geral | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Ao condutor que se evadir da fiscalização, não submetendo veículo à pesagem obrigatória nos pontos de pesagem, fixos ou móveis, será aplicada a seguinte penalidade, além da obrigação de retornar ao ponto de evasão para fim de pesagem obrigatória:
+A) multa e apreensão do veículo.
+B) multa, apenas.
+C) apreensão do veículo e suspensão do direito de dirigir.
+D) multa e suspensão do direito de dirigir.
+E) apreensão do veículo e recolhimento do documento de habilitação.
+assunto: CTB | tema_fino: penalidades e multas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Considere, abaixo, três motoristas que cometem infração por transitar em velocidade superior à máxima permitida para o local, medida por instrumento ou equipamento hábil. Motorista Infração 1 Transitar em velocidade superior à máxima em até 20% em vias locais. 2 Transitar em velocidade superior à máxima em até 50% em vias de trânsito rápido, vias arteriais e demais vias. Transitar em velocidade superior à máxima em mais de 50% em rodovias, vias de trânsito rápido, vias arteriais e 3 demais vias. Além da penalidade de multa, a suspensão imediata do direito de dirigir e apreensão do documento de habilitação deverão ser aplicadas
+A) aos motoristas 1 e 3, apenas.
+B) aos motoristas 1 e 2, apenas.
+C) ao motorista 3, apenas.
+D) aos motoristas 2 e 3, apenas.
+E) aos motoristas 1, 2 e 3.
+assunto: CTB | tema_fino: infrações médias | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: Quanto a uma determinada obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou colocar em risco a segurança destes, a obrigação de sinalizar é
+A) do órgão ou entidade de trânsito com circunscrição sobre a via.
+B) da autoridade de trânsito com circunscrição sobre a via.
+C) do policiamento do trânsito.
+D) do responsável pela execução ou manutenção da obra ou do evento.
+E) da fiscalização responsável pela operação de trânsito.
+assunto: CTB | tema_fino: circulação de veículos e pedestres | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

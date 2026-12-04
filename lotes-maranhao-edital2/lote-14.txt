@@ -1,0 +1,242 @@
+LOTE lote-14 — Maranhão 2º edital (FCC) — Analista de Trânsito
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-MA"; cargo "Analista de Trânsito"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, E, D, D, B, C, C, D, C, A, C, E, E, B, B, E, A, C, D, B, E, D, B, C, A
+
+
+Q1 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Mobilidade urbana Ao longo dos últimos anos a expressão mobilidade urbana – soma das condições e dos critérios oferecidos para a livre circulação das pessoas numa cidade − tem sido empregada para identificar um dos desafios dos grandes centros urbanos. Trata-se de um conceito mais complexo do que parece: não se reduz a uma simples questão de trânsito, diz respeito ao modo e à qualidade de vida das pessoas, à dinâmica instituída em seu cotidiano. Trata-se, enfim, de considerar uma política pública para qualificar os espaços em que os indivíduos se movimentam. O desafio está, sobretudo, em escolher os usos do território urbano, em privilegiar este ou aquele meio de transporte, em administrar os rumos e as concentrações de passageiros. Essa escolha não se faz sem pressupostos: o que, de fato, se pretende instituir? A livre circulação dos automóveis? O favorecimento do transporte coletivo? A velocidade máxima em canais de uso regulamentado? Faixas para ciclistas? Calçadões para pedestres? Espaços ambientais interligados? Linhas subterrâneas? A política implicada nesta ou naquela escolha diz muito das convicções de quem administra o espaço das grandes cidades. Como este é fatalmente limitado, e tende a receber um número sempre crescente de usuários, há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade de quem se considere seu usuário preferencial. Não é à toa que medidas tomadas para a implementação prática da mobilidade urbana provocam polêmicas ácidas, quando não conflitos mais graves, entre setores da população. Como regra geral, o poder público deve se envolver sobretudo com o que seja coletivo, o que atenda à parte maior da população, visando criar condições dignas para sua mobilidade. O transporte de massas não pode ser sacrificado em nome do transporte individual. A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. (Argemiro Diaféria, inédito)
+ENUNCIADO: É complexa a implementação de uma adequada política de mobilidade urbana porque, fundamentalmente,
+A) implica escolhas das medidas que qualificarão prioridades para a circulação cotidiana das pessoas nos grandes centros urbanos.
+B) depende de soluções técnicas para o enfrentamento de situações emergenciais proporcionadas pelo trânsito intenso de veículos.
+C) deve desconsiderar os interesses dos setores da população que ocasionalmente venham sendo privilegiados quanto ao uso do espaço público.
+D) pressupõe um pleno consenso dos cidadãos quanto às medidas que definirão o nível da prioridade do transporte público.
+E) enfrenta o desafio de garantir a livre circulação dos usuários, independentemente do meio de transporte de que se valham.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Mobilidade urbana Ao longo dos últimos anos a expressão mobilidade urbana – soma das condições e dos critérios oferecidos para a livre circulação das pessoas numa cidade − tem sido empregada para identificar um dos desafios dos grandes centros urbanos. Trata-se de um conceito mais complexo do que parece: não se reduz a uma simples questão de trânsito, diz respeito ao modo e à qualidade de vida das pessoas, à dinâmica instituída em seu cotidiano. Trata-se, enfim, de considerar uma política pública para qualificar os espaços em que os indivíduos se movimentam. O desafio está, sobretudo, em escolher os usos do território urbano, em privilegiar este ou aquele meio de transporte, em administrar os rumos e as concentrações de passageiros. Essa escolha não se faz sem pressupostos: o que, de fato, se pretende instituir? A livre circulação dos automóveis? O favorecimento do transporte coletivo? A velocidade máxima em canais de uso regulamentado? Faixas para ciclistas? Calçadões para pedestres? Espaços ambientais interligados? Linhas subterrâneas? A política implicada nesta ou naquela escolha diz muito das convicções de quem administra o espaço das grandes cidades. Como este é fatalmente limitado, e tende a receber um número sempre crescente de usuários, há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade de quem se considere seu usuário preferencial. Não é à toa que medidas tomadas para a implementação prática da mobilidade urbana provocam polêmicas ácidas, quando não conflitos mais graves, entre setores da população. Como regra geral, o poder público deve se envolver sobretudo com o que seja coletivo, o que atenda à parte maior da população, visando criar condições dignas para sua mobilidade. O transporte de massas não pode ser sacrificado em nome do transporte individual. A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. (Argemiro Diaféria, inédito)
+ENUNCIADO: Indica-se um pressuposto básico para uma consequente e ampla política de mobilização urbana no seguinte segmento do texto:
+A) um dos desafios dos grandes centros urbanos (1 parágrafo)
+B) Essa escolha não se faz sem pressupostos (2 parágrafo)
+C) A velocidade máxima em canais de uso regulamentado (2 parágrafo)
+D) receber um número sempre crescente de usuários (2 parágrafo)
+E) se envolver sobretudo com o que seja coletivo (3 parágrafo)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: ABSOLUTO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Mobilidade urbana Ao longo dos últimos anos a expressão mobilidade urbana – soma das condições e dos critérios oferecidos para a livre circulação das pessoas numa cidade − tem sido empregada para identificar um dos desafios dos grandes centros urbanos. Trata-se de um conceito mais complexo do que parece: não se reduz a uma simples questão de trânsito, diz respeito ao modo e à qualidade de vida das pessoas, à dinâmica instituída em seu cotidiano. Trata-se, enfim, de considerar uma política pública para qualificar os espaços em que os indivíduos se movimentam. O desafio está, sobretudo, em escolher os usos do território urbano, em privilegiar este ou aquele meio de transporte, em administrar os rumos e as concentrações de passageiros. Essa escolha não se faz sem pressupostos: o que, de fato, se pretende instituir? A livre circulação dos automóveis? O favorecimento do transporte coletivo? A velocidade máxima em canais de uso regulamentado? Faixas para ciclistas? Calçadões para pedestres? Espaços ambientais interligados? Linhas subterrâneas? A política implicada nesta ou naquela escolha diz muito das convicções de quem administra o espaço das grandes cidades. Como este é fatalmente limitado, e tende a receber um número sempre crescente de usuários, há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade de quem se considere seu usuário preferencial. Não é à toa que medidas tomadas para a implementação prática da mobilidade urbana provocam polêmicas ácidas, quando não conflitos mais graves, entre setores da população. Como regra geral, o poder público deve se envolver sobretudo com o que seja coletivo, o que atenda à parte maior da população, visando criar condições dignas para sua mobilidade. O transporte de massas não pode ser sacrificado em nome do transporte individual. A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. (Argemiro Diaféria, inédito)
+ENUNCIADO: Expressam uma causa e sua consequência, nesta ordem, os seguintes segmentos
+A) A política implicada nesta ou naquela escolha / diz muito das convicções de quem administra (2 parágrafo)
+B) diz respeito ao modo e à qualidade de vida das pessoas / à dinâmica instituída em seu cotidiano (1 parágrafo)
+C) O desafio está, sobretudo, em escolher os usos do território urbano / em privilegiar este ou aquele meio de transporte (2 parágrafo)
+D) este é fatalmente limitado / há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade (2 parágrafo)
+E) Como regra geral / o poder público deve se envolver sobretudo com o que seja coletivo (3 parágrafo)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Mobilidade urbana Ao longo dos últimos anos a expressão mobilidade urbana – soma das condições e dos critérios oferecidos para a livre circulação das pessoas numa cidade − tem sido empregada para identificar um dos desafios dos grandes centros urbanos. Trata-se de um conceito mais complexo do que parece: não se reduz a uma simples questão de trânsito, diz respeito ao modo e à qualidade de vida das pessoas, à dinâmica instituída em seu cotidiano. Trata-se, enfim, de considerar uma política pública para qualificar os espaços em que os indivíduos se movimentam. O desafio está, sobretudo, em escolher os usos do território urbano, em privilegiar este ou aquele meio de transporte, em administrar os rumos e as concentrações de passageiros. Essa escolha não se faz sem pressupostos: o que, de fato, se pretende instituir? A livre circulação dos automóveis? O favorecimento do transporte coletivo? A velocidade máxima em canais de uso regulamentado? Faixas para ciclistas? Calçadões para pedestres? Espaços ambientais interligados? Linhas subterrâneas? A política implicada nesta ou naquela escolha diz muito das convicções de quem administra o espaço das grandes cidades. Como este é fatalmente limitado, e tende a receber um número sempre crescente de usuários, há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade de quem se considere seu usuário preferencial. Não é à toa que medidas tomadas para a implementação prática da mobilidade urbana provocam polêmicas ácidas, quando não conflitos mais graves, entre setores da população. Como regra geral, o poder público deve se envolver sobretudo com o que seja coletivo, o que atenda à parte maior da população, visando criar condições dignas para sua mobilidade. O transporte de massas não pode ser sacrificado em nome do transporte individual. A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. (Argemiro Diaféria, inédito)
+ENUNCIADO: Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:
+A) para identificar um dos desafios (1 parágrafo) = a fim de discriminar um dos aspectos contraditórios.
+B) dinâmica instituída em seu cotidiano (1 parágrafo) = sua agitação habitualmente admitida no dia a dia.
+C) Essa escolha não se faz sem pressupostos (2 parágrafo) = tal opção é de algum modo compulsória.
+D) diz muito das convicções de quem administra (2 parágrafo) = é bastante reveladora das resolutas crenças de quem gere.
+E) tem infligido enormes custos à qualidade de vida (3 parágrafo) = vem infringindo altos prejuízos à vida mais qualitativa.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Mobilidade urbana Ao longo dos últimos anos a expressão mobilidade urbana – soma das condições e dos critérios oferecidos para a livre circulação das pessoas numa cidade − tem sido empregada para identificar um dos desafios dos grandes centros urbanos. Trata-se de um conceito mais complexo do que parece: não se reduz a uma simples questão de trânsito, diz respeito ao modo e à qualidade de vida das pessoas, à dinâmica instituída em seu cotidiano. Trata-se, enfim, de considerar uma política pública para qualificar os espaços em que os indivíduos se movimentam. O desafio está, sobretudo, em escolher os usos do território urbano, em privilegiar este ou aquele meio de transporte, em administrar os rumos e as concentrações de passageiros. Essa escolha não se faz sem pressupostos: o que, de fato, se pretende instituir? A livre circulação dos automóveis? O favorecimento do transporte coletivo? A velocidade máxima em canais de uso regulamentado? Faixas para ciclistas? Calçadões para pedestres? Espaços ambientais interligados? Linhas subterrâneas? A política implicada nesta ou naquela escolha diz muito das convicções de quem administra o espaço das grandes cidades. Como este é fatalmente limitado, e tende a receber um número sempre crescente de usuários, há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade de quem se considere seu usuário preferencial. Não é à toa que medidas tomadas para a implementação prática da mobilidade urbana provocam polêmicas ácidas, quando não conflitos mais graves, entre setores da população. Como regra geral, o poder público deve se envolver sobretudo com o que seja coletivo, o que atenda à parte maior da população, visando criar condições dignas para sua mobilidade. O transporte de massas não pode ser sacrificado em nome do transporte individual. A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. (Argemiro Diaféria, inédito)
+ENUNCIADO: É clara, coesa e correta a redação deste livre comentário sobre o texto:
+A) A partir das premissas do texto verificam-se as condições, pelas quais se deve enfrentar quando se trata de um adequado planejamento com respeito a mobilidade urbana.
+B) Há muitos fatores implicados num planejamento voltado para dotar uma grande cidade das condições que garantam uma bem administrada mobilidade urbana.
+C) Mais do que uma opção, é uma fatalidade que se escolha os pressupostos em que se haverão de reger as providências destinadas a uma satisfatória mobilidade urbana.
+D) O autor do texto deixa implícito sua convicção de que o envolvimento do poder público se faça de modo a que se contemple os anseios da maioria da população.
+E) Muitos podem ser os objetivos de um planejamento urbano, sendo que entre eles, a mobilidade das pessoas deve constituir uma meta prioritária, porquanto desafiadora.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Mobilidade urbana Ao longo dos últimos anos a expressão mobilidade urbana – soma das condições e dos critérios oferecidos para a livre circulação das pessoas numa cidade − tem sido empregada para identificar um dos desafios dos grandes centros urbanos. Trata-se de um conceito mais complexo do que parece: não se reduz a uma simples questão de trânsito, diz respeito ao modo e à qualidade de vida das pessoas, à dinâmica instituída em seu cotidiano. Trata-se, enfim, de considerar uma política pública para qualificar os espaços em que os indivíduos se movimentam. O desafio está, sobretudo, em escolher os usos do território urbano, em privilegiar este ou aquele meio de transporte, em administrar os rumos e as concentrações de passageiros. Essa escolha não se faz sem pressupostos: o que, de fato, se pretende instituir? A livre circulação dos automóveis? O favorecimento do transporte coletivo? A velocidade máxima em canais de uso regulamentado? Faixas para ciclistas? Calçadões para pedestres? Espaços ambientais interligados? Linhas subterrâneas? A política implicada nesta ou naquela escolha diz muito das convicções de quem administra o espaço das grandes cidades. Como este é fatalmente limitado, e tende a receber um número sempre crescente de usuários, há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade de quem se considere seu usuário preferencial. Não é à toa que medidas tomadas para a implementação prática da mobilidade urbana provocam polêmicas ácidas, quando não conflitos mais graves, entre setores da população. Como regra geral, o poder público deve se envolver sobretudo com o que seja coletivo, o que atenda à parte maior da população, visando criar condições dignas para sua mobilidade. O transporte de massas não pode ser sacrificado em nome do transporte individual. A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. (Argemiro Diaféria, inédito)
+ENUNCIADO: O verbo indicado entre parênteses deverá flexionar-se de modo a concordar com o elemento sublinhado na frase:
+A) Se não se (considerar) os efeitos práticos desse novo planejamento urbano, a cidade tornar-se-á um caos em que todos estaremos mergulhados.
+B) A administração de algumas pequenas cidades, de modo bisonho, (simular) problemas de mobilidade urbana para encontrar soluções desnecessárias.
+C) É preciso que se (cobrar) do poder público medidas gerenciais que garantam uma aceitável qualidade de vida para a maioria da população.
+D) Transitar em espaços ambientais ou amplos calçadões não (constituir) privilégios, mas condições dignas de mobilidade urbana.
+E) Há resoluções que não (caber) ao poder público tomar sem antes averiguar quais sejam os reais interesses da maior parte dos cidadãos.
+assunto: Língua Portuguesa | tema_fino: concordância verbal | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Mobilidade urbana Ao longo dos últimos anos a expressão mobilidade urbana – soma das condições e dos critérios oferecidos para a livre circulação das pessoas numa cidade − tem sido empregada para identificar um dos desafios dos grandes centros urbanos. Trata-se de um conceito mais complexo do que parece: não se reduz a uma simples questão de trânsito, diz respeito ao modo e à qualidade de vida das pessoas, à dinâmica instituída em seu cotidiano. Trata-se, enfim, de considerar uma política pública para qualificar os espaços em que os indivíduos se movimentam. O desafio está, sobretudo, em escolher os usos do território urbano, em privilegiar este ou aquele meio de transporte, em administrar os rumos e as concentrações de passageiros. Essa escolha não se faz sem pressupostos: o que, de fato, se pretende instituir? A livre circulação dos automóveis? O favorecimento do transporte coletivo? A velocidade máxima em canais de uso regulamentado? Faixas para ciclistas? Calçadões para pedestres? Espaços ambientais interligados? Linhas subterrâneas? A política implicada nesta ou naquela escolha diz muito das convicções de quem administra o espaço das grandes cidades. Como este é fatalmente limitado, e tende a receber um número sempre crescente de usuários, há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade de quem se considere seu usuário preferencial. Não é à toa que medidas tomadas para a implementação prática da mobilidade urbana provocam polêmicas ácidas, quando não conflitos mais graves, entre setores da população. Como regra geral, o poder público deve se envolver sobretudo com o que seja coletivo, o que atenda à parte maior da população, visando criar condições dignas para sua mobilidade. O transporte de massas não pode ser sacrificado em nome do transporte individual. A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. (Argemiro Diaféria, inédito)
+ENUNCIADO: Há construção na voz passiva e adequada articulação entre os tempos e formas verbais na seguinte frase:
+A) O favorecimento do transporte coletivo terá melhores resultados caso o administrador viesse a fazer um correto diagnóstico da demanda existente.
+B) Ainda que as medidas tomadas sejam insuficientes, os entraves na circulação de veículos desta cidade seriam menos sérios no caso de haver real planejamento.
+C) É comum que os segmentos mais prestigiados da população queiram manter seus privilégios, conquanto os direitos alheios sejam injustamente negligenciados.
+D) Uma das novas medidas que teriam causado maior discussão é a instauração de faixas exclusivas, nas quais os ciclistas gozassem de maior segurança.
+E) Caso o transporte público não constitua uma prioridade, os problemas de circulação nas grandes metrópoles continuariam a atormentar os cidadãos.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Mobilidade urbana Ao longo dos últimos anos a expressão mobilidade urbana – soma das condições e dos critérios oferecidos para a livre circulação das pessoas numa cidade − tem sido empregada para identificar um dos desafios dos grandes centros urbanos. Trata-se de um conceito mais complexo do que parece: não se reduz a uma simples questão de trânsito, diz respeito ao modo e à qualidade de vida das pessoas, à dinâmica instituída em seu cotidiano. Trata-se, enfim, de considerar uma política pública para qualificar os espaços em que os indivíduos se movimentam. O desafio está, sobretudo, em escolher os usos do território urbano, em privilegiar este ou aquele meio de transporte, em administrar os rumos e as concentrações de passageiros. Essa escolha não se faz sem pressupostos: o que, de fato, se pretende instituir? A livre circulação dos automóveis? O favorecimento do transporte coletivo? A velocidade máxima em canais de uso regulamentado? Faixas para ciclistas? Calçadões para pedestres? Espaços ambientais interligados? Linhas subterrâneas? A política implicada nesta ou naquela escolha diz muito das convicções de quem administra o espaço das grandes cidades. Como este é fatalmente limitado, e tende a receber um número sempre crescente de usuários, há que se encontrar medidas que otimizem seu uso e favoreçam a mobilidade de quem se considere seu usuário preferencial. Não é à toa que medidas tomadas para a implementação prática da mobilidade urbana provocam polêmicas ácidas, quando não conflitos mais graves, entre setores da população. Como regra geral, o poder público deve se envolver sobretudo com o que seja coletivo, o que atenda à parte maior da população, visando criar condições dignas para sua mobilidade. O transporte de massas não pode ser sacrificado em nome do transporte individual. A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. (Argemiro Diaféria, inédito)
+ENUNCIADO: A primazia do automóvel tem infligido enormes custos à qualidade de vida da maioria dos que habitam as grandes cidades. Uma nova, correta e coerente redação da frase acima, iniciando-se por uma inversão na ordem de seus elementos, poderá ser: A maioria dos que habitam as grandes cidades
+A) têm sofrido a primazia do automóvel, com seus prejuízos de qualidade de vida.
+B) vem sendo infligida, pela primazia do automóvel, de custos em sua qualidade de vida.
+C) sofre, graças à primazia do automóvel, que lhes infligem danos na qualidade de vida.
+D) tem sofrido danos em sua qualidade de vida, em função da primazia do automóvel.
+E) vem sofrendo, em sua qualidade de vida, o que lhe inflige os privilégios do automóvel. Atenção: As questões de números 9 a 12 referem-se ao texto seguinte. Amor-próprio O grande cronista Rubem Braga cunha uma frase definitiva a respeito do “amor-próprio”: “Se eu conhecesse outro sujeito igual a mim, nossas relações nunca chegariam a ser grande coisa.” Isto não quer dizer, porém, que não goste de si mesmo. Significa apenas que ele é um homem que põe, sem medos tolos, a diversidade e a surpresa em primeiro lugar. O que mais o atrai na vida é, justamente, a imprevisibilidade. O amor-próprio lhe parece, então, monótono e desnecessário. Quase um vício. Ele evita essas pessoas saudáveis e resolvidas que estão sempre cuidando de si. O cuidado de si, para Braga, é uma forma de mascaramento. O amor-próprio de Braga se revela no uso que faz da crônica. Em suas mãos, ela é, antes de tudo, uma máquina de confessar. Praticando-a, o cronista expõe as impressões, experiências e sentimentos que o atormentam; ao escrever, enxágua a alma até a mais absoluta transparência. (CASTELLO, José. Na cobertura de Rubem Braga. Rio de Janeiro: José Olympio, 1996, p. 56-57)
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Amor-próprio O grande cronista Rubem Braga cunha uma frase definitiva a respeito do “amor-próprio”: “Se eu conhecesse outro sujeito igual a mim, nossas relações nunca chegariam a ser grande coisa.” Isto não quer dizer, porém, que não goste de si mesmo. Significa apenas que ele é um homem que põe, sem medos tolos, a diversidade e a surpresa em primeiro lugar. O que mais o atrai na vida é, justamente, a imprevisibilidade. O amor-próprio lhe parece, então, monótono e desnecessário. Quase um vício. Ele evita essas pessoas saudáveis e resolvidas que estão sempre cuidando de si. O cuidado de si, para Braga, é uma forma de mascaramento. O amor-próprio de Braga se revela no uso que faz da crônica. Em suas mãos, ela é, antes de tudo, uma máquina de confessar. Praticando-a, o cronista expõe as impressões, experiências e sentimentos que o atormentam; ao escrever, enxágua a alma até a mais absoluta transparência. (CASTELLO, José. Na cobertura de Rubem Braga. Rio de Janeiro: José Olympio, 1996, p. 56-57)
+ENUNCIADO: Deve-se entender, no contexto, que a frase definitiva de Rubem Braga, transcrita no primeiro parágrafo do texto, mostra que o grande cronista
+A) não conheceria muito bem a si mesmo, razão pela qual não acreditava na possibilidade de reconhecer quem se parecesse com ele.
+B) não manifestaria apreço por quem se parecesse com ele porque, nesse caso, ele próprio deixaria de ser uma pessoa inteiramente original.
+C) não teria interesse em se relacionar com alguém tão familiar, cujas qualidades lembrassem de perto as que ele próprio já detinha.
+D) preferiria manter suas qualidades em segredo, razão pela qual se escandalizaria com qualquer pessoa que propagasse as próprias.
+E) admitiria alguma identificação com um desconhecido no caso de perceber que entre ambos as diferenças pesariam tanto quanto as semelhanças.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Amor-próprio O grande cronista Rubem Braga cunha uma frase definitiva a respeito do “amor-próprio”: “Se eu conhecesse outro sujeito igual a mim, nossas relações nunca chegariam a ser grande coisa.” Isto não quer dizer, porém, que não goste de si mesmo. Significa apenas que ele é um homem que põe, sem medos tolos, a diversidade e a surpresa em primeiro lugar. O que mais o atrai na vida é, justamente, a imprevisibilidade. O amor-próprio lhe parece, então, monótono e desnecessário. Quase um vício. Ele evita essas pessoas saudáveis e resolvidas que estão sempre cuidando de si. O cuidado de si, para Braga, é uma forma de mascaramento. O amor-próprio de Braga se revela no uso que faz da crônica. Em suas mãos, ela é, antes de tudo, uma máquina de confessar. Praticando-a, o cronista expõe as impressões, experiências e sentimentos que o atormentam; ao escrever, enxágua a alma até a mais absoluta transparência. (CASTELLO, José. Na cobertura de Rubem Braga. Rio de Janeiro: José Olympio, 1996, p. 56-57)
+ENUNCIADO: Segundo o texto, a convicção de que o cuidado de si, para Braga, é uma forma de mascaramento
+A) reflete-se em suas crônicas como uma espécie de obsessão confessional, que acaba predominando nelas.
+B) faz desse cronista um indivíduo que acusa em si mesmo a máscara do amor-próprio com a qual se protege.
+C) sobreleva em suas crônicas o exorcismo de suas qualidades pessoais, por temor ao excesso de amor-próprio.
+D) demonstra que o cronista não se ilude com as confissões, ditadas que são pelo nosso interesse de nos mostrarmos sentimentais.
+E) traduz-se como uma linguagem que tem plena consciência de seu artifício, acusando em si mesma as falsas confissões.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Amor-próprio O grande cronista Rubem Braga cunha uma frase definitiva a respeito do “amor-próprio”: “Se eu conhecesse outro sujeito igual a mim, nossas relações nunca chegariam a ser grande coisa.” Isto não quer dizer, porém, que não goste de si mesmo. Significa apenas que ele é um homem que põe, sem medos tolos, a diversidade e a surpresa em primeiro lugar. O que mais o atrai na vida é, justamente, a imprevisibilidade. O amor-próprio lhe parece, então, monótono e desnecessário. Quase um vício. Ele evita essas pessoas saudáveis e resolvidas que estão sempre cuidando de si. O cuidado de si, para Braga, é uma forma de mascaramento. O amor-próprio de Braga se revela no uso que faz da crônica. Em suas mãos, ela é, antes de tudo, uma máquina de confessar. Praticando-a, o cronista expõe as impressões, experiências e sentimentos que o atormentam; ao escrever, enxágua a alma até a mais absoluta transparência. (CASTELLO, José. Na cobertura de Rubem Braga. Rio de Janeiro: José Olympio, 1996, p. 56-57)
+ENUNCIADO: O segmento do texto ele é um homem que põe, sem medos tolos, a diversidade e a surpresa em primeiro lugar ganha nova redação, preservados seu sentido e sua correção, em:
+A) conquanto alguns medos tolos, ele é um homem que dá primazia sobretudo a diversidade e a surpresa.
+B) em primeiro lugar, antes de tolices medrosas, vem, para esse homem, os aspectos da diversidade e da surpresa.
+C) sem receios bobos, é alguém que valoriza antes de mais nada as qualidades do que é diversificado e inesperado.
+D) tanto a multiplicidade quanto a imprevisibilidade constituem-se, para esse homem, de qualidades que se descartam dos medos tolos.
+E) ao invés de lhe acometer receios inconsequentes, prefere esse homem galgar em primeiro lugar o que lhe é adverso ou intrigante.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Amor-próprio O grande cronista Rubem Braga cunha uma frase definitiva a respeito do “amor-próprio”: “Se eu conhecesse outro sujeito igual a mim, nossas relações nunca chegariam a ser grande coisa.” Isto não quer dizer, porém, que não goste de si mesmo. Significa apenas que ele é um homem que põe, sem medos tolos, a diversidade e a surpresa em primeiro lugar. O que mais o atrai na vida é, justamente, a imprevisibilidade. O amor-próprio lhe parece, então, monótono e desnecessário. Quase um vício. Ele evita essas pessoas saudáveis e resolvidas que estão sempre cuidando de si. O cuidado de si, para Braga, é uma forma de mascaramento. O amor-próprio de Braga se revela no uso que faz da crônica. Em suas mãos, ela é, antes de tudo, uma máquina de confessar. Praticando-a, o cronista expõe as impressões, experiências e sentimentos que o atormentam; ao escrever, enxágua a alma até a mais absoluta transparência. (CASTELLO, José. Na cobertura de Rubem Braga. Rio de Janeiro: José Olympio, 1996, p. 56-57)
+ENUNCIADO: Está plenamente correto o emprego de ambos os elementos sublinhados em:
+A) É patente a admiração à qual o autor do texto se vê tomado pelo cronista Rubem Braga, de cujo estilo também analisa à perfeição.
+B) Não se deve assumir como boas qualidades os vícios que, tão diligentemente, pretendem-se assim mascarar-se.
+C) É comum que se registre no estilo de um escritor sincero como Rubem Braga as marcas que em sua linguagem se impõe como testemunho de coragem.
+D) As grandes experiências e sentimentos, de cujo peso nos curvamos, costumam refletir-se na linguagem em cuja nos confessamos.
+E) Não será por medos tolos ou inseguranças pueris que Rubem Braga deixará de expor, nas crônicas pelas quais se notabilizou, suas confissões mais pessoais.
+assunto: Língua Portuguesa | tema_fino: emprego de elementos (coesão) | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Raciocínio Lógico-Matemático | gabarito: E | anulada: false
+ENUNCIADO: Para solicitar a emissão de certo documento, um cidadão deve passar por quatro etapas, que precisam ser cumpridas em ordem crescente (começando pela etapa 1 e finalizando com a 4). Cada etapa pode ser agendada no site do órgão competente e tem duração exata de uma hora. Assim, o sistema não permite que duas etapas consecutivas sejam agendadas com intervalo inferior a uma hora. As quatro etapas não precisam, necessariamente, ser realizadas no mesmo dia. A tabela mostra os horários disponíveis no site para agendamento dessas etapas em certo dia. Disponibilidade para agendamento Etapa Os horários indicados correspondem ao início do atendimento, que tem duração de 1 hora 1 9h00 às 10h00 ou 11h30 às 13h00 ou 16h00 às 18h00 2 7h30 às 9h30 ou 15h00 às 18h00 3 9h00 às 17h00 4 7h00 às 12h30 ou 14h30 às 17h30 Uma pessoa deseja agendar as quatro etapas no dia mostrado na tabela. Considerando as disponibilidades lá indicadas, essa pessoa
+A) não conseguirá realizar as quatro etapas no mesmo dia.
+B) poderá realizar as quatro etapas no mesmo dia ocupando um intervalo de, no mínimo, 4 horas.
+C) poderá realizar as quatro etapas no mesmo dia ocupando um intervalo de, no mínimo, 7 horas.
+D) poderá realizar as quatro etapas no mesmo dia ocupando um intervalo de, no mínimo, 6 horas.
+E) poderá realizar as quatro etapas no mesmo dia ocupando um intervalo de, no mínimo, 5 horas.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Raciocínio Lógico-Matemático | gabarito: B | anulada: false
+ENUNCIADO: A produtividade de um agente público de determinada categoria em um período de um ano pode ser alta, média ou baixa, conforme os critérios estabelecidos no regimento interno. Todo agente que atinge produtividade alta e não possui faltas sem justificativa no período de um ano recebe um bônus especial no mês de janeiro seguinte. Artur, um agente público dessa categoria, não recebeu o bônus especial em janeiro de 2018. Dessa forma, Artur, no ano de 2017, necessariamente,
+A) teve produtividade baixa e pelo menos uma falta sem justificativa.
+B) não teve produtividade alta ou teve pelo menos uma falta sem justificativa.
+C) teve produtividade média ou baixa e exatamente uma falta sem justificativa.
+D) não teve produtividade alta e teve pelo menos uma falta sem justificativa.
+E) teve produtividade baixa ou pelo menos uma falta sem justificativa.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: INVERSAO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Raciocínio Lógico-Matemático | gabarito: B | anulada: false
+ENUNCIADO: Em cada rodada de um jogo de dardos, cada participante pode receber 0, 3, 6 ou 10 pontos, dependendo da região do alvo que consegue acertar. Depois de cinco rodadas, as pontuações recebidas por um jogador são somadas, determinando a sua pontuação final. Dentre os valores abaixo, o único que pode representar a pontuação final de um participante desse jogo de dardos é
+A) 37.
+B) 42.
+C) 45.
+D) 49.
+E) 53.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Raciocínio Lógico-Matemático | gabarito: E | anulada: false
+ENUNCIADO: De acordo com o Código de Trânsito Brasileiro, todo motorista flagrado dirigindo sob influência de álcool receberá uma multa e terá sua habilitação suspensa por um ano. A partir dessa informação, é correto concluir que, necessariamente,
+A) todo motorista que tiver recebido uma multa foi flagrado dirigindo sob influência de álcool.
+B) todo motorista com a habilitação suspensa por um ano foi flagrado dirigindo sob influência de álcool.
+C) somente se um motorista tiver sua habilitação suspensa por um ano ele poderá receber uma multa.
+D) se um motorista não foi flagrado dirigindo sob influência de álcool então ele não pode ter sua habilitação suspensa por um ano.
+E) se um motorista não teve sua habilitação suspensa por um ano então ele não foi flagrado dirigindo sob influência de álcool.
+assunto: RLM | tema_fino: lógica proposicional | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Raciocínio Lógico-Matemático | gabarito: A | anulada: false
+ENUNCIADO: Os 25 caminhões da frota de uma empresa serão vistoriados no departamento de trânsito de uma cidade, para que recebam autorização especial para circular em determinada região do município. No dia da vistoria, cada veículo será encaminhado a um dos 10 fiscais do setor de fiscalização. Esse encaminhamento é feito por meio de um sorteio, realizado quando o caminhão é recepcionado no setor pelo próprio sistema de cadastro. Em relação ao resultado do sorteio, é correto afirmar que, necessariamente,
+A) pelo menos um fiscal vai vistoriar mais do que 2 caminhões da frota.
+B) cada fiscal vai vistoriar no mínimo 2 e, no máximo, 3 caminhões da frota.
+C) nenhum fiscal ficará livre de vistoriar caminhões da frota dessa empresa.
+D) nenhum fiscal vai vistoriar mais do que 3 caminhões da frota.
+E) os 25 caminhões não poderão ser vistoriados pelo mesmo fiscal.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: ABSOLUTO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Raciocínio Lógico-Matemático | gabarito: C | anulada: false
+ENUNCIADO: Um edifício de escritórios possui 8 andares. O piso de cada andar é um retângulo de 14 metros por 18 metros. Em cada andar, há um corredor de 2 metros de largura por 18 metros de comprimento, sendo todo o restante do espaço ocupado por salas, todas retangulares. Nos andares ímpares, as salas têm 6 metros por 6 metros e, nos pares, 6 metros por 9 metros. O total de salas existentes nesse edifício é igual a
+A) 32.
+B) 36.
+C) 40.
+D) 48.
+E) 56.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Raciocínio Lógico-Matemático | gabarito: D | anulada: false
+ENUNCIADO: O prefeito de um município determinou que, nos primeiros 100 dias de seu governo, em caráter emergencial, fossem feitos plantões especiais nos serviços de atendimento à população em todos os sábados e domingos daquele período. Se o primeiro dia do mandato desse prefeito caiu em uma sexta-feira, o total de plantões especiais realizados no período de 100 dias foi igual a
+A) 26.
+B) 27.
+C) 28.
+D) 29.
+E) 30.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Raciocínio Lógico-Matemático | gabarito: B | anulada: false
+ENUNCIADO: Os tenistas que disputaram as quatro partidas das quartas de final de um torneio de tênis eram de três continentes diferentes: da Europa (um suíço, um espanhol, um alemão e um croata), da América do Sul (um brasileiro e um argentino) e da América do Norte (um americano e um canadense). Em relação à composição dos jogos das quartas de final, sabe-se que: − o croata disputou o único confronto entre tenistas do mesmo continente; − o argentino jogou contra um europeu, que não foi o suíço; − tanto o brasileiro quanto o alemão enfrentaram tenistas da América do Norte. O tenista suíço enfrentou um adversário
+A) americano.
+B) croata.
+C) canadense.
+D) brasileiro.
+E) espanhol.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: CONCEITO_VIZINHO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Noções de Informática | gabarito: E | anulada: false
+ENUNCIADO: No sistema operacional Windows 7, as extensões dos tipos de arquivo conhecidos são ocultadas por padrão. Uma das formas de mostrar as extensões dos arquivos é por meio do Painel de Controle
+A) Personalização, Alterar Modo de Exibição, e, na janela Pastas e Arquivos, modificar o item de ocultação da Extensão.
+B) Preferências, aba Pastas e Arquivos, e acessar o item de apresentação da extensão na aba Geral.
+C) Gerenciador de Preferências, Pastas e Arquivos, e acessar o item de apresentação da extensão na aba Geral.
+D) Personalização, aba Pastas e Arquivos, e acessar o item de modificação na janela Apresentação.
+E) Opções de Pasta, aba Modo de Exibição, e acessar o item de ocultação da extensão na janela Configurações Avançadas.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Noções de Informática | gabarito: D | anulada: false
+ENUNCIADO: O pen drive é um dos dispositivos de armazenamento mais utilizados atualmente no universo da informática. Considere que um pen drive que possui armazenado o arquivo Edital.pdf, com 377 kB de tamanho, foi inserido na porta USB de um computador com sistema operacional Windows 7. Caso o arquivo Edital.pdf seja arrastado para a Lixeira presente na Área de Trabalho,
+A) o arquivo será removido do pen drive e armazenado na pasta Lixeira da Área de Trabalho possibilitando a restituição do arquivo.
+B) será apresentada uma janela para se escolher pela transferência do arquivo ou criar um atalho para o arquivo na pasta Lixeira da Área de Trabalho.
+C) o arquivo será transferido para a pasta oculta Lixeira do pen drive sendo possível recuperar o arquivo habilitando a visualização da pasta oculta.
+D) será apresentada uma janela de alerta de exclusão permanente, na qual se pode escolher o prosseguimento da ação.
+E) o arquivo será transferido para a pasta oculta System Volume Information do pen drive, não sendo possível recuperar o arquivo.
+assunto: Informática | tema_fino: hardware e armazenamento | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Noções de Informática | gabarito: B | anulada: false
+ENUNCIADO: Durante a edição de um texto no Word 2010, o usuário clicou sobre o ícone presente na guia Página Inicial. Como resultado o usuário observou que o texto em edição apresentava, entre outros símbolos, o símbolo de uma seta para a direita entre Noções e de conforme fragmento de texto abaixo: No contexto das marcas de parágrafos e símbolos de formatação ocultos, o símbolo da seta para a direita indica
+A) hifenização incondicional.
+B) caractere de tabulação.
+C) mudança de coluna em tabela.
+D) espaço incondicional.
+E) hifenização opcional.
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Noções de Informática | gabarito: C | anulada: false
+ENUNCIADO: Os principais navegadores da internet como o Google Chrome, o Firefox e o Internet Explorer possibilitam, respectivamente, a navegação anônima, privativa e InPrivate. Uma das funções da navegação anônima do Google Chrome é
+A) ocultar a navegação do administrador da rede.
+B) não armazenar a lista de favoritos.
+C) o não armazenamento de cookies.
+D) se tornar anônimo para o website visitado.
+E) ocultar a navegação do provedor de acesso.
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Noções de Informática | gabarito: A | anulada: false
+ENUNCIADO: Após acessar um website para o download de músicas da internet foi notado que o navegador internet passou a mostrar janelas pop-up com propagandas de forma infinita, ou seja, após o fechamento de uma janela, outra é apresentada em seguida de forma contínua. Esse efeito é característico do ataque do malware conhecido como
+A) adware.
+B) spyware.
+C) botnet.
+D) worm.
+E) rootkit.
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,230 @@
+LOTE lote-03 — Maranhão 2º edital (FCC) — Fiscal Estadual Agropecuário – Engenheiro Agrônomo
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Fiscal Estadual Agropecuário – Engenheiro Agrônomo"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, C, A, E, C, D, D, A, B, B, C, B, A, E, C, D, B, D, B, E, A, D, B, A, C
+
+
+Q31 | Defesa Agropecuária – Agronomia | gabarito: A | anulada: false
+ENUNCIADO: A Instrução Normativa n 52, de 20 de novembro de 2007, fundamenta-se nos requisitos da Base para Listas de Pragas Regulamentadas, relacionados ao estabelecimento de requisitos, restrições e proibições fitossanitárias e o fornecimento da razão para os requisitos fitossanitários. A justificativa para a regulamentação de pragas corresponde às disposições da Convenção Internacional para a Proteção de Vegetais − CIPV, que requerem que
+A) as pragas atendam o critério de definição de pragas quarentenárias ou não quarentenárias para serem regulamentadas; apenas as pragas regulamentadas estejam sujeitas a medidas fitossanitárias; medidas fitossanitárias sejam tecnicamente justificadas; a análise de risco de praga forneça a base para justificativa técnica.
+B) a lista de pragas de importância econômica potencial para uma área em perigo, presente no país, porém não amplamente distribuída e encontra-se sob controle oficial; praga de importância econômica potencial para uma área em perigo, porém não presente no território nacional.
+C) a criação de Grupo Técnico de Pragas Quarentenárias, de caráter consultivo, para a categorização de pragas, a realização de Análise de Risco de Praga e a elaboração de planos de contingência e emergência para as pragas.
+D) a detecção de praga quarentenária ausente ou outra praga exótica deverá ser notificada ao Ministério da Agricultura, Pecuária e Abastecimento − MAPA, de acordo com a legislação vigente, encaminhando as medidas cabíveis para a contingência da praga ao Serviço de Sanidade Agropecuária para implementação.
+E) o Ministério da Agricultura, Pecuária e Abastecimento − MAPA se responsabiliza pela auditoria, supervisão e avaliação das ações desenvolvidas para categorização, detecção, monitoramento, controle e erradicação das pragas quarentenárias presentes.
+assunto: Fitossanidade | tema_fino: pragas quarentenárias (IN 52/2007) | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Defesa Agropecuária – Agronomia | gabarito: C | anulada: false
+ENUNCIADO: No manejo integrado de pragas e plantas invasoras, devem ser levados em conta pelo agrônomos aspectos referentes às características sazonais e aos mecanismos de reprodução sexuado, assexuado e misto de cada espécie, visto que a presença destas em áreas agrícolas, tanto por competição quanto alelopatia, leva a perdas e redução significativas da produtividade dos cultivos. Esses efeitos podem até mesmo representar um risco ambiental de forte intensidade e grande magnitude, relacionado à perda total de lavouras, gerando prejuízos econômicos e desequilíbrios socioecológicos. No caso da dispersão de seus propágulos, são exemplos:
+A) herbácea; subarbustiva; arbustiva, arbórea, trepadeiras, epífitas.
+B) anuais de verão; anuais de inverno; bianuais; perenes.
+C) autocoria; alocoria; anemocoria; hidrocoria, zoocoria; antropocoria.
+D) monóica; dioica; dormente; vegetativa.
+E) redução do valor da terra; intoxicação de animais; disseminação de pragas e doenças.
+assunto: Fitossanidade | tema_fino: manejo integrado de pragas (dispersão) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Defesa Agropecuária – Agronomia | gabarito: A | anulada: false
+ENUNCIADO: Na atualidade, os engenheiros agrônomos presenciam uma preocupação crescente com a segurança alimentar, áreas de cultivos mais sustentáveis e adequadas, concomitantes ao manejo adaptativo e integrado dos recursos naturais de uso comum, propiciando alterações socioecológicas nos sistemas de cultivos tradicionais, visando menos impactos ambientais adversos. Nesses sistemas, as novas exigências requerem metodologias alternativas de controle dos vários tipos de pragas, sendo conhecidas, como
+A) manejo integrado de pragas; manejo ecológico de pragas; manejo agroecológico de pragas.
+B) manejo integrado de pragas; solarização dos solos; controle químico e genético.
+C) controle por comportamento; manejo ecológico de pragas; controle por organismos geneticamente modificados.
+D) modelo socioecológico de desenvolvimento rural; sistemas agroindustriais; controle de populações por radiação ultravioleta.
+E) controle através de manipulação da temperatura; controle de ação translaminar; controle de ação sistêmica; modelo socioecológico de desenvolvimento rural.
+assunto: Fitossanidade | tema_fino: manejo integrado e ecológico de pragas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Defesa Agropecuária – Agronomia | gabarito: E | anulada: false
+ENUNCIADO: Sobre a praga Quarentenária Ausente na classificação Lepidoptera, os principais hospedeiros da Cydia pomonella são:
+A) Cocos nucifera, Elaeis guineensis, Phoenix dactylifera, Chrysalidocarpus lutescens, Phoenix roebelenii, Metroxylon sagu, Phoenix canariensis, Roystonea regia, Ptychosperma macarthurii, Washingtonia robusta, Washingtonia filifera.
+B) Persea americana, Anacardium occidentale, Psidium guajava, Citrus sinensis, Citrus limon, Carica papaya, Mangifera indica, Capsicum annuum, Punica granatum, Citrus reticulata, Solanum lycopersicum.
+C) Ananas comosus, Oryza sativa, Zea mays, Gossypium sp., Eucalyptus sp., Centrolobium tomentosum, Luehea divaricata, Handroanthus albus, Schizolobium parahyba.
+D) Prunus domestica, Malus domestica, Citrus sp., Melia azedarach, Eucalyptus sp., Casuarina sp., Pyrus sp., Hymenaea courbaril, Jacaranda sp., Croton floribundus, Cabralea canjerana, Tabebuia cassinoides.
+E) Prunus domestica, Zea mays, Prunus persica, Pyrus communis, Malus domestica, Juglans regia, Malus sp., Prunus dulcis, Prunus salicina, Cydonia oblonga, Prunus armeniaca, Pyrus sp.
+assunto: Fitossanidade | tema_fino: Cydia pomonella (praga quarentenária) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Defesa Agropecuária – Agronomia | gabarito: C | anulada: false
+ENUNCIADO: Sobre a Instrução Normativa n 16, de 18 de março de 2003, que proíbe a saída de material propagativo de citrus produzido em viveiros telados e a céu aberto dos municípios onde for constatada a ocorrência da Morte Súbita dos Citrus, considere: I. A praga na cultura dos citrus, de causa ainda desconhecida, identificada como Morte Súbita dos Citrus, atinge muitos municípios da região Sudeste do Brasil. II. O transporte de material de propagação de citrus produzido em ambiente aberto, nos municípios com ocorrência da praga, é realizado em veículo com proteção de tela antiafídeo. III. O transporte de material de propagação de citrus produzido em ambiente protegido, nos municípios com ocorrência da praga, é acompanhado de Certificado Fitossanitário de Origem ou Permissão de Trânsito Vegetal. IV. O transporte de material de propagação de citrus produzido em municípios indenes que passar por municípios afetados deverá ser realizado em veículo com proteção de tela térmica. Está correto o que se afirma APENAS em
+A) III.
+B) I e IV.
+C) I e III.
+D) IV.
+E) II e III.
+assunto: Fitossanidade | tema_fino: morte súbita dos citros | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Defesa Agropecuária – Agronomia | gabarito: D | anulada: false
+ENUNCIADO: A Instrução Normativa MAPA n 6, de 7 de fevereiro de 2013, proíbe o trânsito de vegetais das espécies Citrus spp., Cocos nucifera, Acacia sp., Azadirachta indica, Melia azedarach e Sorghum bicolor, hospedeiras do Ácaro Hindu dos Citrus (Schizotetranychus hindustanicus), quando oriundas de Unidades da Federação onde seja constatada, por laudo laborato-rial oficial, a presença da praga.
+A) Melia azedarach hidratados.
+B) Citrus spp. desidratados.
+C) Sorghum bicolor de origem europeia.
+D) Cocos nucifera secos e descascados.
+E) Azadirachta indica em gelatina.
+assunto: Fitossanidade | tema_fino: ácaro hindu (trânsito de vegetais) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Defesa Agropecuária – Agronomia | gabarito: D | anulada: false
+ENUNCIADO: Sobre o estabelecimento das normas de controle do trânsito de plantas, exceto material in vitro, hospedeiras do ácaro vermelho das palmeiras (Raoiella indica), considere: I. A praga pode atingir folhas de coqueiro, açaí, buriti, laranja, bananeiras e tamareiras. II. Por meio do material hospedeiro, o ácaro mobiliza-se por grandes distâncias, e, por outro lado, em curtas e médias distâncias se espalha com o vento. III. O controle do trânsito evita a dispersão do ácaro. IV. A cultura da banana no Brasil, com a entrada do ácaro vermelho das palmeiras, sofre prejuízos, principalmente no caso dos pequenos produtores. V. Os estragos da praga para flora nativa são amplamente conhecidos no Brasil, principalmente pelos ribeirinhos da Amazônia. Está correto o que se afirma APENAS em
+A) III e IV.
+B) I e III.
+C) II e V.
+D) II e IV.
+E) I e V.
+assunto: Fitossanidade | tema_fino: ácaro vermelho das palmeiras | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Defesa Agropecuária – Agronomia | gabarito: A | anulada: false
+ENUNCIADO: A Instrução Normativa n 2, de 6 de fevereiro de 2014, estabeleceu medidas a serem adotadas pelo produtor, importador, comerciante ou detentor de plantas de espécies do gênero Vitis para prevenção, controle e erradicação da praga Xanthomonas campestris, pv. viticolae, do agente etiológico
+A) do cancro bacteriano da videira.
+B) do cancro virótico da macieira.
+C) do cancro bacteriano da macieira.
+D) de doenças parasitárias da videira.
+E) de doenças parasitárias da macieira.
+assunto: Fitossanidade | tema_fino: cancro bacteriano da videira | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Defesa Agropecuária – Agronomia | gabarito: B | anulada: false
+ENUNCIADO: A Instrução Normativa n 20, de 20 de junho de 2013, institui o Programa Nacional de Prevenção e Controle do Cancro Europeu das Pomáceas (Neonectria galligena). É a principal medida de controle da doença:
+A) Realizar a poda dos cancros com uma distância aproximada de 1 metro do dano para que todo o tecido infectado seja reparado.
+B) Fazer a remoção ou poda dos cancros, antes da poda de manutenção realizada no inverno e aplicação de fungicidas.
+C) Efetivar a remoção dos cancros somente com pulverização durante o ano todo, desconsiderando infecção de viveiro.
+D) Promover a poda dos cancros com aplicação apenas com fungicidas em pasta para proteger as folhas e caules das árvores.
+E) Fazer a remoção dos cancros apenas em plantas jovens, pois nas mais velhas, dificilmente, a doença se propaga.
+assunto: Fitossanidade | tema_fino: cancro europeu das pomáceas | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Defesa Agropecuária – Agronomia | gabarito: B | anulada: false
+ENUNCIADO: O trânsito de frutas hospedeiras da mosca da carambola (Bactrocera carambolae) foi estabelecido por normas da Portaria SDA n 21, de 25 de março de 1999. Sobre esse assunto, é INCORRETO afirmar:
+A) Existe possibilidade de a praga adaptar-se a espécies de frutas nativas e outras espécies de importância econômica.
+B) A mosca da carambola tem poucos hospedeiros nos estados da região norte do Brasil.
+C) A dispersão da praga pode trazer danos tanto para o mercado interno quanto para o externo de frutas.
+D) O transporte das frutas hospedeiras do Estado do Amapá para outras Unidades da Federação somente poderá ser realizado em recipiente lacrado.
+E) Caso seja comprovada alguma infestação por mosca das frutas, independente da espécie, toda a carga deverá ser destruída para impedir a sobrevivência da praga.
+assunto: Fitossanidade | tema_fino: mosca-da-carambola | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Defesa Agropecuária – Agronomia | gabarito: C | anulada: false
+ENUNCIADO: A Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento − MAPA, considerando o Estado de Roraima como área de emergência fitossanitária para implementação do Plano de Supressão e Erradicação da praga denominada Bactrocera carambolae, lança a Instrução Normativa SDA n 9, de 9 de março de 2011, que proíbe a saída de frutas
+A) de espécies exóticas da mosca da carambola (Bactrocera carambolae), com exceção das espécies Citrus aurantium e Citrus sinensis, do Estado de Roraima para quaisquer Unidades Federativas.
+B) desidratadas de espécies hospedeiras da mosca da carambola (Bactrocera carambolae), com exceção das espécies Citrus aurantium, Citrus paradisi, Citrus reticulata e Citrus sinensis, do Estado de Roraima para quaisquer Unidades Federativas.
+C) frescas de espécies hospedeiras da mosca da carambola (Bactrocera carambolae), com exceção das espécies Citrus aurantium, Citrus paradisi, Citrus reticulata e Citrus sinensis, do Estado de Roraima para quaisquer Unidades Federativas.
+D) de espécies enxertadas da mosca da carambola (Bactrocera carambolae), com exceção da espécie Citrus sinensis, do Estado de Roraima para quaisquer Unidades Federativas.
+E) de todas as espécies hospedeiras da mosca da macieira (Bactrocera carambolae), do Estado de Roraima para quaisquer Unidades Federativas.
+assunto: Fitossanidade | tema_fino: mosca-da-carambola | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Defesa Agropecuária – Agronomia | gabarito: B | anulada: false
+ENUNCIADO: No campo da agronomia, os procedimentos que visam caracterizar a cultura da banana em correlação à situação da Sigatoka Negra na Unidade da Federação devem ser realizados pelo Órgão Estadual de Defesa de Sanidade Vegetal, visando manter uma área livre da Sigatoka Negra − Mycosphaerella fijiensis (Morelet) Deighton. De acordo com a Instrução Normativa n 17, de 31 de maio de 2005, Anexo I, são considerados alguns fatores:
+A) área livre de praga: área onde uma praga específica não ocorre, sendo esse fato demonstrado por evidência científica e na qual, de forma apropriada, essa condição está sendo mantida oficialmente. Área infestada: área urbana ou rural, com a delimitação de seus limites, onde foi detectada a praga.
+B) descrição da situação da cultura da banana na Unidade da Federação (área plantada, variedades cultivadas, estimativa de produção, destino da produção, sistemas de cultivo − tecnologias aplicadas e procedimentos de colheita e pós-colheita, quantidade de mão de obra empregada na cadeia produtiva − direta e indireta).
+C) sistema de mitigação de risco: integração de diferentes medidas de manejo de risco de pragas das quais pelo menos duas atuam independentemente com efeito acumulativo, para atingir o nível apropriado de segurança fitossanitária.
+D) implantação do sistema de mitigação de risco poderá ser implantado nas áreas onde for detectada a presença da Sigatoka Negra, possibilitando ao produtor a manutenção de sua atividade e comercialização do seu produto nas Unidades da Federação.
+E) cadastramento da unidade de produção, cuidados no pós-colheita nas casas de embalagem, vistoria das casas de embalagem, controles e relatórios.
+assunto: Fitossanidade | tema_fino: Sigatoka Negra | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Defesa Agropecuária – Agronomia | gabarito: A | anulada: false
+ENUNCIADO: Os procedimentos para implantação e manutenção do sistema de mitigação de risco para a praga Sigatoka Negra – Mycosphaerella fijiensis (Morelet) Deighton compreendem uma lista de medidas obrigatórias, entre as quais, os cuidados no pós-colheita, na casa de embalagem e destinação final do produto para os centros de comercialização. Para tanto,
+A) o trânsito de plantas, mudas micropropagadas ou partes de plantas de bananeira (Musa spp. e seus cultivares), bem como o de plantas ou partes de plantas de Helicônia, obedecerão à legislação de Certificação Fitossanitária de Origem Consolidada e permissão de trânsito de vegetais vigente.
+B) deverá ser realizado o levantamento, a cada seis meses, para estabelecer os limites de uma área considerada como infestada por uma praga.
+C) não há necessidade de restrição ou proibição de trânsito interestadual de bananas que não sejam produzidas em Áreas Livres da Sigatoka Negra ou no Sistema de Mitigação de Risco para Sigatoka Negra, assim como também de pessoas e veículos entre um bananal e outro, mesmo entre os bananais abandonados.
+D) os bananais e bananeiras abandonados e cultivos de plantas e partes de plantas de Helicônias deverão ser inspecionados e, sendo comprovada a presença da praga Sigatoka Negra, não haverá necessidade de serem eliminados por métodos mecânicos ou químicos.
+E) num raio de 30 a 70 Km do foco da praga, será preciso inspecionar 20 plantas adultas próximas do florescimento por hectare em 10% das propriedades. Nas estradas que são rotas de risco para a praga, serão inspecionadas 40 plantas adultas próximas do florescimento por hectare em 50% das propriedades existentes as suas margens.
+assunto: Fitossanidade | tema_fino: Sigatoka Negra | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Defesa Agropecuária – Agronomia | gabarito: E | anulada: false
+ENUNCIADO: A Lei n 9.974, de 6 de junho de 2000, dispõe sobre a pesquisa, a experimentação, a produção, a embalagem e rotulagem, o transporte, o armazenamento, a comercialização, a propaganda comercial, a utilização, a importação, a exportação, o destino final dos resíduos e embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, e dá outras providências. Sobre os requisitos que as embalagens de agrotóxicos e afins deverão atender, é correto afirmar:
+A) A propaganda comercial de agrotóxicos, componentes e afins, em qualquer meio de comunicação, conterá, obrigatoriamente, clara advertência sobre os riscos do produto à saúde dos homens, animais e ao meio ambiente.
+B) O empregador, profissional responsável ou o prestador de serviço que deixar de promover as medidas necessárias de proteção à saúde e ao meio ambiente estará sujeito à pena de reclusão de 2 a 4 anos, além de multa de 100 a 1.000 vezes o Maior Valor de Referência − MVR. Em caso de culpa, será punido com pena de reclusão de 1 a 3 anos, além de multa de 50 a 500 MVR.
+C) O Poder Executivo desenvolverá ações de instrução, divulgação e esclarecimento, que estimulem o uso seguro e eficaz dos agrotóxicos, seus componentes e afins, com o objetivo de reduzir os efeitos prejudiciais para os seres humanos e o meio ambiente e de prevenir acidentes decorrentes de sua utilização imprópria.
+D) A venda de agrotóxicos e afins aos usuários será feita através de receituário próprio, prescrito por profissionais legalmente habilitados, salvo casos excepcionais que forem previstos na regulamentação desta Lei.
+E) Os usuários de agrotóxicos, seus componentes e afins deverão efetuar a devolução das embalagens vazias dos produtos aos estabelecimentos comerciais em que foram adquiridos, de acordo com as instruções previstas nas respectivas bulas, no prazo de até um ano, contado da data de compra, ou prazo superior, se autorizado pelo órgão registrante, podendo a devolução ser intermediada por postos ou centros de recolhimento, desde que autorizados e fiscalizados pelo órgão competente.
+assunto: Agrotóxicos | tema_fino: Lei 9.974/2000 (embalagens vazias) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Defesa Agropecuária – Agronomia | gabarito: C | anulada: false
+ENUNCIADO: De acordo com a Lei n 7.802, de 11 de julho de 1989, os agrotóxicos, seus componentes e afins [...], só poderão ser produzidos, exportados, importados, comercializados e utilizados, se previamente registrados em órgão federal, de acordo com as diretrizes e exigências dos órgãos federais responsáveis pelos setores da saúde, do meio ambiente e da agricultura. O texto acima refere-se
+A) às embalagens dos agrotóxicos e afins, que deverão atender, entre outros, aos seguintes requisitos: serem projetadas e fabricadas de forma a impedir qualquer vazamento, evaporação, perda ou alteração de seu conteúdo e de modo a facilitar as operações de lavagem, classificação, reutilização e reciclagem.
+B) aos registrantes e titulares de registro, que não necessitam fornecer à União, as inovações concernentes aos dados fornecidos para o registro de seus produtos, ou possuir legitimidade para requerer o cancelamento ou a impugnação, em nome próprio, do registro de agrotóxicos e afins, arguindo prejuízos ao meio ambiente, à saúde humana e dos animais.
+C) à criação do registro especial temporário para agrotóxicos, seus componentes e afins, quando se destinarem à pesquisa e à experimentação, sendo que os registrantes e titulares de registro fornecerão, obrigatoriamente, à União, as inovações concernentes aos dados fornecidos para o registro de seus produtos.
+D) aos agrotóxicos e afins, que, ao serem vendidos ou expostos à venda em todo o território nacional, são obrigados a exibir rótulos próprios e bulas, redigidos em português, contendo, entre outros, dados informativos.
+E) à venda de agrotóxicos e afins aos usuários, que será feita através de receituário próprio, prescrito por profissionais legalmente habilitados, salvo casos excepcionais previstos na regulamentação da referida Lei.
+assunto: Agrotóxicos | tema_fino: Lei 7.802/1989 (registro) | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Defesa Agropecuária – Agronomia | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a Lei n 9.974, de 6 de junho 2000, para serem vendidos ou expostos à venda em todo o território nacional, os agrotóxicos e afins são obrigados a exibir rótulos próprios e bulas, redigidos em português, contendo vários dados informativos, detalhados. Entre essas referências, especificamente, estão as seguintes informações:
+A) instruções sobre as embalagens dos agrotóxicos e afins, devendo ser projetadas e fabricadas de modo a impedir qualquer vazamento, evaporação, perda ou alteração de seu conteúdo, assim como, para facilitar as operações de lavagem, classificação, reutilização e reciclagem, sendo suficientemente resistentes em todas as suas partes, de forma que não venham a apresentar sinais de enfraquecimento, respondendo adequadamente às exigências de sua normal conservação.
+B) legislação sobre a produção, registro, comércio interestadual, exportação, importação, transporte, classificação e controle tecnológico e toxicológico.
+C) a destinação adequada de embalagens vazias de produtos apreendidos pela ação fiscalizadora e daqueles impróprios para utilização ou em desuso.
+D) informações referentes a possíveis efeitos prejudiciais sobre a saúde humana, dos animais e sobre o meio ambiente; aos símbolos de perigo e frases de advertência padronizados, de acordo com a classificação toxicológica do produto; às instruções para o caso de acidente, incluindo sintomas de alarme, primeiros socorros, antídotos e recomendações para os médicos.
+E) instruções quanto à produção, exportação, importação, comercialização e utilização desde que o Brasil não disponha de métodos para desativação de seus componentes, de modo a impedir que os seus resíduos remanescentes provoquem riscos ao meio ambiente e à saúde pública.
+assunto: Agrotóxicos | tema_fino: rótulos e bulas | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Defesa Agropecuária – Agronomia | gabarito: B | anulada: false
+ENUNCIADO: De acordo com a Resolução CONAMA n 465, de 5 dezembro de 2014, considere as seguintes definições e seus significados. I. Posto. ( ) Unidade que se destina ao recebimento, controle, redução de volume, acondicionamento e armazenamento temporário de embalagens de agrotóxicos e afins, vazias ou contendo resíduos, que atenda aos consumidores, estabelecimentos comerciais e postos, até a retirada das embalagens e II. Central. resíduos para a destinação final ambientalmente adequada. ( ) Unidade que se destina ao recebimento, controle e armazenamento temporário das embalagens de III. Unidade volante. agrotóxicos e afins, vazias ou contendo resíduos, até que as mesmas sejam transferidas à central ou diretamente à destinação final ambientalmente adequada. IV. Estabelecimento comercial. ( ) Veículo destinado à coleta regular de embalagens de agrotóxicos e afins, vazias ou contendo resíduos, para posterior entrega em posto, central ou local de destinação final ambientalmente adequada. ( ) Local onde se realiza a comercialização de agrotóxicos e afins, responsável pelo recebimento, controle e armazenamento temporário das embalagens de agrotóxicos e afins, vazias ou contendo resíduos. A correta associação, de cima para baixo, das definições e seus significados é:
+A) IV − II − I − III.
+B) II − I − III − IV.
+C) III − IV − I − II.
+D) I − II − III − IV.
+E) II − IV − I − III.
+assunto: Agrotóxicos | tema_fino: CONAMA 465/2014 (postos e centrais de recebimento) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Defesa Agropecuária – Agronomia | gabarito: D | anulada: false
+ENUNCIADO: São documentos definidos pela Resolução CONAMA n 465, de 5 de dezembro de 2014, a serem apresentados pelo empreendedor para o licenciamento ambiental de posto e de central de recebimento de embalagens de agrotóxicos, dentre outros,
+A) programa de prevenção de riscos sociais; monitoramento semanal da saúde dos trabalhadores.
+B) croqui de localização dos postos de comercialização das embalagens; contrato entre o solicitante da licença ambiental e a empresa municipal.
+C) identificação de riscos de contaminação da vegetação e do ar, sem necessidade de medidas de controle associadas; programa de capacitação dos diretores estaduais.
+D) projeto básico; declaração de que o local e o tipo de empreendimento estão de acordo com o Plano Diretor ou similar.
+E) programa de monitoramento da água nas áreas de postos volantes; programa de comunicação social interno sobre o gerenciamento de resíduos não perigosos.
+assunto: Agrotóxicos | tema_fino: CONAMA 465/2014 (postos e centrais de recebimento) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Defesa Agropecuária – Agronomia | gabarito: B | anulada: false
+ENUNCIADO: De acordo com a Resolução CONAMA n 465, de 5 dezembro de 2014, será permitida a instalação de postos e centrais de recebimento e armazenamento das embalagens de agrotóxicos vazias em áreas de
+A) montanhas.
+B) mananciais.
+C) falésias.
+D) planaltos.
+E) planícies.
+assunto: Agrotóxicos | tema_fino: CONAMA 465/2014 (postos e centrais de recebimento) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Defesa Agropecuária – Agronomia | gabarito: E | anulada: false
+ENUNCIADO: De acordo com a Portaria AGED n 681, de 4 de setembro de 2017, ficam isentos do recolhimento da taxa de emissão do Atestado de Desinfestação, mediante comprovação da respectiva condição, sem prejuízo da exigência de executar os procedimentos descritos na referida Portaria, além dos indígenas,
+A) os camponeses que desenvolvem a agricultura natural e os povos primitivos da região andina.
+B) os agricultores voltados para grandes plantações de soja e os povos imigrantes estrangeiros da América Latina.
+C) os camponeses de cultivo de orgânicos e transgênicos e os povos de origem asiática que imigraram recentemente para a região.
+D) os lavradores que praticam agricultura extensiva e os povos ligados à permacultura rotativa com influência externa.
+E) os agricultores familiares, os assentados da reforma agrária e os povos tradicionais quilombolas.
+assunto: AGED-MA | tema_fino: Atestado de Desinfestação (Portaria 681/2017) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Defesa Agropecuária – Agronomia | gabarito: A | anulada: false
+ENUNCIADO: De acordo com a Portaria da Agência Estadual de Defesa Agropecuária do Maranhão − AGED n 681, de 4 de setembro de 2017, considere: I Determina que máquinas, veículos transportadores e implementos agrícolas provenientes de outras Unidades da Federação só poderão ingressar em território maranhense acompanhados de Anotação de Responsabilidade Técnica − ART, informando que foram submetidos a lavagem e desinfestação com produto químico. Porque II Há necessidade de eliminação de partículas de solo e outros resíduos que possam conter cistos, material propagativo de plantas invasoras capazes de disseminar pragas nas lavouras do Estado do Maranhão. É correto afirmar que
+A) as duas assertivas são corretas, sendo a segunda justificativa verdadeira da primeira.
+B) as duas assertivas são corretas, mas não apresentam relação entre si.
+C) as duas assertivas são falsas e não estabelecem coerência entre si.
+D) a primeira assertiva é falsa, e a segunda assertiva é parcialmente verdadeira.
+E) a primeira assertiva é verdadeira, e a segunda assertiva é falsa.
+assunto: AGED-MA | tema_fino: Atestado de Desinfestação (Portaria 681/2017) | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Defesa Agropecuária – Agronomia | gabarito: D | anulada: false
+ENUNCIADO: A Portaria AGED n 638, de 19 de agosto de 2011, considera como “Vazio Sanitário Vegetal”, o período compreendido de 1 de agosto a 30 de setembro de cada ano calendário, para os municípios que compõem a região produtiva I: A afirmação acima refere-se à região produtiva I que é composta pelas microrregiões do IBGE:
+A) Chapadas das Mangabeiras; Chapadinha; Alto Mearim; Grajaú; Coelho Neto; Gurupi; Gerais de Balsas; Imperatriz.
+B) Caxias, Itapecuru Mirim; Lençóis Maranhenses; Litoral Ocidental Maranhense; Médio Mearim; Pindaré; Presidente Dutra; Rosário.
+C) Alto Mearim; Baixada Maranhense; Baixo Parnaíba Maranhense; Gerais de Balsas; Itapecuru Mirim; Gurupi.
+D) Alto Mearim; Grajaú; Chapadas do Alto Itapecuru; Chapadas das Mangabeiras; Gerais de Balsas; Imperatriz; Porto Franco.
+E) Aglomeração Urbana de São Luís; Lençóis Maranhenses; Litoral Ocidental Maranhense; Porto Franco; Pindaré; Presidente Dutra; Alto Mearim e Grajaú; Gerais de Balsas; Gurupi; Rosário.
+assunto: AGED-MA | tema_fino: vazio sanitário vegetal | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Defesa Agropecuária – Agronomia | gabarito: B | anulada: false
+ENUNCIADO: A Portaria n 165, de 23 de março de 2012 estabelece que o Fiscal Estadual Agropecuário poderá fiscalizar e inspecionar dentro do território maranhense qualquer Unidade de Produção − UP, rural ou urbana, de abacaxi suspeita de ocorrência de
+A) broca-do-colo.
+B) fusariose.
+C) cochonilha.
+D) podridão negra.
+E) broca-do-fruto de abacaxi.
+assunto: Fitossanidade | tema_fino: fusariose do abacaxi | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Defesa Agropecuária – Agronomia | gabarito: A | anulada: false
+ENUNCIADO: A Defesa Sanitária Vegetal no Estado do Maranhão detectou oficialmente a presença da praga Sigatoka Negra, considerada como a causadora da mais grave doença das bananeiras no cenário internacional, exigindo a integração de diferentes manejos de risco da praga. Nesse caso, a implantação e a manutenção do Sistema de Mitigação de Risco pelos agrônomos têm como objetivo controlar, na cadeia produtiva de banana, a presença do fungo
+A) Mycosphaerella fijiensis Morelet.
+B) Mycosphaerella musicola Leach.
+C) Fusarium oxysporum.
+D) Pyricularia grisea.
+E) Fusarium solani.
+assunto: Fitossanidade | tema_fino: Sigatoka Negra | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Defesa Agropecuária – Agronomia | gabarito: C | anulada: false
+ENUNCIADO: No Estado do Maranhão, a Lei n 8.521, de 30 de novembro de 2006, dispõe sobre a produção, o transporte, o armazenamento, a comercialização, a utilização, o destino final dos resíduos e embalagens
+A) com lacre intacto, o controle, a inspeção e a fiscalização de agrotóxicos.
+B) danificadas, o controle, a inspeção e a avaliação de agrotóxicos.
+C) vazias, o controle, a inspeção e a fiscalização de agrotóxicos.
+D) vazias, o controle, a inspeção e a avaliação de agrotóxicos.
+E) estragadas, o controle, a inspeção e a fiscalização de matéria-prima.
+assunto: Agrotóxicos | tema_fino: Lei estadual 8.521/2006-MA | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

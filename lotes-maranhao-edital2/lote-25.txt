@@ -1,0 +1,86 @@
+LOTE lote-25 — Maranhão 2º edital (FCC) — Oficial Estadual de Trânsito
+9 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-SP"; cargo "Oficial Estadual de Trânsito"; ano e concurso_ano 2019; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: E, D, C, B, B, C, D, E, A
+
+
+Q52 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Com relação às Normas Gerais de Circulação e Conduta, especificamente quanto às bicicletas e ciclomotores, considere: I. Desde que autorizado e devidamente sinalizado pelo órgão ou entidade com circunscrição sobre a via, será permitida a circulação de bicicletas nos passeios. II. A autoridade de trânsito com circunscrição sobre a via poderá autorizar a circulação de bicicletas no sentido contrário ao fluxo dos veículos automotores, desde que o trecho esteja dotado de ciclofaixa. III. Os ciclomotores devem ser conduzidos pela direita da pista de rolamento, preferencialmente no centro da faixa mais à direita ou no bordo direito da pista, sempre que não houver acostamento ou faixa própria a eles destinada, liberada a sua circulação em quaisquer vias urbanas e proibida a sua circulação sobre as calçadas das vias urbanas. IV. Nas vias urbanas e nas rurais de pista dupla, a circulação de bicicletas deverá ocorrer nos bordos da pista de rolamento em sentido contrário de circulação regulamentado para a via, com preferência sobre os veículos automotores. Está correto o que consta APENAS em
+A) III.
+B) I e IV.
+C) III e IV.
+D) I, II e III.
+E) I e II. Resoluções do Conselho Nacional de Trânsito
+assunto: CTB | tema_fino: normas gerais de circulação e conduta | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: Segundo a Resolução 292 do CONTRAN, para modificação de um Automóvel de passageiro para coleção, exige-se:
+A) Atestado do INMETRO que apresenta nível adequado de confiança no cumprimento de requisitos estabelecidos em norma ou regulamento técnico.
+B) Certificado de Segurança Veicular, apenas.
+C) Certificados de Originalidade de Veículo de Coleção e de Segurança Veicular.
+D) Certificado de Originalidade de Veículo de Coleção, apenas.
+E) Atestado do INMETRO que apresenta nível adequado para coleção, apenas.
+assunto: CTB | tema_fino: CONTRAN: competências e normas | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Quanto ao transporte de menores de 10 anos e à utilização do dispositivo de retenção para transporte de crianças em veículos, considere: I. Excepcionalmente, nos veículos dotados exclusivamente de banco dianteiro, o transporte de crianças com até dez anos de idade poderá ser realizado neste banco, utilizando-se sempre o dispositivo de retenção adequado ao peso e altura da criança. II. As exigências relativas ao sistema de retenção, no transporte de crianças com até sete anos e meio de idade, não se aplicam aos veículos de transporte coletivo, aos de aluguel, aos de transporte autônomo de passageiro (táxi), aos veículos escolares e aos demais veículos com peso bruto total superior a 3,5 t. III. Na hipótese de a quantidade de crianças com idade inferior a dez anos exceder a capacidade de lotação do banco traseiro, será admitido o transporte daquela de maior estatura no banco dianteiro, utilizando o cinto de segurança do veículo ou dispositivo de retenção adequado ao seu peso e altura. Está correto o que consta em
+A) II, apenas.
+B) III, apenas.
+C) I, II e III.
+D) I e II, apenas.
+E) I e III, apenas.
+assunto: CTB | tema_fino: equipamentos obrigatórios e segurança | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Para circular em vias públicas, os ciclomotores deverão estar dotados dos seguintes equipamentos obrigatórios, a serem constatados pela fiscalização e em condições de funcionamento: espelhos retrovisores, de ambos os lados; farol dianteiro, de cor branca ou amarela; velocímetro; buzina; pneus que ofereçam condições mínimas de segurança; lanterna de
+A) freio, de cor vermelha; dispositivo destinado ao controle de ruído do motor.
+B) cor vermelha, na parte traseira; dispositivo destinado ao controle de ruído do motor.
+C) cor vermelha, na parte traseira; lanterna de freio, de cor vermelha.
+D) cor vermelha, na parte traseira; lanterna de freio, de cor vermelha; indicadores luminosos de mudança de direção, dianteiro e traseiro.
+E) cor vermelha, na parte traseira; indicadores luminosos de mudança de direção, dianteiro e traseiro.
+assunto: CTB | tema_fino: equipamentos obrigatórios e segurança | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: A cassação do documento de habilitação será imposta no caso de reincidência, no prazo de doze meses, das infrações: I. Dirigir veículo com validade da Carteira Nacional de Habilitação vencida há mais de trinta dias. II. Disputar corrida. III. Desobedecer às ordens emanadas da autoridade competente de trânsito ou de seus agentes. Está correto o que consta em
+A) I, apenas.
+B) II, apenas.
+C) II e III, apenas.
+D) I e III, apenas.
+E) I, II e III.
+assunto: CTB | tema_fino: suspensão e cassação da CNH | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Antes do registro e licenciamento, o veículo novo, nacional ou importado, que portar a nota fiscal de compra e venda ou documento alfandegário, poderá transitar
+A) do local de descarga ao órgão de trânsito do município de destino, nos dez dias consecutivos à data do carimbo de saída do veículo, constante da nota fiscal ou documento alfandegário correspondente.
+B) do pátio da fábrica às concessionárias ou indústrias encarroçadoras.
+C) do local de descarga às concessionárias ou indústrias encarroçadoras.
+D) da montadora ou concessionária ao local de descarga.
+E) do pátio de fábrica ou indústria encarroçadora às concessionárias.
+assunto: CTB | tema_fino: licenciamento e registro de veículos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: O candidato à obtenção da Autorização para Conduzir Ciclomotor (ACC), da Carteira Nacional de Habilitação (CNH), adição ou mudança de categoria, de acordo com a Resolução 168 do CONTRAN, somente poderá prestar exame de Prática de Direção Veicular, depois de cumprida a seguinte carga horária de aulas práticas:
+A) mudança de categoria: mínimo de 20 horas/aula em veículo da categoria para a qual esteja mudando.
+B) obtenção da CNH: mínimo de 30 horas/aula por categoria pretendida.
+C) adição de categoria: mínimo de 25 horas/aula em veículo da categoria na qual esteja sendo adicionada.
+D) obtenção da ACC: mínimo de 20 horas/aula.
+E) em todos os casos: deverão ser observados 30% da carga horária cursada para a prática de direção veicular no período noturno.
+assunto: CTB | tema_fino: habilitação e categorias da CNH | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Segundo a Resolução 466 do CONTRAN, a pessoa jurídica, de direito público ou privado, habilitada para o exercício da atividade de vistoria de identificação veicular, sujeitar-se-á à seguinte sanção administrativa, entre outras, conforme a gravidade da infração e sua reincidência, aplicadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal a que estiver vinculada, observada a ampla defesa e o contraditório:
+A) Proibição da participação de sócio ou proprietário de pessoa jurídica habilitada que exerça outra atividade empresarial regulamentada pelo CONTRAN ou DENATRAN.
+B) Suspensão das atividades por 60, 90 ou 120 dias.
+C) Suspensão do acesso ao Sistema de Certificação de Segurança Veicular e Vistorias (SISCSV) por 60, 90 ou 120 dias.
+D) Suspensão do credenciamento.
+E) Advertência por escrito.
+assunto: CTB | tema_fino: infrações em geral | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: A confirmação da alteração da capacidade psicomotora, em razão da influência do álcool ou de outra substância psicoativa que determine dependência, dar-se-á por meio de procedimentos a serem realizados no condutor de veículo automotor, pelas autoridades de trânsito e seus agentes, tais como: I. Exames realizados por laboratórios especializados, indicados pelo órgão ou entidade de trânsito competente e pela Polícia Rodoviária Federal, em caso de consumo de outras substâncias psicoativas que determinem dependência. II. Prova testemunhal, imagem, vídeo ou qualquer outro meio de prova em direito adquirido. III. Teste em aparelho destinado à medição do teor alcoólico no ar alveolar, que não se trata de medida prioritária, nos procedimentos de fiscalização. Está correto o que consta APENAS em
+A) II.
+B) I.
+C) III.
+D) I e II.
+E) I e III. PROVA DISCURSIVA-REDAÇÃO Instruções Gerais: Conforme Edital no 01/19 Capítulo 10, item 10.3 Na Prova Discursiva-Redação para todos os Empregos Públicos, o candidato deverá desenvolver texto dissertativo a partir da proposta única, sobre assunto de interesse geral; 10.4.4 Na aferição do critério de correção gramatical, por ocasião da avaliação do desempenho na Prova Discursiva-Redação, os candidatos devem usar as normas ortográficas em vigor a partir de 1 de janeiro de 2016, implementadas pelo Acordo Ortográfico da Língua Portuguesa. 10.4.5 Será atribuída nota ZERO à Prova Discursiva-Redação que: a) fugir à modalidade de texto solicitada e/ou ao tema proposto; b) não atender aos critérios dispostos nos quesitos 10.4.1 - Conteúdo, 10.4.2 - Estrutura e 10.4.3 - Expressão; c)apresentar textos sob forma não articulada verbalmente (apenas com desenhos, números e palavras soltas ou em versos) ou qualquer fragmento de texto escrito fora do local apropriado; d) for assinada fora do local apropriado; e) apresentar qualquer sinal que, de alguma forma, possibilite a identificação do candidato; f) for escrita a lápis, em parte ou em sua totalidade; g) estiver em branco; h) apresentar letra ilegível e/ou incompreensível; i) não atender aos requisitos definidos na grade correção/máscara de critério pela Banca Examinadora. 10.4.6 Na Prova Discursivaserá considerado na correção pela Banca Examinadora. 10.4.7 Na Prova Discursiva-Redação deverão ser rigorosamente observados os limites mínimo de 20 (vinte) linhas e máximo de 30 (trinta) linhas, sob pena de perda de pontos a serem atribuídos à Redação. 10.4.8 A Prova Discursiva-Redação terá caráter habilitatório e classificatório e será avaliada na escala de 0 (zero) a 10 (dez) pontos, considerando-se habilitado o candidato que nela obtiver nota igual ou superior a 6 (seis) pontos. Observação: NÃO é necessária e/ou obrigatória a colocação de título na sua Redação. 1 O trânsito é um local onde a educação precisa estar presente o tempo todo, inclusive, pensando na manutenção da segurança das vidas que estão envolvidas nele. Portanto, a educação destinada ao trânsito é o desenvolvimento das capacidades intelectuais, morais e físicas das pessoas [...]. Não se trata apenas de circulação de pessoas e veículos, mas de questões de cidadania, meio ambiente e cultura de maneira geral. (Disponível em: https://www.educamaisbrasil.com.br. Adaptado) 2 O Código de Trânsito Brasileiro (CTB) define os direitos e deveres de toda a população nas vias de circulação e estradas. A regra geral é sempre a mesma: o maior cuida do menor. (Disponível em: www.brasil.gov.br) Considerando as ideias expostas em 1 e 2, redija um texto dissertativo-argumentativo a respeito do tema: Educação para o trânsito − fortalecimento da cidadania PROVA DISCURSIVA-REDAÇÃO
+assunto: CTB | tema_fino: direção sob efeito de álcool | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

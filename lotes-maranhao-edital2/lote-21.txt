@@ -1,0 +1,230 @@
+LOTE lote-21 — Maranhão 2º edital (FCC) — Agente Estadual de Trânsito
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-SP"; cargo "Agente Estadual de Trânsito"; ano e concurso_ano 2019; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, C, A, D, D, B, D, C, B, E, B, C, E, A, A, A, B, E, C, B, E, E, A, E, B
+
+
+Q26 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: Deverão ter suas entradas e saídas devidamente identificadas, na forma regulamentada pelo Conselho Nacional de Trânsito (CONTRAN), os locais destinados a
+A) estacionamentos ou garagens em geral, apenas.
+B) postos de gasolina, estacionamentos e garagens de uso coletivo, apenas.
+C) postos de gasolina, oficinas e garagens em geral, apenas.
+D) postos de gasolina, oficinas, estacionamentos ou garagens de uso coletivo.
+E) oficinas e garagens de uso coletivo, apenas.
+assunto: CTB | tema_fino: parada e estacionamento | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Ao cruzar a pista de rolamento, o pedestre tomará precauções de segurança, levando em conta, principalmente, a visibilidade, a distância e a velocidade dos veículos, utilizando sempre as faixas ou passagens a ele destinadas, sempre que estas existirem, em uma distância de até
+A) 60 metros dele.
+B) 120 metros dele.
+C) 50 metros dele.
+D) 80 metros dele.
+E) 100 metros dele.
+assunto: CTB | tema_fino: circulação de veículos e pedestres | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: O veículo será identificado externamente por meio de placas dianteira e traseira, sendo esta lacrada em sua estrutura, obedecidas as especificações e modelos estabelecidos pelo CONTRAN. As placas com as cores verde e amarela da Bandeira Nacional serão usadas somente pelos veículos de representação pessoal do Presidente e do Vice-Presidente da República, dos Presidentes do Senado Federal e da Câmara dos Deputados, do Presidente e dos Ministros do Supremo Tribunal Federal, e
+A) dos Ministros de Estado, do Advogado-Geral da União e do Procurador-Geral da República.
+B) dos Ministros de Estado, do Advogado-Geral da União e dos Governadores.
+C) dos Presidentes das Assembleias Legislativas.
+D) dos Governadores e dos Presidentes das Assembleias Legislativas.
+E) do Procurador-Geral da República e dos Governadores.
+assunto: CTB | tema_fino: licenciamento e registro de veículos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: Os condutores das categorias C, D e E deverão submeter-se a exames toxicológicos para a habilitação e renovação da Carteira Nacional de Habilitação. O exame será realizado, em regime de livre concorrência, pelos laboratórios credenciados pelo Departamento Nacional de Trânsito (DENATRAN), nos termos das normas do CONTRAN, VEDADO aos entes públicos: I. fixar preços para os exames. II. limitar o número de empresas ou o número de locais em que a atividade pode ser exercida. III. estabelecer regras de exclusividade territorial. Está correto o que consta de
+A) I e II, apenas.
+B) I, apenas.
+C) II e III, apenas.
+D) I, II e III.
+E) I e III, apenas.
+assunto: CTB | tema_fino: habilitação e categorias da CNH | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: Segundo definição do Código de Trânsito Brasileiro (CTB), o veículo de grande porte é
+A) o veículo automotor destinado ao transporte de carga com peso bruto total máximo superior a 80.000 quilogramas.
+B) a combinação de veículos, sendo o primeiro um veículo automotor e os demais reboques ou equipamentos de trabalho agrícola, construção, terraplenagem ou pavimentação.
+C) o veículo automotor destinado ao transporte simultâneo de carga e passageiro.
+D) o veículo automotor destinado ao transporte de carga com peso bruto total máximo superior a 10.000 quilogramas e de passageiros, superior a 20 passageiros.
+E) a combinação de veículos acoplados, sendo um deles automotor.
+assunto: CTB | tema_fino: penalidades e multas | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: O veículo apreendido e não reclamado por seu proprietário dentro do prazo de sessenta dias, contado da data de recolhimento, será avaliado e levado a leilão. Os valores arrecadados em leilão deverão ser utilizados para custeio da realização do leilão, dividindo-se os custos entre os veículos arrematados, proporcionalmente ao valor da arrematação, e destinando-se os valores remanescentes. Considere a tabela abaixo: Item Débitos incidentes sobre o veículo 1 os tributos vinculados ao veículo. 2 as despesas com remoção e estada. 3 os credores trabalhistas, tributários e titulares de crédito com garantia real. A ordem correta da destinação dos valores arrecadados em leilão é
+A) 1, 2 e 3.
+B) 2, 1 e 3.
+C) 3, 2 e 1.
+D) 3, 1 e 2.
+E) 1, 3 e 2.
+assunto: CTB | tema_fino: remoção, apreensão e leilão de veículos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: Ao veículo ou combinação de veículos utilizado no transporte de carga indivisível, que não se enquadre nos limites de peso e dimensões estabelecidos pelo CONTRAN, poderá ser concedida, com prazo certo, válida para cada viagem, pela autoridade com circunscrição sobre a via, a
+A) credencial para carga excepcional.
+B) credencial de transporte especial.
+C) autorização para carga excepcional.
+D) autorização especial de trânsito.
+E) certidão de transporte especial.
+assunto: CTB | tema_fino: CONTRAN: competências e normas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Os sinais de trânsito classificam-se em: verticais; horizontais; dispositivos de sinalização auxiliar e mais:
+A) luminosos e semáforos.
+B) semáforos e gestos do agente de trânsito.
+C) luminosos, sonoros e gestos do agente de trânsito e do condutor.
+D) indicativos, luminosos e sonoros.
+E) indicativos, sonoros, semáforos e gestos do agente de trânsito.
+assunto: CTB | tema_fino: sinalização de trânsito | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Uma das competências do Conselho Nacional de Trânsito (CONTRAN) é:
+A) julgar os recursos interpostos contra decisões das Juntas Administrativas de Recursos de Infrações (JARI).
+B) estabelecer as diretrizes do regimento das Juntas Administrativas de Recursos de Infrações (JARI).
+C) proceder à supervisão, à coordenação, à correição dos órgãos delegados, ao controle e à fiscalização da execução da Política Nacional de Trânsito e do Programa Nacional de Trânsito.
+D) organizar e manter o Registro Nacional de Veículos Automotores (RENAVAM).
+E) supervisionar a implantação de projetos e programas relacionados com a engenharia, educação, administração, policiamento e fiscalização de trânsito e outras, visando à uniformidade de procedimentos.
+assunto: CTB | tema_fino: processo administrativo e JARI | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Com relação às Normas Gerais de Circulação e Conduta contidas no Código de Trânsito Brasileiro (CTB), considere: I. Quando veículos, transitando por fluxos que se cruzem, se aproximarem de local não sinalizado, em qualquer situação, sempre terá preferência de passagem aquele que vier pela esquerda do condutor. II. O trânsito de veículos sobre passeios, calçadas e nos acostamentos só poderá ocorrer para que se adentre ou se saia dos imóveis ou áreas especiais de estacionamento. III. Nas interseções e suas proximidades, o condutor não poderá efetuar ultrapassagem. IV. O condutor manterá acesos os faróis do veículo, utilizando luz alta, quando sob chuva forte, neblina ou cerração. Está correto o que consta APENAS de
+A) I, III e IV.
+B) III e IV.
+C) I e II.
+D) I, II e IV.
+E) II e III.
+assunto: CTB | tema_fino: normas gerais de circulação e conduta | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Onde não existir sinalização regulamentada, a velocidade máxima nas vias rurais será, nas rodovias de pista dupla, de I II  km/h para automóveis, camionetas e motocicletas e de  km/h para os demais veículos, e nas rodovias de pista simples III km/h para automóveis, camionetas e motociclistas e de IV km/h para os demais veículos. será de   Preenchem, correta e respectivamente, as lacunas acima: I II III IV
+A) 120 90 90 80
+B) 110 90 100 90
+C) 120 80 100 80
+D) 110 80 90 80
+E) 120 90 110 90
+assunto: CTB | tema_fino: sinalização de trânsito | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Transitar com farol desregulado ou com facho de luz alta de forma a perturbar a visão de outro condutor constitui em: Infração Penalidade Medida administrativa
+A) média multa não há
+B) leve advertência não há
+C) grave multa retenção do veículo
+D) gravíssima multa apreensão do veículo
+E) grave multa recolhimento do Certificado de Registro
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Deixar o condutor envolvido em acidente com vítima de prestar ou providenciar socorro à vítima, podendo fazê-lo, implica na aplicação de penalidade, sendo correto para o caso descrito:
+A) multa (três vezes).
+B) multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo.
+C) multa (dez vezes) e suspensão do direito de dirigir por 12 meses.
+D) multa (cinco vezes) e apreensão do veículo.
+E) multa (cinco vezes) e suspensão do direito de dirigir.
+assunto: CTB | tema_fino: penalidades e multas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: As vias abertas à circulação, de acordo com a sua utilização, classificam-se em: as vias urbanas em via
+A) de trânsito rápido; via arterial; via coletora; e via local. As vias rurais em rodovia; e estrada.
+B) expressa; via arterial; via coletora; e via secundária. As vias rurais em rodovia de pista simples e rodovia de pista dupla; e estrada.
+C) de trânsito rápido; via arterial; via secundária; e via local. As vias rurais em rodovia; e via vicinal.
+D) expressa; via arterial; via coletora; e via secundária. As vias rurais em rodovia; estrada; e via vicinal.
+E) marginal; via arterial; via secundária; e via local. As vias rurais em rodovia de pista simples e rodovia de pista dupla; e via vicinal.
+assunto: CTB | tema_fino: vias terrestres (classificação) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: No que se refere à condução de veículos por motoristas profissionais,
+A) serão observados 30 minutos para descanso a cada 4 horas na condução de veículo rodoviário de passageiros, sendo facultado o seu fracionamento e o do tempo de direção.
+B) é vedado ao motorista profissional dirigir, por mais de 4 horas e meia ininterruptas, veículos de transporte rodoviário coletivo de passageiros ou de transporte rodoviário de cargas.
+C) serão observados 30 minutos para descanso dentro de cada 5 horas na condução de veículo de transporte de carga, sendo facultado o seu fracionamento.
+D) o condutor é obrigado, dentro do período de 24 horas, a observar o mínimo de 9 horas de descanso, que podem ser fracionadas.
+E) em situações excepcionais de inobservância justificada de tempo de direção, devidamente registradas, o tempo de direção poderá ser elevado por mais 4 horas, desde que não haja comprometimento da segurança rodoviária.
+assunto: CTB | tema_fino: jornada do motorista profissional | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Para habilitar-se nas categorias D e E ou para conduzir veículo de transporte coletivo de passageiros, de escolares, de emergência ou de produto perigoso, o candidato deverá
+A) ser aprovado em curso especializado e em curso de treinamento de prática veicular em situação de risco, nos termos da normatização do CONTRAN.
+B) estar habilitado no mínimo há 2 anos na categoria C, quando pretender habilitar-se na categoria E.
+C) não ter cometido nenhuma infração gravíssima ou ser reincidente em infrações graves durante os últimos doze meses.
+D) ser maior de 18 anos.
+E) estar habilitado no mínimo há 3 anos na categoria B, ou no mínimo há 2 anos na categoria C, quando pretender habilitarse na categoria D.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Utilizar-se de veículo para demonstrar ou exibir manobra perigosa, mediante arrancada brusca, derrapagem ou frenagem com deslizamento ou arrastamento de pneus é considerada infração gravíssima e, além da penalidade prevista no Código de Trânsito Brasileiro (CTB), tem como medida administrativa
+A) recolhimento do documento de habilitação, apenas.
+B) recolhimento do documento de habilitação e remoção do veículo.
+C) recolhimento do Certificado de Licenciamento Anual e retenção do veículo.
+D) recolhimento do Certificado de Registro e retenção do veículo.
+E) suspensão do direito de dirigir e apreensão do veículo.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Compete ao órgão máximo de trânsito da União:
+A) credenciar órgãos ou entidades para a execução de atividades previstas na legislação de trânsito, na forma estabelecida em norma do CONTRAN.
+B) promover e participar de projetos e programas de educação e segurança, de acordo com as diretrizes estabelecidas pelo CONTRAN.
+C) estabelecer seu regimento interno e as diretrizes para o funcionamento dos CETRAN e CONTRADIFE.
+D) estabelecer e normatizar os procedimentos para a aplicação das multas por infrações, a arrecadação e o repasse dos valores arrecadados.
+E) apurar, prevenir e reprimir a prática de atos de improbidade contra a fé pública, o patrimônio, ou a Administração pública ou privada, referentes à segurança do trânsito.
+assunto: CTB | tema_fino: penalidades e multas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Trata-se de uma circunstância, entre outras, que sempre agrava a penalidade do crime de trânsito, ter o condutor do veículo cometido a infração
+A) com permissão para Dirigir ou Carteira de Habilitação com data de validade vencida.
+B) com dano potencial para uma ou mais pessoas ou com grande risco de dano patrimonial a terceiros.
+C) quando a sua profissão ou atividade exigir cuidados especiais com o transporte de passageiros ou de carga.
+D) se o agente conduz veículo automotor sob influência de substância psicoativa que determine dependência.
+E) de transitar em velocidade superior à máxima permitida em mais de 20%.
+assunto: CTB | tema_fino: infrações em geral | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Praticar lesão corporal culposa na direção de veículo automotor incorre em penas de
+A) detenção de 6 meses a 3 anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.
+B) detenção de 6 meses a 2 anos e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.
+C) reclusão de 1 a 2 anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.
+D) detenção de 6 meses a 1 ano, e multa.
+E) detenção de 6 meses a 1 ano, ou multa, se o fato não constituir elemento de crime mais grave.
+assunto: CTB | tema_fino: penalidades e multas | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: A autorização para utilizar as vagas de estacionamento de veículos, destinadas exclusivamente às pessoas idosas, poderá ser suspensa ou cassada, a qualquer tempo, a critério do órgão emissor, se verificada, entre outras, a seguinte irregularidade na credencial:
+A) uso em vagas de estacionamento rotativo regulamentado, sem a utilização conjunta do cartão do estacionamento ou liberação pelo aplicativo correspondente.
+B) constatação, pelo agente, de que o veículo, por ocasião da utilização da vaga especial, permaneceu estacionado mais de 2 horas.
+C) constatação, pelo agente, de que o veículo, por ocasião da utilização da vaga especial, permaneceu estacionado mais de 3 horas.
+D) constatação, pelo agente, de que, por ocasião da utilização da vaga especial, a credencial específica para idoso não foi colocada sobre o painel do veículo, com a frente voltada para cima.
+E) uso de cópia da credencial efetuada por qualquer processo.
+assunto: CTB | tema_fino: parada e estacionamento | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: A avaliação dos veículos será feita pelo órgão ou entidade responsável pelo procedimento de leilão, pela comissão de leilão, ou ainda por profissional terceirizado, devidamente autorizado e habilitado. O veículo ser classificado como sucata quando atender ao seguinte critério mínimo:
+A) danos de média e grande monta.
+B) danos ao motor, apenas.
+C) veículo registrado no exterior e licenciamento pendente.
+D) danos de média monta, cujo motor poderá ser reaproveitado em outro veículo.
+E) veículo artesanal sem registro.
+assunto: CTB | tema_fino: licenciamento e registro de veículos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Os órgãos e entidades executivos de trânsito e executivos rodoviários dos Estados, do Distrito Federal e dos Municípios, integrantes do Sistema Nacional de Trânsito (SNT), para arrecadarem multas de trânsito de sua competência ou de terceiros, deverão utilizar o documento próprio de arrecadação de multas de trânsito estabelecido pelo DENATRAN, com vistas a garantir o repasse automático do recolhimento do percentual de
+A) 5% do valor arrecadado das multas de trânsito à conta do Fundo Nacional de Segurança e Educação de Trânsito – FUNSET.
+B) 1% do valor arrecadado das multas de trânsito à conta do Fundo Nacional de Segurança e Educação de Trânsito – FUNSET.
+C) 1% do valor arrecadado das multas de trânsito à conta do DPVAT.
+D) 5% do valor arrecadado das multas de trânsito à conta do Fundo Nacional de Desenvolvimento da Educação – FUNDED.
+E) 1% do valor arrecadado das multas de trânsito à conta do Fundo Nacional de Desenvolvimento da Educação – FUNDED.
+assunto: CTB | tema_fino: penalidades e multas | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Três motoristas cometeram infração de trânsito por dirigirem sob a influência de álcool, por meio das seguintes medições realizadas por etilômetro. Motorista Medições realizadas por etilômetro 1 0,29 mg/L (miligrama de álcool por litro de ar alveolar expirado) 2 0,31 mg/L (miligrama de álcool por litro de ar alveolar expirado) 3 0,35 mg/L (miligrama de álcool por litro de ar alveolar expirado) Além da penalidade e medidas administrativas, teve a incidência do crime em espécie previsto no Código de Transito Brasileiro
+A) os motoristas 2 e 3, apenas.
+B) os motoristas 1 e 2, apenas.
+C) os motoristas 1 e 3, apenas.
+D) os motoristas 1, 2 e 3.
+E) o motorista 3, apenas.
+assunto: CTB | tema_fino: infrações em geral | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: Os veículos novos, antes do registro e licenciamento, adquiridos por pessoas físicas e jurídicas, por entidades públicas e privadas e os destinados às concessionárias para comercialização, podem transportar cargas e pessoas, desde que portem a “autorização especial”. A “autorização especial” válida apenas para deslocamento para o município de destino será expedida para o veículo que portar os Equipamentos Obrigatórios previstos pelo CONTRAN (adequado ao tipo de veículo), com base na Nota Fiscal de Compra e Venda, com validade de
+A) 5 dias transcorridos da data da emissão, prorrogável por igual período por motivo de força maior.
+B) 15 dias transcorridos da data da emissão, prorrogável por igual período por motivo de força maior.
+C) 30 dias transcorridos da data da emissão, prorrogável por igual período por motivo de força maior.
+D) 45 dias transcorridos da data da emissão, prorrogável por igual período por motivo de força maior.
+E) 60 dias transcorridos da data da emissão, prorrogável por igual período por motivo de força maior.
+assunto: CTB | tema_fino: licenciamento e registro de veículos | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

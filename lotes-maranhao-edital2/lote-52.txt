@@ -1,0 +1,140 @@
+LOTE lote-52 — Maranhão 2º edital (FCC) — Analista Previdenciário – Administrativa
+15 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "MANAUSPREV"; cargo "Analista Previdenciário – Administrativa"; ano e concurso_ano 2021; esfera Municipal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, A, C, E, B, E, B, D, C, A, C, A, E, C, A
+
+
+Q46 | Noções de Direito Civil | gabarito: D | anulada: false
+ENUNCIADO: De acordo com as regras estabelecidas na Lei de Introdução às Normas de Direito Brasileiro, uma Lei Federal que não seja temporária, salvo disposição contrária, começa a vigorar em todo o território brasileiro
+A) quarenta e cinco dias depois de oficialmente publicada, e segue em vigor até que seja modificada ou revogada por uma lei posterior, e seus efeitos podem retroagir para afetar a coisa julgada, o direito adquirido e o ato jurídico perfeito.
+B) três meses depois de oficialmente publicada e segue em vigor até que seja modificada ou revogada por uma lei posterior, mas seus efeitos não podem retroagir para afetar a coisa julgada, o direito adquirido e o ato jurídico perfeito.
+C) no dia em que for oficialmente publicada e segue em vigor até que seja modificada ou revogada por uma lei posterior, mas seus efeitos não podem retroagir para afetar a coisa julgada, o direito adquirido e o ato jurídico perfeito.
+D) quarenta e cinco dias depois de oficialmente publicada, e segue em vigor até que seja modificada ou revogada por uma lei posterior, mas seus efeitos não podem retroagir para afetar a coisa julgada, o direito adquirido e o ato jurídico perfeito.
+E) três meses depois de oficialmente publicada e segue em vigor até que seja modificada ou revogada por uma lei posterior, mas seus efeitos podem retroagir para afetar a coisa julgada, o direito adquirido e o ato jurídico perfeito.
+assunto: Direito Civil | tema_fino: LINDB | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Noções de Direito Civil | gabarito: A | anulada: false
+ENUNCIADO: Renato completou dezesseis anos na semana passada. De acordo com as disposições da parte geral do Código Civil de 2002, ele é considerado
+A) relativamente incapaz para certos atos da vida civil, salvo se for emancipado, devendo, nesses casos, ser assistido para praticá-los.
+B) relativamente incapaz para os atos da vida civil, mesmo que seja emancipado, devendo ser assistido para praticá-los.
+C) absolutamente incapaz para os atos da vida civil, devendo ser representado para praticá-los.
+D) absolutamente capaz para os atos da vida civil, independentemente de ser emancipado ou não, dispensando-se assistência ou representação para a validade de sua expressão de vontade com efeito civil.
+E) relativamente incapaz para os atos da vida civil, desde que ele seja emancipado, pois do contrário ele precisará ser representado para praticá-los.
+assunto: Direito Civil | tema_fino: pessoas e capacidade | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Noções de Direito Civil | gabarito: C | anulada: false
+ENUNCIADO: Rogério e Giovana mantêm relacionamento afetivo há cerca de quatro anos. Não se casaram e, embora não morem na mesma cidade e não tenham filhos, se apresentam para a sociedade como casal e dividem as despesas para o seu sustento. Esse relacionamento
+A) não configura união estável, uma vez que a lei exige expressamente, como requisito para a configuração de união estável, que haja coabitação, tornando impossível seu reconhecimento se o casal não residir na mesma residência.
+B) não configura união estável, uma vez que a lei prevê expressamente o prazo de cinco anos como o período mínimo de convivência para configurar relação de união estável.
+C) pode configurar união estável se, ausentes impedimentos legais, ficar configurada a convivência pública, contínua e duradoura e estabelecida com o objetivo de constituição de família.
+D) pode configurar união estável, mas somente se houver o expresso reconhecimento do casal por meio de uma escritura pública devidamente registrada em cartório.
+E) é considerado união estável independentemente do preenchimento de outros requisitos além da existência de um relacionamento afetivo e de compartilhamento de despesas.
+assunto: Direito Civil | tema_fino: família (união estável) | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Noções de Direito Civil | gabarito: E | anulada: false
+ENUNCIADO: Hugo tem um primo chamado Bernardo. Bernardo é filho do irmão do genitor de Hugo. O Código Civil, ao regulamentar o Direito de Família, enquadra essa situação de parentesco que popularmente conhecemos por “primo-irmão” como parentesco por
+A) afinidade em linha reta de terceiro grau.
+B) afinidade em linha colateral de terceiro grau.
+C) consanguinidade em linha colateral de primeiro grau.
+D) consanguinidade em linha reta de primeiro grau.
+E) consanguinidade em linha colateral de quarto grau.
+assunto: Direito Civil | tema_fino: família (parentesco) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Noções de Direito Civil | gabarito: B | anulada: false
+ENUNCIADO: Letícia faleceu, deixando viúvo seu esposo Luiz, com o qual foi casada por vinte anos, no regime da comunhão parcial, sem jamais dele se separar, de fato ou judicialmente. De acordo com a ordem de vocação hereditária prevista no Código Civil, em relação aos bens particulares de Letícia, Luiz
+A) é o único herdeiro de Letícia e tem direito à integralidade da herança deixada, independentemente da existência de descendentes ou ascendentes de Letícia.
+B) é herdeiro e concorre com os descendentes de Letícia, se houver, ou, ainda, na falta destes, com eventuais ascendentes vivos, somente ficando com a integralidade da herança se Letícia não tiver deixado descendentes nem ascendentes vivos.
+C) não é considerado herdeiro da autora da herança, a não ser que seja contemplado, por testamento; se não houver testamento, a herança deve ser dividida somente entre os eventuais descendentes de Letícia.
+D) é herdeiro e concorre com os descendentes de Letícia, desde que sejam seus herdeiros também.
+E) é herdeiro e nunca concorre com os ascendentes vivos de Letícia, mesmo que esta não tenha deixado descendentes.
+assunto: Direito Civil | tema_fino: sucessões | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Noções de Direito Previdenciário | gabarito: E | anulada: false
+ENUNCIADO: Ulisses é analista do Poder Judiciário e Afrodite é professora de ensino superior lecionando em Universidade Federal de Administração, sendo ambos servidores públicos da União vinculados ao Regime Próprio da Previdência Social, e estão requerendo o direito à aposentadoria. Nesse caso, conforme regras contidas na Constituição Federal, Ulisses e Afrodite, respectivamente, devem contar com
+A) 70 e 65 anos de idade.
+B) 70 e 55 anos de idade.
+C) 65 e 57 anos de idade.
+D) 62 e 57 anos de idade.
+E) 65 e 62 anos de idade.
+assunto: Previdência | tema_fino: aposentadoria | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Noções de Direito Previdenciário | gabarito: B | anulada: false
+ENUNCIADO: Conforme regras previstas na Constituição Federal, o Regime de Previdência Complementar dos servidores públicos ocupantes de cargo efetivo
+A) oferecerá plano de benefícios nas modalidades de contribuição definida e variável.
+B) será instituído na União, nos Estados, no Distrito Federal e nos Municípios, por lei de iniciativa do respectivo Poder Executivo.
+C) será efetivado apenas por entidade aberta de previdência complementar.
+D) somente será efetivado por intermédio de entidade fechada de previdência complementar, de natureza pública.
+E) poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar, desvinculada da prévia e expressa opção do servidor.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Noções de Direito Previdenciário | gabarito: D | anulada: false
+ENUNCIADO: Nos termos da Lei n 9.717/1998, a contribuição da União, dos Estados, do Distrito Federal e dos Municípios, incluídas suas autarquias e fundações, aos regimes próprios de previdência social a que estejam vinculados seus servidores,
+A) não poderá ser inferior ao valor da metade da contribuição do segurado.
+B) não poderá exceder, a qualquer título, dois terços da contribuição do segurado.
+C) poderá exceder, quando houver déficit orçamentário comprovado, até o dobro da contribuição do segurado.
+D) não poderá ser inferior ao valor da contribuição do servidor ativo.
+E) não poderá ser superior ao triplo da contribuição do servidor ativo.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Noções de Direito Previdenciário | gabarito: C | anulada: false
+ENUNCIADO: Conforme normas constitucionais, alteradas pela Emenda Constitucional n 103/2019,
+A) o regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, com contribuição exclusiva do respectivo ente federativo e de servidores ativos, observados critérios que preservem o equilíbrio financeiro e atuarial.
+B) o servidor público da Administração direta no exercício de mandato eletivo, que for segurado de regime próprio de previdência social, não permanecerá filiado a esse regime no ente federativo de origem, devendo migrar para o regime geral.
+C) é vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes sem previsão legal que extinga regime próprio de previdência social.
+D) poderão ser estabelecidos, por lei ordinária do ente federativo, idade e tempo de contribuição diferenciados para aposentadoria de servidores públicos em atividades exercidas com exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, sendo permitida a caracterização por categoria profissional ou ocupação.
+E) aplicam-se as regras contidas no artigo 40 da Constituição Federal para o Regime Próprio de Previdência Social da União, não cabendo qualquer requisito ou critério fixado para o Regime Geral de Previdência Social.
+assunto: Previdência | tema_fino: Reforma (EC 103/2019) | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Noções de Direito Previdenciário | gabarito: A | anulada: false
+ENUNCIADO: A Constituição Federal ao disciplinar o Regime Próprio de Previdência Social (RPPS) estabelece:
+A) Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de Regime Próprio de Previdência Social.
+B) Será assegurada a contagem recíproca do tempo de contribuição entre o Regime Geral e os Regimes Próprios de Previdência Social, mas não haverá a compensação financeira entre eles.
+C) É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social, em qualquer hipótese.
+D) Aplica-se este regime ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração.
+E) É vedada a existência de mais de um Regime Próprio de Previdência Social no âmbito da União, sendo permitida tal hipótese em cada ente federativo e nos municípios, observados os critérios, parâmetros e a natureza jurídica definidos em lei complementar. Legislação Municipal
+assunto: RPPS | tema_fino: regras gerais (Lei 9.717/1998) | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Legislação Municipal | gabarito: C | anulada: false
+ENUNCIADO: Conforme previsto na Lei Municipal n 870/2005 e suas alterações, o Regime Próprio de Previdência Social (RPPS) do Município de Manaus/AM, visa dar cobertura aos riscos a que estão sujeitos os beneficiários e compreende um conjunto de benefícios que atendam, dentre outras, à seguinte finalidade:
+A) Proteção à criança e ao adolescente.
+B) Cuidados com a maternidade.
+C) Aposentadoria compulsória.
+D) Auxílio-reclusão.
+E) Acidente em serviço.
+assunto: Legislação Municipal | tema_fino: Lei 870/2005 (RPPS Manaus) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Legislação Municipal | gabarito: A | anulada: false
+ENUNCIADO: Nos termos da lei municipal que reestrutura o Regime Próprio de Previdência Social do Município de Manaus/AM, são beneficiários do regime, na condição de dependente do segurado:
+A) o companheiro, enquanto perdurar a união estável.
+B) o cônjuge, até o prazo de dois anos após a dissolução do casamento.
+C) os filhos desde que menores de dezoito anos, não emancipados de qualquer condição.
+D) o irmão ainda que emancipado, de qualquer condição, menor de dezoito anos.
+E) os avós inválidos, desde que a invalidez seja preexistente ao óbito do segurado.
+assunto: Legislação Municipal | tema_fino: ManausPrev | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Legislação Municipal | gabarito: E | anulada: false
+ENUNCIADO: Sobre a estrutura organizacional da Manaus Previdência (MANAUSPREV), a legislação municipal dispõe:
+A) A MANAUSPREV é uma autarquia integrante da Administração Pública Municipal Indireta, dotada de personalidade jurídica de direito privado.
+B) O Conselho Municipal de Previdência é órgão colegiado consultivo, integrado por nove conselheiros titulares e respectivos suplentes.
+C) O Conselho Diretor é composto por Diretor-Presidente, Diretor de Administração e Finanças e Diretor de Previdência que serão nomeados pela Câmara Municipal para mandato de dois anos, sujeito a uma recondução.
+D) A indicação do Superintendente de Investimentos será efetuada pelo Prefeito Municipal e aprovada pelo Conselho Diretor, sendo nomeado para mandato de dois anos, admitida a recondução.
+E) O Quadro de Pessoal da MANAUSPREV é composto por cargos públicos, para provimento em caráter efetivo, por meio de concurso público de provas ou de provas e títulos, e em comissão, de livre nomeação e exoneração.
+assunto: Legislação Municipal | tema_fino: ManausPrev | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Legislação Municipal | gabarito: C | anulada: false
+ENUNCIADO: Servidor público do Município de Manaus que praticar conduta reprovável, por ação ou omissão, e em desconformidade com dever jurídico a ele imposto,
+A) deverá responder a processo judicial, perdendo o cargo na hipótese de ser considerado culpado por crime contra Administração, hipótese em que a Administração pública está obstada de apurar os mesmos fatos.
+B) poderá responder a processo administrativo disciplinar, cuja instauração é ato de competência exclusiva do Chefe do Executivo.
+C) deverá responder a processo administrativo disciplinar, sendo competente para aplicar a pena de demissão, em tese cabível, o Prefeito Municipal.
+D) poderá responder a processo judicial, independentemente da natureza da infração cometida, em razão do controle judicial exercido sobre os atos da Administração.
+E) deverá responder a processo administrativo disciplinar, sendo competente para aplicar a pena de demissão, em tese cabível, todas as autoridades administrativas em relação a seus subordinados.
+assunto: Legislação Municipal | tema_fino: servidores de Manaus | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Legislação Municipal | gabarito: A | anulada: false
+ENUNCIADO: Autoridade legalmente competente para decidir os recursos administrativos apresentados em processos disciplinados pela Lei Municipal n 1.997/2015 pretende delegar referida competência, em razão de circunstância de índole hierárquica. A delegação
+A) é juridicamente inviável, por se tratar de hipótese vedada por lei.
+B) pode ser dar por meio da edição de ato normativo administrativo específico, publicado no Diário Oficial do Município.
+C) pode ser concretizada por meio de renúncia à competência.
+D) não poderá se operar, exceto se o ato de delegação for autorizado pelo superior hierárquico.
+E) é juridicamente inviável, exceto se o ato que a materializar especificar os poderes transferidos e a sua duração.
+assunto: Legislação Municipal | tema_fino: Manaus | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

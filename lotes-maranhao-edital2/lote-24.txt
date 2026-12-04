@@ -1,0 +1,230 @@
+LOTE lote-24 — Maranhão 2º edital (FCC) — Oficial Estadual de Trânsito
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-SP"; cargo "Oficial Estadual de Trânsito"; ano e concurso_ano 2019; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, B, E, D, B, C, A, D, E, B, C, A, E, D, B, D, C, A, E, E, A, C, A, D, B
+
+
+Q26 | Noções de Informática | gabarito: A | anulada: false
+ENUNCIADO: Um Oficial de Trânsito que utiliza o Windows 7, em português, com perfil de administrador, deseja mapear uma pasta que está em outro computador da rede, para acessá-la de forma rápida através do seu computador. Conseguirá acessar a janela onde será possível fazer esse mapeamento clicando em Iniciar >
+A) Computador > Mapear unidade de rede.
+B) Painel de Controle > Rede e Internet > Conectar-se a uma unidade de rede.
+C) Computador > Rede > Central de rede e compartilhamento > Mapear unidade de rede.
+D) Rede e Internet > Unidades de rede > Mapear unidades.
+E) Explorador de arquivos > Rede > Gerenciar unidades de rede.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Noções de Informática | gabarito: B | anulada: false
+ENUNCIADO: Considere a planilha hipotética abaixo, criada no Microsoft Excel 2010, em português, que mostra o valor cobrado por um despachante, pela substituição de lacre danificado na placa de motos e carros. A B C 1 Substituição de lacre danificado 2 Placa Tipo Valor 3 JKN7897 moto 52,99 4 DAV9739 moto 52,99 5 GTJ6699 carro 55,92 6 EHS9564 moto 52,99 7 UMB5595 moto 52,99 8 HQW5678 carro 55,92 Se o veículo for moto, o valor da substituição de lacre danificado será 52,99, se não, será 55,92. A fórmula correta, digitada na célula C3, que considera esta condição, é
+A) =COMPARE(SE(B3="moto";52,99)SENAO(55,92))
+B) =SE(B3="moto";52,99;55,92)
+C) =COMPARE(B3="moto";52,99;55,92)
+D) =SE(B3="moto";PRT(52,99);PRT(55,92))
+E) =SE(B3=moto:52,99:55,92)
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Noções de Informática | gabarito: E | anulada: false
+ENUNCIADO: Um Oficial de Trânsito está utilizando a última versão do Google Chrome, aberta em um computador que possui o Windows 7, em português, instalado. Está com várias abas (guias) abertas no navegador, com um site em cada aba. Para fechar rapidamente apenas a aba atual (ativa), que está em exibição na tela do navegador, deverá utilizar a tecla de atalho:
+A) Alt + Tab.
+B) Ctrl + X.
+C) Alt + F4.
+D) Ctrl + Delete.
+E) Ctrl + F4.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Noções de Informática | gabarito: D | anulada: false
+ENUNCIADO: Um Oficial de Trânsito que utiliza o Microsoft Outlook 2010, em português, deseja que mensagens recebidas de determinado remetente sejam excluídas automaticamente. Tal operação
+A) não será possível, pois o Microsoft Outlook 2010 não possui recursos para definir regras de exclusão.
+B) será possível clicando-se com o botão direito do mouse sobre uma mensagem recebida deste remetente e selecionando-se a opção Excluir mensagens recebidas deste remetente.
+C) será possível por meio da instalação de um plug-in adicional chamado MSRules.
+D) será possível por meio da criação de uma regra, a partir de Página Inicial > Regras > Criar Regra... > Opções Avançadas....
+E) não será possível, pois o Microsoft Outlook 2010 não possui filtros antispam para exclusão automática de arquivos.
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: De acordo com o que estabelece a Constituição Federal de 1988,
+A) todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ainda que seu sigilo seja imprescindível à segurança da sociedade e do Estado.
+B) no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano.
+C) ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, ainda que as invoque com a intenção de se eximir de obrigação legal a todos imposta e de se recusar a cumprir prestação alternativa fixada em lei.
+D) é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer e observados os imperativos de necessidade do Estado e da coletividade.
+E) é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura, ressalvada a necessidade de licença prévia da autoridade competente nos casos de segurança da sociedade e do Estado.
+assunto: Direito Constitucional | tema_fino: direitos e garantias fundamentais (art. 5º) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre
+A) trânsito e transporte.
+B) política de crédito, câmbio, seguros e transferência de valores.
+C) responsabilidade por dano ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico.
+D) sistemas de consórcios e sorteios.
+E) organização do sistema nacional de emprego e condições para o exercício de profissões.
+assunto: Direito Constitucional | tema_fino: repartição de competências | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Segundo o que estabelece a Constituição Federal de 1988, acerca do tema da Organização do Estado, é competência comum da União, dos Estados, do Distrito Federal e dos Municípios: I. planejar e promover a defesa permanente contra as calamidades públicas, especialmente as secas e as inundações. II. instituir diretrizes para o desenvolvimento urbano, inclusive habitação, saneamento básico e transportes urbanos. III. organizar, manter e executar a inspeção do trabalho. IV. cuidar da saúde e assistência pública, da proteção e garantia das pessoas portadoras de deficiência. V. combater as causas da pobreza e os fatores de marginalização, promovendo a integração social dos setores desfavorecidos. VI. zelar pela guarda da Constituição, das leis e das instituições democráticas e conservar o patrimônio público. Está correto o que consta APENAS em
+A) IV, V e VI.
+B) II, IV e V.
+C) I, III e V.
+D) II, IV e VI.
+E) I, II e III.
+assunto: Direito Constitucional | tema_fino: repartição de competências (competência comum) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: De acordo com as normas do processo legislativo dispostas na Constituição Federal de 1988,
+A) o projeto de lei aprovado por uma Casa será revisto pela outra, em dois turnos de discussão e votação, e será enviado à sanção ou promulgação, se a Casa revisora o aprovar por três quintos dos votos de seus respectivos membros.
+B) em caso de relevância e urgência, o Presidente da República poderá adotar decretos legislativos, com força de lei, devendo submetê-los de imediato ao Congresso Nacional.
+C) é vedada a edição de medidas provisórias sobre matéria relativa a direito tributário.
+D) são de iniciativa privativa do Presidente da República as leis que disponham sobre criação de cargos, funções ou empregos públicos na Administração direta e autárquica ou aumento de sua remuneração.
+E) prorrogar-se-á, por tantas vezes quantas necessárias, a vigência de medida provisória que não tiver a sua votação encerrada nas duas Casas do Congresso Nacional no prazo de sessenta dias contados de sua edição.
+assunto: Direito Constitucional | tema_fino: processo legislativo | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Determinado servidor público da Administração direta estadual, ocupante de cargo efetivo, pretende candidatar-se a Vereador no próximo pleito local. Nessa hipótese, à luz da Constituição Federal de 1988, referido servidor:
+A) deverá exonerar-se de seu cargo, até seis meses antes do pleito, podendo retomar o exercício, caso não seja eleito.
+B) se eleito, ficará afastado de seu cargo durante o exercício do mandato eletivo, independentemente de haver compatibilidade de horários.
+C) se eleito, será afastado de seu cargo durante o exercício do mandato eletivo, se não houver compatibilidade de horários, sendo-lhe vedado optar pela remuneração do cargo.
+D) terá o tempo de serviço contado, para todos os efeitos legais, inclusive para promoção por antiguidade ou merecimento, na hipótese de ser eleito para o mandato e afastado de seu cargo.
+E) se eleito, perceberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo, durante o exercício do mandato, desde que haja compatibilidade de horários.
+assunto: Direito Constitucional | tema_fino: servidores públicos e mandato eletivo | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: A Administração pública de determinado estado da federação está estruturada de forma descentralizada. Isso significa que
+A) a Administração pública delegou integralmente suas competências e atribuições para os entes que integram a Administração indireta.
+B) foram constituídas pessoas jurídicas, integrantes da Administração indireta, às quais foram conferidas atribuições originalmente de competência da Administração central.
+C) foram criadas autarquias, fundações e empresas públicas, pessoas jurídicas dotadas de personalidade jurídica própria e com natureza jurídica de direito público.
+D) a Administração pública foi autorizada por lei ou decreto a criar, mediante lei específica, autarquias, pessoas jurídicas de direito público que executam serviços públicos.
+E) foi editada lei específica criando empresas públicas e sociedades de economia mista, que podem prestar serviços públicos mas não integram a Administração indireta por possuírem natureza jurídica de direito privado.
+assunto: Direito Administrativo | tema_fino: Administração Pública | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: Uma autarquia titular de determinado serviço público tem seu quadro de servidores composto por empregados públicos. A contratação e a demissão desses servidores, em comparação com os funcionários públicos estatutários,
+A) são semelhantes, porque a contratação depende de concurso público e a demissão de processo administrativo disciplinar, considerando a estabilidade que rege o vínculo funcional dos mesmos.
+B) são mais flexíveis, considerando que os empregados públicos não dependem de prévio concurso público para admissão, bastando decisão administrativa para contratação de pessoal.
+C) guardam semelhanças, porque são admitidos mediante prévia aprovação em concurso público de provas ou de provas e títulos, mas se distinguem por não exigirem processo administrativo disciplinar para demissão.
+D) apresentam maior rigor para admissão, que depende de autorização legislativa específica para contratação, mas o desligamento se dá mediante demissão imediata.
+E) apresentam vantagens para o servidor, pois este adquire estabilidade após 3 anos de efetivo exercício, mas não depende de prévio concurso público para ser contratado.
+assunto: Direito Administrativo | tema_fino: servidores públicos (empregados públicos) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: Considerando os elementos do ato administrativo, para que este seja considerado válido, é imprescindível que apresente
+A) motivo, que são os fundamentos de fato e de direito para a prática do ato administrativo.
+B) agente público competente, não podendo ser sanado vício de incompetência.
+C) finalidade, que são as razões de fato e de direito para a emissão do ato.
+D) forma, admitindo-se ato verbal ou escrito, desde que permita o claro entendimento de seu conteúdo.
+E) objeto, que é o resultado a ser produzido com a prática do ato, o que se quer desfazer ou implementar.
+assunto: Direito Administrativo | tema_fino: atos e poderes administrativos | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: O servidor de um órgão público municipal recebeu gratificação em dinheiro para a priorização de um processo administrativo de emissão de licença, para que esta fosse emitida mais rapidamente do que a ordem cronológica estabelece. A conduta praticada pelo servidor
+A) pode ser enquadrada como ato de improbidade se ele for servidor público concursado, porque os servidores comissionados não preenchem os requisitos para serem considerados sujeitos ativos.
+B) demanda apuração disciplinar, mas não pode ser objeto de ação de improbidade, porque não ficou claro se a licença foi indevidamente emitida.
+C) ensejará responsabilidade prioritária nas esferas administrativa e criminal, passando-se, após a conclusão dessa apuração, à investigação de ato de improbidade residual.
+D) pode configurar ato de improbidade, desde que fique demonstrada lesão ao erário.
+E) configura ato de improbidade que importa enriquecimento ilícito, devendo ser demonstrado dolo do servidor para tanto.
+assunto: Direito Administrativo | tema_fino: improbidade administrativa | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: Os contratos administrativos firmados pela Administração pública para aquisição de bens ou serviços
+A) são sempre precedidos de licitação, em cujo edital são indicadas as regras e condições da execução do objeto.
+B) permitem às partes a rescisão unilateral e administrativa, não cabendo, contudo, indenização ao particular caso este dê causa à extinção contratual.
+C) exigem respeito às normas neles previstas, previamente constantes do edital de licitação, razão pela qual é necessário consenso das partes para implementação de alterações substanciais, como, por exemplo, de objeto.
+D) são, em regra, precedidos de procedimento licitatório, o que não afasta a possibilidade de alteração unilateral por parte da Administração pública.
+E) devem ser rescindidos consensualmente pelas partes ou por decisão judicial, em razão do princípio da vinculação ao instrumento convocatório.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: As motocicletas e motonetas destinadas ao transporte remunerado de mercadorias – motofrete – somente poderão circular nas vias com autorização emitida pelo órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal, exigindo-se, para tanto: I. Registro como veículo da categoria de carga. II. Instalação de protetor de motor mata-cachorro, fixado no chassi do veículo, destinado a proteger o motor e a perna do condutor em caso de tombamento, nos termos de regulamentação do Conselho Nacional de Trânsito (CONTRAN). III. Instalação de aparador de linha antena corta-pipa, nos termos de regulamentação do CONTRAN. Está correto o que consta em
+A) I, apenas.
+B) II e III, apenas.
+C) II, apenas.
+D) I e III, apenas.
+E) I, II e III.
+assunto: CTB | tema_fino: habilitação e categorias da CNH | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: O registro dos tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas será efetuado, sem ônus,
+A) pelo Ministério dos Transportes, Portos e Aviação Civil, diretamente ou mediante convênio.
+B) de acordo com a regulamentação estabelecida em legislação municipal do domicílio ou residência de seus proprietários.
+C) pelo Ministério da Ciência, Tecnologia, Inovações e Comunicações, diretamente ou mediante convênio.
+D) pelo Ministério da Agricultura, Pecuária e Abastecimento, diretamente ou mediante convênio.
+E) de acordo com a regulamentação estabelecida em legislação estadual do domicílio ou residência de seus proprietários.
+assunto: CTB | tema_fino: registro de tratores e máquinas agrícolas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Quanto à condução coletiva de escolares, considere: I. Para a emissão da autorização, a ser emitida pelo órgão ou entidade executivos de trânsito dos Estados e do Distrito Federal, será exigida a inspeção anual para verificação dos equipamentos obrigatórios e de segurança. II. Para que veículos especialmente destinados à condução coletiva de escolares possam circular, a autorização emitida pelo órgão ou entidade executivos de trânsito dos Estados e do Distrito Federal deverá ser afixada na parte interna do veículo, em local visível, com inscrição da lotação permitida, sendo vedada a condução de escolares em número superior à capacidade estabelecida pelo fabricante. III. O condutor de veículo destinado à condução de escolares não deve ter cometido nenhuma infração gravíssima ou ser reincidente em infrações médias e graves durante os 12 últimos meses. Está correto o que consta APENAS em
+A) II e III.
+B) I.
+C) II.
+D) I e III.
+E) III.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: À esquerda, estão descritas algumas gradações para habilitação de condutores previstas no Código de Trânsito Brasileiro (CTB). À direita, estão relacionadas as suas categorias. Descrição Categoria I. Condutor de veículo motorizado, não abrangido pela categoria A, cujo peso bruto total não exceda a três mil e quinhentos quilogramas e cuja lotação não exceda a oito lugares, excluído o do 1-B motorista. II. Condutor de combinação de veículos em que a unidade acoplada, reboque, semirreboque, trailer ou articulada tenha seis mil quilogramas ou mais de peso bruto total, ou veículo cuja lotação 2-C exceda a oito lugares. III. Condutor de veículo motorizado utilizado no transporte de passageiros, cuja lotação exceda a oito 3-D lugares, excluído o do motorista. IV. Condutor de veículo motorizado utilizado em transporte de carga, cujo peso bruto total exceda a 4-E três mil e quinhentos quilogramas. A correlação correta é: I II III IV
+A) 1-B 4-E 3-D 2-C
+B) 1-B 4-E 2-C 3-D
+C) 4-E 1-B 3-D 2-C
+D) 2-C 3-D 1-B 4-E
+E) 3-D 2-C 4-E 1-B
+assunto: CTB | tema_fino: habilitação e categorias da CNH | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: Considere os três motoristas que cometem infração de trânsito conforme tabela abaixo. Motorista Infração Deixar o condutor de prestar socorro à vítima de acidente de trânsito quando solicitado pela 1 autoridade e seus agentes. 2 Transitar ao lado de outro veículo, interrompendo ou perturbando o trânsito. Deixar o condutor envolvido em acidente com vítima de preservar o local, de forma a facilitar os 3 trabalhos da polícia e da perícia. Como medida administrativa, além da penalidade de multa, o recolhimento do documento de habilitação deverá ocorrer
+A) nos casos 1, 2 e 3.
+B) nos casos 1 e 2, apenas.
+C) nos casos 1 e 3, apenas.
+D) nos casos 2 e 3, apenas.
+E) no caso 3, apenas.
+assunto: CTB | tema_fino: infrações em geral | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: De acordo com o Código de Trânsito Brasileiro, compete aos Conselhos Estaduais de Trânsito (CETRAN) e ao Conselho de Trânsito do Distrito Federal (CONTRANDIFE)
+A) implementar as medidas da Política Nacional de Trânsito e de Educação de Trânsito.
+B) efetuar levantamento de locais de acidentes de trânsito e dos serviços de atendimento, socorro e salvamento de vítimas.
+C) encaminhar aos órgãos e entidades executivos de trânsito e executivos rodoviários informações sobre problemas observados nas autuações e apontados em recursos.
+D) supervisionar a implantação de projetos e programas relacionados com a engenharia, educação, administração, policiamento e fiscalização do trânsito e outros, visando à uniformidade de procedimento.
+E) estimular e orientar a execução de campanhas educativas de trânsito.
+assunto: CTB | tema_fino: CONTRAN: competências e normas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Onde não existe sinalização regulamentadora, a velocidade máxima nas vias urbanas será de
+A) 80 km/h nas vias de trânsito rápido; 60 km/h nas vias arteriais; e 40 km/h nas vias coletoras.
+B) 90 km/h nas vias de trânsito rápido; 60 km/h nas vias arteriais; e 40 km/h nas vias coletoras.
+C) 80 km/h nas vias de trânsito rápido; 50 km/h nas vias arteriais; e 30 km/h nas vias coletoras.
+D) 90 km/h nas vias de trânsito rápido; 50 km/h nas vias arteriais; e 30 km/h nas vias coletoras.
+E) 80 km/h nas vias de trânsito rápido; 50 km/h nas vias arteriais; e 40 km/h nas vias coletoras.
+assunto: CTB | tema_fino: sinalização de trânsito | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Respeitadas as condições operacionais de trânsito e da via, a velocidade mínima em uma via, que deve ser aplicada aos veículos que nela trafegam, NÃO
+A) pode ser inferior a 30 km/h nas vias urbanas e a 60 km/h nas vias rurais.
+B) possui nenhum tipo de regulamentação prevista no Código de Trânsito Brasileiro (CTB).
+C) pode ser inferior à metade da velocidade máxima estabelecida.
+D) pode ser inferior a 20 km/h nas vias urbanas e a 40 km/h nas vias rurais.
+E) pode ser inferior a 40 km/h nas vias urbanas e a 40 km/h nas vias rurais.
+assunto: CTB | tema_fino: velocidade máxima | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: A sinalização terá a seguinte ordem de prevalência:
+A) as ordens do agente de trânsito sobre as normas de circulação e outros sinais.
+B) os sinais sonoros sobre as indicações do semáforo.
+C) as demais normas de trânsito sobre as indicações de sinais.
+D) os sinais luminosos sobre as ordens do agente de trânsito.
+E) os dispositivos de sinalização auxiliar sobre as indicações do semáforo.
+assunto: CTB | tema_fino: sinalização de trânsito | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: No que diz respeito à classificação prevista no Código de Trânsito Brasileiro (CTB), os veículos classificam-se quanto à espécie em: de passageiros, de carga, misto, de competição, de tração, especial e
+A) de propulsão humana.
+B) oficial.
+C) de aprendizagem.
+D) de coleção.
+E) particular.
+assunto: CTB | tema_fino: disposições gerais | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: No caso de transferência de propriedade, o prazo para o proprietário do veículo automotor adotar as providências necessárias à efetivação da expedição do novo Certificado de Registro de Veículo é de  I dias. No caso de transferência de domicílio ou residência no mesmo município, o proprietário do veículo comunicará o novo endereço em um prazo de  II dias e aguardará o novo licenciamento para alterar o Certificado de Licenciamento Anual. Preenche corretamente as lacunas I e II o que consta, respectivamente, em
+A) 30; 60
+B) 30; 30
+C) 15; 30
+D) 15; 15
+E) 60; 60
+assunto: CTB | tema_fino: licenciamento e registro de veículos | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

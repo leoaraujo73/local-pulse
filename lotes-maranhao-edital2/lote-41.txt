@@ -1,0 +1,95 @@
+LOTE lote-41 — Maranhão 2º edital (FCC) — Analista Ambiental – Pedagogo
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Pedagogo"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, D, E, B, A, C, D, B, B, E
+
+
+Q46 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Alguns autores defendem a ideia de que foi somente na LDB 9.394/96 que tivemos um avanço na natureza dos laços que devem relacionar a noção de autonomia e o projeto pedagógico da unidade escolar, e basicamente por duas razões: porque a Lei estabeleceu que aquele projeto é tarefa coletiva e de responsabilidade das comunidades escolar e local, e porque ela retomou, como princípio de toda a educação nacional, o “pluralismo de ideias e concepções pedagógicas”. Isto posto, para estes autores, ao nível da escola tais fundamentos implicam na efetiva consideração da “convivência democrática”. A partir dessas posições, pode-se admitir que a construção do projeto pedagógico de cada unidade escolar deve se fundamentar em uma noção de democracia que I. aceita e considera os diferentes e as diferenças. II. tolera posições éticas e políticas unilaterais. III. considera a discordância parte componente do debate coletivo. IV. entende que o conflito é inerente a qualquer grupo social. V. considera apenas a vontade da maioria. Está correto o que se afirma APENAS em
+A) II, III e V.
+B) II, III e IV.
+C) I, III e IV.
+D) I, II e V.
+E) I, IV e V.
+assunto: Pedagogia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Os homens/sujeitos relacionam-se diretamente com o lugar em que vivem, preenchido de percepções de sua realidade e sentimentos, caracterizados em suas experiências. Por isso, exige-se uma leitura que não se contenta em ter no lugar, mera localização, mas a compreensão das diversas experiências vividas tanto no lugar como no espaço de atuação. Nessa perspectiva, uma proposta educacional
+A) não deve adotar uma pluralidade de currículos, pois estes dificultam a unidade de conhecimentos de uma nação.
+B) exige uma base nacional comum, a ser complementada pelo conhecimento específico de cada etapa da educação básica.
+C) necessita atender as experiências compatíveis aos projetos instituídos pela administração pública em exercício.
+D) não pode ser única e de acordo com propostas curriculares determinadas e padronizadas.
+E) precisa partir da realidade dos alunos e professores para viabilizar a compreensão de conceitos abstratos.
+assunto: Pedagogia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Na alfabetização, o domínio da linguagem oral e escrita constitui uma das dimensões da expressividade. O aprendizado da leitura e da escrita não terá significado real se ele se faz através da repetição puramente mecânica das sílabas. Este aprendizado só é válido quando, simultaneamente com o domínio do mecanismo da formação vocabular, o educando vai percebendo o profundo sentido da linguagem. Quando vai percebendo a solidariedade que há entre a linguagem-pensamento e realidade. Por isso, o processo de alfabetização libertadora
+A) parte do mais simples para o mais distante, na direção do mais complexo, e do concreto para o abstrato.
+B) deve se basear em simples narração de uma realidade neutra, adquirida pela codificação da linguagem materna.
+C) exige a criação de grupos de estudos que apresentem uma constante rotina de leitura para não levar à doutrinação de ideias.
+D) procura trabalhar com conceitos científicos que possam preparar o indivíduo para adquirir sua cidadania.
+E) ajuda na compreensão crítica da mudança e na instauração de um novo pensamento-linguagem.
+assunto: Cidadania e direitos | tema_fino: Cidadania e direitos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Há uma somatória de fatores que contribuem para a construção de um modelo de educação que traduza as necessidades de um determinado povo. Para Paulo Freire, não se pode esperar resultados positivos de um programa, seja educativo num sentido mais técnico ou de ação política, se,
+A) este é baseado em culturas superiores, mas também nas culturas inferiores de determinados povos primitivos que não permite a unificação de um processo cultural de uma nação.
+B) desrespeitarmos a visão particular de mundo que tenha ou esteja tendo o povo, pois isso se constitui numa espécie de “invasão cultural”, ainda que feita com a melhor das intenções.
+C) os conteúdos ensinados nas escolas indígenas não forem referenciados na cultura ocidental.
+D) as crenças, os rituais e demais saberes dos indígenas não estiverem compatibilizados com os conhecimentos escolares ensinados nas redes do ensino público.
+E) não valorizarmos o trabalho que busca criar um processo unificado de formação dos educadores do campo.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O estudo comparativo da memória humana revela que, mesmo nos estágios mais primitivos do desenvolvimento social, existem dois tipos fundamentalmente diferentes de memória. Segundo Vygotsky, uma delas, dominante no comportamento de povos iletrados, caracteriza-se pela
+A) impressão não mediada de materiais, pela retenção das experiências reais como a base dos traços mnemônicos (de memória).
+B) falta de percepção da realidade que circunda a vida das pessoas do campo, pois a elas falta os estímulos da natureza: são pessoas isoladas que não convivem com outras pessoas de um grupo.
+C) inexistência de desafios que façam desenvolver a capacidade de pensar sobre as ações executadas no seu dia a dia.
+D) influência da cultura letrada nos grupos com menor capacidade de raciocínio lógico e apreensão de conhecimentos.
+E) diferença de capacidade intelectual que impossibilita a elaboração de conhecimentos complexos.
+assunto: Pedagogia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: A questão indígena no Brasil decorre dos conflitos associados ao processo de colonização e pós-colonização, no qual o contato entre a civilização ocidental (branca), a africana (negra) e a indígena foi historicamente marcado pelo domínio exercido pela primeira. Um novo momento para a educação indígena do país se dá na Constituição Federal de 1988 que
+A) impede a certificação de escolas nos diferentes territórios onde os indígenas habitam, a não ser por solicitação dos mesmos.
+B) garante que serão formados professores indígenas para assumir as classes das diferentes etnias.
+C) reconhece o direito das populações indígenas à educação diferenciada e específica, possível de ser organizada para atender as demandas de cada etnia.
+D) garante a produção de material didático na língua da respectiva tribo.
+E) autoriza a organização de classes de alunos em número inferior ao exigido nas escolas urbanas, para garantir o direito social à educação.
+assunto: Pedagogia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A Educação Escolar Quilombola é desenvolvida em unidades educacionais inscritas em suas terras e cultura, requerendo pedagogia própria em respeito à especificidade étnico-cultural de cada comunidade e formação específica de seu quadro docente, observados os princípios constitucionais, a base nacional e os princípios que orientam a Educação Básica brasileira. Amparada na Lei de Diretrizes e Bases − LDB, Lei n 9.394/1996,
+A) cabe a cada instituição da rede pública de ensino incluir ou não o ensino da História do Povo Afro-Brasileiro.
+B) as ações afirmativas do movimento negro torna-se a base para a organização curricular das escolas quilombolas.
+C) a grade curricular das escolas quilombolas deve abranger, obrigatoriamente, o estudo da língua portuguesa e o estudo da língua materna dos quilombolas.
+D) nos estabelecimentos de ensino fundamental e médio, públicos e particulares, é obrigatório o ensino de História e Cultura Afro-Brasileira.
+E) é facultativo, no ensino da educação física, a inclusão do estudo da cultura dos quilombolas, em especial a capoeira.
+assunto: Territórios quilombolas | tema_fino: Territórios quilombolas | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Os quilombolas têm especificidades relacionadas à região, à cultura, à religião que os diferenciam entre si e que precisam ser consideradas na formulação das propostas educacionais. Na construção do projeto de escola quilombola, é preciso
+A) compreender as diferenças de sua capacidade intelectual para a aprendizagem de determinados conhecimentos escolares.
+B) desenvolver práticas de fortalecimento de identidade étnica e da referência de acesso a direitos.
+C) reconhecer os diferentes modos de vida na expressão de uma cultura limitada e ainda inferior à dos brancos.
+D) avaliar os conhecimentos prévios das crianças para poder elaborar um projeto pedagógico que recupere a falta dos conhecimentos escolares esperados.
+E) redefinir os valores da cultura quilombola para que estes possam se adaptar aos conhecimentos da escola formal.
+assunto: Territórios quilombolas | tema_fino: Territórios quilombolas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A Lei Federal n 9.795/99, em seu Artigo 1 , define a educação ambiental como:
+A) os caminhos que permitem o debate sobre as formas de combater e superar os danos socioambientais, assim como os próprios modos de vida das sociedades com desenvolvimento industrial e agrícola desordenados.
+B) os processos por meio dos quais o indivíduo e a coletividade constroem valores sociais, conhecimentos, habilidades, atitudes e competências voltadas para a conservação do meio ambiente, bem de uso comum do povo, essencial à sadia qualidade de vida e sua sustentabilidade.
+C) o conjunto de interações e relações entre coletivos sociais e instituições públicas que gerem uma sensibilidade ética em defesa do crescimento econômico, com custo mínimo ao meio ambiente e seus diferentes recursos.
+D) o processo de interações dialógicas que toma como pressuposto a modernização socioambiental mediante o uso de mecanismos tecnológicos e de indicadores, visando combinar desenvolvimento econômico com preservação do meio ambiente.
+E) as práticas e processos que levam os indivíduos a considerarem os laços existentes entre a identidade, os modos de vida e a natureza, bem como a conscientização de que pela mediação do meio ambiente é possível o reencontro com nossa humanidade e com os seres vivos.
+assunto: Lei 9.279/2010 | tema_fino: Educação Ambiental (MA) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A problemática da sustentabilidade assume neste novo século um papel central na reflexão sobre as dimensões do desenvolvimento e das alternativas que se configuram. O quadro socioambiental que caracteriza as sociedades contemporâneas revela que o impacto dos humanos sobre o meio ambiente tem tido consequências cada vez mais complexas, tanto em termos quantitativos quanto qualitativos. O conceito de desenvolvimento sustentável surge para enfrentar a crise ecológica, sendo que uma das “correntes” que dá sustentação às ideias acima é
+A) a que postula a necessidade de investimento no consumo e no turismo ecológicos, de forma a atingir o equilíbrio econômico, promovendo o congelamento do crescimento industrial em termos globais.
+B) aquela que defende a posição de que o desenvolvimento sustentável só se concretizará nos países do Hemisfério Norte, dado que suas necessidades e demandas por consumo de recursos naturais ou ecológicos seriam atendidas pelos países pobres ou em desenvolvimento.
+C) aquela que exige do Estado, dos coletivos que integram o sistema de representação política e da sociedade civil organizada o esforço na elaboração de um pacto de curto prazo de modo a desmercadorizar os recursos naturais, tornando-os bens coletivos.
+D) a denominada crítica à maneira como os homens se apossam dos recursos ambientais e econômicos, fazendo com que desastres e tragédias ambientais e climáticas ocorram continuamente, trazendo graves consequências à vida cotidiana.
+E) a crítica ao modo de vida atual que tem por objetivo encontrar uma resposta à necessidade de sintonizar os processos ambientais com os socioeconômicos, aumentando a produção de novos ecossistemas que poderiam favorecer melhor qualidade de vida.
+assunto: Desenvolvimento sustentável | tema_fino: Eco-92 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

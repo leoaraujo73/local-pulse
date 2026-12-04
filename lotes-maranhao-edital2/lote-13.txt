@@ -1,0 +1,68 @@
+LOTE lote-13 — Maranhão 2º edital (FCC) — Técnico de Fiscalização Agropecuária
+7 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Técnico de Fiscalização Agropecuária"; ano e concurso_ano 2018; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, A, D, E, C, B, B
+
+
+Q54 | Defesa Agropecuária – Técnico | gabarito: C | anulada: false
+ENUNCIADO: De acordo com a Lei n 7.386, de 16 de junho de 1999, em consonância com os Decretos Federais n 24.548/1934 e n 75.407/1975, considere: I. A Gerência Geral de Planejamento e Desenvolvimento Econômico − GEPLAN é responsável pela coordenação de programas de vacinação obrigatória de animais no Estado do Maranhão, em âmbito nacional ou estadual. II. A Gerência Geral de Planejamento e Desenvolvimento Econômico − GEPLAN elaborará, periodicamente, a relação das vacinações de caráter obrigatório dos animais no Maranhão. III. É dever do proprietário de animal acatar as determinações legais que disciplinem os programas de saúde animal. IV. Para evitar a introdução de doenças no território nacional, fica obrigatório o atestado zoossanitário para o trânsito de animais, por via terrestre, aérea, fluvial ou marítima. V. A exigência da obrigatoriedade do atestado zoossanitário para o trânsito intercontinental será fiscalizada no cruzamento de postos de vacinação. Está correto o que se afirma APENAS em
+A) II, III e IV.
+B) I, IV e V.
+C) I, II e III.
+D) III, IV e V.
+E) I, II e V.
+assunto: Defesa agropecuária | tema_fino: Lei estadual 7.386/1999-MA | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Defesa Agropecuária – Técnico | gabarito: A | anulada: false
+ENUNCIADO: A Lei Estadual n 8.761, de 1 de abril de 2008, dispõe sobre a prévia inspeção industrial e sanitária dos produtos de origem animal no Estado do Maranhão. Essa inspeção será feita em I. propriedades rurais e estabelecimentos industriais especializados, com instalações para o abate de animais e o seu preparo ou industrialização para o consumo. II. entrepostos de pescado e seus derivados nas fábricas que os industrializem. III. usinas de beneficiamento do leite, fábricas de laticínios, postos de refrigeração do leite e manipulação dos seus derivados. IV. entrepostos de frutas e nas fábricas de produtos lácteos que somente recebam e acondicionem produtos de origem variada, inclusive mel e cera de abelha. V. propriedades rurais e no trânsito dos produtos de origem vegetal destinados à industrialização. Está correto o que se afirma APENAS em
+A) I, II e III.
+B) III, IV e V.
+C) II, III e IV.
+D) I, III e V.
+E) I, II e IV.
+assunto: Defesa agropecuária | tema_fino: inspeção de produtos de origem animal (Lei 8.761/2008-MA) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Defesa Agropecuária – Técnico | gabarito: D | anulada: false
+ENUNCIADO: A Lei n 7.386, de 16 de junho de 1999, dispõe sobre a defesa sanitária
+A) viral.
+B) vegetal.
+C) mineral.
+D) animal.
+E) humana.
+assunto: Defesa agropecuária | tema_fino: Lei estadual 7.386/1999-MA | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Defesa Agropecuária – Técnico | gabarito: E | anulada: false
+ENUNCIADO: O estabelecimento de normas técnicas de produção, classificação e fiscalização dos produtos de origem animal, segundo a Lei o o Estadual n 8.761, de 1 de abril de 2008, que dispõe sobre a prévia inspeção industrial e sanitária dos produtos de origem animal no Estado do Maranhão, é competência do Poder
+A) Administrativo.
+B) Legislativo.
+C) Judiciário.
+D) Moderador.
+E) Executivo.
+assunto: Defesa agropecuária | tema_fino: inspeção de produtos de origem animal (Lei 8.761/2008-MA) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Defesa Agropecuária – Técnico | gabarito: C | anulada: false
+ENUNCIADO: A Lei Estadual n 10.086, de 20 de maio de 2014, dispõe sobre a habilitação sanitária de estabelecimento agroindustrial familiar, de pequeno porte ou artesanal, para elaboração e comercialização de produtos da agroindústria no Estado
+A) do Mato Grosso.
+B) do Ceará.
+C) do Maranhão.
+D) de Sergipe.
+E) de São Paulo.
+assunto: Defesa agropecuária | tema_fino: habilitação sanitária (Lei 10.086/2014-MA) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Defesa Agropecuária – Técnico | gabarito: B | anulada: false
+ENUNCIADO: Para a habilitação sanitária do estabelecimento de produtos de origem vegetal, conforme a Lei n 10.086, de 20 de maio de 2014, considere: I Serão inspecionados os ambientes do estabelecimento, bem como os seus produtos, instalações, máquinas, equipamentos, normas e rotinas técnicas. para II a correta observação dos padrões de registro, conservação, embalagem, rotulagem e prazo de validade e transporte dos produtos. É correto afirmar:
+A) As duas afirmativas são falsas, sendo que a segunda contradiz a primeira.
+B) As duas afirmativas são corretas, sendo que a segunda justifica a primeira.
+C) As duas afirmativas são parcialmente falsas, a primeira fundamenta a segunda.
+D) As duas afirmativas são parcialmente corretas, a segunda nega a primeira.
+E) As duas afirmativas não possuem conexão entre si.
+assunto: Defesa agropecuária | tema_fino: habilitação sanitária (Lei 10.086/2014-MA) | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Defesa Agropecuária – Técnico | gabarito: B | anulada: false
+ENUNCIADO: A Lei Estadual n 7.386, de 16 de junho de 1999, visa à proteção do patrimônio pecuário estadual e
+A) à conservação da saúde vegetal.
+B) à preservação da saúde pública.
+C) à prevenção de casos de doenças endêmicas.
+D) à precaução em ocasiões de epidemias.
+E) ao controle de moléstias fitossanitárias.
+assunto: Defesa agropecuária | tema_fino: Lei estadual 7.386/1999-MA | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

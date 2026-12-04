@@ -1,0 +1,230 @@
+LOTE lote-33 — Maranhão 2º edital (FCC) — Analista Ambiental – Engenheiro Civil
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Engenheiro Civil"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: E, A, D, A, B, C, C, E, C, B, D, B, A, E, B, D, E, A, B, E, A, B, D, A, D
+
+
+Q21 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A cota final do terreno para uma plataforma horizontal com volumes de corte e aterro iguais é, em metros,
+A) 3,75.
+B) 4,00.
+C) 5,25.
+D) 4,50.
+E) 3,20.
+assunto: Terraplenagem | tema_fino: Terraplenagem | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O número de viagens de caminhão com capacidade de 8 m3 por viagem, necessários caso seja imposta a cota final ao terreno de 3,6 m, é:
+A) 80.
+B) 72.
+C) 64.
+D) 60.
+E) 40.
+assunto: Terraplenagem | tema_fino: Terraplenagem | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Com os projetos e as áreas de ocupação da obra sobre o terreno, deve ser estuda, in loco, a implantação dos vértices poligonais e das referências de nível que dão suporte a todas as etapas topográficas previstas para a execução das obras. Este apoio deve estar correlacionado ao sistema topográfico adotado para o levantamento planialtimétrico e cadastral considerado para a elaboração dos projetos. No mínimo X vértices poligonais consecutivos e Y referências de nível devem ser implantadas fora do imóvel, em locais julgados estáveis e seguros, de forma a garantirem toda a execução das obras, incluindo o “como construído” (as built). Os valores de X e Y são, respectivamente,
+A) 5 e 5.
+B) 4 e 4.
+C) 2 e 2.
+D) 3 e 3.
+E) 4 e 2.
+assunto: Topografia | tema_fino: locação de obra | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Considere os desenhos esquemáticos abaixo. I II III Os desenhos I, II e III referem-se, respectivamente, às seguintes máquinas utilizadas nos projetos de terraplenagem: I II III Rolo Compactador estático com Rolo Compactador estático ou dinâmico
+A) Rolo Compactador para valetas tambor único com tambor único Rolo Compactador dinâmico com Rolo Compactador estático ou dinâmico com
+B) Rolo Compactador para valetas tambor único tambor único Rolo Compactador estático ou dinâmico Rolo Compactador estático ou dinâmico com
+C) Rolo Compactador para valetas com tambor único tambor duplo Rolo Compactador estático ou dinâmico
+D) Rolo Compactador para valetas Máquina básica com tambor duplo
+E) Máquina básica-contrapeso Rolo Compactador para valetas Máquinas autopropulsoras para transporte
+assunto: Terraplenagem | tema_fino: Terraplenagem | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Sobre os trabalhos de compactação em projetos de terraplenagem, é correto afirmar que
+A) os rolos vibratórios não podem ser substituídos por tratores D8 ou D9 nem por qualquer outro tipo de equipamentos, entretanto; no caso de compactação de enrocamentos, os rolos podem ser substituídos por rolos do tipo pé de carneiro.
+B) enquanto rolos pé de carneiro exigem baixas velocidades para compactar solos argilosos, os rolos vibratórios requerem velocidades bem maiores para densificar as areias.
+C) quando se compactam aterros úmidos, isto é, com umidades bem acima (20%) da ótima empregam-se rolos pesados.
+D) quando se prenunciam chuvas durante os trabalhos de compactação, é usual passar a placa vibratória em conjunto com um selante impermeável, evitando-se o empoçamento de água na praça de compactação.
+E) os rolos vibratórios são indicados para compactação de materiais finos, como as argilas e os siltes argilosos.
+assunto: Terraplenagem | tema_fino: Terraplenagem | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Para implantação de um loteamento popular estão previstas operações de cortes e aterros. Considerando que a região é constituída por morros e vales, os parâmetros do talude e do subsolo que devem ser considerados no projeto são, respectivamente: Parâmetros do talude Parâmetros do subsolo
+A) Tamanho da crista e inclinação Teor de umidade e ângulo de atrito
+B) Inclinação e amplitude Ângulo de atrito e granulometria do solo Densidades natural e saturada, coesão, ângulo de
+C) Altura e inclinação atrito e posição do lençol freático
+D) Existência de cobertura vegetal e tipo de solo Teor de umidade e análise granulométrica Existência de cobertura vegetal e tipo do talude
+E) Coesão e Ângulo de atrito (corte ou aterro)
+assunto: Topografia | tema_fino: locação de obra | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Entende-se por amolgamento das argilas a
+A) medida da maior ou menor perda da resistência ao cisalhamento pelo efeito da alteração da estrutura do solo.
+B) recuperação da resistência perdida pela alteração da estrutura sem mudança do teor de umidade.
+C) alteração da estrutura sem mudança do teor de umidade do solo, podendo levar alguns tipos de solos a uma perda total da sua resistência.
+D) medida da influência do argilomineral nas propriedades do solo.
+E) maior ou menor facilidade com que a água adsorvida consegue percolar pelos vazios do solo.
+assunto: Geotecnia | tema_fino: solos e fundações | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Considere os dados do solo de uma área de empréstimo, conforme abaixo. − Porosidade: 60%. − Peso específico das partículas sólidas: 26,50 kN/m3. O volume de solo, em m3, a ser escavado na área de empréstimo, para a construção de um aterro com volume de 40.000 m3 a ser construído com peso específico natural de 18,50 kN/m3 e índice de vazios de 0,60, é
+A) 31.250.
+B) 15.625.
+C) 50.000.
+D) 26.500.
+E) 62.500.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Para a avaliação da permeabilidade de um corpo de prova de solo com 12 cm de comprimento e área da seção transversal 500 cm3, recolheu-se durante o ensaio um volume de água de 60 cm3 em 120 segundos, em um permeâmetro de carga constante (h = 120 cm). O coeficiente de permeabilidade do solo, em centímetros por segundo, é
+A) 1 × 10−10.
+B) 5 × 10−1.
+C) 1 × 10−4.
+D) 0,60 × 10−3.
+E) 0,50 × 10−4.
+assunto: Geotecnia | tema_fino: solos e fundações | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Considere o perfil geotécnico abaixo. Cota(m) NT 0,0 Silte arenoso -1,5 -2,0 A Dados: Argila siltosa − Massa específica seca do silte arenoso = 1,0 g/cm3 e Teor NA -4,0 B de umidade = 60% − Peso específico saturado da argila siltosa = 18,0 kN/m3 -8,0 C − Peso específico saturado do solo arenoso = 19,0 kN/m3 Solo arenoso -15,0 Sabendo-se que a argila siltosa encontra-se saturada por capilaridade acima do nível da água (NA), os valores das tensões efetivas nos pontos A, B e C são, respectivamente, em kPa,
+A) 13 − 69 − 181.
+B) 53 − 69 − 101.
+C) 13 − 29 − 101.
+D) − 53 − 0 − 181.
+E) − 33 − 69 − 141.
+assunto: Geotecnia | tema_fino: solos e fundações | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Durante os trabalhos de perfuração para a realização das Sondagens de Simples Reconhecimento − SPT, antes de se retirar a composição de perfuração, com o trado helicoidal ou o trépano de lavagem apoiado no fundo do furo, deve ser feita uma marca na haste à altura da boca do revestimento, para que seja medida, com erro máximo de X mm, a profundidade em que se irá apoiar o amostrador na operação subsequente de ensaio e amostragem. O valor de X, em mm, é
+A) 50.
+B) 20.
+C) 30.
+D) 10.
+E) 100.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Sobre a classificação dos resíduos da construção civil, entende-se por resíduos classe D os resíduos
+A) para os quais não foram desenvolvidas tecnologias ou aplicações economicamente viáveis que permitam a sua reciclagem e recuperação, tais como os produtos oriundos do gesso.
+B) perigosos oriundos do processo de construção, tais como tintas, solventes, óleos e outros, ou aqueles contaminados oriundos de demolições, reformas e reparos de clínicas radiológicas, instalações industriais e outros.
+C) recicláveis para outras destinações, tais como plásticos, papel, papelão, metais, vidros, madeiras e outros.
+D) de construção, demolição, reformas e reparos de pavimentação e de outras obras de infraestrutura, inclusive solos provenientes de terraplenagem.
+E) de construção, demolição, reformas e reparos de edificações: componentes cerâmicos (tijolos, blocos, telhas, placas de revestimento etc.), argamassa e concreto.
+assunto: Engenharia civil | tema_fino: construções e instalações | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Sobre a acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos, nas áreas de resgate, deve ser previsto no mínimo um M.R (módulo de referência) a cada X pessoas de lotação, por pavimentos, sendo no mínimo Y por pavimento e um para cada escada e elevador de emergência. Se a antecâmara das escadas e a dos elevadores de emergência forem comuns, o quantitaivo de M.R. pode ser compartilhado. Os valores de X e Y são, respectivamente,
+A) 500 − um.
+B) 200 − dois.
+C) 600 − três.
+D) 1000 − um.
+E) 100 − dois.
+assunto: Materiais e pavimentação | tema_fino: Materiais e pavimentação | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Nos projetos de estruturas de concreto, as medidas preventivas da despassivação por carbonatação, a qual gera deterioração da armadura, consistem em dificultar o ingresso dos agentes agressivos ao interior do concreto, como, por exemplo, o cobrimento das armaduras e o controle da fissuração, sendo recomendável, em geral, o uso de concreto
+A) de alta permeabilidade.
+B) de alta porosidade.
+C) com adição de aditivos à base de cloretos.
+D) com adição de elevado teor de íon-cloreto.
+E) de baixa porosidade.
+assunto: Engenharia civil | tema_fino: construções e instalações | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A deterioração das argamassas tanto pode ser originada por fatores externos ao revestimento como por causas internas à própria argamassa. A hidratação retardada do óxido de magnésio da cal provoca
+A) a formação de vesículas e manchamentos e é um processo químico de deterioração.
+B) o empolamento e a desagregação do revestimento e é um processo químico de deterioração.
+C) o manchamento e a desagregação do revestimento e é um processo biológico de deterioração.
+D) fissuração do revestimento e é um processo físico-mecânico de deterioração.
+E) fissuração, desagregação e deslocamento dos revestimentos e é um processo físico-mecânico de deterioração.
+assunto: Materiais e pavimentação | tema_fino: Materiais e pavimentação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Nos trabalhos para execução de sub-base ou base estabilizada granulometricamente para pavimentos, a cada 200 m de extensão da camada de sub-base ou base, e, no mínimo, a cada dois dias de trabalho, deve-se colher uma amostra na pista para executar um ensaio de
+A) abrasão Los Angeles; um ensaio de granulometria e um ensaio de permeabilidade, com corpos de prova moldados na umidade ótima e com a energia especificada no projeto.
+B) compactação; um ensaio de granulometria e um ensaio de compressão simples, com corpos de prova moldados na umidade ótima e com a energia especificada no projeto.
+C) granulometria; um ensaio de limite de consistência e plasticidade e um ensaio de cisalhamento direto, com corpos de prova moldados na umidade ótima e com a energia especificada no projeto.
+D) compactação; um ensaio de limite de liquidez e plasticidade e um ensaio de índice de suporte Califórnia, com corpos de prova moldados na umidade ótima e com a energia especificada no projeto.
+E) granulometria; um ensaio para avaliação do teor de umidade e um ensaio de compactação, com corpos de prova moldados na umidade ótima e com a energia especificada no projeto.
+assunto: Materiais e pavimentação | tema_fino: Materiais e pavimentação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Asfalto diluído de cura média é um material resultante da
+A) suspensão de diminutos glóbulos de ligantes betuminosos em água.
+B) diluição de um cimento asfáltico de petróleo em um diluente leve, tipo nafta.
+C) adição de determinadas substâncias, como por exemplo, polímeros.
+D) adição de determinadas substâncias, como por exemplo, éter.
+E) diluição de um cimento asfáltico de petróleo em um diluente médio, tipo querosene.
+assunto: Materiais e pavimentação | tema_fino: Materiais e pavimentação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Para execução da impermeabilização de elementos de uma edificação, a sequência de camadas, de baixo para cima em
+A) uma laje com platibanda é: laje de concreto, camada de regularização, manta impermeabilizante, isolamento térmico, proteção mecânica.
+B) uma laje de cobertura é: lastro de concreto magro, laje de concreto, manta impermeabilizante, piso acabado.
+C) um piso de subsolo é: laje de concreto, isolamento térmico, camada de regularização, manta impermeabilizante, piso de proteção.
+D) uma laje de banheiro é: laje de concreto, isolamento térmico, manta impermeável, proteção mecânica, concreto magro.
+E) um piso industrial é: proteção mecânica, concreto magro, manta impermeabilizante, isolamento térmico.
+assunto: Materiais e pavimentação | tema_fino: Materiais e pavimentação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Sobre as chamadas curvas ABC, considere: I. hierarquizam serviços e preços unitários dos insumos. II. têm sua sigla oriunda do termo inglês “Activity Based Costing”. III. servem para hierarquizar insumos, priorizar negociações, avaliar o impacto de aumentos de preço no decorrer da obra. IV. geralmente hierarquizam nas faixas A, B e C, respectivamente, os insumos com participação acumulada de 30%, 50% e 80% do custo total. V. indicam que os itens na categoria A convém serem negociados pelo gerente da obra. Está correto o que se afirma APENAS em
+A) I, II e IV.
+B) II, III e V.
+C) II, IV e V.
+D) I, II e V.
+E) III, IV e V.
+assunto: Gestão de obras | tema_fino: BDI e curva ABC | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: O BDI I. é a sigla de "Budget Difference Income". II. significa em português "Bonificação e Despesas Indiretas". III. é calculado pela razão entre a soma dos custos direto e indireto e o custo direto. IV. é composto por despesas financeiras, despesas de administração central, benefícios e lucro, riscos e imprevistos, tributos. V. inclui os tributos que incidem sobre o valor de contrato, tais como COFINS, PIS, ISS, FGTS e INSS. Está correto o que se afirma APENAS em
+A) III e V.
+B) II, III e IV.
+C) II, IV e V.
+D) I, III e V.
+E) I, II e IV.
+assunto: Gestão de obras | tema_fino: BDI e curva ABC | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O PBQP-H I. foi criado para atender à Carta de Istambul. II. tem como meta a melhoria da comercialização de unidades habitacionais do setor da Construção Civil brasileira. III. é construído sobre consensos de gestão compartilhada, estabelecendo níveis de qualidade para todo o setor da construção civil, independentemente das várias realidades nacionais. IV. recebeu propulsão do SiAC, que é um projeto com objetivo de avaliar a conformidade da gestão da qualidade de empresas de serviços especializados de execução de obras. V. possui projetos como o SiMaC e o SINAT, respectivamente, referentes a componentes e sistemas construtivos e à inovação tecnológica. Está correto o que se afirma APENAS em
+A) I, IV e V.
+B) II, III e IV.
+C) I, III e V.
+D) IV e V.
+E) I, II e III.
+assunto: Qualidade laboratorial | tema_fino: ISO 9001/17025 | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Considere o detalhe dado de um projeto de instalações elétricas e as afirmações abaixo. I. O condutor que chega no ponto de luz apresenta duas fases, dois neutros e um terra. II. A parede da esquerda apresenta uma tomada baixa com 3 pinos de 200 VA e um interruptor simples com ponto de comando “a”. III. A parede da direita apresenta um interruptor paralelo do circuito “a”. IV. “X” deve indicar duas fases, dois neutros, um fio terra e um retorno. V. O ponto de luz é do tipo fluorescente embutido no teto, com 3 lâmpadas, no circuito 1. Está correto o que se afirma APENAS em
+A) II, III e V.
+B) I, IV e V.
+C) III e IV.
+D) II, IV e V.
+E) I e II.
+assunto: Engenharia civil | tema_fino: construções e instalações | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Dadas as condições de escassez de água que ocorrem em muitas regiões do país, uma alternativa são os sistemas para aproveitamento de água de chuva, os quais
+A) devem ser projetados conforme os requisitos dados na NBR-13103.
+B) devem possuir cisterna exposta à luz solar para desinfecção do parasita “Cryptosporidium parvum” pelos raios ultravioleta.
+C) podem dispensar a água excedente, que limpa o telhado no início da chuva (“first flush”), na rede de esgoto.
+D) são compostos geralmente por cinco elementos principais: filtro, freio d'água, filtro flutuante, multissifão e kit de interligação com a rede pública.
+E) armazenam água para fins não potáveis como lavagem de calçadas e rega de jardins, sendo permitido um certo limite de coliformes totais e termotolerantes a cada 100 mL, desde que mantido o cloro residual em 0,5 a 3,0 mg/L (ppm) e o pH entre 6,0 e 8,0.
+assunto: Sistemas prediais de água | tema_fino: Sistemas prediais de água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Para a instalação hidráulica de um edifício, diversos sistemas estão disponíveis no mercado, dentre eles o PEX. Considere as afirmativas abaixo. I. PEX − Polietileno Reticulado Monocamada − é um sistema de tubulação plástica flexível exclusivo para água quente por ser soldado a termofusão e resistir a mais do que 260 °C. II. Este sistema reduz a perda de carga hidráulica por exigir poucas conexões. III. O sistema PEX reduz custos e o tempo médio de instalação pois permite fazer curvas de até 5 vezes o diâmetro do tubo sem necessidade de curvador. IV. Ele pode ser utilizado embutido em lajes, passando por dentro de tubos-camisa, os quais permitem a eventual troca dos tubos caso a temperatura atinja mais do que 95 °C. V. A instalação do sistema PEX é indicada para paredes de gesso acartonado. Está correto o que se afirma APENAS em
+A) II, IV e V.
+B) II, III e V.
+C) I e IV.
+D) I, III e IV.
+E) I, III e V.
+assunto: Instalações hidráulicas | tema_fino: Instalações hidráulicas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Comparando os sistemas para instalações de água quente alternativos ao cobre, tem-se materiais como o Policloreto de Vinila Clorado − CPVC e o Polipropileno Copolímero Randômico − PPR, além do PEX, cada um com suas características próprias, sendo INCORRETO afirmar que
+A) o processo de emenda do PPR exige equipamento específico e forma um elemento único que praticamente impede vazamentos até 95 °C.
+B) na instalação do sistema PEX se utiliza quadro de distribuição.
+C) o PPR é composto por tubos e conexões que dispensam o uso de adesivos químicos.
+D) o CPVC é uma variação do PVC, com sistema composto por tubos e conexões de alta resistência à corrosão, soldados por termofusão, para água fria e água quente até 70 °C.
+E) as pontas dos tubos e conexões de CPVC não podem ser lixadas para soldagem.
+assunto: Instalações hidráulicas | tema_fino: Instalações hidráulicas | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

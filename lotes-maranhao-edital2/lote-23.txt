@@ -1,0 +1,250 @@
+LOTE lote-23 — Maranhão 2º edital (FCC) — Oficial Estadual de Trânsito
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-SP"; cargo "Oficial Estadual de Trânsito"; ano e concurso_ano 2019; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, E, C, A, D, C, B, D, C, B, D, E, A, C, B, D, B, E, A, E, B, E, C, D, A
+
+
+Q1 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Olhador de anúncio Eis que se aproxima o inverno, pelo menos nas revistas, cheias de anúncios de cobertores, lãs e malhas. O que é o desenvolvimento! Em outros tempos, se o indivíduo sentia frio, passava na loja e adquiria os seus agasalhos. Hoje são os agasalhos que lhe batem à porta, em belas mensagens coloridas. E nunca vêm sós. O cobertor traz consigo uma linda mulher, que se apresenta para se recolher debaixo de sua “nova textura antialérgica”, e a legenda: “Nosso cobertor aquece os corpos de quem já tem o coração quente”. A mulher parece convidar-nos: “Venha também”. Ficamos perturbados. (...) Não, a mulher absolutamente não faz parte do cobertor, que é que o senhor estava pensando? Nem adianta telefonar para a loja ou agência de publicidade, pedindo o endereço da moça do cobertor antialérgico. Modelo fotográfico é categoria profissional respeitável, como qualquer outra. Tome juízo, amigo. E leve só o cobertor. São decepções do olhador de anúncios. Em cada anúncio uma sugestão erótica. Identificam-se o produto e o ser humano. A tônica do interesse recai sobre este último? É logo desviada para aquele. Operada a transferência, fecha-se o negócio. O erotismo fica sendo agente de vendas. Pobre Eros! Fizeram-te auxiliar de Mercúrio (*). (*) Eros e Mercúrio são, respectivamente, o deus do amor e o deus dos negócios na mitologia clássica. (Adaptado de: ANDRADE, Carlos Drummond. O poder ultrajovem. São Paulo: Companhia das Letras, 2015, p. 167)
+ENUNCIADO: O autor do texto refere-se à iniciativa decidida e algo invasiva da propaganda quando afirma:
+A) são os agasalhos que lhe batem à porta (1 parágrafo).
+B) passava na loja e adquiria os seus agasalhos (1 parágrafo).
+C) a mulher absolutamente não faz parte do cobertor (3 parágrafo).
+D) Modelo fotográfico é categoria profissional respeitável (3 parágrafo).
+E) São decepções do olhador de anúncios (4 parágrafo).
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Olhador de anúncio Eis que se aproxima o inverno, pelo menos nas revistas, cheias de anúncios de cobertores, lãs e malhas. O que é o desenvolvimento! Em outros tempos, se o indivíduo sentia frio, passava na loja e adquiria os seus agasalhos. Hoje são os agasalhos que lhe batem à porta, em belas mensagens coloridas. E nunca vêm sós. O cobertor traz consigo uma linda mulher, que se apresenta para se recolher debaixo de sua “nova textura antialérgica”, e a legenda: “Nosso cobertor aquece os corpos de quem já tem o coração quente”. A mulher parece convidar-nos: “Venha também”. Ficamos perturbados. (...) Não, a mulher absolutamente não faz parte do cobertor, que é que o senhor estava pensando? Nem adianta telefonar para a loja ou agência de publicidade, pedindo o endereço da moça do cobertor antialérgico. Modelo fotográfico é categoria profissional respeitável, como qualquer outra. Tome juízo, amigo. E leve só o cobertor. São decepções do olhador de anúncios. Em cada anúncio uma sugestão erótica. Identificam-se o produto e o ser humano. A tônica do interesse recai sobre este último? É logo desviada para aquele. Operada a transferência, fecha-se o negócio. O erotismo fica sendo agente de vendas. Pobre Eros! Fizeram-te auxiliar de Mercúrio (*). (*) Eros e Mercúrio são, respectivamente, o deus do amor e o deus dos negócios na mitologia clássica. (Adaptado de: ANDRADE, Carlos Drummond. O poder ultrajovem. São Paulo: Companhia das Letras, 2015, p. 167)
+ENUNCIADO: Ao se afirmar, no 2 parágrafo, que Ficamos perturbados, está-se admitindo que
+A) a propaganda é inócua, pois não satisfaz nossos desejos.
+B) nossa reação à propaganda é inteiramente imprevisível.
+C) o produto nos convence por suas intrínsecas qualidades.
+D) mostramos nossa contrariedade diante da má-fé da propaganda.
+E) somos atingidos pela sedução deliberada dos anúncios.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Olhador de anúncio Eis que se aproxima o inverno, pelo menos nas revistas, cheias de anúncios de cobertores, lãs e malhas. O que é o desenvolvimento! Em outros tempos, se o indivíduo sentia frio, passava na loja e adquiria os seus agasalhos. Hoje são os agasalhos que lhe batem à porta, em belas mensagens coloridas. E nunca vêm sós. O cobertor traz consigo uma linda mulher, que se apresenta para se recolher debaixo de sua “nova textura antialérgica”, e a legenda: “Nosso cobertor aquece os corpos de quem já tem o coração quente”. A mulher parece convidar-nos: “Venha também”. Ficamos perturbados. (...) Não, a mulher absolutamente não faz parte do cobertor, que é que o senhor estava pensando? Nem adianta telefonar para a loja ou agência de publicidade, pedindo o endereço da moça do cobertor antialérgico. Modelo fotográfico é categoria profissional respeitável, como qualquer outra. Tome juízo, amigo. E leve só o cobertor. São decepções do olhador de anúncios. Em cada anúncio uma sugestão erótica. Identificam-se o produto e o ser humano. A tônica do interesse recai sobre este último? É logo desviada para aquele. Operada a transferência, fecha-se o negócio. O erotismo fica sendo agente de vendas. Pobre Eros! Fizeram-te auxiliar de Mercúrio (*). (*) Eros e Mercúrio são, respectivamente, o deus do amor e o deus dos negócios na mitologia clássica. (Adaptado de: ANDRADE, Carlos Drummond. O poder ultrajovem. São Paulo: Companhia das Letras, 2015, p. 167)
+ENUNCIADO: É comum que a linguagem da propaganda empregue palavras ou expressões com maliciosa duplicidade de sentido. É o que ocorre, por exemplo, em
+A) belas mensagens coloridas (1 parágrafo).
+B) O que é o desenvolvimento! (1 parágrafo).
+C) aquece os corpos de quem já tem o coração quente (2 parágrafo).
+D) Nem adianta telefonar para a loja (3 parágrafo).
+E) São decepções do olhador de anúncio (4 parágrafo).
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Olhador de anúncio Eis que se aproxima o inverno, pelo menos nas revistas, cheias de anúncios de cobertores, lãs e malhas. O que é o desenvolvimento! Em outros tempos, se o indivíduo sentia frio, passava na loja e adquiria os seus agasalhos. Hoje são os agasalhos que lhe batem à porta, em belas mensagens coloridas. E nunca vêm sós. O cobertor traz consigo uma linda mulher, que se apresenta para se recolher debaixo de sua “nova textura antialérgica”, e a legenda: “Nosso cobertor aquece os corpos de quem já tem o coração quente”. A mulher parece convidar-nos: “Venha também”. Ficamos perturbados. (...) Não, a mulher absolutamente não faz parte do cobertor, que é que o senhor estava pensando? Nem adianta telefonar para a loja ou agência de publicidade, pedindo o endereço da moça do cobertor antialérgico. Modelo fotográfico é categoria profissional respeitável, como qualquer outra. Tome juízo, amigo. E leve só o cobertor. São decepções do olhador de anúncios. Em cada anúncio uma sugestão erótica. Identificam-se o produto e o ser humano. A tônica do interesse recai sobre este último? É logo desviada para aquele. Operada a transferência, fecha-se o negócio. O erotismo fica sendo agente de vendas. Pobre Eros! Fizeram-te auxiliar de Mercúrio (*). (*) Eros e Mercúrio são, respectivamente, o deus do amor e o deus dos negócios na mitologia clássica. (Adaptado de: ANDRADE, Carlos Drummond. O poder ultrajovem. São Paulo: Companhia das Letras, 2015, p. 167)
+ENUNCIADO: Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:
+A) Eis que se aproxima o inverno (1 parágrafo) = A estação do frio é iminente.
+B) E nunca vêm sós (2 parágrafo) = Jamais se deixam acompanhar.
+C) é categoria profissional respeitável (3 parágrafo) = trata-se de profissão requisitada.
+D) Em cada anúncio uma sugestão erótica (4 parágrafo) = Cada propaganda erótica assim se anuncia.
+E) A tônica do interesse recai (4 parágrafo) = O desejo despertado investe.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: ABSOLUTO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Olhador de anúncio Eis que se aproxima o inverno, pelo menos nas revistas, cheias de anúncios de cobertores, lãs e malhas. O que é o desenvolvimento! Em outros tempos, se o indivíduo sentia frio, passava na loja e adquiria os seus agasalhos. Hoje são os agasalhos que lhe batem à porta, em belas mensagens coloridas. E nunca vêm sós. O cobertor traz consigo uma linda mulher, que se apresenta para se recolher debaixo de sua “nova textura antialérgica”, e a legenda: “Nosso cobertor aquece os corpos de quem já tem o coração quente”. A mulher parece convidar-nos: “Venha também”. Ficamos perturbados. (...) Não, a mulher absolutamente não faz parte do cobertor, que é que o senhor estava pensando? Nem adianta telefonar para a loja ou agência de publicidade, pedindo o endereço da moça do cobertor antialérgico. Modelo fotográfico é categoria profissional respeitável, como qualquer outra. Tome juízo, amigo. E leve só o cobertor. São decepções do olhador de anúncios. Em cada anúncio uma sugestão erótica. Identificam-se o produto e o ser humano. A tônica do interesse recai sobre este último? É logo desviada para aquele. Operada a transferência, fecha-se o negócio. O erotismo fica sendo agente de vendas. Pobre Eros! Fizeram-te auxiliar de Mercúrio (*). (*) Eros e Mercúrio são, respectivamente, o deus do amor e o deus dos negócios na mitologia clássica. (Adaptado de: ANDRADE, Carlos Drummond. O poder ultrajovem. São Paulo: Companhia das Letras, 2015, p. 167)
+ENUNCIADO: Está clara e correta a redação deste livre comentário sobre o texto:
+A) São os atrativos de uma mulher bonita que a propaganda investe para que se atraiam os consumidores.
+B) Mesmo nas vendas de agasalhos não se dispensa os dotes de uma mulher bonita para sugerir a sensualidade de seu calor.
+C) Ainda que o consumidor não se interesse por um produto, a propaganda que os expõem a venda acabam por despertarlhes a atenção.
+D) Na análise do autor do texto, o teor erótico de uma propaganda acaba promovendo a venda dos mais diversos produtos.
+E) As figuras mitológicas de Eros e Mercúrio são exemplificadas como representantes de elementos normalmente que uma propaganda se constitue.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Olhador de anúncio Eis que se aproxima o inverno, pelo menos nas revistas, cheias de anúncios de cobertores, lãs e malhas. O que é o desenvolvimento! Em outros tempos, se o indivíduo sentia frio, passava na loja e adquiria os seus agasalhos. Hoje são os agasalhos que lhe batem à porta, em belas mensagens coloridas. E nunca vêm sós. O cobertor traz consigo uma linda mulher, que se apresenta para se recolher debaixo de sua “nova textura antialérgica”, e a legenda: “Nosso cobertor aquece os corpos de quem já tem o coração quente”. A mulher parece convidar-nos: “Venha também”. Ficamos perturbados. (...) Não, a mulher absolutamente não faz parte do cobertor, que é que o senhor estava pensando? Nem adianta telefonar para a loja ou agência de publicidade, pedindo o endereço da moça do cobertor antialérgico. Modelo fotográfico é categoria profissional respeitável, como qualquer outra. Tome juízo, amigo. E leve só o cobertor. São decepções do olhador de anúncios. Em cada anúncio uma sugestão erótica. Identificam-se o produto e o ser humano. A tônica do interesse recai sobre este último? É logo desviada para aquele. Operada a transferência, fecha-se o negócio. O erotismo fica sendo agente de vendas. Pobre Eros! Fizeram-te auxiliar de Mercúrio (*). (*) Eros e Mercúrio são, respectivamente, o deus do amor e o deus dos negócios na mitologia clássica. (Adaptado de: ANDRADE, Carlos Drummond. O poder ultrajovem. São Paulo: Companhia das Letras, 2015, p. 167)
+ENUNCIADO: O verbo indicado entre parênteses deverá flexionar-se numa forma do plural para compor adequadamente a frase:
+A) Não se (esperar) que os atrativos de uma propaganda equivalham às qualidades do produto.
+B) Nem todos os consumidores que (pretender) a propaganda convencer são pessoas crédulas.
+C) Ao consumidor que (sensibilizar) os dotes de uma mulher bonita recomenda-se que seja sensato em sua compra.
+D) Não se (aplicar) aos consumidores atentos a regra de que uma mulher bonita promove qualquer produto.
+E) Aos apelos eróticos de uma propaganda não (suceder), necessariamente, um aumento significativo das vendas.
+assunto: Língua Portuguesa | tema_fino: concordância verbal | tipo_distrator: ABSOLUTO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Olhador de anúncio Eis que se aproxima o inverno, pelo menos nas revistas, cheias de anúncios de cobertores, lãs e malhas. O que é o desenvolvimento! Em outros tempos, se o indivíduo sentia frio, passava na loja e adquiria os seus agasalhos. Hoje são os agasalhos que lhe batem à porta, em belas mensagens coloridas. E nunca vêm sós. O cobertor traz consigo uma linda mulher, que se apresenta para se recolher debaixo de sua “nova textura antialérgica”, e a legenda: “Nosso cobertor aquece os corpos de quem já tem o coração quente”. A mulher parece convidar-nos: “Venha também”. Ficamos perturbados. (...) Não, a mulher absolutamente não faz parte do cobertor, que é que o senhor estava pensando? Nem adianta telefonar para a loja ou agência de publicidade, pedindo o endereço da moça do cobertor antialérgico. Modelo fotográfico é categoria profissional respeitável, como qualquer outra. Tome juízo, amigo. E leve só o cobertor. São decepções do olhador de anúncios. Em cada anúncio uma sugestão erótica. Identificam-se o produto e o ser humano. A tônica do interesse recai sobre este último? É logo desviada para aquele. Operada a transferência, fecha-se o negócio. O erotismo fica sendo agente de vendas. Pobre Eros! Fizeram-te auxiliar de Mercúrio (*). (*) Eros e Mercúrio são, respectivamente, o deus do amor e o deus dos negócios na mitologia clássica. (Adaptado de: ANDRADE, Carlos Drummond. O poder ultrajovem. São Paulo: Companhia das Letras, 2015, p. 167)
+ENUNCIADO: Há emprego de verbo na voz passiva e adequada articulação entre os tempos e modos verbais na frase:
+A) Sempre ficaria decepcionado aquele consumidor que vier a esperar que uma propaganda só estampasse verdades.
+B) Por mais honestos que pareçam os propósitos de uma propaganda, o consumidor deve acautelar-se para não ser por ela seduzido.
+C) Caso a propaganda não se valesse de artifícios maliciosos, é possível que muitos consumidores não lhes deem tanta atenção.
+D) Não é de se crer que a propaganda venha a se ater exclusivamente às qualidades reais do produto que tivesse anunciado.
+E) Se as qualidades do cobertor fossem proporcionais à beleza da modelo talvez possam valer o preço que estejam cobrando.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: ABSOLUTO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Olhador de anúncio Eis que se aproxima o inverno, pelo menos nas revistas, cheias de anúncios de cobertores, lãs e malhas. O que é o desenvolvimento! Em outros tempos, se o indivíduo sentia frio, passava na loja e adquiria os seus agasalhos. Hoje são os agasalhos que lhe batem à porta, em belas mensagens coloridas. E nunca vêm sós. O cobertor traz consigo uma linda mulher, que se apresenta para se recolher debaixo de sua “nova textura antialérgica”, e a legenda: “Nosso cobertor aquece os corpos de quem já tem o coração quente”. A mulher parece convidar-nos: “Venha também”. Ficamos perturbados. (...) Não, a mulher absolutamente não faz parte do cobertor, que é que o senhor estava pensando? Nem adianta telefonar para a loja ou agência de publicidade, pedindo o endereço da moça do cobertor antialérgico. Modelo fotográfico é categoria profissional respeitável, como qualquer outra. Tome juízo, amigo. E leve só o cobertor. São decepções do olhador de anúncios. Em cada anúncio uma sugestão erótica. Identificam-se o produto e o ser humano. A tônica do interesse recai sobre este último? É logo desviada para aquele. Operada a transferência, fecha-se o negócio. O erotismo fica sendo agente de vendas. Pobre Eros! Fizeram-te auxiliar de Mercúrio (*). (*) Eros e Mercúrio são, respectivamente, o deus do amor e o deus dos negócios na mitologia clássica. (Adaptado de: ANDRADE, Carlos Drummond. O poder ultrajovem. São Paulo: Companhia das Letras, 2015, p. 167)
+ENUNCIADO: É plenamente adequado o emprego do elemento sublinhado na frase:
+A) A propaganda é bonita, mas nem por isso os consumidores responderam-na com a compra do produto anunciado.
+B) A sedução de uma bela modelo não deve ser o fator do qual nos deixemos levar para consumir o que ela anuncia.
+C) Muitos conhecem os truques de uma propaganda, mas ainda assim lhes subestimam na hora de comprar.
+D) Fizemos muitas compras, compras excessivas, das quais gostaríamos de não ter que nos arrepender amanhã.
+E) Esse cobertor foi anunciado por uma mulher em cuja beleza todos os clientes se sentiram atraídos. Atenção: Para responder às questões de números 9 a 15, baseie-se no texto abaixo. Conversas movimentadas É muito comum que logo pela manhã, nas grandes cidades, a conversa entre colegas de trabalho se inicie por frases que aludam aos congestionamentos enfrentados no caminho, ou à surpresa de o trânsito naquela praça não estar inteiramente prejudicado, ou então – milagre dos milagres! − ao fato inexplicável de como dessa vez não demorou quase nada a travessia da famosa ponte. Tais assuntos dominam as conversas, determinam o humor; representam-se nelas o pequeno drama, a ansiedade, a aflição ou o desespero que vivem os habitantes das metrópoles. É um assunto tão invasivo quanto obrigatório, do qual não se pode fugir. A simples locomoção de um lugar para outro reedita, a cada dia, a façanha que é o ir e o vir nas grandes cidades, o desafio que está na chamada “mobilidade urbana”, designação do conjunto de fatores que condicionam a movimentação dos indivíduos no espaço público. A mobilidade urbana tem enorme importância para a qualidade de vida da população. Não se trata, simplesmente, da movimentação mecânica de um lugar para outro; trata-se do modo pelo qual ela ocorre, de seus efeitos no cotidiano, da fixação de prazos e horários de trabalho e lazer, do humor dos indivíduos, dos prazeres e desprazeres que acarreta. Falar do trânsito, sobretudo de suas dificuldades que parecem fatais, torna-se, assim, mais do que um papo corriqueiro: vira uma espécie de senha familiar pela qual todos se reconhecem, um motivo para se reafirmar aquela cumplicidade solidária que os problemas comuns provocam nas criaturas. Um considerável salto civilizatório se dará quando as pessoas, no começo do dia de trabalho, não tiverem do que se queixar quanto à sua mobilidade, e puderem tratar de outros assuntos que melhor as congreguem. (Salustino Penteado, inédito)
+assunto: Língua Portuguesa | tema_fino: emprego de elementos (coesão) | tipo_distrator: ABSOLUTO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Conversas movimentadas É muito comum que logo pela manhã, nas grandes cidades, a conversa entre colegas de trabalho se inicie por frases que aludam aos congestionamentos enfrentados no caminho, ou à surpresa de o trânsito naquela praça não estar inteiramente prejudicado, ou então – milagre dos milagres! − ao fato inexplicável de como dessa vez não demorou quase nada a travessia da famosa ponte. Tais assuntos dominam as conversas, determinam o humor; representam-se nelas o pequeno drama, a ansiedade, a aflição ou o desespero que vivem os habitantes das metrópoles. É um assunto tão invasivo quanto obrigatório, do qual não se pode fugir. A simples locomoção de um lugar para outro reedita, a cada dia, a façanha que é o ir e o vir nas grandes cidades, o desafio que está na chamada “mobilidade urbana”, designação do conjunto de fatores que condicionam a movimentação dos indivíduos no espaço público. A mobilidade urbana tem enorme importância para a qualidade de vida da população. Não se trata, simplesmente, da movimentação mecânica de um lugar para outro; trata-se do modo pelo qual ela ocorre, de seus efeitos no cotidiano, da fixação de prazos e horários de trabalho e lazer, do humor dos indivíduos, dos prazeres e desprazeres que acarreta. Falar do trânsito, sobretudo de suas dificuldades que parecem fatais, torna-se, assim, mais do que um papo corriqueiro: vira uma espécie de senha familiar pela qual todos se reconhecem, um motivo para se reafirmar aquela cumplicidade solidária que os problemas comuns provocam nas criaturas. Um considerável salto civilizatório se dará quando as pessoas, no começo do dia de trabalho, não tiverem do que se queixar quanto à sua mobilidade, e puderem tratar de outros assuntos que melhor as congreguem. (Salustino Penteado, inédito)
+ENUNCIADO: No 1 parágrafo, o segmento Tais assuntos dominam as conversas está-se referindo
+A) às contrariedades de ordem pessoal que cada um dos colegas de trabalho experimenta logo pela manhã.
+B) aos fatos excepcionais de que se teve notícia pelos noticiários lidos já no começo da jornada de trabalho.
+C) a desafios comuns das grandes metrópoles, afetos à necessidade e à qualidade de locomoção.
+D) aos específicos transtornos causados por obras, numa praça ou num viaduto, que se prolongam no tempo.
+E) às surpresas que os habitantes de uma metrópole experimentam diante da resolução dos problemas do trânsito.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Conversas movimentadas É muito comum que logo pela manhã, nas grandes cidades, a conversa entre colegas de trabalho se inicie por frases que aludam aos congestionamentos enfrentados no caminho, ou à surpresa de o trânsito naquela praça não estar inteiramente prejudicado, ou então – milagre dos milagres! − ao fato inexplicável de como dessa vez não demorou quase nada a travessia da famosa ponte. Tais assuntos dominam as conversas, determinam o humor; representam-se nelas o pequeno drama, a ansiedade, a aflição ou o desespero que vivem os habitantes das metrópoles. É um assunto tão invasivo quanto obrigatório, do qual não se pode fugir. A simples locomoção de um lugar para outro reedita, a cada dia, a façanha que é o ir e o vir nas grandes cidades, o desafio que está na chamada “mobilidade urbana”, designação do conjunto de fatores que condicionam a movimentação dos indivíduos no espaço público. A mobilidade urbana tem enorme importância para a qualidade de vida da população. Não se trata, simplesmente, da movimentação mecânica de um lugar para outro; trata-se do modo pelo qual ela ocorre, de seus efeitos no cotidiano, da fixação de prazos e horários de trabalho e lazer, do humor dos indivíduos, dos prazeres e desprazeres que acarreta. Falar do trânsito, sobretudo de suas dificuldades que parecem fatais, torna-se, assim, mais do que um papo corriqueiro: vira uma espécie de senha familiar pela qual todos se reconhecem, um motivo para se reafirmar aquela cumplicidade solidária que os problemas comuns provocam nas criaturas. Um considerável salto civilizatório se dará quando as pessoas, no começo do dia de trabalho, não tiverem do que se queixar quanto à sua mobilidade, e puderem tratar de outros assuntos que melhor as congreguem. (Salustino Penteado, inédito)
+ENUNCIADO: No 2 parágrafo do texto, a “mobilidade urbana”
+A) surge para ser contestada como um problema real que de fato aflija a maior parte da população de uma metrópole.
+B) é definida como um conceito que diz respeito não apenas a soluções técnicas mas também à qualidade de vida.
+C) é apresentada como uma busca de melhor qualidade de vida daqueles que se afastam dos grandes centros.
+D) aparece como uma expressão ainda abstrata, pela qual se tenta qualificar os desafios da vida metropolitana.
+E) é lembrada para indicar a iminência de uma superação dos transtornos causados pela densidade demográfica das capitais.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Conversas movimentadas É muito comum que logo pela manhã, nas grandes cidades, a conversa entre colegas de trabalho se inicie por frases que aludam aos congestionamentos enfrentados no caminho, ou à surpresa de o trânsito naquela praça não estar inteiramente prejudicado, ou então – milagre dos milagres! − ao fato inexplicável de como dessa vez não demorou quase nada a travessia da famosa ponte. Tais assuntos dominam as conversas, determinam o humor; representam-se nelas o pequeno drama, a ansiedade, a aflição ou o desespero que vivem os habitantes das metrópoles. É um assunto tão invasivo quanto obrigatório, do qual não se pode fugir. A simples locomoção de um lugar para outro reedita, a cada dia, a façanha que é o ir e o vir nas grandes cidades, o desafio que está na chamada “mobilidade urbana”, designação do conjunto de fatores que condicionam a movimentação dos indivíduos no espaço público. A mobilidade urbana tem enorme importância para a qualidade de vida da população. Não se trata, simplesmente, da movimentação mecânica de um lugar para outro; trata-se do modo pelo qual ela ocorre, de seus efeitos no cotidiano, da fixação de prazos e horários de trabalho e lazer, do humor dos indivíduos, dos prazeres e desprazeres que acarreta. Falar do trânsito, sobretudo de suas dificuldades que parecem fatais, torna-se, assim, mais do que um papo corriqueiro: vira uma espécie de senha familiar pela qual todos se reconhecem, um motivo para se reafirmar aquela cumplicidade solidária que os problemas comuns provocam nas criaturas. Um considerável salto civilizatório se dará quando as pessoas, no começo do dia de trabalho, não tiverem do que se queixar quanto à sua mobilidade, e puderem tratar de outros assuntos que melhor as congreguem. (Salustino Penteado, inédito)
+ENUNCIADO: No 3 parágrafo do texto, enfoca-se, principalmente,
+A) a estranheza de que um assunto tão desgastado seja renovado a cada dia em grupos de conversa.
+B) a melhoria na qualidade de vida, que veio a agregar as pessoas e as aliviar do peso de seus problemas comuns.
+C) a condição de isolamento dos cidadãos que se sentem impotentes diante dos problemas das grandes cidades.
+D) o traço de solidariedade que une as pessoas quando se reconhecem atingidas por um problema comum.
+E) a dispersão de esforços quando as pessoas se contentam em falar de suas limitações, em vez de enfrentar seus desafios.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Conversas movimentadas É muito comum que logo pela manhã, nas grandes cidades, a conversa entre colegas de trabalho se inicie por frases que aludam aos congestionamentos enfrentados no caminho, ou à surpresa de o trânsito naquela praça não estar inteiramente prejudicado, ou então – milagre dos milagres! − ao fato inexplicável de como dessa vez não demorou quase nada a travessia da famosa ponte. Tais assuntos dominam as conversas, determinam o humor; representam-se nelas o pequeno drama, a ansiedade, a aflição ou o desespero que vivem os habitantes das metrópoles. É um assunto tão invasivo quanto obrigatório, do qual não se pode fugir. A simples locomoção de um lugar para outro reedita, a cada dia, a façanha que é o ir e o vir nas grandes cidades, o desafio que está na chamada “mobilidade urbana”, designação do conjunto de fatores que condicionam a movimentação dos indivíduos no espaço público. A mobilidade urbana tem enorme importância para a qualidade de vida da população. Não se trata, simplesmente, da movimentação mecânica de um lugar para outro; trata-se do modo pelo qual ela ocorre, de seus efeitos no cotidiano, da fixação de prazos e horários de trabalho e lazer, do humor dos indivíduos, dos prazeres e desprazeres que acarreta. Falar do trânsito, sobretudo de suas dificuldades que parecem fatais, torna-se, assim, mais do que um papo corriqueiro: vira uma espécie de senha familiar pela qual todos se reconhecem, um motivo para se reafirmar aquela cumplicidade solidária que os problemas comuns provocam nas criaturas. Um considerável salto civilizatório se dará quando as pessoas, no começo do dia de trabalho, não tiverem do que se queixar quanto à sua mobilidade, e puderem tratar de outros assuntos que melhor as congreguem. (Salustino Penteado, inédito)
+ENUNCIADO: Constituem uma relação de causa e consequência, nessa ordem, os segmentos:
+A) aludam aos congestionamentos / ou à surpresa (1 parágrafo).
+B) assunto tão invasivo / quanto obrigatório (2 parágrafo).
+C) movimentação mecânica / de um lugar para outro (2 parágrafo).
+D) dos prazeres / e desprazeres que acarreta (2 parágrafo).
+E) problemas comuns / cumplicidade solidária (3 parágrafo).
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Conversas movimentadas É muito comum que logo pela manhã, nas grandes cidades, a conversa entre colegas de trabalho se inicie por frases que aludam aos congestionamentos enfrentados no caminho, ou à surpresa de o trânsito naquela praça não estar inteiramente prejudicado, ou então – milagre dos milagres! − ao fato inexplicável de como dessa vez não demorou quase nada a travessia da famosa ponte. Tais assuntos dominam as conversas, determinam o humor; representam-se nelas o pequeno drama, a ansiedade, a aflição ou o desespero que vivem os habitantes das metrópoles. É um assunto tão invasivo quanto obrigatório, do qual não se pode fugir. A simples locomoção de um lugar para outro reedita, a cada dia, a façanha que é o ir e o vir nas grandes cidades, o desafio que está na chamada “mobilidade urbana”, designação do conjunto de fatores que condicionam a movimentação dos indivíduos no espaço público. A mobilidade urbana tem enorme importância para a qualidade de vida da população. Não se trata, simplesmente, da movimentação mecânica de um lugar para outro; trata-se do modo pelo qual ela ocorre, de seus efeitos no cotidiano, da fixação de prazos e horários de trabalho e lazer, do humor dos indivíduos, dos prazeres e desprazeres que acarreta. Falar do trânsito, sobretudo de suas dificuldades que parecem fatais, torna-se, assim, mais do que um papo corriqueiro: vira uma espécie de senha familiar pela qual todos se reconhecem, um motivo para se reafirmar aquela cumplicidade solidária que os problemas comuns provocam nas criaturas. Um considerável salto civilizatório se dará quando as pessoas, no começo do dia de trabalho, não tiverem do que se queixar quanto à sua mobilidade, e puderem tratar de outros assuntos que melhor as congreguem. (Salustino Penteado, inédito)
+ENUNCIADO: A mobilidade urbana tem enorme importância para a qualidade de vida da população (2 parágrafo) Mantêm-se o sentido básico e a correção da frase acima numa nova redação que, iniciando-se por A qualidade de vida da população, venha a se complementar com
+A) guarda uma relação essencial com a mobilidade urbana.
+B) implica numa grande importância para a mobilidade urbana.
+C) é um aspecto de cujo não se pode desprezar na mobilidade urbana.
+D) refere-se a aspectos próprios de que se constituem a mobilidade urbana.
+E) condiciona os problemas que hajam na base da mobilidade urbana.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Conversas movimentadas É muito comum que logo pela manhã, nas grandes cidades, a conversa entre colegas de trabalho se inicie por frases que aludam aos congestionamentos enfrentados no caminho, ou à surpresa de o trânsito naquela praça não estar inteiramente prejudicado, ou então – milagre dos milagres! − ao fato inexplicável de como dessa vez não demorou quase nada a travessia da famosa ponte. Tais assuntos dominam as conversas, determinam o humor; representam-se nelas o pequeno drama, a ansiedade, a aflição ou o desespero que vivem os habitantes das metrópoles. É um assunto tão invasivo quanto obrigatório, do qual não se pode fugir. A simples locomoção de um lugar para outro reedita, a cada dia, a façanha que é o ir e o vir nas grandes cidades, o desafio que está na chamada “mobilidade urbana”, designação do conjunto de fatores que condicionam a movimentação dos indivíduos no espaço público. A mobilidade urbana tem enorme importância para a qualidade de vida da população. Não se trata, simplesmente, da movimentação mecânica de um lugar para outro; trata-se do modo pelo qual ela ocorre, de seus efeitos no cotidiano, da fixação de prazos e horários de trabalho e lazer, do humor dos indivíduos, dos prazeres e desprazeres que acarreta. Falar do trânsito, sobretudo de suas dificuldades que parecem fatais, torna-se, assim, mais do que um papo corriqueiro: vira uma espécie de senha familiar pela qual todos se reconhecem, um motivo para se reafirmar aquela cumplicidade solidária que os problemas comuns provocam nas criaturas. Um considerável salto civilizatório se dará quando as pessoas, no começo do dia de trabalho, não tiverem do que se queixar quanto à sua mobilidade, e puderem tratar de outros assuntos que melhor as congreguem. (Salustino Penteado, inédito)
+ENUNCIADO: O verbo indicado entre parênteses deverá flexionar-se de modo a concordar com o elemento sublinhado na frase:
+A) Logo pela manhã (aflorar) na conversa os problemas do trânsito.
+B) As condições de um trânsito bem fluente (constituir) um verdadeiro milagre.
+C) Não se (evidenciar) quaisquer melhorias no trânsito desta cidade.
+D) A solução técnica que (estudar) os técnicos do trânsito não é fácil de achar.
+E) Para que se (atingir) os ideais de um salto civilizatório será preciso muito esforço.
+assunto: Língua Portuguesa | tema_fino: concordância verbal | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Conversas movimentadas É muito comum que logo pela manhã, nas grandes cidades, a conversa entre colegas de trabalho se inicie por frases que aludam aos congestionamentos enfrentados no caminho, ou à surpresa de o trânsito naquela praça não estar inteiramente prejudicado, ou então – milagre dos milagres! − ao fato inexplicável de como dessa vez não demorou quase nada a travessia da famosa ponte. Tais assuntos dominam as conversas, determinam o humor; representam-se nelas o pequeno drama, a ansiedade, a aflição ou o desespero que vivem os habitantes das metrópoles. É um assunto tão invasivo quanto obrigatório, do qual não se pode fugir. A simples locomoção de um lugar para outro reedita, a cada dia, a façanha que é o ir e o vir nas grandes cidades, o desafio que está na chamada “mobilidade urbana”, designação do conjunto de fatores que condicionam a movimentação dos indivíduos no espaço público. A mobilidade urbana tem enorme importância para a qualidade de vida da população. Não se trata, simplesmente, da movimentação mecânica de um lugar para outro; trata-se do modo pelo qual ela ocorre, de seus efeitos no cotidiano, da fixação de prazos e horários de trabalho e lazer, do humor dos indivíduos, dos prazeres e desprazeres que acarreta. Falar do trânsito, sobretudo de suas dificuldades que parecem fatais, torna-se, assim, mais do que um papo corriqueiro: vira uma espécie de senha familiar pela qual todos se reconhecem, um motivo para se reafirmar aquela cumplicidade solidária que os problemas comuns provocam nas criaturas. Um considerável salto civilizatório se dará quando as pessoas, no começo do dia de trabalho, não tiverem do que se queixar quanto à sua mobilidade, e puderem tratar de outros assuntos que melhor as congreguem. (Salustino Penteado, inédito)
+ENUNCIADO: Está plenamente adequada a pontuação da seguinte frase:
+A) Não obstante, a dificuldade, das soluções, está-se avançando, no bom caminho da mobilidade urbana.
+B) Pautadas pelos desabafos pessoais, as conversas sobre o trânsito, animadas já na manhã, deixam ver uma cumplicidade solidária.
+C) O desafogo do trânsito, nas grandes cidades prende-se, de fato, a uma solução, que só se encontra na priorização do transporte coletivo.
+D) Não é possível separar, de modo algum a mobilidade urbana, da qualificação do nível de vida, numa metrópole.
+E) Não há como deixar de sonhar, com o dia em que deixando de ser um problema, o trânsito já não seja um assunto obrigatório das conversas. Atenção: Para responder às questões de números 16 a 20, baseie-se no texto abaixo. Conversa entreouvida na antiga Atenas Ao ver Diógenes ocupado em limpar vegetais ao pé de um chafariz, o filósofo Platão aproximou-se do filósofo rival e alfinetou: “Se você fizesse corte (*) a Dionísio, rei de Siracusa, não precisaria lavar vegetais”. E Diógenes, no mesmo tom sereno, retorquiu: “É verdade, Platão, mas se você lavasse vegetais você não estaria fazendo a corte a Dionísio, rei de Siracusa.” (*) fazer corte = cortejar, bajular, lisonjear (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 92)
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Conversa entreouvida na antiga Atenas Ao ver Diógenes ocupado em limpar vegetais ao pé de um chafariz, o filósofo Platão aproximou-se do filósofo rival e alfinetou: “Se você fizesse corte (*) a Dionísio, rei de Siracusa, não precisaria lavar vegetais”. E Diógenes, no mesmo tom sereno, retorquiu: “É verdade, Platão, mas se você lavasse vegetais você não estaria fazendo a corte a Dionísio, rei de Siracusa.” (*) fazer corte = cortejar, bajular, lisonjear (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 92)
+ENUNCIADO: Em sua resposta à observação do filósofo Platão, Diógenes
+A) hostiliza o filósofo rival, admitindo que ambos são igualmente bajuladores de Dionísio.
+B) defende-se de ser um submisso a Dionísio, embora esteja lavando vegetais a seu mando.
+C) retruca acusando o filósofo rival de não saber valorizar a importância de servir a um rei.
+D) rebate a acusação invertendo a ordem lógica das ações referidas pelo filósofo rival.
+E) contesta a agressão de Platão mostrando que mesmo um trabalho servil supera a filosofia.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Conversa entreouvida na antiga Atenas Ao ver Diógenes ocupado em limpar vegetais ao pé de um chafariz, o filósofo Platão aproximou-se do filósofo rival e alfinetou: “Se você fizesse corte (*) a Dionísio, rei de Siracusa, não precisaria lavar vegetais”. E Diógenes, no mesmo tom sereno, retorquiu: “É verdade, Platão, mas se você lavasse vegetais você não estaria fazendo a corte a Dionísio, rei de Siracusa.” (*) fazer corte = cortejar, bajular, lisonjear (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 92)
+ENUNCIADO: Platão alfinetou Diógenes, e este retorquiu com serenidade. A frase acima manterá seu sentido básico caso se substituam os elementos sublinhados, respectivamente, por:
+A) redarguiu − correspondeu − harmonia
+B) provocou − replicou − tranquilidade
+C) incitou − devolveu − presteza
+D) recriminou − interpôs − dignidade
+E) perturbou − rebateu − animosidade
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Conversa entreouvida na antiga Atenas Ao ver Diógenes ocupado em limpar vegetais ao pé de um chafariz, o filósofo Platão aproximou-se do filósofo rival e alfinetou: “Se você fizesse corte (*) a Dionísio, rei de Siracusa, não precisaria lavar vegetais”. E Diógenes, no mesmo tom sereno, retorquiu: “É verdade, Platão, mas se você lavasse vegetais você não estaria fazendo a corte a Dionísio, rei de Siracusa.” (*) fazer corte = cortejar, bajular, lisonjear (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 92)
+ENUNCIADO: As orações Se você fizesse corte a Dionísio e se você lavasse vegetais
+A) valem-se de construção verbal na voz passiva.
+B) são ambas orações principais do período que integram.
+C) apresentam dois tempos verbais distintos.
+D) têm como complementos nominais Dionísio e vegetais.
+E) constituem exemplos de oração subordinada condicional.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Conversa entreouvida na antiga Atenas Ao ver Diógenes ocupado em limpar vegetais ao pé de um chafariz, o filósofo Platão aproximou-se do filósofo rival e alfinetou: “Se você fizesse corte (*) a Dionísio, rei de Siracusa, não precisaria lavar vegetais”. E Diógenes, no mesmo tom sereno, retorquiu: “É verdade, Platão, mas se você lavasse vegetais você não estaria fazendo a corte a Dionísio, rei de Siracusa.” (*) fazer corte = cortejar, bajular, lisonjear (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 92)
+ENUNCIADO: Atente para estas frases: I. Platão abordou Diógenes. II. Diógenes respondeu a Platão. III. A resposta de Diógenes foi sábia e serena. As frases acima constituem um único período, sem prejuízo para a clareza, correção e sentido básico originais, em:
+A) Com sabedoria e serenidade, Diógenes respondeu à abordagem de Platão.
+B) Imbuído de altivez e malogro, Platão viu respondida sua provocação a Diógenes.
+C) A abordagem de Platão, Diógenes deu uma resposta em cuja havia respeito e zelo.
+D) Sábio e sereno, assim se prontificou Diógenes diante da abordagem de Platão.
+E) Em resposta plácida e sutil, contestou Platão Diógenes depois de sua abordagem.
+assunto: Língua Portuguesa | tema_fino: reescrita de frases | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Conversa entreouvida na antiga Atenas Ao ver Diógenes ocupado em limpar vegetais ao pé de um chafariz, o filósofo Platão aproximou-se do filósofo rival e alfinetou: “Se você fizesse corte (*) a Dionísio, rei de Siracusa, não precisaria lavar vegetais”. E Diógenes, no mesmo tom sereno, retorquiu: “É verdade, Platão, mas se você lavasse vegetais você não estaria fazendo a corte a Dionísio, rei de Siracusa.” (*) fazer corte = cortejar, bajular, lisonjear (Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 92)
+ENUNCIADO: Está inteiramente correta a redação da seguinte frase:
+A) Se Diógenes se ocupar de bajular o rei não teria porquê estar lavando vegetais, eis como Platão lhe provocou.
+B) Ao em vez de responder a Platão agressivamente, Diógenes preferiu-lhe contestar com astucia e respeitabilidade.
+C) Como visse Diógenes a lavar vegetais, Platão recriminou-lhe lembrando-o que poderia estar melhor servindo ao rei.
+D) Conquanto Diógenes estivesse lavando vegetais, Platão não exitou em contestar-lhe um serviço em cujo não haveria dignidade.
+E) Às palavras provocadoras e insensatas de Platão soube Diógenes dar resposta altaneira e perspicaz.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Matemática e Raciocínio Lógico | gabarito: B | anulada: false
+ENUNCIADO: Em um restaurante, o garçom propõe incluir o preço do estacionamento na conta, por conveniência para o freguês. Porém, o valor do estacionamento é somado ao valor do consumo no restaurante antes da incidência da taxa de 10% de serviço. O freguês reclama do cálculo e solicita que o custo do estacionamento seja acrescido na conta após a incidência da taxa de 10% de serviço, apenas sobre o consumo no restaurante. Se o valor da nova conta é R$ 4,00 inferior ao valor da primeira conta, o preço do estacionamento é, em R$,
+A) 38,00.
+B) 40,00.
+C) 36,00.
+D) 34,00.
+E) 32,00.
+assunto: Matemática | tema_fino: porcentagem e matemática financeira | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Matemática e Raciocínio Lógico | gabarito: E | anulada: false
+ENUNCIADO: Uma fábrica produz camisetas em duas cores: brancas ou vermelhas. No último mês, 3/5 do total de camisetas produzidas eram brancas e as demais, vermelhas. Ainda, 3/10 do total de camisetas produzidas de cada cor tinham estampa na frente e as demais, atrás. Se 216 das camisetas produzidas naquele mês eram brancas com estampa na frente, então o número de camisetas vermelhas com estampa atrás foi de
+A) 720.
+B) 504.
+C) 142.
+D) 480.
+E) 336.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Matemática e Raciocínio Lógico | gabarito: C | anulada: false
+ENUNCIADO: Uma criança brinca com três peças de um jogo. Na face de cada uma das três peças há um número diferente impresso, dentre os números 1, 2 e 3. Ainda, cada uma das três peças tem uma cor diferente, dentre azul, verde e branco; e cada uma tem um tamanho diferente, dentre pequeno, médio e grande. Finalmente, uma das peças tem formato circular, a outra, quadrado, e a terceira, triangular. Sabe-se que − a maior peça é quadrada e não é azul, − a numeração da peça branca, que é a de tamanho pequeno, é maior do que a da peça verde, e − a peça de número 1 tem formato circular e não é a menor das três. Pode-se concluir, corretamente, que a peça
+A) branca é a de número 2.
+B) azul é triangular.
+C) verde é a de número 2.
+D) de tamanho médio é a de número 3.
+E) verde é triangular.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Matemática e Raciocínio Lógico | gabarito: D | anulada: false
+ENUNCIADO: Um pacote contém N balas. Sabe-se que N ≤ 29 e que há 8 maneiras diferentes de dividir o número de balas do pacote em partes iguais, incluindo a divisão trivial em uma só parte contendo todas as N balas. Então, o resto da divisão de N por 5 é igual a
+A) 3.
+B) 1.
+C) 2.
+D) 4.
+E) 0.
+assunto: RLM | tema_fino: raciocínio lógico | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Matemática e Raciocínio Lógico | gabarito: A | anulada: false
+ENUNCIADO: As amigas Antônia, Beatriz, Carla, Daniela e Elisa têm idades diferentes. Sabe-se que − Daniela não é a mais velha, mas é mais velha do que Elisa, − não há amigas com idades intermediárias entre as idades de Beatriz e de Elisa, − Carla não é a mais velha, nem a mais nova, e − há, exatamente, duas amigas com idades entre as idades de Elisa e Daniela. É correto afirmar que
+A) não há amigas com idades entre as idades de Carla e Beatriz.
+B) há, exatamente, uma amiga com idade entre as idades de Daniela e Carla.
+C) Carla é mais velha do que Daniela.
+D) Antônia e Carla são ambas mais velhas do que Daniela e Elisa.
+E) Beatriz é a mais nova de todas.
+assunto: RLM | tema_fino: raciocínio lógico (ordenação) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

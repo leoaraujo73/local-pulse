@@ -1,0 +1,23 @@
+LOTE lote-10 — Maranhão 2º edital (FCC) — Fiscal Estadual Agropecuário – Médico Veterinário/Engenheiro Agrônomo/Engenheiro Florestal (bloco comum)
+2 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Fiscal Estadual Agropecuário – Médico Veterinário/Engenheiro Agrônomo/Engenheiro Florestal (bloco comum)"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, B
+
+
+Q29 | Atualidades e Conhecimentos do Maranhão | gabarito: D | anulada: false
+ENUNCIADO: Em termos regionais, o estado do Maranhão ocupa a 4 posição quanto à importância do setor industrial. Este setor
+A) recebeu maior impulso no início do século XXI, quando foram instaladas as indústrias metalúrgicas que passaram a ser o carro-chefe do processo industrializante.
+B) teve forte impulso entre as décadas de 1950 e 1960, quando o plano das Metas de Juscelino Kubitscheck facilitou o desenvolvimento de setores produtivos maranhenses.
+C) cresceu de forma expressiva nos anos de 1970, quando o “milagre brasileiro” promoveu a descentralização das atividades industriais até então concentradas no Sudeste.
+D) passou a apresentar maior crescimento nas últimas décadas do século XX com os incentivos fiscais dos governos federal e estadual e as facilidades de crédito para atrair investidores.
+E) permaneceu pouco expressivo até os anos de 1990, quando o Estado brasileiro retornou o papel de indutor do desenvolvimento, aplicando capitais em vários estados, inclusive no Maranhão.
+assunto: Atualidades | tema_fino: Maranhão (geografia, economia e história) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: De acordo com a Lei n 6.107, de 27 de julho de 1994, que dispõe sobre o Estatuto dos Servidores Públicos Civis do Estado do Maranhão, ao entrar em exercício, o servidor nomeado para cargo de provimento efetivo ficará sujeito a estágio probatório. Sobre o estágio probatório são feitas as seguintes afirmações: I. O estágio tem a duração de 18 meses, prorrogáveis por mais 4 meses a critério do superior hierárquico. II. A assiduidade e a produtividade serão objetos de avaliação para o desempenho do cargo. III. Findo o estágio, o servidor aprovado adquirirá estabilidade, caso contrário será exonerado. Está correto o que se afirma APENAS em
+A) I.
+B) II e III.
+C) I e II.
+D) II.
+E) I e III.
+assunto: Direito Administrativo | tema_fino: servidores públicos (Lei 6.107/1994-MA) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

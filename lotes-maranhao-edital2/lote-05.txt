@@ -1,0 +1,230 @@
+LOTE lote-05 — Maranhão 2º edital (FCC) — Fiscal Estadual Agropecuário – Engenheiro Florestal
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Fiscal Estadual Agropecuário – Engenheiro Florestal"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: B, A, D, D, C, E, A, E, C, B, B, A, E, C, D, A, C, C, E, E, A, C, D, A, B
+
+
+Q31 | Defesa Agropecuária – Engenharia Florestal | gabarito: B | anulada: false
+ENUNCIADO: A Agência Estadual de Defesa Agropecuária do Maranhão definiu como pragas prioritárias aquelas de interesse econômico ou social que não estejam enquadradas como pragas quarentenárias, para as quais haja regulamentação e/ou ações em âmbito local. Considere: I. Ferrugem Asiática da Soja. II. Nematoide do Cisto da Soja. III. Ferrugem Alaranjada da Cana-de-açúcar. IV. Bicudo do Algodoeiro. V. Vespa da Galha do Eucalipto. ( ) Causada pelo fungo Phakopsora pachyrhizi. Provoca desfolha precoce, impedindo a completa formação dos grãos, com consequente redução da produtividade. ( ) Nematoide de Cisto de Soja − NCS (Heterodera glycines), foi detectado pela primeira vez no Brasil na safra de 1991/1992. ( ) Causada pelo fungo Puccinia kuehnii. Ataca certas variedades de Saccharum spp., interferindo na fotossíntese e na produtividade da planta. ( ) O Anthonomus grandis tem grande potencial de dano, com alta capacidade reprodutiva, elevado poder destrutivo, de difícil controle. ( ) Leptocybe invasa foi identificada no Brasil em meados de 2008. Desde de então se espalhou pelos principais Estados produtores, inclusive o Maranhão. Associando as definições e seus significados, a sequência correta, de cima para baixo, é:
+A) V − I − II − III − IV
+B) I − II − III − IV − V
+C) III − II − I − IV − V
+D) IV − I − II − V − III
+E) II − III − I − IV − V
+assunto: Fitossanidade | tema_fino: pragas prioritárias (AGED-MA) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Defesa Agropecuária – Engenharia Florestal | gabarito: A | anulada: false
+ENUNCIADO: Atualmente, cerca de 500 espécies de pragas quarentenárias apresentam potencial para causar danos significativos à agricultura brasileira. Delas, 221 já ocorrem em pelo menos um país da América do Sul [...]. Para viabilizar métodos e tecnologias para reduzir os riscos de entrada e dispersão e os impactos econômicos dessas pragas quarentenárias no País, foi organizado um Arranjo para Prevenção e Manejo de Pragas Quarentenárias, pela Embrapa, iniciado em 2016, abrangendo um conjunto de 40 projetos, sendo os eixos de atuação:
+A) I. Conhecimento: obtenção de informações sobre as pragas quarentenárias. II. Priorização: estabelecimento de método que permita priorizar, entre as pragas quarentenárias vigentes, aquelas que serão alvo de ações de detecção, contenção e/ou mitigação. III. Detecção: desenvolvimento de metodologias e técnicas de identificação rápida para agilizar a detecção precoce de pragas. IV. Mitigação: busca por métodos e ações para minimizar os impactos de pragas quarentenárias pós-entrada e erradicação da praga-alvo.
+B) I. Inteligência quarentenária, com uso de técnicas para evitar que uma praga invada e se dissemine em uma região. II. Técnicas avançadas de melhoramento aplicadas à sanidade vegetal. III. Visão multitrófica dos agroecossistemas, que considera a complexa interação entre as plantas e outras espécies de seres vivos e toda a diversidade incluída em cada situação. IV. Manejo em paisagens agrícolas.
+C) I. As pragas quarentenárias que, mesmo sob controle permanente, constituem ameaça à economia agrícola de um país ou região. II. A presença delas em determinado local pode comprometer a comercialização de produtos e implicam no impedimento de exportações. III. A Região Norte é a principal porta de entrada das pragas quarentenárias no Brasil. IV. Há pelo menos 66 pragas quarentenárias ausentes (ainda não detectadas em solo brasileiro) já estabelecidas nos países que compõem a Bacia Amazônica, algumas com alto risco de entrada pela Região.
+D) I. Aperfeiçoar e promover sistemas, cadeias e arranjos produtivos locais. II. Promover a melhoria da qualidade ambiental. III. Aumentar a apropriação dos processos de desenvolvimento pelas comunidades. IV. Integrar ações e políticas públicas para o meio rural.
+E) I. Programas de defesa agropecuária. II. Caravana Embrapa de alerta às ameaças fitossanitárias: Fase I e Fase II. III. Programa Nacional de Melhoramento Preventivo (Agropreventivo). IV. Portfólios de Projetos de Pesquisa em Sanidade Vegetal e em Sanidade Animal.
+assunto: Fitossanidade | tema_fino: pragas quarentenárias | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Defesa Agropecuária – Engenharia Florestal | gabarito: D | anulada: false
+ENUNCIADO: Em razão das medidas fitossanitárias internacionais e nacionais, observa-se a criação de três diferentes níveis de Estações de Quarentena (ou Quarentenárias), a partir de critérios que abrangem desde a adequação das infraestruturas físicas, capacitação e qualificação profissional, metodologias, análises, vistorias in loco, etc. É correto afirmar que a Estação Quarentenária Nível 2
+A) têm áreas destinadas à realização de programas e atividades de pesquisas científicas, dispondo muitas vezes de importantes coleções de espécies florestais nativas e viveiro de mudas.
+B) tem capacidade de detectar e identificar pragas quarentenárias em nível de espécie e que dispõe de instalações adequadas e especialistas renomados nas áreas de virologia, acarologia, nematologia, micologia, bacteriologia, entomologia, e plantas invasoras.
+C) é a estação para acompanhamento de campo de materiais de propagação vegetal harmonizadas pelo MERCOSUL, em local de realização de ensaios de pesquisa em melhoramento genético de vegetais, com laboratório de fitopatologia e responsável técnico com capacidade para a realização das análises e o monitoramento das ocorrências fitopatológicas, entomológicas e de plantas invasoras.
+D) tem capacidade de detectar e identificar algumas espécies de pragas quarentenárias, dispondo de especialistas renomados em uma ou mais das seguintes áreas: virologia, acarologia, nematologia, micologia, bacteriologia, entomologia ou plantas invasoras.
+E) é área representativa de ecossistema Brasileiro, a Estação Ecológica tem como objetivo a preservação da natureza e a realização de pesquisas científicas. Apresentam, no mínimo, 90% da área destinada à preservação integral da biota. É de posse e domínio públicos, sendo que as áreas particulares incluídas em seus limites serão desapropriadas, de acordo com o que dispõe a lei.
+assunto: Fitossanidade | tema_fino: estações de quarentena | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Defesa Agropecuária – Engenharia Florestal | gabarito: D | anulada: false
+ENUNCIADO: Há três componentes principais, indicados nas Normas Internacionais para Medidas Fitossanitárias − NIMF n 4 (FAO, 19952009; MAPA, 2010), em conformidade com as diretrizes da Convenção Internacional para a Proteção dos Vegetais concernentes ao estabelecimento e à manutenção de uma Área Livre de Pragas − ALP são eles:
+A) I. Local de produção livre de pragas. II. Área livre de pragas. III. Zona tampão.
+B) I. Dados compilados para estabelecer a ALP. II. Detalhes técnicos de vigilância ou levantamento. III. Sistemas de monitoramento utilizados.
+C) I. Um país inteiro. II. Uma parte não infestada de um país no qual está presente uma área infestada limitada no qual está presente uma área. III. Uma parte não infestada de um país situada em uma área no geral infestada.
+D) I. Sistemas para estabelecer uma área livre de uma praga. II. Medidas fitossanitárias para manutenção. III. Controles para verificar a manutenção destas áreas.
+E) I. Identidade do produto. II. Integridade do envio. III. Segurança fitossanitária.
+assunto: Fitossanidade | tema_fino: NIMF 4 (áreas livres de pragas) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Defesa Agropecuária – Engenharia Florestal | gabarito: C | anulada: false
+ENUNCIADO: No Decreto n 5.741, de 30 de março de 2006, consta que As atividades do Sistema Unificado de Atenção à Sanidade Agropecuária serão executadas pelas Instâncias Central e Superior, Intermediárias e Locais. Entre as competências da Instância Central e Superior do Sistema Unificado de Atenção à Sanidade Agropecuária, são observadas algumas atividades, tais como,
+A) coordenação e execução de programas e campanhas de controle e erradicação de pragas dos vegetais e doenças dos animais; manutenção dos informes nosográficos; coordenação e execução das ações de epidemiologia; coordenação e execução dos programas, dos projetos e das atividades de educação sanitária em sua área de atuação.
+B) estabelecimento de procedimentos de amostragem, métodos e técnicas de controle, interpretação dos resultados e decisões decorrentes; desenvolvimento de programas de acompanhamento dos controles oficiais e da vigilância agropecuária; verificação da conformidade dos métodos de amostragem, dos métodos de análise e dos testes de detecção.
+C) vigilância agropecuária de portos, aeroportos e postos de fronteira internacionais e aduanas especiais; fixação de normas referentes a campanhas de controle e de erradicação de pragas dos vegetais e doenças dos animais; realização de estudos de epidemiologia e de apoio ao desenvolvimento do Sistema Unificado de Atenção à Sanidade Agropecuária.
+D) cadastro das propriedades; cadastro dos profissionais atuantes em sanidade; cadastro das casas de comércio de produtos de usos agronômico e veterinário; cadastro dos laboratórios de diagnósticos de doenças; inventário das doenças e pragas diagnosticadas.
+E) coordenação e compilação das informações referentes às atividades de sanidade agropecuária em seu âmbito de atuação; controle da rede de diagnóstico e dos profissionais de sanidade credenciados; educação e vigilância sanitária; participação em projetos de erradicação de doenças e pragas.
+assunto: Defesa agropecuária | tema_fino: SUASA (Decreto 5.741/2006) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Defesa Agropecuária – Engenharia Florestal | gabarito: E | anulada: false
+ENUNCIADO: Na esfera do Sistema Nacional de Informação sobre Meio Ambiente − SINIMA, o registro público eletrônico de âmbito nacional é obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e econômico e combate ao desmatamento. Este sistema de informações é denominado de
+A) Programa de Regularização Ambiental.
+B) Plano de Manejo Florestal Sustentável.
+C) Plano Ambiental de Conservação e Uso do Entorno.
+D) Programa de Reforma Agrária.
+E) Cadastro Ambiental Rural.
+assunto: Meio ambiente | tema_fino: Cadastro Ambiental Rural (CAR) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Defesa Agropecuária – Engenharia Florestal | gabarito: A | anulada: false
+ENUNCIADO: O Decreto n 24.114, de 12 de abril de 1934, aprova o regulamento de Defesa Sanitária Vegetal e trata da importação de vegetais e partes de vegetais e
+A) da erradição e combate das doenças e pragas das plantas.
+B) do comércio de vegetais e parte de minerais e exportação de vegetais.
+C) da fiscalização de inseticidas com aplicação na vegetação orgânica.
+D) da discriminação dos fungicidas em aplicação em vegetais para exportação.
+E) do trânsito de minerais e partes de vegetais contaminados por pragas.
+assunto: Fitossanidade | tema_fino: Decreto 24.114/1934 | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Defesa Agropecuária – Engenharia Florestal | gabarito: E | anulada: false
+ENUNCIADO: A Lei n 9.712, de 20 de novembro de 1998, dispõe sobre política agrícola, acrescentando-lhe dispositivos referentes à defesa agropecuária, com os objetivos: assegurar a sanidade das populações vegetais; a saúde dos rebanhos animais; a idoneidade dos insumos e dos serviços utilizados na agropecuária; a identidade e a segurança higiênico-sanitária e tecnológica dos produtos agropecuários finais destinados aos consumidores. Considere: I Para alcançar estes objetivos, o Poder Público desenvolverá as atividades: II Vigilância e defesa sanitária vegetal; vigilância e defesa sanitária animal; inspeção e classificação de produtos de origem vegetal, seus derivados, subprodutos e resíduos de valor econômico; inspeção e classificação de produtos de origem animal, seus derivados, subprodutos e resíduos de valor econômico; fiscalização dos insumos e dos serviços usados nas atividades agropecuárias. É correto afirmar:
+A) A primeira afirmação é verdadeira, e a segunda afirmação é falsa e contradiz a primeira.
+B) As duas afirmações são corretas, mas não apresentam relação entre si.
+C) As duas afirmações são falsas, e não estabelecem relação entre si.
+D) A primeira afirmação é falsa, e a segunda afirmação é uma justificativa da primeira.
+E) As duas afirmações são corretas, sendo a segunda afirmação uma complementação da primeira.
+assunto: Defesa agropecuária | tema_fino: Lei 9.712/1998 | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Defesa Agropecuária – Engenharia Florestal | gabarito: C | anulada: false
+ENUNCIADO: Uma “Área de Baixa Prevalência de Pragas", de acordo com a legislação nacional e conforme a Convenção Internacional para a Proteção dos Vegetais − CIVP, é considerada uma área
+A) regulamentada que a Organização Nacional de Proteção Fitossanitária − ONPF determinou como a área mínima necessária para a proteção efetiva de uma área em perigo.
+B) na qual uma praga específica não ocorre como demonstrado por evidência científica e na qual, quando apropriado, esta condição é mantida oficialmente.
+C) delimitada pelas autoridades competentes, que pode corresponder à totalidade de um país, parte de um país ou à totalidade ou partes de vários países, em que uma determinada praga se encontra em baixo nível e que está sujeita a medidas de efetiva vigilância, controle ou erradicação.
+D) sob vigilância contínua, caracterizada pela ausência da praga, quando os registros indicarem sua ocorrência no passado e sua erradicação após a realização de programa documentado com essa finalidade.
+E) dentro da qual uma praga quarentenária está presente e está sendo oficialmente controlada.
+assunto: Fitossanidade | tema_fino: área de baixa prevalência de pragas | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Defesa Agropecuária – Engenharia Florestal | gabarito: B | anulada: false
+ENUNCIADO: A Instrução Normativa n 33, de 24 de agosto de 2016, do Ministério da Agricultura, Pecuária e Abastecimento − MAPA, diz respeito à exigência, uso e controle de documentos cuja emissão na origem atestam as condições da partida de plantas ou de produtos vegetais de acordo com as normas de sanidade vegetal do MAPA. Neste contexto, o Certificado Fitossanitário de Origem − CFO refere-se
+A) ao código de conduta para a importação e liberação de agentes de controle biológico exóticos, e certificado fitossanitário de origem consolidado.
+B) à origem, sendo relacionado à Unidade de Produção, de propriedade rural ou de área de agro extrativismo, a partir da qual saem partidas de plantas ou de produtos vegetais certificados.
+C) à análise do risco com o objetivo de erradicação ou contenção de pragas quarentenárias ou para manejo de pragas não quarentenárias regulamentadas.
+D) ao Órgão Estadual de Defesa Sanitária Vegetal, e aos efeitos dos níveis de tolerância e ao Certificado Fitossanitário de Origem Consolidado.
+E) à Unidade de Consolidação, que poderá ser beneficiadora, processadora ou embaladora, a partir da qual saem partidas provenientes de lotes de plantas ou de produtos vegetais certificados.
+assunto: Fitossanidade | tema_fino: Certificado Fitossanitário de Origem (IN 33/2016) | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Defesa Agropecuária – Engenharia Florestal | gabarito: B | anulada: false
+ENUNCIADO: Sobre a Permissão de Trânsito de Vegetais − PTV, considere: I. É o documento emitido para acompanhar o trânsito da partida de plantas ou produtos vegetais. II. Serve para subsidiar a emissão do Certificado Fitossanitário. III. Serve para subsidiar a emissão do Certificado Fitossanitário de Reexportação. IV. Apenas servirá para trânsito de plantas ou de produtos vegetais envolvendo o transporte interno rodoviário. V. No caso de emissão manual, somente poderá ser emitida e assinada por um Engenheiro de Minas. Está correto o que se afirma APENAS em
+A) I, II e V.
+B) I, II e III.
+C) I, IV e V.
+D) III, IV e V.
+E) II, III e V.
+assunto: Fitossanidade | tema_fino: Permissão de Trânsito de Vegetais (PTV) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Defesa Agropecuária – Engenharia Florestal | gabarito: A | anulada: false
+ENUNCIADO: A Instrução Normativa n 16, de 18 de março de 2003, proíbe a saída de material propagativo de citrus produzido em viveiros telados e a céu aberto dos municípios onde for constatada a ocorrência de
+A) morte súbita dos citrus.
+B) vírus da tristeza dos citrus.
+C) cancro cítrico.
+D) pinta preta.
+E) rubelose cítrica.
+assunto: Fitossanidade | tema_fino: morte súbita dos citros | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Defesa Agropecuária – Engenharia Florestal | gabarito: E | anulada: false
+ENUNCIADO: A Instrução Normativa n 6, de 7 de fevereiro de 2013, proíbe o trânsito de vegetais das espécies Citrus spp., Cocos nucifera, Acacia sp., Azadirachta indica, Melia azedarach e Sorghum bicolor, hospedeiras do Ácaro
+A) Texano.
+B) da Falsa Ferrugem.
+C) da Leprose.
+D) Purpúreo.
+E) Hindu dos Citrus.
+assunto: Fitossanidade | tema_fino: ácaro hindu | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Defesa Agropecuária – Engenharia Florestal | gabarito: C | anulada: false
+ENUNCIADO: A Instrução Normativa n 14, de 6 de abril de 2010, estabelece as normas de controle do trânsito de plantas, exceto material in vitro, hospedeiras do ácaro vermelho das palmeiras (Raoiella indica). São plantas hospedeiras deste ácaro aquelas das famílias
+A) Heliconiaceae − Strelitziaceae − Zingib eraceae − Palmae (Arecaceae) e Basellaceae.
+B) Posidoniaceae − Heliconiaceae − Strelitziaceae − Zingiberaceae e Palmae (Arecaceae).
+C) Musaceae − Heliconiaceae − Strelitziaceae − Zingiberaceae e Palmae (Arecaceae).
+D) Turneraceae − Posidoniaceae − Heliconiaceae − Strelitziaceae e Zingib eraceae.
+E) Nymphaeaceae − Musaceae − Heliconiaceae − Strelitziaceae e Zingib eraceae.
+assunto: Fitossanidade | tema_fino: ácaro vermelho das palmeiras | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Defesa Agropecuária – Engenharia Florestal | gabarito: D | anulada: false
+ENUNCIADO: A mosca-da-carambola é uma das espécies de moscas-das-frutas de maior gravidade para a economia da fruticultura brasileira. Atualmente, ela é considerada a febre aftosa do setor, pela capacidade de afetar a produtividade, a qualidade do produto e, consequentemente, de colocar em risco as exportações do país. Assim, foi estabelecida a Instrução Normativa SDA n 9, de 9 de março de 2011 que proíbe a saída de frutas frescas de espécies hospedeiras da mosca da carambola (Bactrocera carambolae), com exceção das espécies Citrus aurantium, Citrus paradisi, Citrus reticulata e Citrus sinensis, do Estado
+A) do Amapá.
+B) de Rondônia.
+C) do Tocantins.
+D) de Roraima.
+E) do Acre.
+assunto: Fitossanidade | tema_fino: mosca-da-carambola | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Defesa Agropecuária – Engenharia Florestal | gabarito: A | anulada: false
+ENUNCIADO: A Instrução Normativa n 1, de 5 de janeiro de 2009, aprova os Critérios e Procedimentos para Aplicação das Medidas Integradas em um Enfoque de Sistemas para o Manejo de Risco − SMR da Praga Mancha Preta ou Pinta Preta dos Citros − MPC Guignardia citricarpa Kiely (Phyllosticta citricarpa Van der Aa) em espécies do gênero Citrus destinadas à exportação e quando houver exigência do país importador. Os critérios e procedimentos do SMR previstos nesta Instrução Normativa NÃO se aplicam aos frutos de citrus
+A) latifólia Tanaka (lima-ácida Tahiti).
+B) paradisi Macfadyen.
+C) aurantifolia Swingle.
+D) reticulata.
+E) limon L. Burmann f.
+assunto: Fitossanidade | tema_fino: pinta preta dos citros | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Defesa Agropecuária – Engenharia Florestal | gabarito: C | anulada: false
+ENUNCIADO: Considere as duas afirmações. I A Portaria no 125, de 3 de agosto de 1998 − Regulamenta o trânsito de madeira bruta, serrada e beneficiada de Pinus sp entre os Estados do Rio Grande do Sul, Santa Catarina, Paraná e as demais Unidades da Federação. II Art. 1o − O trânsito de madeira bruta, serrada e beneficiada de Pinus sp entre os Estados acima citados e desses para as demais unidades da Federação deverá, não obrigatoriamente, estar acompanhado de Permissão de Trânsito. É correto afirmar:
+A) As duas afirmações estão incorretas, mas tratam de assuntos coerentes.
+B) As duas afirmações estão corretas, mas tratam de assuntos díspares.
+C) A primeira afirmação é correta, e a segunda incorreta.
+D) A primeira afirmação é incorreta, e a segunda é correta.
+E) A primeira afirmação complementa a segunda e ambas estão corretas.
+assunto: Engenharia florestal | tema_fino: trânsito de madeira (Pinus) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Defesa Agropecuária – Engenharia Florestal | gabarito: C | anulada: false
+ENUNCIADO: O Sistema Campo Limpo − SCL possibilitou, em 2017, a correta destinação para pouco mais de 44.512 toneladas de embalagens vazias de defensivos agrícolas. Em 15 anos de atuação, o SCL já retirou dos campos mais de 450 mil toneladas do material. No país, 94% das embalagens plásticas primárias são destinadas de forma ambientalmente correta, contribuindo com a sustentabilidade do agronegócio brasileiro, segundo dados do Instituto Nacional de Processamento de Embalagens Vazias, núcleo de inteligência do SCL. Neste caso, correlaciona as atividades aos conteúdos, conforme a Lei n 9.974, de 6 de junho de 2000, pois promovem um sistema de logística reversa, ao atenderem determinados requisitos, tais como,
+A) a fiscalização de competência do Poder Público sobre a devolução e destinação adequada de embalagens vazias de agrotóxicos, seus componentes e afins, de produtos apreendidos pela ação fiscalizadora e daqueles impróprios para utilização ou em desuso e o armazenamento, transporte, reciclagem, reutilização e inutilização de embalagens vazias e produtos referidos.
+B) informações sobre os equipamentos a serem usados e a descrição dos processos de tríplice lavagem ou tecnologia equivalente, procedimentos para a devolução, destinação, transporte, reciclagem, reutilização e inutilização das embalagens vazias e efeitos sobre o meio ambiente decorrentes da destinação inadequada dos recipientes.
+C) as empresas produtoras e comercializadoras de agrotóxicos, seus componentes e afins, são responsáveis pela destinação das embalagens vazias dos produtos por elas fabricados e comercializados, após a devolução pelos usuários, e pela dos produtos apreendidos pela ação fiscalizatória e dos impróprios para utilização ou em desuso, com vistas à sua reutilização, reciclagem ou inutilização, obedecidas as normas e instruções dos órgãos registrantes e sanitário-ambientais competentes.
+D) para serem vendidos ou expostos à venda em todo o território nacional, os agrotóxicos e afins são obrigados a exibir rótulos próprios e bulas, redigidos em português, que contenham, informações sobre os equipamentos a serem usados, descrição dos processos de tríplice lavagem ou tecnologia equivalente, procedimentos para a devolução, destinação, transporte, reciclagem, reutilização e inutilização das embalagens vazias e efeitos sobre o meio ambiente decorrentes da destinação inadequada dos recipientes.
+E) as embalagens dos agrotóxicos e afins devem ser projetadas e fabricadas de forma a impedir qualquer vazamento, evaporação, perda ou alteração de seu conteúdo e de modo a facilitar as operações de lavagem, classificação, reutilização e reciclagem.
+assunto: Agrotóxicos | tema_fino: Sistema Campo Limpo (embalagens vazias) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Defesa Agropecuária – Engenharia Florestal | gabarito: E | anulada: false
+ENUNCIADO: De acordo com o Decreto n 4.074, de 4 de janeiro de 2002, o Registro Especial Temporário − RET é
+A) a obtenção do registro ou da reavaliação de registro de produtos técnicos, pré-misturas, agrotóxicos e afins, quando o interessado deve apresentar, em prazo não superior a cinco dias úteis, a contar da data da primeira protocolização do pedido, a cada um dos órgãos responsáveis pelos setores de agricultura, saúde e meio ambiente, requerimento em duas vias, acompanhado dos respectivos relatórios e de dados e informações exigidos, por aqueles órgãos, em normas complementares.
+B) o ato dos órgãos competentes estaduais, municipais e do Distrito Federal que autoriza o funcionamento de um estabelecimento produtor, formulador, importador, exportador, manipulador ou comercializador, ou a prestação de serviços na aplicação de agrotóxicos e afins.
+C) a mistura de substâncias remanescentes ou existentes em alimentos ou no meio ambiente decorrente do uso ou da presença de agrotóxicos e afins, inclusive, quaisquer derivados específicos, tais como produtos de conversão e de degradação, metabólitos, produtos de reação e impurezas, consideradas toxicológica e ambientalmente importantes.
+D) a concessão do registro de agrotóxicos, produtos técnicos e pré-misturas e afins destinados ao uso em ambientes hídricos, na proteção de florestas nativas e de outros ecossistemas, atendidas as diretrizes e exigências dos Ministérios da Agricultura, Pecuária e Abastecimento e da Saúde.
+E) o ato privativo de órgão federal competente, destinado a atribuir o direito de utilizar um agrotóxico, componente ou afim para finalidades específicas em pesquisa e experimentação, por tempo determinado, podendo conferir o direito de importar ou produzir a quantidade necessária à pesquisa e experimentação.
+assunto: Agrotóxicos | tema_fino: Registro Especial Temporário (RET) | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Defesa Agropecuária – Engenharia Florestal | gabarito: E | anulada: false
+ENUNCIADO: A Lei dos Crimes Ambientais é fundamental para defender a natureza e combater a impunidade e atividades ilegais no setor. A Lei n 9.605, de 12 de fevereiro de 1998, dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente. Dos Crimes Contra a Flora, no artigo 38º, consta: Destruir ou danificar floresta considerada de preservação permanente, mesmo que em formação, ou utilizá-la com infringência das normas de proteção, tem pena de detenção de
+A) um a cinco anos, ou multa, somente.
+B) um mês a quatro anos e multa.
+C) cinco anos, ou multa, ou ambas as penas cumulativamente.
+D) seis anos ou multa, ou ambas as penas cumulativamente.
+E) um a três anos, ou multa, ou ambas as penas cumulativamente.
+assunto: Direito Ambiental | tema_fino: Lei de Crimes Ambientais (9.605/1998) | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Defesa Agropecuária – Engenharia Florestal | gabarito: A | anulada: false
+ENUNCIADO: A Resolução CONAMA n 465, 5 dezembro de 2014, dispõe sobre os requisitos e critérios técnicos para o licenciamento ambiental de estabelecimentos destinados ao recebimento de embalagens de
+A) agrotóxicos e afins vazias ou contendo resíduos.
+B) farmacêuticos e afins vazias ou contendo rejeitos.
+C) transgênicos e afins vazias ou contendo bagaços.
+D) orgânicos e afins vazias ou contendo sedimentos.
+E) transgênicos e afins vazias ou contendo sobras.
+assunto: Agrotóxicos | tema_fino: CONAMA 465/2014 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Defesa Agropecuária – Engenharia Florestal | gabarito: C | anulada: false
+ENUNCIADO: A Portaria AGED n 681 de 4 de setembro de 2017, estabelece em seu artigo 1 : Determina que máquinas, veículos transportadores e implementos agrícolas provenientes de outras Unidades da Federação só poderão ingressar em território maranhense nas seguintes condições: I Portando a Nota Fiscal válida para trânsito II Acompanhados de Anotação de Responsabilidade Técnica – ART III Mediante recolhimento da taxa de emissão de Atestado de Desinfestação É correto afirmar:
+A) A primeira afirmação é incorreta, a segunda incompleta e a terceira é desconexa ao contexto.
+B) As duas primeiras afirmações estão incorretas, mas a terceira é parcialmente correta.
+C) As duas afirmações são corretas e a terceira é complementar.
+D) Todas as afirmações estão incorretas, entretanto, tratam de assuntos correlatos.
+E) Todas as afirmações estão corretas, mas tratam de assuntos díspares.
+assunto: AGED-MA | tema_fino: Atestado de Desinfestação (Portaria 681/2017) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Defesa Agropecuária – Engenharia Florestal | gabarito: D | anulada: false
+ENUNCIADO: Um agrotóxico é considerado extremamente toxico, com base nos valores correspondentes à DL50, por via oral. Quanto à esta classificação toxicológica dos agrotóxicos, é correto afirmar que pertence à classe
+A) III, apresentando DL50 entre 50 mg − 500 mg/kg de peso vivo e a cor da faixa no rótulo da embalagem for vermelho vivo.
+B) I, apresentando DL50 < que 50 mg/kg de peso vivo e a cor da faixa no rótulo da embalagem for preta.
+C) IV, apresentando DL50 entre 50 mg/kg de peso vivo e a cor da faixa no rótulo da embalagem for azul intenso.
+D) I, apresentando DL50 < que 50 mg/kg de peso vivo e a cor da faixa no rótulo da embalagem for vermelho vivo.
+E) II, apresentando DL50 < que 50 mg/kg de peso vivo e a cor da faixa no rótulo da embalagem for amarelo intenso.
+assunto: Agrotóxicos | tema_fino: classificação toxicológica (DL50) | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Defesa Agropecuária – Engenharia Florestal | gabarito: A | anulada: false
+ENUNCIADO: A Instrução Normativa n 42, de 9 de dezembro de 2014, exclui da Lista de Pragas Quarentenárias Presentes − (A2) o inseto Aleurocanthus woglumi. Segundo a Fundecitrus este inseto de origem asiática, causa danos diretos e indiretos aos citros, prejudicando tanto o desenvolvimento como a produção, sendo que as espécies de citros são os hospedeiros primários, mas podem infestar mais de 300 espécies de plantas, incluindo abacateiro, cajueiro, videira, lichiera, goiabeira, mamoeiro, pereira e roseira, plantas ornamentais e daninhas, sendo transportadas facilmente entre regiões, representando riscos constantes. Este inseto é conhecido popularmente como
+A) Mosca negra.
+B) mosca das frutas.
+C) Minador dos citros.
+D) Escama farinha.
+E) Pulgão preto.
+assunto: Fitossanidade | tema_fino: mosca-negra-dos-citros | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Defesa Agropecuária – Engenharia Florestal | gabarito: B | anulada: false
+ENUNCIADO: A Resolução CONAMA n 465, de 5 de dezembro de 2014, considera que a destinação inadequada de embalagens causa danos ao meio ambiente e à saúde humana, instituindo expressamente a responsabilidade compartilhada pelos resíduos de produtos agrotóxicos e a obrigação do consumidor de devolver as embalagens contendo resíduos, além das embalagens vazias. Assim, a Resolução define “Posto” como
+A) unidade que se destina ao recebimento, controle, redução de volume, acondicionamento e armazenamento temporário de embalagens de agrotóxicos e afins, vazias ou contendo resíduos, que atenda aos consumidores, estabelecimentos comerciais e postos, até a retirada das embalagens e resíduos para a destinação final ambientalmente adequada.
+B) unidade que se destina ao recebimento, controle e armazenamento temporário das embalagens de agrotóxicos e afins, vazias ou contendo resíduos, até que as mesmas sejam transferidas à central ou diretamente à destinação final ambientalmente adequada.
+C) local onde se realiza a comercialização de agrotóxicos e afins, responsável pelo recebimento, controle e armazenamento temporário das embalagens de agrotóxicos e afins, vazias ou contendo resíduos.
+D) coleta regular de embalagens de agrotóxicos e afins, vazias ou contendo resíduos, para posterior entrega em locais ambientalmente adequados.
+E) local de execução de programas de prevenção de riscos ambientais, assim como, de monitoramento periódico da saúde de todos os trabalhadores de acordo com as normas vigentes do Ministério do Trabalho e Emprego e Ministério da Saúde.
+assunto: Agrotóxicos | tema_fino: CONAMA 465/2014 | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

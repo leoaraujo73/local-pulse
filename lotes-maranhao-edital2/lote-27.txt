@@ -1,0 +1,95 @@
+LOTE lote-27 — Maranhão 2º edital (FCC) — Analista Ambiental – Bioquímico
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Bioquímico"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, A, D, B, B, E, C, D, E, A
+
+
+Q46 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Uma empresa de imunobiológicos realizou o seu Plano de Gerenciamento de Resíduos de Serviços de Saúde − PGRSS, descrevendo o tratamento e destino final do RSS. Depois de um ano o responsável técnico do estabelecimento substituiu-o por outro PGRSS. Esta ação é, legalmente
+A) correta, pois cada PGRSS é único e adequado para cada situação do estabelecimento.
+B) incorreta, pois apenas poucas alterações no PGRSS podem ocorrer, mas sem substituição do plano inicial.
+C) incorreta, pois quem formula e autoriza mudanças no PGRSS é um dos órgãos ambientais oficiais definidos na Resolução CONAMA n 358 de 29 de abril de 2005.
+D) incorreta, pois o a forma do destino final do RSS é definido pelo CONAMA, Ministério do Meio Ambiente.
+E) correta, apenas se não for alterado o destino final do RSS.
+assunto: Resíduos de serviços de saúde (RDC 306/2004) | tema_fino: Resíduos de serviços de saúde (RDC 306/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O sistema de gestão da qualidade em laboratórios de acordo com a ABNT NBR ISO/EC 17025 inclue
+A) manual da qualidade que evidencia o comprometimento da direção do laboratório em conformidade com a norma ABNT NBR ISO/EC 17025.
+B) manual da qualidade cujo conteúdo é do conhecimento exclusivo do(s) gerente(s) da qualidade e gerentes do laboratório.
+C) manual da qualidade que descreve somente a estrutura de documentação usada no sistema.
+D) documentos emitidos e analisados pelo pessoal do laboratório cuja aprovação, antes de sua emissão, é sempre por pessoal de laboratório de referência.
+E) documentos re-analisados, periodicamente, e revisados se necessário, mas sem necessidade de nova aprovação.
+assunto: Qualidade laboratorial | tema_fino: ISO 9001/17025 | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Sobre calibração, manutenção preventiva e corretiva de equipamentos de laboratório de análises ambientais, é correto afirmar que
+A) os registros de cada item do equipamento, colocado fora de uso devem ser descartados imediatamente para prevenir sua utilização.
+B) os funcionários que operam os equipamentos devem ser os responsáveis pela calibração, pois os mesmos não podem sair do controle do laboratório.
+C) os documentos de manutenção devem ser emitidos por pessoal interno para garantir a confidencialidade das informações.
+D) a gerência do laboratório deve estabelecer e implementar programas com esses objetivos.
+E) registros de manutenção corretiva tem que estar transcritos em papel, não podendo ser em mídia eletrônica.
+assunto: Bioquímica | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Um manancial subterrâneo apresentou contaminação por Escherichia coli. Neste caso, no controle do processo de desinfecção da água, deve ser observando:
+A) valor de cloro livre na saída do tanque de contato, independente do desinfetante utilizado.
+B) valor do produto de concentração residual de desinfetante na saída do tanque de contato.
+C) contaminação por essa bactéria mediante coleta semestral de amostra do manancial subterrâneo.
+D) contaminação por essa bactéria no manancial subterrâneo mediante coleta em ponto posterior ao da desinfecção.
+E) cloro residual livre e calculada a temperatura média anual da água.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Sobre cabines de segurança biológica, é correto afirmar que
+A) as de Classe II são construídas de maneira que o trabalhador esteja protegido, mas o risco de contaminação do produto e contaminação cruzada é alto.
+B) as de Classe I têm abertura frontal através da qual o operador pode realizar manipulações dentro da cabine e esteja protegido; o escape da contaminação das partículas suspensas no ar geradas é controlado através de um fluxo de ar na direção do interior da cabine e filtragem da exaustão.
+C) as de Classe III têm abertura frontal através da qual o trabalhador pode realizar manipulações e a exaustão é tratada para impedir a liberação de micro-organismos.
+D) o insuflamento de ar para as cabinas de segurança biológica Classe III deve ser tirado de dentro da sala através de um filtro HEPA e a cabina deve ser operada em pressão positiva.
+E) um sistema dedicado de não-circulação para o laboratório contendo cabine Classe I é obrigatório, pois é considerado laboratório de contenção.
+assunto: Modelagem do terreno e geoprocessamento | tema_fino: Modelagem do terreno e geoprocessamento | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Uma análise da água de sistemas de abastecimento de água para consumo ter um plano mínimo de amostragem que contemple
+A) pontos de coleta em áreas com pouca interrupção de abastecimento, para melhor representatividade da amostra.
+B) combinação de critérios de abrangência espacial e pontos estratégicos, para maior representatividade da amostra.
+C) amostras de pontos da rede e reservatórios em locais com pequena circulação de pessoas, de modo, a minimizar eventual contaminação cruzada.
+D) coleta em pontos domiciliares evitando hospitais, creches e asilos, pela possibilidade de contaminação da amostra favorecendo resultados falso-positivos.
+E) amostras semestrais e resultados eventuais com valores acima do máximo permitido, nos parâmetros de potabilidade, devem ser analisados em conjunto com o histórico do controle de qualidade da água.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Um resultado de análise microbiológica de água para consumo humano indicou presença de 2 Unidades Formadoras de Colônias − UFC de coliformes totais e 1 UFC de Escherichia coli em 100 mL de amostra. A interpretação correta desse dado é que
+A) não há contaminação fecal, pois a contagem de Escherichia coli está abaixo do valor máximo permitido.
+B) o tratamento da água está eficiente pois a contagem de Escherichia coli está abaixo do valor máximo permitido.
+C) esses níveis de contaminação são aceitáveis, para amostras coletadas na saída do tratamento.
+D) há problemas na integridade do sistema de distribuição de água no ponto coletado, pois houve crescimento de coliformes.
+E) o tratamento da água está eficiente, pois a contagem de coliformes totais está abaixo do valor máximo permitido.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a Portaria n 2.914 de 2011 (Ministério da Saúde), o padrão de potabilidade da água para consumo humano nos parâmetros químicos deve incluir
+A) substâncias orgânicas, com exceção de agrotóxicos.
+B) apenas metais pesados e agrotóxicos.
+C) substâncias orgânicas e não químicas inorgânicas.
+D) substâncias químicas orgânicas, inorgânicas, agrotóxicos, desinfetantes e produtos secundários da desinfecção.
+E) substâncias químicas orgânicas, inorgânicas, agrotóxicos, desinfetantes, mas não seus produtos secundários.
+assunto: Qualidade da água | tema_fino: Portaria 2.914/2011 | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: O controle de qualidade de análise microbiológica de amostras de solo para avaliação de indicadores microbianos deve ser realizado para obtenção de um laudo com resultados confiáveis. A associação correta é:
+A) introdução de amostra-cepa negativa para coliformes totais para avaliar sensibilidade do ensaio.
+B) incubação de meio de cultura sem inoculação de amostra para controle de crescimento de coliformes totais.
+C) ensaio em duplicata para avaliar rastreabilidade do resultado.
+D) introdução de amostra-cega positiva para coliformes totais para avaliar especificidade do ensaio.
+E) uso de cepa-padrão de Escherichia coli no teste de coliformes termotolerantes.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A análise microbiológica de água de abastecimento emprega metodologias para identificação de coliformes totais e Escherichia coli. Sobre o método comercial Colilert®, é correto afirmar que
+A) é colorimétrico, em que coliformes totais metabolizam o indicador o-nitrofenil-β-D-galactopiranosídeo (ONPG), resultando em coloração amarela na amostra.
+B) é turbidimétrico, em que o aparecimento de cor amarela na amostra indica presença de Escherichia coli.
+C) é colorimétrico, em que coliformes totais metabolizam o indicador 4-metil-umbeliferil-β-D-glucuronato (MUG) resultando em cor vermelha na amostra.
+D) coliformes totais metabolizam o indicador 4-metil-umbeliferil-β-D-glucuronato (MUG) tornando a amostra de água fluorescente, quando exposta à luz ultravioleta.
+E) tem limite de detecção de 100 UFC/100 mL, dentro de 24 a 28h de incubação da amostra.
+assunto: Microbiologia da água | tema_fino: Microbiologia da água | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

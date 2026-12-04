@@ -1,0 +1,230 @@
+LOTE lote-46 — Maranhão 2º edital (FCC) — Analista em Gestão Previdenciária
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SPPREV"; cargo "Analista em Gestão Previdenciária"; ano e concurso_ano 2012; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, C, A, E, C, B, E, B, D, A, D, B, C, D, A, A, B, C, E, B, D, C, B, E, D
+
+
+Q26 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Um elemento central para a credibilidade da administração pública, a transparência, é estabelecida através de mecanismos e instrumentos que reúnem
+A) o estabelecimento de planos, orçamentos, relatórios, realização de audiências públicas e incentivo à participação popular.
+B) a utilização de accountability, sustentabilidade e responsabilidades e sanções necessárias ao desempenho de agentes públicos.
+C) a realização de projetos de tecnologia de informação e comunicação, treinamento e desenvolvimento e avaliação de desempenho.
+D) o desenvolvimento de projetos de modernização e a implementação de modelos organizacionais que melhorem a performance da área pública.
+E) a gerência das finanças públicas de forma sustentável, equilibrando os déficits da previdência e as receitas públicas advindas de impostos. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: orçamento e finanças públicas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Como princípios de ação empreendedora no setor público, podem ser citados:
+A) Cooperação entre prestadores de serviço; centralizar autoridade e mensurar performance pelos resultados obtidos.
+B) Atuar na prevenção de problemas; cooperação entre prestadores de serviço e orientação por objetivos.
+C) Catalisar ações entre o público e o privado; foco no controle exercido pela comunidade e visão de usuários como clientes.
+D) Competição entre prestadores de serviços; mensurar performance pelos resultados obtidos e orientação por normas e regulamentos.
+E) Implementar normas e regulamentos; foco no controle exercido pela comunidade e atuar na prevenção de problemas.
+assunto: Direito Administrativo | tema_fino: princípios | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: São elementos da gestão de resultados na produção de serviços públicos:
+A) Capacidade gerencial de aferir resultados e avaliação focada em objetivos, metas e indicadores.
+B) A capitalização política de resultados obtidos com os serviços públicos e avaliação focada nos processos.
+C) Performance obtida a partir de relações de custo-benefício e trade-off entre insumos e projetos.
+D) Controles e documentos legais e validação de sistemas de acompanhamento informatizados.
+E) Acompanhamento contínuo de processos e premiação de departamentos com performances superiores. _________________________________________________________
+assunto: Previdência | tema_fino: benefícios e beneficiários | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: As parcerias público-privadas (PPPs) I. foram instituídas no Brasil para realizar investimentos de infraestrutura, considerando a escassez de recursos. II. são utilizadas no âmbito do poder executivo, não servindo às outras esferas. III. são desenvolvidas para fazer frente a despesas de custeio elevadas, gastos com serviço da dívida, déficits de previdência. IV. diferenciam-se das concessões de serviços ou de obras públicas, pela contrapartida pecuniária do parceiro público ao privado. Está correto o que se afirma APENAS em
+A) I, II e III.
+B) I, II e IV.
+C) II, III e IV.
+D) II e IV.
+E) I, III e IV. _________________________________________________________
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Excelência nos serviços públicos é um modelo que busca refinar a qualidade de serviços, enfocando avanços constantes. Nesse sentido, as tecnologias de gestão que permitem realizar direta e paulatinamente avanços em busca da performance de excelência são:
+A) e-gov, treinamento a distância, foco no cliente, reengenharia.
+B) organizações de aprendizagem, reengenharia, redução de custos, organizações enxutas.
+C) benchmarking, organizações de aprendizagem, revisão de processos, programas de qualidade.
+D) benchmarking, qualidade total, reengenharia, balanced scorecard.
+E) gestão participativa, organizações enxutas, e-gov, redução de custos.
+assunto: Administração Pública | tema_fino: funções administrativas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A Constituição Federal, em seu artigo 1º, estabelece o Estado Democrático de Direito. Duas ideias são inerentes a esse tipo de Estado: uma concepção mais ampla
+A) da participação dos cidadãos nas decisões do Estado por meio de leis e a limitação do poder estatal.
+B) do princípio da legalidade e a participação do cidadão na gestão e controle da Administração Pública.
+C) de controle dos cidadãos junto aos órgãos governamentais e a participação dos cidadãos relativamente a assuntos de interesse social.
+D) da liberdade decisória do Estado conforme seus critérios de oportunidade e conveniência com a fiscalização e a participação dos cidadãos.
+E) da aplicação dos princípios constitucionais e a necessidade de um maior controle jurisdicional. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: controle da Administração | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A improbidade administrativa, tratada no artigo 37 da Constituição Federal, ocorre quando há descumprimento
+A) de todos os princípios, simultaneamente.
+B) do princípio da legalidade, simultaneamente com o princípio da moralidade.
+C) do princípio da moralidade, simultaneamente com o princípio da publicidade.
+D) do princípio da impessoalidade, simultaneamente com o princípio da eficiência.
+E) de qualquer um dos princípios. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: improbidade administrativa | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A prestação do serviço público ou do serviço de utilidade pública pode ser descentralizada. Isto ocorre por meio de
+A) contrato e concessão.
+B) outorga e delegação.
+C) outorga e contrato.
+D) contrato e delegação.
+E) delegação e autorização. _________________________________________________________
+assunto: Administração Pública | tema_fino: concessões e PPP | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: As categorias de agentes públicos são compostas, além de agentes políticos, por
+A) servidores públicos e particulares em colaboração com o Poder Público.
+B) servidores públicos e militares.
+C) militares e particulares em colaboração com o Poder Público.
+D) servidores públicos, militares e particulares em colaboração com o Poder Público.
+E) servidores políticos e particulares em colaboração com o Poder Público. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: A publicidade dos atos externos da Administração Pública confere
+A) legitimidade e moralidade à Administração Pública.
+B) eficácia e eficiência às práticas da Administração Pública.
+C) informação do uso do patrimônio público.
+D) impessoalidade e eficiência.
+E) direito do contraditório e a ampla defesa nos procedimentos administrativos.
+assunto: Direito Constitucional | tema_fino: princípios da Administração Pública (art. 37) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: De acordo com os artigos 173 e 175 da Constituição Federal, pode-se concluir que quanto ao tipo de atividade e ao regime jurídico existem modalidades de empresas estatais, as que, com base no artigo
+A) 175, submetem-se ao regime próprio das empresas privadas e as que, com base no artigo 173º, desempenham serviços públicos.
+B) 173, exploram serviços sob a forma de concessão ou permissão e as que, com base no artigo 175º, exploram diretamente atividade econômica.
+C) 173, realizam licitação para exploração do serviço público e as que, com base no artigo 175º, possuem caráter especial e não gozam de privilégios fiscais.
+D) 173, submetem-se ao regime próprio das empresas privadas e as que, com base no artigo 175º, desempenham serviços públicos.
+E) 173, são criadas exclusivamente para cumprir atribuição direta do Estado e as que, com base no artigo 175º, são criadas para exercer atividade econômica de natureza privada. _________________________________________________________
+assunto: RPPS | tema_fino: regras gerais (Lei 9.717/1998) | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A retirada de um ato administrativo, por razão de oportunidade e conveniência, ocorre pela
+A) invalidação.
+B) revogação.
+C) cassação.
+D) caducidade.
+E) contraposição. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: atos administrativos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Ao praticar determinado ato administrativo a Administração Pública ultrapassou seu limite de agir, sem contudo, violar a competência, a forma e a finalidade do ato praticado. Nesse caso, a Administração Pública praticou um ato
+A) arbitrário.
+B) vinculado.
+C) discricionário.
+D) de império.
+E) de gestão. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: atos administrativos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: O principal elemento para estabelecer qual é a modalidade de licitação indicada é normalmente o valor. As modalidades de licitação que seguem esta regra são:
+A) concorrência, tomada de preços e pregão.
+B) melhor preço, melhor técnica e melhor oferta.
+C) concorrência, pregão e melhor preço.
+D) concorrência, convite e tomada de preços.
+E) convite, melhor técnica e melhor preço. _________________________________________________________
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Exemplifica a diferença entre os pregões eletrônico e o comum:
+A) Na versão eletrônica não se limita a participação no leilão reverso a 10% do valor superior à menor proposta.
+B) As exigências do pregão eletrônico são mais detalhadas no que tange à homologação dos participantes.
+C) As modalidades possíveis de uso para o pregão eletrônico, já que diferentemente do pregão comum, só pode ser utilizado em substituição à concorrência e tomada de preços.
+D) A necessidade de homologação tecnológica, efetuada em equipamentos de fornecedores, pessoas jurídicas e autônomos para que participem de pregões eletrônicos.
+E) A transparência dos sistemas, já que o pregão eletrônico possibilita incorrer em vulnerabilidades como captação indesejada de dados.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Reúne as etapas sequenciais de um processo de licitação tradicional:
+A) Definição do objeto, elaboração do instrumento convocatório, publicação ou convite, conferência de documentação, julgamento e classificação.
+B) Elaboração do instrumento convocatório, publicação ou convite, avaliação e classificação, conferência de documentos e publicação de encerramento.
+C) Definição do objeto, publicação ou convite, avaliação e classificação, julgamento e conferência de documentos.
+D) Publicação ou convite, conferência de documentos, avaliação, classificação, avaliação de recursos e empenho.
+E) Elaboração do instrumento convocatório, publicação ou convite, julgamento, conferência de documentação, avaliação e classificação.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A dispensa de licitação é possível em certos casos. Examine os seguintes casos, de forma a verificar se poderia ou não haver dispensa. I. Contratação de palestrante para realizar treinamento sobre previdência para secretaria estadual, com valor final igual a 10% do limite estabelecido para o convite. II. Contratação de empresa de treinamento para realizar 3 palestras, com o valor de 25% do limite estabelecido para o convite. III. Compra de serviços de treinamento por empresa pública, com valor de 20% do limite estabelecido para o convite de fornecedores. Está correto o que se afirma APENAS em
+A) II e III.
+B) I e II.
+C) I e III.
+D) II.
+E) III.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O regime de previdência de caráter contributivo e solidário aplicável aos servidores efetivos da União, dos Estados, do Distrito Federal e dos Municípios significa que o servidor público contribui
+A) indiretamente, mediante recursos do respectivo ente estatal, com o objetivo de assegurar recursos para pagamento dos proventos de aposentadoria e pensões.
+B) voluntariamente, mediante utilização de recursos do respectivo ente estatal, com o objetivo de assegurar recursos para pagamento dos proventos de aposentadoria e pensões.
+C) diretamente, além dos aportes de recursos do respectivo ente estatal, com o objetivo de assegurar recursos para pagamento dos proventos de aposentadoria e pensões.
+D) através de aportes anuais de recursos próprios e do respectivo ente estatal, com o objetivo de assegurar recursos para pagamento dos proventos de aposentadoria e pensões.
+E) diretamente e juntamente com aportes de recursos do respectivo ente estatal, com o objetivo de assegurar recursos para pagamento dos proventos de aposentadoria e pensões, excluindo-se os membros do Poder Judiciário e do Ministério Público.
+assunto: Previdência | tema_fino: aposentadoria | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: O art. 39 da Constituição Federal, em seu parágrafo 1º, inciso III, assegura que a fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório dos servidores públicos observará, entre outros critérios, as peculiaridades dos cargos. Este dispositivo aplica-se
+A) aos servidores da administração pública indireta e das autarquias.
+B) somente aos servidores da administração pública direta, uma vez que estes são contratados por tempo determinado, sujeitando-se ao regime jurídico especial previsto no art. 37, inciso IX, da Constituição Federal.
+C) exclusivamente aos servidores da administração pública direta, que podem ser contratados com o fim de atender necessidade de excepcional interesse público.
+D) aos servidores da administração pública direta sob o regime de contratação técnica especializada.
+E) aos servidores da administração pública direta, das autarquias e das fundações públicas.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A lei estadual n 14.653, aprovada pela Assembleia Legislativa do Estado de São Paulo e promulgada pelo Govenador do Estado em 22 de dezembro de 2011, instituiu o regime de previdência complementar no âmbito do Estado. Esta lei
+A) autoriza a criação de entidade fechada de previdência complementar sob a forma de associação, além de outras providências.
+B) fixa o limite máximo para a concessão de aposentadorias e pensões de que trata o artigo 40 da Constituição Federal e autoriza a criação de entidade fechada de previdência complementar, além de outras providências.
+C) autoriza a criação de entidade fechada de previdência complementar sob a forma de associação e torna obrigatória a adesão dos servidores que ingressarem no serviço público a partir da publicação da lei, além de outras providências.
+D) autoriza a criação de entidade fechada de previdência complementar sob a forma de fundação e torna obrigatória a adesão de titulares de cargos vitalícios ou efetivos da administração direta, suas autarquias e fundações, além de outras providências.
+E) fixa o limite máximo para a concessão de aposentadorias e pensões de que trata o artigo 40 da Constituição Federal, autoriza a criação de entidade fechada de previdência complementar e torna obrigatória a adesão de titulares de cargos vitalícios ou efetivos da administração pública direta, suas autarquias e fundações, além de outras providências. _________________________________________________________
+assunto: Previdência | tema_fino: aposentadoria | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A Constituição do Estado de São Paulo, em seu artigo 126º, § 7 , estabelece que a lei disporá sobre a concessão do benefício de pensão, por morte do servidor, que será igual ao valor
+A) de 70% do total dos proventos do servidor falecido, desde que estes não ultrapassem o limite máximo estabelecido para os benefícios do regime geral da previdência social.
+B) do total dos proventos do servidor falecido, desde que este não ultrapasse 70% do limite máximo estabelecido para os benefícios do regime geral da previdência social.
+C) do total dos proventos do servidor falecido, desde que este não ultrapasse 70% do limite máximo estabelecido para os benefícios do regime geral da previdência social, hipótese em que deverá ser acrescida a diferença que ultrapassou 70% deste limite.
+D) do total dos proventos do servidor falecido, até o limite máximo estabelecido para os benefícios do regime geral da previdência social, acrescido de 70% da parcela excedente a este limite.
+E) do total dos proventos do servidor falecido, desde que este não ultrapasse 70% do limite máximo estabelecido para os benefícios do regime geral da previdência social, hipótese em que deverá ser subtraída a diferença que ultrapassou 70% deste limite. _________________________________________________________
+assunto: Previdência | tema_fino: pensão por morte | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Por help desk entende-se uma atividade que está relacionada à configuração e manutenção de microcomputadores e redes. Essa atividade comporta funções específicas de
+A) assessoria gerencial.
+B) assessoria de processo.
+C) suporte técnico.
+D) suporte de vendas.
+E) apoio mercadológico.
+assunto: Administração Pública | tema_fino: funções administrativas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Para determinar se um computador está executando uma versão de 32 bits ou de 64 bits do sistema operacional Windows 7, deve-se clicar em
+A) suporte e tipo de sistema no programa.
+B) início e tipo de sistema no programa.
+C) ferramentas e tipo de sistema no programa.
+D) informações do sistema e tipo de programa.
+E) tipologia de sistema do programa Windows. _________________________________________________________
+assunto: Conhecimentos específicos | tema_fino: gestão previdenciária | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A virtualização e a computação em nuvem é um dos desenvolvimentos mais importantes e profundos em TI. Entre os benefícios preconizados pela empresa responsável pelo Windows Server 2008 há a mudança dos data centers modernos, permitindo que se tire total proveito da virtualização e
+A) flexibilização avançada.
+B) flexibilização integral.
+C) agilização precária.
+D) segurança condicional.
+E) segurança adicional. _________________________________________________________
+assunto: Previdência | tema_fino: benefícios e beneficiários | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: A topologia de uma rede de comunicação refere-se à forma com que os enlaces físicos e os nós de comutação estão organizados, determinando os caminhos físicos existentes e utilizáveis entre quaisquer pares de estações conectadas a essa rede. Figura 1 A denominação correta da Figura 1 é
+A) anel.
+B) hierárquica.
+C) malha.
+D) barramento.
+E) estrela. _________________________________________________________
+assunto: Administração Pública | tema_fino: comportamento organizacional | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

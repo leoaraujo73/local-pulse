@@ -1,0 +1,230 @@
+LOTE lote-49 — Maranhão 2º edital (FCC) — Analista em Gestão Previdenciária
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "FUNAPE/PE"; cargo "Analista em Gestão Previdenciária"; ano e concurso_ano 2017; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, C, A, E, C, A, B, C, C, D, A, E, D, B, C, B, C, A, A, E, C, A, D, B, E
+
+
+Q26 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Considere os seguintes atos administrativos: I. Admissão de servidor público ocupante de cargo público efetivo junto à Administração direta. II. Admissão de empregado público junto a fundação instituída e mantida pelo Poder Público. III. Concessão de aposentadoria a servidor público titular de cargo público efetivo junto à Administração autárquica. De acordo com as disposições da Constituição Federal, compete ao Tribunal de Contas da União apreciar a legalidade
+A) de todos os atos, podendo assinar prazo para que o órgão ou entidade administrativa adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade.
+B) apenas do ato I, podendo aplicar aos responsáveis, se houver ilegalidade de despesa, as sanções previstas em lei.
+C) apenas dos atos I e II, podendo sustá-los, hipótese em que deverá comunicar sua decisão à Câmara dos Deputados e ao Senado Federal.
+D) apenas dos atos I e III, mas não poderá sustá-los, nem aplicar penas aos responsáveis se houver ilegalidade de despesa.
+E) apenas dos atos II e III, podendo assinar prazo para que o órgão ou entidade administrativa adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade.
+assunto: Direito Constitucional | tema_fino: princípios da Administração Pública (art. 37) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: Foi editada lei estadual majorando a remuneração dos cargos públicos vinculados ao Poder Executivo, equiparando-a ao valor da remuneração dos cargos públicos equivalentes junto ao Poder Legislativo. A mesma lei estadual determinou que a remuneração dos cargos vinculados ao Poder Executivo seria automaticamente majorada sempre que houvesse aumento dos vencimentos dos cargos equivalentes junto ao Poder Legislativo. De acordo com as disposições da Constituição Federal, a lei estadual é
+A) compatível com a Constituição Federal, uma vez que o Poder Legislativo é livre para fixar o modelo de reajuste da remuneração dos servidores públicos, podendo a lei estadual ser objeto de ação declaratória de constitucionalidade perante o Supremo Tribunal Federal.
+B) compatível com a Constituição Federal, uma vez que, em razão do princípio da isonomia, a remuneração dos cargos públicos vinculados ao Poder Executivo deve ser igual à remuneração dos cargos públicos a eles equivalentes junto ao Poder Legislativo, mas a lei estadual não pode ser objeto de ação declaratória de constitucionalidade perante o Supremo Tribunal Federal.
+C) incompatível com a Constituição Federal, uma vez que é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público, podendo a lei estadual ser objeto de ação direta de inconstitucionalidade perante o Supremo Tribunal Federal.
+D) incompatível com a Constituição Federal, uma vez que é permitida a vinculação ou equiparação remuneratória desde que seja determinada aos servidores públicos vinculados aos Poderes Executivo, Legislativo e Judiciário, podendo a lei estadual ser objeto de arguição de descumprimento de preceito fundamental perante o Tribunal de Justiça do Estado.
+E) incompatível com a Constituição Federal, uma vez que é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público, podendo a lei estadual ser objeto de arguição de descumprimento de preceito fundamental perante o Tribunal de Justiça do Estado.
+assunto: Direito Constitucional | tema_fino: poderes | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: Uma fundação responsável pela aplicação de medidas socioeducativas e reinserção social de jovens menores de idade constatou, em vistoria realizada após denúncia anônima recebida, que estava havendo ingresso de substâncias entorpecentes em suas dependências, o que já teria permitido que alguns internos estivessem fazendo uso com regularidade e dependência. As famílias desses internos pretendem responsabilizar judicialmente a fundação pelo ocorrido, afirmando que os jovens não utilizavam tais substâncias anteriormente. A pretensão
+A) pode ensejar a responsabilização da fundação tanto pela omissão dos agentes na fiscalização da entrada, que não obstaram o acesso das substâncias ao universo dos jovens, quanto pelo dever de garantir a incolumidade dos custodiados.
+B) depende da demonstração de dolo dos agentes públicos, tendo em vista que a modalidade omissiva demanda comprovação da intenção dos agentes públicos.
+C) procede, tendo em vista que a responsabilidade dos entes públicos é objetiva, sequer demandando prova dos danos ocorridos.
+D) não encontra acolhida no Judiciário, tendo em vista que não se trata de ato praticado por agente público, mas sim por terceiros, também internos.
+E) depende de prévia apuração de responsabilidade para constatação da forma e dos responsáveis pelas condutas ensejadoras dos resultados indesejados descritos.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: Autarquia responsável pela vigilância sanitária em determinado município realiza diligências periódicas em bares e restaurantes, sem divulgação prévia de agenda e localidades de visitação. Durante uma dessas inspeções, interditou 10 estabelecimentos em um mesmo bairro, todos em razão das más condições de higiene, lavrando ainda auto de infração e imposição de multa. Parte dos bares e restaurantes questionou as multas em juízo e outra parte pleiteou a imediata reabertura dos estabelecimentos, sob o fundamento de abuso de poder e dupla penalidade, tendo em vista que já haviam sido autuados. A atuação da autarquia
+A) encontra respaldo na lei, tendo em vista que os entes públicos não se submetem ao Judiciário, decidindo no âmbito da jurisdição administrativa e executando suas próprias sentenças.
+B) configura expressão do exercício do poder disciplinar, que se coloca sobre todos aqueles subordinados às normas e posturas da Administração.
+C) é expressão do poder normativo, no âmbito do qual devem estar expressas todas as medidas de força passíveis de serem executadas pela própria Administração pública.
+D) implica exercício do poder fiscalizatório, o que envolve a lavratura de autos de infração e imposição de multas, mas não inclui competência para interdição de estabelecimentos, o que demanda ordem judicial, visto que limita direitos fundamentais do cidadão.
+E) representa expressão do poder de polícia, exercido pela Administração pública e que possui fundamento na legislação vigente, permitindo a adoção de medidas coercitivas de urgência, tal como no caso proposto, sem prejuízo de facultar ao administrado o exercício do direito de defesa.
+assunto: Direito Administrativo | tema_fino: poderes administrativos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: O Diretor de compras de uma empresa estatal adquiriu um software ainda em fase de testes para gestão da folha de pagamento de seus servidores, tendo em vista que o valor oferecido foi sensivelmente inferior ao outro produto compatível, disponível no mercado. Após mais de 6 meses de utilização foi constatado pela área financeira da empresa que a folha de pagamento estava sendo gerada com incorreção, ensejando liberação de recursos em média 10% superiores. Apurado o prejuízo, o diretor responsável pela aquisição atribuiu a falha do sistema a causas inevitáveis e imprevisíveis. De acordo com o caso narrado,
+A) o servidor responsável pela aquisição poderá ser responsabilizado por ato de improbidade na modalidade que causa prejuízo ao erário, demandando comprovação de dolo e sendo imprescritível a ação para ressarcimento.
+B) a ocorrência de ato de improbidade somente se configura diante da comprovação de dolo, já estando comprovada a outra condição, prejuízo ao erário, para responsabilização do diretor.
+C) considerando a comprovação de prejuízo ao erário, fica dispensada a comprovação de dolo para responsabilização por ato de improbidade, estando claramente demonstrada a conduta culposa do servidor, que não agiu com zelo na escolha do produto adquirido.
+D) impõe-se o ressarcimento dos cofres públicos pelos prejuízos causados, não se configurando, contudo, ato de improbidade, tendo em vista que não houve conduta dolosa por parte do servidor responsável pela aquisição.
+E) caberá exigir do diretor que promoveu a aquisição o ressarcimento do prejuízo, e dentro desse prazo de prescrição também deverão ser impostas as sanções civis de improbidade.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: Secretaria de educação municipal pretende adquirir material escolar para suas unidades de ensino. A fim de evitar problemas de qualidade nos produtos listados e objetivamente descritos como de natureza comum, fez constar do edital de pregão que publicou a obrigatoriedade de apresentação de amostras dos 5 principais itens pelos licitantes na sessão pública de apresentação de propostas. A exigência constante do edital
+A) onera excessivamente os licitantes, cabendo a exigência de apresentação de amostras por parte do vencedor do certame.
+B) garante a presença na sessão de abertura somente de licitantes com propostas consistentes, bem como permite que a escolha recaia sobre bens e serviços de melhor qualidade.
+C) é admitida quando o objeto do pregão se refere a apenas um bem, de fácil transporte ou quando o administrador escolhe apenas um dentre os listados no objeto do certame, não sendo legalmente permitido apresentação de variedade de amostras sobre itens diferentes.
+D) permite a inabilitação técnica dos licitantes que não cumprirem esse requisito formal, não sendo possível à Administração pública se fiar em compromissos de qualidade.
+E) não é admitida quando se tratarem de bens de natureza comum, considerando a pouca complexidade e fácil constatação de qualidade pelo administrador público.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: Um licitante impugnou determinado edital para contratação de uma concessão de serviços, alegando que houve direcionamento e ofensa à isonomia na análise dos documentos de habilitação, aduzindo que pelo menos duas empresas deveriam ter sido excluídas. A liminar requerida não foi deferida, de forma que a licitação prosseguiu. Antes da prolação da sentença o poder público comunicou o juízo acerca da conclusão do procedimento licitatório, alegando perda de objeto. A alegação do Poder Público
+A) procede, tendo em vista que o objeto da impugnação se restringia à habilitação dos licitantes, fase superada quando do término da licitação.
+B) não deve ser acolhida, tendo em vista que as nulidades existentes no procedimento licitatório maculam o resultado e eventual contrato que já tenha sido celebrado.
+C) condiciona a celebração do contrato à concordância dos demais licitantes, considerando o valor ao final apurado para a contratação.
+D) não procede caso tenha sido concluída a licitação, com adjudicação do objeto ao vencedor, mas se houve celebração do contrato não há mais como questioná-lo, dada a distinção de relações jurídicas.
+E) depende da comprovação de que o licitante inabilitado no certame que recorreu ao Judiciário não lograria êxito em oferecer resultado mais vantajoso ao Poder Público.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: A Administração pública está sujeita a controle interno e externo. O poder da Administração pública rever seus próprios atos também se insere em medida de controle interno. O controle externo por sua vez,
+A) exerce-se com mais intensidade sobre os órgãos da Administração direta, tendo em vista que os entes que integram a Administração indireta possuem fontes próprias de receita.
+B) é exercido pelo Poder Judiciário em face de todos os entes da Administração pública, restrita a atuação do Tribunal de Contas aos entes e órgãos da Administração direta, que gerem exclusivamente recursos públicos.
+C) pode ser feito tanto pelo Poder Legislativo, quanto pelo Poder Judiciário, este que também pode verificar a ocorrência de desvio de finalidade dos atos administrativos.
+D) quando exercido pelo Tribunal de Contas, permite incidência também sobre o mérito dos atos dos entes que integram a Administração indireta, porque são dotados de natureza jurídica de direito público.
+E) diferencia a natureza jurídica do ente sobre o qual incide a verificação, de forma que os atos das pessoas jurídicas dotadas de personalidade jurídica de direito privado somente são sindicáveis pelo Judiciário.
+assunto: Direito Administrativo | tema_fino: controle da Administração | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: A contratação de serviços de pavimentação de estradas municipais está sob responsabilidade de empresa selecionada mediante procedimento de licitação. Diante da crise financeira, no entanto, o Município pagou algumas parcelas do contrato, ainda que com atraso, mas há mais de 120 dias suspendeu os pagamentos. A contratada,
+A) considerando que se trata de contrato de prestação de serviço público, não é permitida a rescisão unilateral do contrato, cabendo pleitear a medida judicialmente.
+B) diante do princípio da continuidade do serviço público, não pode interromper a prestação do serviços, não obstante possa cobrar posteriormente a diferença de valores.
+C) pode interromper a prestação dos serviços, diante do tempo de inadimplência sucessiva, sem prejuízo de lhe ser facultado demandar judicialmente o pagamento dos valores em aberto.
+D) depende de autorização do Judiciário para suspender a prestação dos serviços, mas a rescisão contratual somente pode ser efetivada mediante concordância do poder público contratante.
+E) deve rescindir unilateralmente o contrato, não lhe sendo permitido, entretanto, cobrar os atrasados nessa hipótese, cabível somente em caso de suspensão.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: Os servidores públicos, em sentido amplo, podem ocupar cargo, emprego ou exercerem função pública. Sobre a escolha do tipo de servidor a ser contratado,
+A) a Administração pública depende de prévia realização de concurso público para a contratação de funcionários públicos efetivos, empregados públicos ou ocupantes de funções públicas, tanto na Administração Direta, quanto na Indireta.
+B) a contratação de empregados públicos demanda prévio concurso público, mas dispensa procedimento administrativo para rescisão do contrato de trabalho quando o vínculo jurídico se der com a Administração direta.
+C) enquanto a Administração direta somente pode contratar funcionários públicos efetivos, a Administração indireta pode contratar empregados públicos e ocupantes de funções de confiança.
+D) os servidores destinados a funções públicas, contratados para ocupação de cargos comissionados são dispensados da realização de concurso público, somente podendo exercer funções de assessoria, chefia ou direção.
+E) deve guardar isonomia no âmbito da mesma esfera de contratação, sendo vedada a existência de mais de uma modalidade de regime jurídico de servidores no mesmo ente federado, à exceção dos comissionados, que podem ser nomeados enquanto se aguarda o provimento por concurso público ou não dos cargos e empregos públicos.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: A Emenda Constitucional n 86, de 2015, introduziu o caráter equitativo para a execução orçamentária e financeira, segundo critérios a serem definidos em lei complementar, consolidando o que se convencionou chamar de “orçamento impositivo”, que, entre outros aspectos, contempla
+A) a obrigatoriedade da execução orçamentária e financeira das emendas individuais ao projeto de lei orçamentária, aprovadas no limite de 1,2% da receita corrente líquida do exercício anterior, das quais 50% deverão, necessariamente, ser destinadas à ações e serviços públicos na área da saúde, afastada a obrigatoriedade no caso de impedimentos de ordem técnica.
+B) a inviabilidade de apresentação de emendas parlamentares ao projeto de lei orçamentária encaminhado pelo Poder Executivo, salvo se respaldadas na revisão das estimativas das projeções de receita constantes do anexo de metas fiscais que integra a Lei de Diretrizes Orçamentárias ou para ações destinadas à área da saúde.
+C) a obrigatoriedade de destinar ao menos um terço do valor da estimativa de receitas prevista na Lei Orçamentária Anual para emendas individuais de parlamentares, das quais 50% deverão, necessariamente, ser destinadas a ações e serviços públicos na área da educação e saúde.
+D) a vedação à apresentação de emendas individuais de parlamentares ao projeto de lei orçamentária anual encaminhado pelo Poder Executivo, salvo para correção de erros e inexatidões, ou para assegurar a aplicação dos limites mínimos previstos na Constituição Federal para programas e ações nas áreas da saúde e educação.
+E) a obrigatoriedade do estrito cumprimento da execução orçamentária e financeira dos programas consignados na Lei Orçamentária Anual, inclusive os oriundos de emendas individuais de qualquer natureza, salvo na hipótese de revisão das metas fiscais ou materialização de passivos contingentes.
+assunto: Direito Administrativo | tema_fino: orçamento e finanças públicas | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: Considere que o Estado de Pernambuco pretenda instituir um Fundo Especial de Despesa, na forma disciplinada na Lei federal n 4.320/64, para custear programas na área de proteção a direitos humanos e combate a práticas discriminatórias. Para tanto, pretende vincular produto de multas aplicadas a estabelecimentos comerciais autuados por condutas discriminatórias, bem como taxas cobradas pelo exercício de poder de polícia por órgãos fiscalizadores envolvidos, além de um percentual do produto da arrecadação do ICMS no âmbito do Estado. Considerando as disposições da Constituição Federal e as normas gerais de âmbito nacional aplicáveis à espécie, tal pretensão afigura-se juridicamente
+A) inviável, em sua totalidade, eis que o princípio orçamentário da não vinculação interdita a destinação direta de quaisquer receitas a ações ou fundos, salvo os instituídos para custear ações e programas de Educação e Saúde.
+B) viável, apenas no que diz respeito à destinação das multas, sendo inviável em relação às taxas e percentual de ICMS, eis que a Constituição Federal proíbe a vinculação de tributos a fundos de despesa.
+C) viável, desde que o fundo seja instituído por lei complementar, no exercício da competência suplementar do Estado para dispor sobre finanças públicas, observadas as normas gerais editadas pela União.
+D) viável, apenas no que diz respeito às multas, que, por não constituírem receita orçamentária de natureza ordinária, são de livre destinação na forma da lei específica que as institui.
+E) viável, parcialmente, devendo o fundo ser instituído por lei específica na qual serão estabelecidas as receitas vinculadas às suas finalidades, vedada, contudo, a vinculação de percentual de ICMS por expressa proibição constitucional de vinculação de produto de imposto.
+assunto: Direito Administrativo | tema_fino: poderes administrativos | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: Suponha que, no curso da execução de uma obra pública, tenha sido identificada a necessidade de revisão do projeto original, demandando aditamento ao contrato correspondente, observados os limites e requisitos legais, não havendo, contudo, dotação orçamentária suficiente para suportar as despesas correspondentes. Diante de tal cenário, as despesas geradas por tal circunstância, são, em tese, passíveis de cobertura mediante
+A) abertura de créditos extraordinários, mediante lei específica, utilizando recursos provenientes de superávit financeiro.
+B) remanejamento de outras dotações orçamentárias, mediante decreto, com anulação parcial ou total de outras dotações.
+C) utilização de restos a pagar não processados para abertura de créditos especiais adicionais.
+D) abertura de créditos adicionais suplementares, mediante decreto, observado o limite da receita corrente líquida autorizado na lei orçamentária anual.
+E) alteração da programação de execução orçamentária, por decreto, desde que não transcorridos mais de 180 dias do início do exercício orçamentário.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: Considere que o Poder Executivo Estadual pretenda encaminhar projeto de lei para revalorização salarial de determinada carreira de servidores públicos, instruindo o expediente legislativo com comprovação da existência de recursos orçamentários suficientes para fazer frente às despesas correspondentes no exercício em curso, bem como a compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias. De acordo com as disposições aplicáveis da Lei de Responsabilidade Fiscal (Lei Complementar n 101/2000), tal instrução é
+A) desnecessária, se o ente estiver dentro dos limites de despesa de pessoal fixados pelo referido diploma legal.
+B) insuficiente, sendo necessário, também, a estimativa do impacto financeiro nos dois exercícios subsequentes ao que entrar em vigor.
+C) necessária e suficiente, desde que as despesas de pessoal do ente estejam dentro dos limites fixados pelo referido diploma legal.
+D) desnecessária, podendo ser diferida para o momento da implementação da revalorização, quando serão ajustadas as dotações orçamentárias correspondentes.
+E) insuficiente, sendo necessário, adicionalmente, a revisão das metas de resultados fiscais que integram a Lei de Diretrizes Orçamentárias, para refletir o impacto das novas despesas.
+assunto: Direito Administrativo | tema_fino: servidores públicos | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: O denominado “Anexo de Riscos Fiscais” a que alude a Lei de Responsabilidade Fiscal, integra
+A) a Lei Orçamentária Anual, constituindo exceção ao princípio da exclusividade, dado que não reflete previsão de receita ou fixação de despesa.
+B) o Plano Plurianual, delimitando os eventos que podem impactar os programas nele estabelecidos.
+C) a Lei de Diretrizes Orçamentárias, indicando os passivos contingentes e outros riscos capazes de afetar as contas públicas.
+D) a Lei Orçamentária Anual, salvo se os efeitos correspondentes extrapolarem o exercício a que se refere, hipótese em que deverá integrar o Plano Plurianual.
+E) a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual, listando, na primeira, os passivos contingentes e, na segunda, os critérios para a mitigação dos efeitos de potencial materialização.
+assunto: Direito Administrativo | tema_fino: orçamento e finanças públicas | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: B | anulada: false
+ENUNCIADO: A respeito da Seguridade Social, conforme previsão na CF de 1988, considere as assertivas abaixo. I. A equidade na forma de participação e custeio é um dos objetivos na organização da Seguridade Social. II. Não há uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais. III. A gestão da Seguridade Social será tripartite, com participação dos trabalhadores, dos aposentados e do Governo nos órgãos colegiados. IV. A universalidade de cobertura e atendimento aplica-se apenas à Assistência Social. V. A relatividade na forma de participação e custeio é um dos objetivos na organização da Seguridade Social. Está correto o que se afirma APENAS em
+A) II e IV.
+B) I.
+C) I e III.
+D) I, III e IV.
+E) I, II e V.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: C | anulada: false
+ENUNCIADO: Acerca das fontes constitucionais de financiamento da Seguridade Social, é correto afirmar:
+A) A contribuição sobre aposentadoria e pensão concedidas pelo regime geral de previdência social é fonte de financiamento da Seguridade Social.
+B) A contribuição do exportador de bens ou serviços ao exterior é uma fonte de financiamento da Seguridade Social.
+C) O rendimento de trabalhador que preste serviços sem vínculo empregatício constitui fonte de financiamento da Seguridade Social.
+D) O lucro das empresas não é fonte de financiamento da Seguridade Social, apenas a receita e seu faturamento.
+E) O montante líquido arrecadado por concursos de prognósticos é fonte de financiamento da Seguridade Social.
+assunto: Previdência | tema_fino: aposentadoria | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: A | anulada: false
+ENUNCIADO: Os Regimes Próprios de Previdência Social, segundo a Lei Federal n 9.717/1998,
+A) serão financiados mediante recursos provenientes da União, dos Estados, do Distrito Federal e dos Municípios e das contribuições do pessoal civil e militar, ativo, inativo e dos pensionistas, para os seus respectivos regimes.
+B) serão financiados mediante recursos provenientes da União, dos Estados, do Distrito Federal e dos Municípios e das contribuições do pessoal da ativa civil e militar, para os seus respectivos regimes.
+C) cobrem servidores públicos civis e militares, incluindo servidores temporários e exercentes de cargos comissionados, e a seus respectivos dependentes.
+D) possibilitam o pagamento de benefícios, mediante convênios ou consórcios entre Estados, entre Estados e Municípios e entre Municípios, não ficando limitados a cada ente federativo.
+E) vedam a contratação de resseguro para garantir diretamente a totalidade dos riscos cobertos no plano de benefícios, preservando o equilíbrio atuarial.
+assunto: Previdência | tema_fino: benefícios e beneficiários | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: A | anulada: false
+ENUNCIADO: Referente aos Regimes Próprios de Previdência Social − RPPS, considere: I. As diárias para viagem, desde que inferiores a 50% do vencimento, não integram a base de contribuição do servidor público para o RPPS. II. A ajuda de custo em razão de mudança de sede, desde que inferior a 50% do vencimento, não integra a base de contribuição do servidor público para o RPPS. III. A parcela percebida em decorrência do exercício de cargo em comissão ou de função comissionada ou gratificada, desde que limitada a 30% do vencimento, não integra a base de contribuição do servidor público para o RPPS. IV. A parcela paga a servidor público indicado para integrar conselho ou órgão deliberativo, na condição de representante do governo, de órgão ou de entidade da Administração pública, do qual é servidor não integra a base de contribuição do servidor público para o RPPS. Está correto o que se afirma em
+A) IV, apenas.
+B) I e IV, apenas.
+C) I e II, apenas.
+D) I, II, III e IV.
+E) II e III, apenas.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: E | anulada: false
+ENUNCIADO: Sob o ponto de vista constitucional da Organização da Seguridade Social,
+A) nenhum benefício ou serviço da seguridade social poderá ser criado, sem a correspondente fonte de custeio total, não havendo esta exigência para os casos de majoração de valores.
+B) a pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público, salvo se vencedora do certame licitatório.
+C) o prazo para a exigibilidade de contribuição social criada por lei para financiar a Seguridade Social é de 6 meses.
+D) o prazo para a exigibilidade de contribuição social criada por lei para financiar a Seguridade Social é de 1 ano, com base no princípio da anualidade.
+E) são isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: C | anulada: false
+ENUNCIADO: A respeito do Sistema de Previdência Social dos Servidores Públicos do Estado de Pernambuco, considere: I. Podem participar do referido sistema os trabalhadores que exerçam, em caráter privado, serviços públicos delegados. II. Os fundos FUNAPREV e FUNAFIN são autônomos e com administração e gestão independente da FUNAPE. III. Não respondem solidariamente pelas obrigações assumidas os fundos FUNAPREV e FUNAFIN. IV. Na cessão de segurados, com ônus para o cessionário, será de responsabilidade do órgão ou entidade cedente a retenção da contribuição previdenciária devida pelo segurado. Está correto o que se afirma APENAS em
+A) I e III.
+B) II e III.
+C) III.
+D) I, III e IV.
+E) IV.
+assunto: Previdência | tema_fino: custeio e contribuições | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: A | anulada: false
+ENUNCIADO: Nos termos da Lei Complementar n 28/2000 do Estado de Pernambuco, poderão ser considerados dependentes do segurado os pais que estiverem sob a sua dependência econômica e sustento alimentar mas, para tanto, a renda
+A) bruta do casal não pode ser superior a duas vezes o valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores.
+B) líquida do casal não pode ser superior a duas vezes o valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores.
+C) líquida do casal não pode ser superior ao valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores.
+D) bruta do casal não pode ser superior a três vezes o valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores.
+E) bruta do casal não pode ser superior a quatro vezes o valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores.
+assunto: Previdência | tema_fino: benefícios e beneficiários | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: D | anulada: false
+ENUNCIADO: No tocante à gestão financeira da FUNAPE, é vedada a realização de alguns investimentos. Um investimento permitido a ser realizado pela FUNAPE é a aplicação em
+A) títulos da Dívida Pública de qualquer ente federativo, desde que nas mesmas condições das praticadas no mercado financeiro.
+B) ações de empresas públicas do Estado de Pernambuco, desde que nas mesmas condições das praticadas no mercado financeiro.
+C) ações de sociedade de economia mista do Estado de Pernambuco, desde que nas mesmas condições das praticadas no mercado financeiro.
+D) títulos da Dívida Pública Federal, desde que remunerados segundo as mesmas condições e taxas dos demais títulos da Dívida Pública Federal colocados no mercado financeiro.
+E) títulos da Dívida Pública do Estado de Pernambuco, desde que nas mesmas condições das praticadas no mercado financeiro.
+assunto: RPPS | tema_fino: gestão financeira e investimentos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: B | anulada: false
+ENUNCIADO: O despacho conjunto, do Diretor-Presidente e do Diretor de Previdência Social da FUNAPE, que indeferir a concessão de aposentadoria ou transferência para a inatividade, poderá ser objeto de recurso dirigido ao Conselho de Administração da FUNAPE. A contar da notificação da decisão de indeferimento, o prazo de referido recurso será de
+A) 90 dias.
+B) 15 dias.
+C) 60 dias.
+D) 30 dias.
+E) 5 dias.
+assunto: Previdência | tema_fino: aposentadoria | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: E | anulada: false
+ENUNCIADO: Sobre o Regime Financeiro dos Fundos criados pela Lei Complementar n 28/2000 do Estado de Pernambuco,
+A) FUNAFIN será de repartição do capital de cobertura.
+B) FUNAPREV será de mera cobertura do passivo atuarial.
+C) FUNAPREV será de capitalização para todos os benefícios, com exceção da transferência para inatividade.
+D) FUNAPREV será de capitalização para todos os benefícios, com exceção da pensão por morte.
+E) FUNAFIN será de mera cobertura do passivo atuarial já constituído na data de promulgação desta lei.
+assunto: Previdência | tema_fino: pensão por morte | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

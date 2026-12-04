@@ -1,0 +1,59 @@
+LOTE lote-38 — Maranhão 2º edital (FCC) — Analista Ambiental – Geógrafo
+6 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Geógrafo"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, D, C, E, D, A
+
+
+Q49 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: O mapa da vegetação do Estado do Maranhão apresenta seis tipologias vegetais presentes no território. Os perfis esquemáticos abaixo mostram as estruturas das diferentes formações vegetais conforme o domínio morfoclimático em que se encontram. I II III IV V A correta correspondência, entre os perfis I, II, III, IV e V e as formações vegetais, é Floresta Formação com Floresta Formação com Savana Estacional Influencia Ombrófila Influência Estépica Decidual Flúvio Marinha Densa Marinha
+A) IV I V II III
+B) I V III IV II
+C) II IV V I III
+D) I III IV II V
+E) III IV II I V
+assunto: Cartografia e mapas | tema_fino: Cartografia e mapas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Sobre a influência da Zona de Convergência Intertropical na costa nordeste do Brasil, a ocorrência de precipitações
+A) mínimas sobre o norte e nordeste do Brasil, nos meses março e abril, época que a ZCIT atinge sua posição mais ao sul.
+B) máximas sobre o norte e nordeste do Brasil, nos meses março e abril, época que a ZCIT atinge sua posição mais ao norte.
+C) médias sobre o norte e nordeste do Brasil, ocorre ao longo do ano.
+D) máximas sobre o norte e nordeste do Brasil, nos meses março e abril, época que a ZCIT atinge sua posição mais ao sul.
+E) mínimas sobre o norte e nordeste do Brasil, nos meses março e abril, época que a ZCIT atinge sua posição mais ao norte.
+assunto: Geografia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Os grandes domínios paisagísticos do Brasil apresentam faixas de transição e contato situadas entre o núcleo principal de cada domínio. Essas faixas de transição também são conhecidas como
+A) enclaves.
+B) áreas core.
+C) ecótonos.
+D) corredores ecológicos.
+E) hot spot.
+assunto: Geografia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Sobre os sistemas agroflorestais, é INCORRETO afirmar que
+A) apresentam diversidade de espécies animais e vegetais.
+B) são importantes na manutenção da fertilidade, cobertura e capacidade de retenção de água no solo.
+C) podem funcionar como corredores ecológicos, pela sua estrutura e composição, provendo conectividade entre as áreas naturais e suporte para as atividades de alimentação e reprodução de espécies da região.
+D) contribuem para a segurança alimentar de agricultores familiares e promovem maior oferta e variedade de produtos com qualidade no mercado e menor dependência do preço de um único produto.
+E) necessitam de investimentos elevados e demandam o uso de máquinas para melhores resultados de produção.
+assunto: Flora e desmatamento | tema_fino: Flora e desmatamento | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Considere as pirâmides etárias abaixo. Comparando as pirâmides etárias do Brasil nos anos 2000 e 2010,
+A) houve uma redução na porcentagem de idosos acima de 80 anos.
+B) não há equidade de homens e mulheres, em percentual, nas duas pirâmides etárias.
+C) houve mudanças percentuais em todas as faixas etárias para homens e mulheres.
+D) houve um incremento da população economicamente ativa.
+E) houve um incremento populacional na base da pirâmide.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Uma das principais formas de geração de energia elétrica está relacionada ao aproveitamento dos recursos hídricos. Entre os anos de 2013 e 2015, houve uma acentuada redução do potencial hidrelétrico, que promoveu maior participação das seguintes fontes energéticas no parque gerador brasileiro:
+A) Termoelétrica e eólica.
+B) Gás natural e nuclear.
+C) Diesel e carvão.
+D) Solar e gás natural.
+E) Carvão e eólica.
+assunto: Recursos hídricos | tema_fino: outorga e gestão (Leis 9.433/1997 e 8.149/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

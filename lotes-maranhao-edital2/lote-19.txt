@@ -1,0 +1,169 @@
+LOTE lote-19 — Maranhão 2º edital (FCC) — Assistente de Trânsito
+18 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-MA"; cargo "Assistente de Trânsito"; ano e concurso_ano 2018; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, C, D, A, D, E, B, E, B, A, E, C, D, A, E, B, D, B
+
+
+Q53 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: O Assistente de Trânsito Pablo, durante uma abordagem a um veículo, constata que, dos quatro ocupantes, dois não estavam utilizando os cintos de segurança que se encontravam operantes. A infração de trânsito, a penalidade e a medida administrativa aplicáveis são: Infração de Trânsito Penalidade Medida Administrativa
+A) leve advertência Retenção do veículo até a colocação do cinto pelo infrator.
+B) média multa Retenção do veículo até a colocação do cinto pelo infrator.
+C) média advertência Recolhimento do Certificado de Licenciamento Anual.
+D) grave multa Retenção do veículo até a colocação do cinto pelo infrator.
+E) grave multa Recolhimento do Certificado de Licenciamento Anual.
+assunto: CTB | tema_fino: infrações graves | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Durante as festividades de Carnaval, a Assistente de Trânsito Anita conduzia um veículo oficial na Av. Beija-flor, quando visualizou que o motorista do veículo a sua frente arremessou pela janela uma sacola cheia de papéis picados. Anita sinalizou, solicitando a parada do veículo. O condutor prontamente atendeu a ordem emanada e estacionou o veículo, mas recusou-se a entregar os documentos de habilitação e licenciamento solicitados por Anita. A primeira conduta praticada por este condutor, na esfera administrativa,
+A) não configura infração de trânsito, é passível apenas de advertência. No segundo caso, configura infração de trânsito gravíssima, sujeita à penalidade de multa e apreensão do veículo.
+B) configura infração de trânsito leve sujeita à advertência e penalidade de multa. No segundo caso, configura infração de trânsito gravíssima, sujeita à penalidade de multa e apreensão do veículo.
+C) configura infração de trânsito média sujeita à penalidade de multa. No segundo caso, configura infração de trânsito gravíssima, sujeita à penalidade de multa e apreensão do veículo.
+D) configura infração de trânsito grave sujeita à penalidade de multa. No segundo caso, configura infração de trânsito grave, sujeita à penalidade de multa e apreensão do veículo.
+E) configura infração de trânsito média sujeita à penalidade de multa. No segundo caso, configura infração de trânsito média, sujeita à penalidade de multa e apreensão do veículo.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: Considere: I. Espaçonildo da Silva estacionou seu veículo na esquina a menos de cinco metros do bordo do alinhamento da via transversal e o deixou afastado da guia da calçada (meio-fio) em torno de cinquenta e cinco centímetros. As infrações de trânsito cometidas por Espaçonildo são, respectivamente, de gravidade média e de gravidade leve. II. João Arcanjo estacionou seu veículo de frente, em ângulo de 45° com o meio-fio, em local regulamentado. Ao retornar à pista de rolagem, aproveitou a posição do veículo e, certificando-se de que o trânsito estava livre, transitou de marcha à ré por aproximadamente 100 metros. Tal conduta não configura infração de trânsito e não sujeita o condutor a qualquer penalidade. III. Primeiroeu dos Santos transitava em velocidade compatível pela rodovia MA-X, fora do perímetro urbano. O motorista do veículo imediatamente atrás do seu, mediante um suave toque de buzina, solicitou-lhe passagem. Primeiroeu acelerou seu veículo e não permitiu a ultrapassagem do veículo pela esquerda. Tal conduta não configura infração de trânsito nem sujeita o condutor a qualquer penalidade. Está correto o que se afirma APENAS em
+A) II e III.
+B) II.
+C) III.
+D) I.
+E) I e III.
+assunto: CTB | tema_fino: infrações médias | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: O Assistente de Trânsito Jimmy, durante uma operação de trânsito, depara-se com as seguintes situações: I. Um motorista transportando tubulações de plástico fixadas nas partes externas do seu automóvel sem qualquer tipo de autorização. II. Um motorista usando no veículo equipamento com som em volume que não seja autorizado pelo CONTRAN. III. Um condutor transitando com seu veículo com dispositivo antirradar. IV. Um condutor transitando com seu veículo sem qualquer uma das placas de identificação. Considera-se infração gravíssima sujeita à penalidade de multa com medida administrativa de remoção do veículo o que consta APENAS em
+A) III e IV.
+B) I, III e IV.
+C) II e III.
+D) I, II e IV.
+E) I e II.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: No tocante ao uso de luzes em veículos, o condutor
+A) está dispensado de manter acesos, durante o dia, os faróis do veículo, utilizando luz baixa, nos túneis providos de iluminação pública.
+B) deve usar sempre luz alta nas vias não iluminadas.
+C) deve manter apagadas as luzes de posição do veículo quando sob neblina ou cerração.
+D) deve manter acesas, à noite, as luzes de posição quando o veículo estiver parado para fins de embarque ou desembarque de passageiros.
+E) está dispensado de utilizar, em veículos de transporte coletivo regular de passageiros, farol de luz baixa durante o dia, quando circular em faixas próprias a ele destinadas.
+assunto: CTB | tema_fino: uso de luzes em veículos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: O Assistente de Trânsito Modesto conduzia um veículo oficial pela Av. Itaqui (sentido Centro-Bairro), a qual apresenta pista dupla, separada por ilhas de canalização e refúgio para pedestres. Em um dado momento, resolve realizar operação de retorno passando por cima do refúgio de pedestres a fim de estacionar o veículo em uma vaga que visualizou na pista de sentido oposto (sentido Bairro-Centro). A realização dessa manobra
+A) não configura infração de trânsito.
+B) configura infração de trânsito leve sujeita à penalidade de multa.
+C) configura infração de trânsito média sujeita à penalidade de multa.
+D) configura infração de trânsito grave sujeita à penalidade de multa.
+E) configura infração de trânsito gravíssima sujeita à penalidade de multa. Atenção: Para responder às questões de números 59 e 60, considere a seguinte situação: O Assistente de Trânsito Magaiver foi acionado pela Central Operacional para o atendimento de uma ocorrência envolvendo a colisão de quatro veículos. Segundo relatos preliminares, havia vítimas presas nas ferragens dos veículos e vazamento de óleo e combustível com risco de incêndio e explosão. De imediato, acionou os sistemas sonoros e luminosos da viatura e prosseguiu para o local do acidente. Durante o itinerário, e em função do acidente, o trânsito estava demasiadamente congestionado, porém os demais condutores abriam o caminho para a viatura em situação de emergência. Contudo, ao olhar pelo retrovisor interno, Magaiver percebeu que diversos veículos o seguiam, aproveitando-se da abertura de caminho realizada pela viatura para evitar o congestionamento.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Legislação de Trânsito | gabarito: B | anulada: false
+TEXTO_BASE: O Assistente de Trânsito Magaiver foi acionado pela Central Operacional para o atendimento de uma ocorrência envolvendo a colisão de quatro veículos. Segundo relatos preliminares, havia vítimas presas nas ferragens dos veículos e vazamento de óleo e combustível com risco de incêndio e explosão. De imediato, acionou os sistemas sonoros e luminosos da viatura e prosseguiu para o local do acidente. Durante o itinerário, e em função do acidente, o trânsito estava demasiadamente congestionado, porém os demais condutores abriam o caminho para a viatura em situação de emergência. Contudo, ao olhar pelo retrovisor interno, Magaiver percebeu que diversos veículos o seguiam, aproveitando-se da abertura de caminho realizada pela viatura para evitar o congestionamento.
+ENUNCIADO: A conduta praticada pelos condutores que se aproveitavam da abertura de caminho
+A) não configura infração de trânsito.
+B) configura infração de trânsito grave sujeita à penalidade de multa.
+C) configura infração de trânsito média sujeita à penalidade de multa.
+D) configura infração de trânsito leve sujeita à penalidade de multa.
+E) configura infração de trânsito gravíssima sujeita à penalidade de multa.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Legislação de Trânsito | gabarito: E | anulada: false
+TEXTO_BASE: O Assistente de Trânsito Magaiver foi acionado pela Central Operacional para o atendimento de uma ocorrência envolvendo a colisão de quatro veículos. Segundo relatos preliminares, havia vítimas presas nas ferragens dos veículos e vazamento de óleo e combustível com risco de incêndio e explosão. De imediato, acionou os sistemas sonoros e luminosos da viatura e prosseguiu para o local do acidente. Durante o itinerário, e em função do acidente, o trânsito estava demasiadamente congestionado, porém os demais condutores abriam o caminho para a viatura em situação de emergência. Contudo, ao olhar pelo retrovisor interno, Magaiver percebeu que diversos veículos o seguiam, aproveitando-se da abertura de caminho realizada pela viatura para evitar o congestionamento.
+ENUNCIADO: No caso, como há vítimas presas nas ferragens dos veículos e vazamento de óleo e combustível com risco de incêndio e explosão, ao chegar ao local da ocorrência, a primeira providência a ser tomada por Magaiver a fim de evitar o agravamento da situação é
+A) acionar os serviços de emergência.
+B) retirar rapidamente as vítimas presas às ferragens.
+C) tentar localizar os familiares das vítimas.
+D) comunicar a ocorrência ao DENATRAN.
+E) sinalizar rapidamente o local. Legislação Institucional
+assunto: CTB | tema_fino: órgãos executivos de trânsito (DENATRAN/SENATRAN) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q61 | Legislação Institucional | gabarito: B | anulada: false
+ENUNCIADO: De acordo com a Constituição do Estado do Maranhão, o servidor público estável, nomeado em virtude de concurso público, só perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe seja assegurada ampla defesa. Quando por sentença judicial for invalidada a demissão de servidor estável, será ele reintegrado e o eventual ocupante da vaga
+A) exonerado, sem direito a indenização.
+B) reconduzido ao cargo de origem, sem direito à indenização, aproveitado em outro cargo ou posto em disponibilidade.
+C) aproveitado em outro cargo, com direito à indenização obrigatória correspondente à média dos doze últimos salários do servidor.
+D) deverá ser posto em disponibilidade, com direito à indenização obrigatória correspondente à média dos seis últimos salários do servidor.
+E) deverá ser exonerado, com direito à indenização referente a eventuais perdas e danos devidamente comprovados.
+assunto: Legislação institucional | tema_fino: Constituição do MA (servidor estável) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q62 | Legislação Institucional | gabarito: A | anulada: false
+ENUNCIADO: Considere: I. Proposta de um terço, no mínimo, dos membros da Assembleia Legislativa. II. Proposta do Governador do Estado. III. Proposta de um terço das Câmaras Municipais do Estado, com a manifestação de cada uma delas por maioria absoluta de seus membros. IV. Proposta da Mesa Diretora da Assembleia Legislativa, aprovada por no mínimo dois terços de seus membros. A Constituição do Estado do Maranhão poderá ser emendada, entre outras hipóteses, pela proposta que consta APENAS em
+A) I e II.
+B) I, III e IV.
+C) II e III.
+D) II, III e IV.
+E) I, II e III.
+assunto: Legislação institucional | tema_fino: Constituição do MA (emenda constitucional) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q63 | Legislação Institucional | gabarito: E | anulada: false
+ENUNCIADO: De acordo com a Constituição do Estado do Maranhão,
+A) o itinerário não é condição mínima para a execução dos serviços estabelecidos pelo Poder Público.
+B) os sistemas viários e meios de transporte não se subordinarão à defesa do patrimônio arquitetônico e paisagístico.
+C) o transporte coletivo de passageiros é um serviço público essencial incluído entre as atribuições do Poder Público, responsável por seu planejamento e execução, diretamente, sendo vedada a concessão.
+D) o tipo de veículo não é condição mínima para a execução dos serviços estabelecidos pelo Poder Público.
+E) compete aos Municípios o planejamento e a administração do trânsito, na forma da lei federal.
+assunto: Legislação institucional | tema_fino: Constituição do MA (transporte coletivo) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q64 | Legislação Institucional | gabarito: C | anulada: false
+ENUNCIADO: De acordo com a Lei Estadual n 6.107, de 27 de julho de 1994, que dispõe sobre o Estatuto dos Servidores Públicos Civis do Estado, a posse
+A) em cargo público dependerá de prévia inspeção por junta médica oficial do Estado, podendo, entretanto, ocorrer o empossamento independentemente dos resultados dos exames físico e mental, que deverá ocorrer no prazo máximo de vinte dias.
+B) é vedada mediante procuração, uma vez que se trata de ato personalíssimo.
+C) em cargo público ocorrerá no prazo de trinta dias contados da publicação do ato de provimento, prorrogável por mais trinta dias, a requerimento do interessado.
+D) dar-se-á pela assinatura do respectivo termo e, no seu ato, o servidor apresentará declaração de bens atualizada de valores que constituem seu patrimônio, exceto quando ocupante de cargo em comissão.
+E) em cargo público dependerá da apresentação, pelo servidor, da declaração quanto ao exercício ou não de outro cargo, emprego ou função pública federal, estadual ou municipal, exceto em autarquias, fundações e empresas públicas e sociedades de economia mista.
+assunto: Legislação institucional | tema_fino: Estatuto dos Servidores (Lei 6.107/1994): posse | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q65 | Legislação Institucional | gabarito: D | anulada: false
+ENUNCIADO: Considere as seguintes hipóteses de afastamento de servidor público, previstas na Lei Estadual n 6.107, de 27 de julho de 1994, que dispõe sobre o Estatuto dos Servidores Públicos Civis do Estado: I. por até 8 dias, por motivo de casamento. II. para doação de sangue, por 1 dia. III. por motivo de alistamento eleitoral, até 2 dias. IV. quando se tratar de afastamento para o trato de interesses particulares. Segundo o mencionado Estatuto, o afastamento ocorrerá sem prejuízo da remuneração do servidor, nas hipóteses indicadas APENAS em
+A) I, II e IV.
+B) I e IV.
+C) III e IV.
+D) I, II e III.
+E) II e III.
+assunto: Legislação institucional | tema_fino: Estatuto dos Servidores (Lei 6.107/1994): afastamentos | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q66 | Legislação Institucional | gabarito: A | anulada: false
+ENUNCIADO: Segundo a Lei Estadual n 6.107, de 27 de julho de 1994, que dispõe sobre o Estatuto do Servidor Público do Estado, a demissão ou a destituição do cargo em comissão incompatibiliza o ex-servidor para nova investidura em cargo público estadual pelo prazo de 5 anos, quando a demissão ocorrer em razão de o servidor
+A) valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública.
+B) praticar crime contra a Administração pública.
+C) praticar ato de improbidade administrativa.
+D) praticar corrupção.
+E) acumular ilegalmente cargos, empregos ou funções públicas.
+assunto: Legislação institucional | tema_fino: Estatuto dos Servidores (Lei 6.107/1994): demissão | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q67 | Legislação Institucional | gabarito: E | anulada: false
+ENUNCIADO: Para os efeitos da Lei Estadual n 9.664 de 17 de julho de 2012, que dispõe sobre o Plano Geral de Carreiras e Cargos dos Servidores da Administração Direta, Autárquica e Funcional do Poder Executivo Estadual − PGCE, Classe é o conjunto de
+A) carreiras agrupadas segundo a correlação e afinidades entre as atividades de cada carreira, natureza do trabalho ou o grau de conhecimento necessário ao exercício das respectivas atribuições.
+B) cargos de provimento efetivo e de provimento em comissão da Administração direta e indireta.
+C) atribuições cometidas a um servidor, com as características essenciais de criação por lei, denominação própria, número certo, pagamento pelos cofres públicos e provimento em caráter efetivo ou em comissão.
+D) responsabilidades cometidas a um servidor, com as características essenciais de criação por lei, denominação própria, número certo, pagamento pelos cofres públicos e provimento em caráter efetivo ou em comissão.
+E) referências dos cargos públicos hierarquizados, que representam as perspectivas de desenvolvimento funcional.
+assunto: Legislação institucional | tema_fino: PGCC (Lei 9.664/2012) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q68 | Legislação Institucional | gabarito: B | anulada: false
+ENUNCIADO: Considere: I. Suspensão disciplinar. II. Licença sem vencimento. III. Tiver mais de quatro faltas injustificadas. IV. Tiver mais de duas faltas injustificadas. De acordo com a Lei n 9.664, de 17 de julho de 2012, que dispõe sobre o Plano Geral de Carreiras e Cargos dos Servidores da Administração Direta, Autárquica e Funcional do Poder Executivo Estadual − PGCE, perderá o direito à Progressão por Qualificação Profissional, à Progressão por Tempo de Exercício no Cargo e à Promoção, dentre outras situações, o servidor que, no período aquisitivo, enquadrar-se nas hipóteses indicadas APENAS em
+A) II e III.
+B) I e II.
+C) I, II e IV.
+D) III e IV.
+E) I, III e IV.
+assunto: Legislação institucional | tema_fino: PGCC (Lei 9.664/2012) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q69 | Legislação Institucional | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a Lei n 9.664, de 17 de julho de 2012, que dispõe sobre o Plano Geral de Carreiras e Cargos dos Servidores da Administração Direta, Autárquica e Funcional do Poder Executivo Estadual − PGCE, o Subgrupo Gestão de Trânsito integra o Grupo
+A) Educação.
+B) Administração geral.
+C) Segurança.
+D) Estratégico.
+E) Consultoria.
+assunto: Legislação institucional | tema_fino: PGCC (Lei 9.664/2012) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q70 | Legislação Institucional | gabarito: B | anulada: false
+ENUNCIADO: De acordo com o Decreto n 20.242, de 26 de janeiro de 2004, que aprova o Regimento do Departamento Estadual de Trânsito − DETRAN-MA, a competência para efetuar o cancelamento de multas consideradas improcedentes, desde que autorizado pela Diretoria, é da Divisão de Controle
+A) Contábil-Financeiro.
+B) da Arrecadação.
+C) de Execução Orçamentária.
+D) de Operações.
+E) de Registro de Veículos.
+assunto: Legislação institucional | tema_fino: Regimento do DETRAN-MA (Decreto 20.242/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

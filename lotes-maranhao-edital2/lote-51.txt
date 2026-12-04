@@ -1,0 +1,230 @@
+LOTE lote-51 — Maranhão 2º edital (FCC) — Analista Previdenciário – Administrativa
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "MANAUSPREV"; cargo "Analista Previdenciário – Administrativa"; ano e concurso_ano 2021; esfera Municipal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, E, C, D, A, C, E, E, C, B, E, A, B, C, A, D, C, B, E, C, D, D, E, B, E
+
+
+Q21 | Administração Pública | gabarito: D | anulada: false
+ENUNCIADO: Determinada conduta dos gestores públicos está sendo questionada judicialmente, sob alegação de afronta ao princípio da proporcionalidade. Considerando o significado e alcance do referido princípio, constituirá fundamentação válida para acolhimento de tal impugnação se o ato em questão
+A) importar qualquer gradação de limitação de expectativas de direito dos administrados, independentemente da finalidade pretendida.
+B) não corresponder à conduta que seria esperada socialmente para a boa gestão da coisa pública.
+C) não se adequar à forma prevista em lei, eis que referido princípio impede a prática de atos dotados de discricionariedade.
+D) ensejar imposição de obrigações ou restrições superiores àquelas que seriam necessárias para o atingimento da finalidade pretendida.
+E) não contar com autorização expressa, de caráter concreto e individualizado, em decreto do Chefe do Executivo.
+assunto: Administração Pública | tema_fino: princípios | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Administração Pública | gabarito: E | anulada: false
+ENUNCIADO: Alguns princípios aplicáveis à Administração pública estão expressos na Constituição Federal ou em lei, enquanto outros decorrem do regime publicístico a ela aplicável. Especificamente no que concerne ao princípio da eficiência, tem-se que
+A) incide apenas sobre as empresas públicas e sociedades de economia mista, por expressa disposição legal, sendo aplicado por analogia às pessoas jurídicas de Direito Público.
+B) não constitui um princípio expresso constitucionalmente, mas apenas em diplomas legais esparsos, o que lhe confere menor peso relativamente aos demais.
+C) é expressamente previsto na Constituição Federal e aplicável exclusivamente às entidades integrantes da Administração Indireta.
+D) não constitui um princípio explícito na Constituição ou em lei, possuindo amparo na jurisprudência do Supremo Tribunal Federal.
+E) passou a contar com previsão expressa na Constituição Federal a partir da edição da Emenda Constitucional n 19, de 1998, aplicando-se à Administração pública em geral.
+assunto: Administração Pública | tema_fino: princípios | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Administração Pública | gabarito: C | anulada: false
+ENUNCIADO: Suponha que determinado gestor da MANAUSPREV esteja sendo processado por improbidade administrativa, sob alegação de afronta aos princípios aplicáveis à Administração pública. Na referida demanda, o Ministério Público indica potencial afronta ao princípio da moralidade e, em sede de defesa, o gestor alegou que não infringiu nenhum dispositivo legal expresso, não havendo que se falar, nem mesmo em tese, em violação aos princípios da Administração Pública. Diante da situação posta, a argumentação apresentada afigura-se
+A) cabível, eis que o princípio da moralidade é acessório, submetido ao da legalidade e não possuindo caráter autônomo.
+B) cabível, eis que moralidade administrativa, conquanto constitua um preceito legal, não possui status de princípio administrativo.
+C) descabida, eis que pode haver, em tese, afronta ao princípio da moralidade mesmo em situações onde não ocorra afronta à legalidade.
+D) descabida, eis que a necessária ponderação de princípios aplicáveis à Administração confere peso relativo sempre superior ao da moralidade.
+E) cabível, na medida em que a verificação da observância dos princípios administrativos deve ser sempre integrada, não cabendo falar em afronta a princípio específico.
+assunto: Administração Pública | tema_fino: princípios | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Administração Pública | gabarito: D | anulada: false
+ENUNCIADO: Suponha que em um contrato de concessão de uma linha metroferroviária, regido pela Lei n 8.987/1995, o Poder Concedente tenha se recusado a autorizar a aplicação de reajuste tarifário de acordo com o índice de correção anual previsto no contrato. Em face do descumprimento de obrigação contratualmente imposta ao Poder Concedente, a concessionária
+A) está autorizada a suspender a execução do contrato, após decorridos trinta dias da notificação do Poder Concedente.
+B) poderá suspender a execução do contrato, após decorridos noventa dias da não concessão do reajuste, desde que comprovado desequilíbrio econômico-financeiro do contrato.
+C) poderá rescindir unilateralmente o contrato, arguindo a exceção do contrato não cumprido, mediante prévia notificação no prazo estabelecido contratualmente.
+D) não pode suspender a prestação dos serviços objeto da concessão, somente podendo rescindir o contrato mediante decisão judicial.
+E) embora não possa suspender a prestação do serviço aos usuários, pode escusar-se do cumprimento de outras obrigações contratuais, ficando afastada a aplicação de sanções.
+assunto: Administração Pública | tema_fino: concessões e PPP | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Administração Pública | gabarito: A | anulada: false
+ENUNCIADO: Considere que a MANAUSPREV tenha firmado uma concessão administrativa para construção de um novo prédio sede, com pagamento somente após a conclusão da obra e sua disponibilização em condições de uso. Referido contrato foi considerado ilegal pelo Tribunal de Contas do Estado, sendo razão plausível para tal decisão a
+A) previsão de execução de obra pública como objeto único do contrato de parceria público-privada.
+B) previsão de pagamento de contraprestação não atrelada ao ritmo de execução das obras.
+C) celebração por entidade integrante da Administração indireta, eis que somente pessoas jurídicas de direito público podem figurar como contratantes.
+D) adoção de modalidade inadequada, eis que somente a concessão patrocinada admite a figura do parceiro público como usuário direto.
+E) previsão de investimento superior a R$ 10 milhões ou prazo inferior a vinte e cinco anos.
+assunto: Administração Pública | tema_fino: concessões e PPP | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Administração Pública | gabarito: C | anulada: false
+ENUNCIADO: Constitui nota distintiva entre permissão e concessão de serviços públicos
+A) a necessidade de prévia avaliação e autorização legislativa, presente apenas na concessão, dado o caráter discricionário da permissão.
+B) a obrigatoriedade de autorização legislativa, presente apenas na permissão, dado o caráter contratual da concessão.
+C) o fato de, embora exigível prévia licitação para ambas, ser obrigatória a adoção da modalidade concorrência quando se tratar de concessão.
+D) o prazo de duração, sendo máximo de 5 anos para permissão, e de cinco a trinta anos para concessão.
+E) a mutabilidade, presente apenas na permissão, eis que à concessão, enquanto contrato administrativo, não se aplica tal princípio.
+assunto: Administração Pública | tema_fino: concessões e PPP | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Administração Pública | gabarito: E | anulada: false
+ENUNCIADO: Os contratos de parceria público-privadas, regidos pela Lei n 11.079/2004, possuem requisitos e condições de caráter obrigatório e cláusulas facultativas, sendo obrigatória a previsão no instrumento contratual de
+A) prestação de garantia pela Administração pública para pagamento de suas obrigações, não podendo incidir sobre produto de impostos.
+B) emissão de empenho em nome dos financiadores do projeto em relação às obrigações pecuniárias da Administração pública.
+C) pagamento ao parceiro privado de remuneração variável vinculada ao seu desempenho, conforme metas e padrões de qualidade e disponibilidade definidos no contrato.
+D) ser constituída sociedade de propósito específico sob a forma de companhia aberta, com valores mobiliários admitidos a negociação no mercado.
+E) compartilhamento com a Administração pública de ganhos econômicos efetivos do parceiro privado decorrentes da redução do risco de crédito dos financiamentos por este utilizados.
+assunto: Administração Pública | tema_fino: concessões e PPP | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Administração Pública | gabarito: E | anulada: false
+ENUNCIADO: A declaração de caducidade em uma concessão de serviço público
+A) constitui uma das modalidades de extinção antecipada do contrato, por razões de interesse público, incluindo a obsolescência na prestação dos serviços.
+B) ocorre quando expirado o prazo contratualmente estabelecido para amortização dos investimentos necessários à prestação dos serviços.
+C) opera-se quando a concessionária é considerada inidônea e afasta o direito a qualquer indenização.
+D) será nula caso não precedida de intervenção, com vistas à regularização da prestação dos serviços.
+E) não afasta a obrigação de indenizar a concessionária por investimentos em bens reversíveis não amortizados ou depreciados, descontado o valor das multas contratuais e dos danos causados.
+assunto: Administração Pública | tema_fino: concessões e PPP | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Administração Pública | gabarito: C | anulada: false
+ENUNCIADO: Considere os seguintes itens: I. metas para as despesas de capital. II. metas para os programas de duração continuada. III. metas para a política fiscal. Nos termos da Constituição Federal, esses itens devem estar presentes, respectivamente,
+A) no Plano Plurianual, na Lei de Diretrizes Orçamentárias e na Lei Orçamentária Anual.
+B) na Lei de Diretrizes Orçamentárias, na Lei Orçamentária Anual e no Plano Plurianual.
+C) no Plano Plurianual, no Plano Plurianual e na Lei de Diretrizes Orçamentárias.
+D) no Plano Plurianual, na Lei de Diretrizes Orçamentárias e na Lei de Diretrizes Orçamentárias.
+E) na Lei Orçamentária Anual, na Lei Orçamentária Anual e na Lei de Diretrizes Orçamentárias.
+assunto: Administração Pública | tema_fino: orçamento público | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Administração Pública | gabarito: B | anulada: false
+ENUNCIADO: O projeto de Lei Orçamentária de determinado ente da Federação previu: I. isenções. II. anistias. III. remissões. IV. subsídios. V. benefícios de natureza creditícia. Nos termos da Constituição Federal, os itens
+A) I, II e III devem estar presentes no demonstrativo regionalizado do efeito sobre as receitas e despesas, e os itens IV e V no relatório resumido da execução orçamentária.
+B) I, II, III, IV e V devem estar presentes no demonstrativo regionalizado do efeito sobre as receitas e despesas.
+C) I, II e III devem estar presentes no anexo com previsão de agregados fiscais, e os itens IV e V no relatório resumido da execução orçamentária.
+D) I, II, III, IV e V devem estar presentes no relatório resumido da execução orçamentária.
+E) I, II e III devem estar presentes no demonstrativo regionalizado do efeito sobre as receitas e despesas, e os itens IV e V no anexo com previsão de agregados fiscais.
+assunto: Administração Pública | tema_fino: orçamento público | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Administração Pública | gabarito: E | anulada: false
+ENUNCIADO: Determinado ente da federação concedeu incentivo de natureza tributária correspondente à isenção em caráter não geral e que configurou renúncia de receita. Nesse caso, I. o ato foi acompanhado de estimativa do impacto orçamentário-financeiro no exercício em que deva iniciar sua vigência e nos dois seguintes. II. o ato atendeu ao disposto na Lei de Diretrizes Orçamentárias. III. o ato foi acompanhado de medidas de compensação por meio do aumento de receita proveniente de criação de tributo. IV. a isenção entrou em vigor em janeiro de 2000. V. as medidas compensatórias foram implementadas 90 dias depois, em abril de 2000. O benefício concedido pode ser considerado
+A) ilegal, pois deveria ter sido dado atendimento ao Plano Plurianual.
+B) legal, pois o interstício de 90 dias tem previsão constitucional, uma vez que houve a criação de tributo.
+C) ilegal, pois a isenção deveria ser em caráter geral.
+D) legal, pois a Lei de Diretrizes Orçamentárias permite a concessão de isenção em caráter não geral.
+E) ilegal, pois a isenção deveria ter entrado em vigor quando implementadas as medidas compensatórias.
+assunto: Administração Pública | tema_fino: orçamento público | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Administração Pública | gabarito: A | anulada: false
+ENUNCIADO: A execução do orçamento de determinado ente da federação resultou em um superávit do orçamento corrente. Esse resultado é classificado como receita
+A) de capital.
+B) corrente.
+C) tributária.
+D) patrimonial.
+E) de inversão financeira.
+assunto: Administração Pública | tema_fino: orçamento público | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Administração Pública | gabarito: B | anulada: false
+ENUNCIADO: Um determinado ente da federação adquiriu uma televisão. O empenhamento e a liquidação regular ocorreram antes de 31 de dezembro daquele exercício, mas não o devido pagamento. Nesse caso,
+A) houve crime fiscal, uma vez que o pagamento não foi realizado até 31 de dezembro daquele exercício, mesmo tendo a televisão sido entregue.
+B) deve haver a inscrição da despesa em restos a pagar processados.
+C) deve haver a inscrição da despesa em restos a pagar não processados.
+D) deve haver a inscrição na dívida ativa não tributária.
+E) houve crime fiscal, uma vez que não foi respeitado o exercício financeiro.
+assunto: Administração Pública | tema_fino: orçamento público | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Administração Pública | gabarito: C | anulada: false
+ENUNCIADO: Sobre o regime de adiantamento da despesa pública,
+A) é ilegal fazer dois adiantamentos a um mesmo servidor.
+B) independe de prévio empenho.
+C) tem a finalidade de realizar despesas que não possam subordinar-se ao processo normal de aplicação.
+D) permite a prestação de contas global e por estimativa.
+E) independe de previsão legal.
+assunto: Administração Pública | tema_fino: orçamento público | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Noções de Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Um empregado que registrou candidatura a cargo de direção de sindicato representativo da categoria no âmbito estadual foi eleito para um mandato de dois anos, que exerceu integralmente até o fim. Nos termos da Constituição Federal, a dispensa do empregado é vedada a partir do
+A) registro da candidatura e até um ano após o fim do mandato, salvo se cometer falta grave nos termos da lei.
+B) primeiro dia do mandato e até um ano após o fim do mandato, salvo se cometer falta grave nos termos da lei.
+C) registro da candidatura e até três anos após o fim do mandato.
+D) registro da candidatura e até dois anos após o fim do mandato, salvo se cometer falta grave nos termos da lei.
+E) primeiro dia do mandato e até três anos após o fim do mandato.
+assunto: Direito Constitucional | tema_fino: direitos sociais e sindicais | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Noções de Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: Ao disciplinar os direitos políticos, a Constituição Federal estabelece que
+A) o mandato eletivo poderá ser impugnado ante a Justiça Eleitoral no prazo de trinta dias contados da diplomação.
+B) a cassação de direitos políticos ocorrerá, dentre outros motivos, por condenação criminal transitada em julgado.
+C) somente por meio de emenda constitucional podem ser estabelecidas outras hipóteses de inelegibilidade além das expressamente já previstas no texto constitucional.
+D) o analfabetismo é causa de inelegibilidade, mas não impede o alistamento eleitoral.
+E) é vedada a tramitação em segredo de justiça da ação de impugnação de mandato.
+assunto: Direito Constitucional | tema_fino: processo legislativo | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Noções de Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: Sobre as normas constitucionais relativas aos princípios fundamentais da República Federativa do Brasil, considere: I. A cidadania e a dignidade da pessoa humana são princípios que regem a República em suas relações internacionais. II. Os valores sociais do trabalho e da livre iniciativa e o pluralismo político são fundamentos da República. III. Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor e idade e quaisquer outras formas de discriminação, é objetivo fundamental da República. IV. A defesa da paz e a não intervenção são fundamentos da República. À luz da Constituição Federal, está correto o que se afirma APENAS em
+A) I, II e IV.
+B) I, III e IV.
+C) II e III.
+D) III e IV.
+E) I e II.
+assunto: Direito Constitucional | tema_fino: princípios fundamentais | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Noções de Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Diante dos regramentos constitucionais para a ciência, tecnologia e inovação,
+A) os Municípios são obrigados a destinar parcela de seu orçamento à União Federal, para financiamento das universidades federais.
+B) a pesquisa tecnológica voltar-se-á preponderantemente para a solução dos problemas brasileiros e para o desenvolvimento do sistema produtivo nacional e regional.
+C) o Estado apoiará a formação de recursos humanos nas áreas de ciência, tecnologia e inovação, vedada, no entanto, a concessão de meios e condições especiais de trabalho para os que dela se ocupem.
+D) é vedada a articulação entre entes públicos e privados para a realização de pesquisas científicas.
+E) os Estados e o Distrito Federal são obrigados a vincular parcela de sua receita orçamentária a entidades públicas de fomento ao ensino e à pesquisa.
+assunto: Direito Constitucional | tema_fino: organização do Estado | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Noções de Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Em conformidade com as normas constitucionais atinentes ao financiamento da seguridade social,
+A) é decisão discricionária do Poder Público contratar ou conceder benefícios ou incentivos fiscais às pessoas jurídicas em débito com o sistema da seguridade social.
+B) as receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social serão remetidas à União e integrarão o orçamento federal.
+C) as contribuições sociais só poderão ser exigidas após decorridos cento e oitenta dias da data da publicação da lei que as houver instituído ou modificado.
+D) é facultada a contribuição para a seguridade social do pescador artesanal que exerça sua atividade em regime de economia familiar, sem empregados permanentes.
+E) as contribuições sociais da empresa ou entidade a ela equiparada poderão ter alíquotas ou base de cálculo diferenciadas em razão da atividade econômica.
+assunto: Direito Constitucional | tema_fino: organização do Estado | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Noções de Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: Os elementos dos atos administrativos identificam-se com os elementos do contrato administrativo no que se refere
+A) ao motivo, que consiste no pressuposto fático para a formalização do ato ou celebração do negócio jurídico, devendo sempre ser expresso e manifestado por escrito.
+B) à finalidade, que deve constar expressamente da legislação que fundamenta a prática do ato ou a celebração do contrato, inclusive para fins de anulação ou sustação pelos órgãos de controle.
+C) à competência do sujeito que representa a Administração pública, ainda que eventual vício possa ser sanável neste aspecto, em determinados casos.
+D) ao objeto, considerando que tanto o ato administrativo, quanto o contrato administrativo, devem ser formalizados e exteriorizados de forma vinculada ao que constar na legislação que autorizou sua edição ou formalização.
+E) à motivação, considerando que nenhum dos dois negócios jurídicos poderia ser celebrado sem expressa exposição acerca dos motivos e fundamentos para tanto.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Noções de Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: A demonstração de lesão ao erário, com efetiva comprovação de desvio ou apropriação de recursos, é imprescindível para
+A) tipificação das modalidades de ato de improbidade, prescindindo-se, no entanto, da demonstração de culpa.
+B) imposição de penalidade a servidor, pela tipificação de infração disciplinar que também configure ato de improbidade.
+C) configuração das modalidades dolosas e culposas de ato de improbidade, aliada à demonstração de ofensa aos princípios da Administração pública.
+D) tipificação da modalidade de ato de improbidade de mesmo nome, que autoriza a aplicação de pena de perda dos valores acrescidos ilicitamente ao patrimônio do agente público responsável.
+E) presunção de culpa do servidor pela infração disciplinar homônima, ensejando, ademais, agravamento da pena.
+assunto: Direito Administrativo | tema_fino: improbidade administrativa | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Noções de Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: A Nova Lei de Licitações e Contratos, Lei federal n 14.133/2021 estabelece que
+A) a vedação ao sigilo do procedimento de licitação é obrigatória, sendo todos os atos praticados essencialmente públicos, salvo decisão judicial.
+B) o autor do projeto básico poderá participar da licitação para a contratação da respectiva obra, sob qualquer modalidade.
+C) os profissionais organizados sob a forma de cooperativa, qualquer que seja a natureza ou o regime de funcionamento ou de distribuição de receitas, poderão participar de procedimentos de licitação por ela regidos.
+D) a fase preparatória ou de planejamento da licitação demanda, além da necessidade de motivação da contratação, análise dos riscos que eventualmente possam comprometer o sucesso do certame.
+E) a aquisição de artigos de luxo somente pode ser feita nas hipóteses em que o cronograma de entrega seja mais eficiente que no caso de artigos comuns.
+assunto: Direito Administrativo | tema_fino: licitações e contratos | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Noções de Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: O processo administrativo regido pela Lei federal n 9.784/1999
+A) sujeita-se ao princípio da inércia, não podendo ser instaurado de ofício.
+B) não admite a participação de terceiros interessados, considerando o caráter sigiloso decorrente das inafastáveis operações de tratamento de dados envolvidas.
+C) não admite delegação de competência de nenhuma natureza, considerando que todas as matérias são sujeitas à competência exclusiva.
+D) admite que as provas ilícitas sejam sanadas, excepcionalmente, quando se prestarem à busca da verdade real.
+E) permite que o interessado apresente documentos mesmo após o encerramento da fase instrutória, se antes de proferida a decisão.
+assunto: Direito Administrativo | tema_fino: processo administrativo | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Noções de Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: Dentre os princípios que regem as atividades de tratamento de dados pessoais, nos termos do que estatui a Lei fedeo ral n 13.709/2018, o princípio
+A) da transparência exige que o titular dos dados seja sempre informado, em qualquer operação de tratamento de dados envolvendo seu nome, por pessoas jurídicas de direito público ou privado.
+B) da finalidade exige que seja informado ao titular o propósito do tratamento de dados, a fim de que seja possível aferir a proporcionalidade e adequação da atuação do operador de dados.
+C) do consentimento exige ciência, anuência e autorização do titular de dados para tratamento de dados pela Administração pública, que só pode fazê-lo para execução de políticas públicas.
+D) do consentimento colocou fim aos bancos de dados de acesso público, tornando necessária cientificação do titular em todas as operações.
+E) da publicidade admite que seja solicitada ao titular de dados autorização genérica para tratamento, diferindo para momento posterior a indicação da finalidade da operação de tratamento de dados.
+assunto: Direito Administrativo | tema_fino: princípios | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Noções de Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: A descentralização administrativa, como forma de organização da Administração pública,
+A) implica a criação de pessoas jurídicas, de direito público ou privado, para execução das funções primordiais e essenciais da Administração central, vedada a delegação do poder de polícia.
+B) é compatível com a manutenção do poder de polícia pela Administração pública central, não sendo admitida a delegação do mesmo para empresas estatais.
+C) abrange a criação de órgãos administrativos na estrutura da Administração direta, por lei ou decreto autônomo, conforme o caso, aos quais podem ser delegadas funções típicas de Estado.
+D) mantém a hierarquia dos entes descentralizados à Administração central, esta que pode exercer o poder de revisão dos atos por aqueles praticados.
+E) significa a instituição de pessoas jurídicas com poderes de autoadministração, mediante edição de lei de criação ou de autorização, submetidas ao regime jurídico de direito público ou privado, conforme o caso.
+assunto: Direito Administrativo | tema_fino: poderes administrativos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

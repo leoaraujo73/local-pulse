@@ -1,0 +1,240 @@
+LOTE lote-43 — Maranhão 2º edital (FCC) — Técnico em Gestão Previdenciária
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SPPREV"; cargo "Técnico em Gestão Previdenciária"; ano e concurso_ano 2011; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: B, C, E, A, B, B, D, C, E, E, A, B, C, D, A, A, C, B, D, C, E, A, B, A, E
+
+
+Q26 | Matemática e Raciocínio Lógico | gabarito: B | anulada: false
+ENUNCIADO: Uma certa bolsa de valores permite que se venda ações “a descoberto” (sem as possuir) durante o horário de negociação de um dia. Ao final do período de negociação o cliente que vendeu ações “a descoberto” deve comprar o mesmo número de ações que vendeu para recompor sua posição nesse dia de negociação. É uma estratégia para se ganhar dinheiro mesmo com as ações em queda. Um cliente vendeu, “a descoberto”, 2.500 ações da companhia Z ao preço de R$ 12,75 cada ação. No mesmo dia ele quer comprar de forma a obter um ganho de 2% em relação ao valor que gastará na compra. Para isso acontecer, o preço de compra e o lucro a ser obtido serão, respectivamente,
+A) R$ 12,50 e R$ 725,00.
+B) R$ 12,50 e R$ 625,00.
+C) R$ 13,00 e R$ 625,00.
+D) R$ 12,75 e R$ 31.875,00.
+E) R$ 12,50 e R$ 31.250,00. _________________________________________________________
+assunto: Porcentagem | tema_fino: Porcentagem | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Matemática e Raciocínio Lógico | gabarito: C | anulada: false
+ENUNCIADO: Nascemos no mesmo dia, mas não no mesmo ano. Sou mais velho e há quatro anos tinha a sua idade de hoje. Daqui a quatro anos o dobro da minha idade será nove anos menos que o triplo da sua. Há dez anos a soma das nossas idades era
+A) 8 anos.
+B) 9 anos.
+C) 10 anos.
+D) 11 anos.
+E) 12 anos. _________________________________________________________
+assunto: Matemática | tema_fino: problemas de idade | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Matemática e Raciocínio Lógico | gabarito: E | anulada: false
+ENUNCIADO: As duas sequências foram criadas com a mesma lógica e com número inicial diferente. São sequências limitadas a doze elementos porque o 13o elemento repetiria o 3o elemento. → 5; 6; 11; 12; 7; 8; 13; 14; 9; 10; 15; 16. → 16; 17; 22; 23; 18; 19; 24; 25; 20; 21; 26; 27. Sejam X e Y sequências com a mesma lógica das duas descritas, porém iniciando com 40 e 35, respectivamente. A diferença entre o 8o termo de X e o 5o termo de Y é
+A) 8.
+B) 9.
+C) 10.
+D) 11.
+E) 12.
+assunto: Lógica proposicional | tema_fino: Lógica proposicional | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Matemática e Raciocínio Lógico | gabarito: A | anulada: false
+ENUNCIADO: São três os músicos. Os instrumentos tocados por eles são o violino, o piano e o trompete. Para identificá-los visualmente sabe-se que um é loiro, outro tem cabelos castanhos e o último uma vasta cabeleira negra. Por fim, seus nomes são Alberto, Bernardo e Cristiano. Mais informações sobre eles: − Alberto não é pianista e tem que viver no apartamento ao lado do trompetista loiro. − Bernardo mora fora da cidade, isolado em um sítio, e lava sua cabeleira negra nas águas de um riacho. Cinco expectadores falaram sobre eles: − Maria disse que Alberto é trompetista e tem cabelos castanhos. − Márcia disse que Cristiano adora tocar piano e pentear sua cabeleira loira. − Ricardo falou que Alberto é violinista e Bernardo pianista. − Rodrigo tem certeza e falou que Alberto tem cabelos negros. − Taís disse que Cristiano não é pianista e que Alberto não é violinista. Sabe-se que só um dos expectadores acertou no que falou. Esse expectador é
+A) Ricardo.
+B) Maria.
+C) Rodrigo.
+D) Márcia.
+E) Taís. _________________________________________________________
+assunto: Matemática | tema_fino: problemas de idade | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Matemática e Raciocínio Lógico | gabarito: B | anulada: false
+ENUNCIADO: Um robô é programado para andar 10 cm em linha reta e tomar uma decisão dentre três possíveis. A decisão A é girar 45° para esquerda da direção em que vinha e seguir novos 10 cm em linha reta; a decisão F é manter a direção em que vinha e seguir novos 10 cm; a decisão B é girar 45° para direita da direção em que vinha e seguir novos 10 cm. Após andar 10 cm iniciais, o robô seguiu os comandos A, F, B, B, A, nessa ordem. O trajeto do robô que mais se aproxima ao trajeto das seis etapas relatadas é
+A) 10 cm iniciais
+B) 10 cm iniciais
+C) 10 cm iniciais
+D) 10 cm iniciais
+E) 10 cm iniciais
+assunto: Raciocínio lógico | tema_fino: sequências e decisões | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Matemática e Raciocínio Lógico | gabarito: B | anulada: false
+ENUNCIADO: Sendo x um inteiro positivo menor do que 101, e admitindo-se que o símbolo !(x) denote a soma dos algarismos de x, é correto afirmar que, necessariamente,
+A) !(x) é diferente de x.
+B) !(x) = 9 implica em x múltiplo de 9.
+C) !(x) = 10 implica em x múltiplo de 10.
+D) !(x) é múltiplo de x.
+E) x é múltiplo de !(x). _________________________________________________________
+assunto: Aritmética | tema_fino: Aritmética | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Matemática e Raciocínio Lógico | gabarito: D | anulada: false
+ENUNCIADO: Após almoçar em um mesmo restaurante, Ana e Bianca pediram contas separadas e cada uma deixou R$ 2,00 de gorjeta para o garçom. A gorjeta deixada por Ana correspondeu a 10% do valor da sua conta, e a deixada por Bianca a 20% do valor da sua própria conta. Nas condições dadas, a diferença, em reais, entre as contas pagas por Ana e Bianca, nessa ordem, é de
+A) 4,00.
+B) 5,00.
+C) 8,00.
+D) 10,00.
+E) 20,00. _________________________________________________________
+assunto: Porcentagem | tema_fino: Porcentagem | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Matemática e Raciocínio Lógico | gabarito: C | anulada: false
+ENUNCIADO: O preço da pizza grande (8 pedaços) de mozarela em uma pizzaria é R$ 18,00, sendo cobrado R$ 16,00 adicionais para colocar anchovas em metade da pizza (4 pedaços). Cássio e Daniela pediram uma pizza grande de mozarela com adicional de anchovas, sendo que Cássio comeu todos os pedaços com anchovas e um pedaço só de mozarela, e Daniela comeu os demais pedaços. Se cada um pagou apenas pelos pedaços de pizza que comeu, Cássio pagou a mais do que Daniela um total, em reais, de
+A) 19,50.
+B) 19,75.
+C) 20,50.
+D) 20,75.
+E) 21,25. _________________________________________________________
+assunto: Matemática | tema_fino: raciocínio quantitativo | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Matemática e Raciocínio Lógico | gabarito: E | anulada: false
+ENUNCIADO: Três corpos celestes (A, B e C) estão alinhados no espaço, sendo que suas distâncias são: A para B: 3,2 . 918 km B para C: 1,5 . 919 km A B C Um corpo celeste localizado exatamente no meio do caminho entre A e C estará à distância de B, em quilômetros, de
+A) 1,50 . 916
+B) 5,15 . 916
+C) 1,50 . 918
+D) 3,50 . 918
+E) 5,15 . 918
+assunto: Geometria e medidas | tema_fino: Geometria e medidas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Matemática e Raciocínio Lógico | gabarito: E | anulada: false
+ENUNCIADO: Em um lago, a pressão P, na unidade de medida atmosferas (atm), varia com a profundidade h, em metros, de acordo com a fórmula P = 0,1h + 1, com h positivo. De acordo com essa fórmula, é correto afirmar que, a cada
+A) 1 metro de profundidade a pressão aumenta 1 atm.
+B) 0,1 metro de profundidade a pressão aumenta 1 atm.
+C) 10 atm de aumento da pressão, descemos 1 m.
+D) 1 atm de diminuição da pressão, subimos 1 m.
+E) 1 atm de diminuição da pressão, subimos 10 m. _________________________________________________________
+assunto: Equações e funções | tema_fino: Equações e funções | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Matemática e Raciocínio Lógico | gabarito: A | anulada: false
+ENUNCIADO: A placa de propaganda de um posto de combustível indica que o preço do litro de gasolina é R$ 1,79, porém, na bomba o cálculo é feito a R$ 1,799 por litro. Sabe-se que a diferença entre o preço indicado na placa de propaganda e aquele efetivamente praticado pelo posto na bomba rende ilegalmente, em média, R$ 144,00 a mais por dia. De acordo com os dados, esse posto vende diariamente uma média de litros de gasolina igual a
+A) 16 mil.
+B) 12,96 mil.
+C) 8 mil.
+D) 1,6 mil.
+E) 1,296 mil. _________________________________________________________
+assunto: Estatística básica | tema_fino: Estatística básica | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Matemática e Raciocínio Lógico | gabarito: B | anulada: false
+ENUNCIADO: A dose diária (D), em mililitros, de um medicamento deve ser determinada levando-se em consideração o peso (p), em quilogramas, e a altura (h), em metros, de uma pessoa de acordo com a fórmula 5h p D = . Atualmente Raul toma 10 mL dessa medicação por dia, mas se ele engordar 1 kg, sem sofrer variação de altura, sua dose diária terá que aumentar em 0,1 mL. Sendo assim, a altura de Raul, em metros, é igual a
+A) 2,05.
+B) 2,00.
+C) 1,98.
+D) 1,96.
+E) 1,95.
+assunto: Equações e funções | tema_fino: Equações e funções | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Matemática e Raciocínio Lógico | gabarito: C | anulada: false
+ENUNCIADO: A figura indica uma pilha contendo cinco cubos. A respeito deles, se sabe que: − suas faces são de cor branca ou cinza; − as faces opostas de cada cubo têm mesma cor; − cada cubo tem, no máximo, quatro faces de cor branca e, no mínimo, duas. Atendendo às regras estabelecidas, dentre as 30 faces dos cubos, serão da cor cinza, no máximo,
+A) 12.
+B) 14.
+C) 16.
+D) 18.
+E) 20. _________________________________________________________
+assunto: Geometria e medidas | tema_fino: Geometria e medidas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Matemática e Raciocínio Lógico | gabarito: D | anulada: false
+ENUNCIADO: Arnaldo, Bruno, Cláudio, Danilo, Elisa, Fabiana e Heloisa serão sorteados para compor uma comissão de 4 pessoas da seguinte forma: serão sorteados 2 dentre os quatro homens, e 2 dentre as três mulheres. A chance de Bruno ser sorteado para compor a comissão com Elisa é igual a
+A) 2 1 .
+B) 5 2 .
+C) 70 7 .
+D) 3 1 .
+E) 4 1 . _________________________________________________________
+assunto: Probabilidade | tema_fino: Probabilidade | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Matemática e Raciocínio Lógico | gabarito: A | anulada: false
+ENUNCIADO: Aurélio é o irmão mais velho de Bianca, que por sua vez é casada com Carlos, cuja mãe é Dinorah. Maria é esposa de Aurélio, além de ser mais nova que Carlos. Carlos é mais novo que o marido de Maria. Com relação às cinco pessoas citadas, é correto afirmar que, necessariamente,
+A) Bianca ou Maria é a mais nova de todos.
+B) Carlos é mais velho que Bianca.
+C) Aurélio não é o mais velho de todos.
+D) Dinorah é a mais velha de todos.
+E) Aurélio é mais novo que Dinorah. NOÇÕES DE INFORMÁTICA Atenção: Para responder às questões de números 41 a 60, considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+assunto: Lógica | tema_fino: relações familiares | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Noções de Informática | gabarito: A | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Ao digitar o nome do usuário e a senha em áreas de acesso restrito de sites (como área de acesso ao e-mail), muitas vezes o navegador solicita que a senha digitada seja gravada no computador, de forma que, na próxima vez que o usuário acessar o site e digitar o nome, a senha já seja preenchida automaticamente. Caso já tenha confirmado a gravação da senha em um acesso anterior e resolva apagar as senhas gravadas, de forma a ter que digitá-las toda vez que acessar áreas restritas, o usuário deverá clicar na opção Ferramentas do navegador Internet Explorer (versão 8), em seguida em Opções da Internet e escolher a guia
+A) Conteúdo.
+B) Segurança.
+C) Privacidade.
+D) Programas.
+E) Avançadas. _________________________________________________________
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Noções de Informática | gabarito: C | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No Internet Explorer (versão 8), a Navegação ...... ajuda a impedir o navegador de armazenar dados sobre a sessão de navegação, de modo que qualquer outra pessoa que use o computador NÃO veja quais páginas o usuário visitou na Web. A palavra que completa a lacuna é:
+A) Hidden.
+B) Locked.
+C) InPrivate.
+D) Secret.
+E) Safe. _________________________________________________________ Atenção: Para responder às questões de números 43 a 45, considere o uso do Microsoft Word 2007.
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Noções de Informática | gabarito: B | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Para colocar legenda em uma imagem deve-se: I. Clicar com o botão direito do mouse sobre a imagem e em seguida clicar na opção Inserir Legenda. II. Selecionar a imagem, clicar na guia Referências e em seguida na opção Inserir Legenda. III. Dar um duplo clique sobre a imagem e em seguida selecionar no menu que aparece a opção Inserir Legenda. IV. Selecionar a imagem, clicar na guia Exibição e em seguida na opção Legenda. Está correto o que consta em
+A) I, II, III e IV.
+B) I e II, apenas.
+C) I, apenas.
+D) II, apenas.
+E) III, apenas.
+assunto: Informática | tema_fino: Word | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Noções de Informática | gabarito: D | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Para que os títulos de nível superior (Título 1) tenham a numeração 1, 2, 3 e os títulos de segundo nível (Título 2) tenham a numeração 1.1, 1.2, 1.3 e assim por diante, deve-se, na guia
+A) Inserir, no grupo Texto, clicar na opção Níveis de Títulos.
+B) Inserir, no grupo Texto, clicar na opção Níveis de Parágrafos.
+C) Início, no grupo Parágrafo, clicar na opção Marcadores.
+D) Início, no grupo Parágrafo, clicar na opção Lista de Vários Níveis.
+E) Início, no grupo Parágrafo, clicar na opção Numeração. _________________________________________________________
+assunto: Informática | tema_fino: Word | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Noções de Informática | gabarito: C | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Para inserir uma quebra de seção e iniciar uma nova seção na página seguinte, deve-se, na guia
+A) Inserir, no grupo Páginas, clicar em Quebras de Seção.
+B) Inserir, no grupo Páginas, clicar em Quebras de Coluna.
+C) Layout da Página, na opção Quebras do grupo Configurar Página, clicar em Próxima Página da divisão Quebras de Seção.
+D) Inserir, no grupo Páginas, clicar em Quebras de Página.
+E) Layout da Página, na opção Seções do grupo Quebras, clicar em Contínuo. _________________________________________________________ Atenção: Para responder às questões de números 46 e 47, considere os dados abaixo. A B C 1 NOME ÁREA SALÁRIO 2 Ana Gerência R$ 10.000,00 3 Pedro Vendas R$ 5.467,89 4 Paulo Vendas R$ 2.567,56 5 Marcos Gerência R$ 12.675,00 6 Resultado R$ 22.675,00
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q46 | Noções de Informática | gabarito: E | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Na célula C6 encontra-se uma função que soma apenas os valores da coluna “Salário”, cujo valor corresponde apenas aos salários das pessoas de áreas gerenciais. A função correta presente na célula C6 é
+A) =SOMASEQ(B2:B5;"Gerência";C2:C5).
+B) =SOMA(SE("Gerência");C2:C6).
+C) =SOMA(C2:C5;"Gerência").
+D) =SE(B2:B5="Gerência";SOMA(C2:C5)).
+E) =SOMASE(B2:B5;"Gerência";C2:C5). Atenção: Para responder à questão de número 47, considere também o uso do Microsoft Excel 2007.
+assunto: Informática | tema_fino: Excel | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Noções de Informática | gabarito: A | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: A célula A6 ocupa a largura correspondente às colunas A e B da linha 6. Esse resultado foi obtido após selecionar as células A6 e B6, na guia
+A) Início, no grupo Alinhamento, ao clicar em Mesclar e Centralizar.
+B) Início, no grupo Estilo, ao clicar em Formatação Condicional.
+C) Início, no grupo Células, ao clicar na opção Formatar e em seguida na opção Mesclar Células.
+D) Dados, no grupo Ferramentas de Dados, ao clicar em Consolidar.
+E) Dados, no grupo Células, ao clicar em Filtro. _________________________________________________________
+assunto: Informática | tema_fino: Excel | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Noções de Informática | gabarito: B | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No Microsoft Office 2007, é possível usar senhas que ajudam a evitar que outras pessoas abram ou alterem documentos do Word, pastas de trabalho do Excel e apresentações do PowerPoint. Para definir uma senha para modificar uma apresentação do PowerPoint, é necessário clicar no Botão Microsoft Office, na opção Salvar como, em Ferramentas e na opção
+A) Opções de Salvamento.
+B) Opções Gerais.
+C) Criptografia e Segurança.
+D) Senhas.
+E) Senha de Gravação e Leitura. _________________________________________________________
+assunto: Informática | tema_fino: Word | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Noções de Informática | gabarito: A | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: Considere que o modo de exibição de pastas e arquivos ocultos do Windows Vista esteja configurado para não mostrar pastas e arquivos ocultos. Nessas condições, para ocultar uma pasta e todo seu conteúdo, deve-se
+A) clicar com o botão direito do mouse sobre a pasta, selecionar a opção Propriedades e, na guia Geral, marcar a opção Oculto.
+B) selecionar a pasta, clicar no menu Organizar, depois em Opções de Pasta e Pesquisa e no botão Ocultar.
+C) selecionar a pasta, clicar no menu Organizar, depois em Opções de Pasta e Pesquisa, na guia Modo de Exibição e na opção Ocultar Pasta.
+D) clicar com o botão direito do mouse sobre a pasta, selecionar Opções de Pasta e Pesquisa e, na guia Geral, marcar a opção Esconder.
+E) atribuir à pasta a extensão .hidden. _________________________________________________________
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Noções de Informática | gabarito: E | anulada: false
+TEXTO_BASE: considere as configurações dos aplicativos e sistemas sempre originais, no modo clássico, em português e sem as adaptações passíveis de serem feitas pelo usuário, salvo se especificado diferentemente na questão.
+ENUNCIADO: No Windows Vista é possível permitir que pessoas, em outros computadores da rede, acessem pastas no computador de Luciano. Para configurar uma pasta do computador que permita esse tipo de acesso, deve-se, no computador de Luciano, clicar
+A) com o botão direito do mouse sobre a pasta e selecionar a opção Parceria.
+B) sobre o nome da pasta, em seguida clicar no menu Rede e na opção Configurar Troca de Arquivos.
+C) sobre o nome da pasta, em seguida clicar no menu Explorar e na opção Compartilhar Arquivos ou Pastas.
+D) com o botão direito do mouse sobre a pasta e selecionar a opção Vincular a Destinatário.
+E) com o botão direito do mouse sobre a pasta e selecionar a opção Compartilhar.
+assunto: Informática | tema_fino: Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

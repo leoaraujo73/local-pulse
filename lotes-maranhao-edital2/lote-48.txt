@@ -1,0 +1,240 @@
+LOTE lote-48 — Maranhão 2º edital (FCC) — Analista em Gestão Previdenciária
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "FUNAPE/PE"; cargo "Analista em Gestão Previdenciária"; ano e concurso_ano 2017; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: D, B, A, B, C, C, E, B, D, A, D, D, E, A, E, B, C, E, C, A, E, E, B, C, D
+
+
+Q1 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Entre o público e o privado “Pichou o nome da gangue em parede de igreja.” Essa frase está no dicionário Houaiss para exemplificar o sentido do verbo pichar: “escrever, rabiscar (dizeres de qualquer espécie) em muros, paredes, fachadas de edifícios etc.”. Mas o exemplo de aplicação do verbo não é neutro: a diferença entre “nome da gangue” e “parede de igreja” parece sugerir a violência de um ato condenável, herético, pecaminoso, aplicado sobre o espaço do sagrado. Do ponto de vista dos pichadores, porém, sua ação é política, e corresponderia, ainda, a uma manifestação artística de caráter transgressivo. A pichação seria o direito de os anônimos marginalizados inscreverem sua marca pessoal no espaço público, para proclamarem sua existência como sujeitos. Já os adversários dos pichadores costumam ver nas pichações a obsessão pela sujeira atrevida, pelo prazer rudimentar de manchar o que é limpo. Os mais sofisticados chegam mesmo a reverter a justificativa dos pichadores: a pichação seria a manifestação de uma iniciativa privada dentro do espaço aberto ao público. A discussão está lançada. Não parece que estejamos próximos de ver terminada essa batalha pela distribuição e reconhecimento de direitos conflitantes. O espaço da cidade continua, assim, um campo de disputa entre os que detêm o direito de propriedade e os que justificam a ação transgressiva como o direito a uma assinatura. (Teobaldo Tirreno, inédito)
+ENUNCIADO: A controvérsia básica de que trata o texto está indicada no seguinte segmento:
+A) o exemplo de aplicação do verbo [pichar] não é neutro.
+B) sua ação é política, e corresponderia, ainda, a uma manifestação artística.
+C) um ato condenável, herético, pecaminoso, aplicado sobre o espaço do sagrado.
+D) batalha pela distribuição e reconhecimento de direitos conflitantes.
+E) a pichação seria a manifestação de uma iniciativa privada.
+assunto: Interpretação de texto | tema_fino: Interpretação de texto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Entre o público e o privado “Pichou o nome da gangue em parede de igreja.” Essa frase está no dicionário Houaiss para exemplificar o sentido do verbo pichar: “escrever, rabiscar (dizeres de qualquer espécie) em muros, paredes, fachadas de edifícios etc.”. Mas o exemplo de aplicação do verbo não é neutro: a diferença entre “nome da gangue” e “parede de igreja” parece sugerir a violência de um ato condenável, herético, pecaminoso, aplicado sobre o espaço do sagrado. Do ponto de vista dos pichadores, porém, sua ação é política, e corresponderia, ainda, a uma manifestação artística de caráter transgressivo. A pichação seria o direito de os anônimos marginalizados inscreverem sua marca pessoal no espaço público, para proclamarem sua existência como sujeitos. Já os adversários dos pichadores costumam ver nas pichações a obsessão pela sujeira atrevida, pelo prazer rudimentar de manchar o que é limpo. Os mais sofisticados chegam mesmo a reverter a justificativa dos pichadores: a pichação seria a manifestação de uma iniciativa privada dentro do espaço aberto ao público. A discussão está lançada. Não parece que estejamos próximos de ver terminada essa batalha pela distribuição e reconhecimento de direitos conflitantes. O espaço da cidade continua, assim, um campo de disputa entre os que detêm o direito de propriedade e os que justificam a ação transgressiva como o direito a uma assinatura. (Teobaldo Tirreno, inédito)
+ENUNCIADO: Considerando-se o contexto, entende-se adequadamente o sentido de um segmento do texto em:
+A) o exemplo de aplicação do verbo não é neutro (1 parágrafo) = a exemplificação do dicionário não se compromete com a polêmica.
+B) uma manifestação artística de caráter transgressivo (2 parágrafo) = a pichação como expressão estética de uma insubordinação.
+C) para proclamarem sua existência como sujeitos (2 parágrafo) = a fim de ratificarem seus próprios privilégios.
+D) reverter a justificativa dos pichadores (2 parágrafo) = reduzir o argumento dos adversários.
+E) ação transgressiva como o direito a uma assinatura (3 parágrafo) = iniciativa tomada como interdição do individualismo.
+assunto: Vocabulário | tema_fino: sentido contextual | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Entre o público e o privado “Pichou o nome da gangue em parede de igreja.” Essa frase está no dicionário Houaiss para exemplificar o sentido do verbo pichar: “escrever, rabiscar (dizeres de qualquer espécie) em muros, paredes, fachadas de edifícios etc.”. Mas o exemplo de aplicação do verbo não é neutro: a diferença entre “nome da gangue” e “parede de igreja” parece sugerir a violência de um ato condenável, herético, pecaminoso, aplicado sobre o espaço do sagrado. Do ponto de vista dos pichadores, porém, sua ação é política, e corresponderia, ainda, a uma manifestação artística de caráter transgressivo. A pichação seria o direito de os anônimos marginalizados inscreverem sua marca pessoal no espaço público, para proclamarem sua existência como sujeitos. Já os adversários dos pichadores costumam ver nas pichações a obsessão pela sujeira atrevida, pelo prazer rudimentar de manchar o que é limpo. Os mais sofisticados chegam mesmo a reverter a justificativa dos pichadores: a pichação seria a manifestação de uma iniciativa privada dentro do espaço aberto ao público. A discussão está lançada. Não parece que estejamos próximos de ver terminada essa batalha pela distribuição e reconhecimento de direitos conflitantes. O espaço da cidade continua, assim, um campo de disputa entre os que detêm o direito de propriedade e os que justificam a ação transgressiva como o direito a uma assinatura. (Teobaldo Tirreno, inédito)
+ENUNCIADO: Está clara e correta a redação deste livre comentário sobre o texto:
+A) A justificativa dos pichadores e a dos que se opõem às pichações apoiam-se, ambas, em argumentos que esses dois grupos consideram plenamente sólidos.
+B) O autor do texto que examina o verbete pichar do dicionário, julga que este foi parcial ao se valer do exemplo que ilustra, o termo correspondente ao respectivo verbo.
+C) Muitos veem no ato de pichar não uma transgressão intencional, conquanto o seja, mas uma demonstração de incivilidade em cuja não se respeita o direito privado.
+D) Ao contrário do que insistem em afirmar os pichadores, seus adversários inclusive, julgam que o ato deles seria muito mais uma manifestação pessoal do que social.
+E) De fato, o espaço urbano é revelador de que o palco das cidades vem tornando-se cada vez mais uma disputa acerrada entre detentores de direitos controversos.
+assunto: Gramática | tema_fino: reescrita e correção | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Entre o público e o privado “Pichou o nome da gangue em parede de igreja.” Essa frase está no dicionário Houaiss para exemplificar o sentido do verbo pichar: “escrever, rabiscar (dizeres de qualquer espécie) em muros, paredes, fachadas de edifícios etc.”. Mas o exemplo de aplicação do verbo não é neutro: a diferença entre “nome da gangue” e “parede de igreja” parece sugerir a violência de um ato condenável, herético, pecaminoso, aplicado sobre o espaço do sagrado. Do ponto de vista dos pichadores, porém, sua ação é política, e corresponderia, ainda, a uma manifestação artística de caráter transgressivo. A pichação seria o direito de os anônimos marginalizados inscreverem sua marca pessoal no espaço público, para proclamarem sua existência como sujeitos. Já os adversários dos pichadores costumam ver nas pichações a obsessão pela sujeira atrevida, pelo prazer rudimentar de manchar o que é limpo. Os mais sofisticados chegam mesmo a reverter a justificativa dos pichadores: a pichação seria a manifestação de uma iniciativa privada dentro do espaço aberto ao público. A discussão está lançada. Não parece que estejamos próximos de ver terminada essa batalha pela distribuição e reconhecimento de direitos conflitantes. O espaço da cidade continua, assim, um campo de disputa entre os que detêm o direito de propriedade e os que justificam a ação transgressiva como o direito a uma assinatura. (Teobaldo Tirreno, inédito)
+ENUNCIADO: As normas de concordância verbal e a adequada articulação entre os tempos e os modos empregados estão consideradas na seguinte frase:
+A) Aqueles a quem ocorressem promover pichações pela cidade deverão, a cada iniciativa, considerar os legítimos direitos alheios.
+B) Estaremos longe de conciliar as razões dos moradores e as dos pichadores enquanto não viermos a discutir os direitos essenciais dos cidadãos.
+C) Alguns cidadãos interpretariam como afronta pessoal as inscrições que em seu muro caiado testemunha a iniciativa de pichadores.
+D) Não haveria por que julgar como ação transgressiva as pichações a que se dedicarem, com intenção artística, toda comunidade marginalizada.
+E) Manifestação artística e ação política estarão conjugadas em cada pichação que viesse a efetivar os marginalizados da cidade. @carla_gabola
+assunto: Gramática | tema_fino: concordância verbal e nominal | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Entre o público e o privado “Pichou o nome da gangue em parede de igreja.” Essa frase está no dicionário Houaiss para exemplificar o sentido do verbo pichar: “escrever, rabiscar (dizeres de qualquer espécie) em muros, paredes, fachadas de edifícios etc.”. Mas o exemplo de aplicação do verbo não é neutro: a diferença entre “nome da gangue” e “parede de igreja” parece sugerir a violência de um ato condenável, herético, pecaminoso, aplicado sobre o espaço do sagrado. Do ponto de vista dos pichadores, porém, sua ação é política, e corresponderia, ainda, a uma manifestação artística de caráter transgressivo. A pichação seria o direito de os anônimos marginalizados inscreverem sua marca pessoal no espaço público, para proclamarem sua existência como sujeitos. Já os adversários dos pichadores costumam ver nas pichações a obsessão pela sujeira atrevida, pelo prazer rudimentar de manchar o que é limpo. Os mais sofisticados chegam mesmo a reverter a justificativa dos pichadores: a pichação seria a manifestação de uma iniciativa privada dentro do espaço aberto ao público. A discussão está lançada. Não parece que estejamos próximos de ver terminada essa batalha pela distribuição e reconhecimento de direitos conflitantes. O espaço da cidade continua, assim, um campo de disputa entre os que detêm o direito de propriedade e os que justificam a ação transgressiva como o direito a uma assinatura. (Teobaldo Tirreno, inédito)
+ENUNCIADO: Está correto o emprego de ambos os elementos sublinhados na frase:
+A) O exemplo à que se prende o dicionarista para o uso do verbo pichar justifica o por quê do reparo que lhe faz o autor do texto.
+B) Os pichadores têm alegações nas quais muita gente escarnece, por considerar que eles não podem aspirar em uma condição de artistas.
+C) A polêmica cujos termos o texto analisa diz respeito às divergências entre concepções do que seja o exercício de determinados direitos.
+D) Os pichadores dizem que aqueles que lhes recriminam por abusarem do espaço público são os mesmos que nenhum respeito o dedicam.
+E) Os argumentos aos quais se servem os críticos dos pichadores não convencem a quem lhes examina com alguma isenção.
+assunto: Gramática | tema_fino: reescrita e correção | tipo_distrator: ABSOLUTO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Entre o público e o privado “Pichou o nome da gangue em parede de igreja.” Essa frase está no dicionário Houaiss para exemplificar o sentido do verbo pichar: “escrever, rabiscar (dizeres de qualquer espécie) em muros, paredes, fachadas de edifícios etc.”. Mas o exemplo de aplicação do verbo não é neutro: a diferença entre “nome da gangue” e “parede de igreja” parece sugerir a violência de um ato condenável, herético, pecaminoso, aplicado sobre o espaço do sagrado. Do ponto de vista dos pichadores, porém, sua ação é política, e corresponderia, ainda, a uma manifestação artística de caráter transgressivo. A pichação seria o direito de os anônimos marginalizados inscreverem sua marca pessoal no espaço público, para proclamarem sua existência como sujeitos. Já os adversários dos pichadores costumam ver nas pichações a obsessão pela sujeira atrevida, pelo prazer rudimentar de manchar o que é limpo. Os mais sofisticados chegam mesmo a reverter a justificativa dos pichadores: a pichação seria a manifestação de uma iniciativa privada dentro do espaço aberto ao público. A discussão está lançada. Não parece que estejamos próximos de ver terminada essa batalha pela distribuição e reconhecimento de direitos conflitantes. O espaço da cidade continua, assim, um campo de disputa entre os que detêm o direito de propriedade e os que justificam a ação transgressiva como o direito a uma assinatura. (Teobaldo Tirreno, inédito)
+ENUNCIADO: Uma nova, clara e correta redação da frase Não parece que estejamos próximos de ver terminada essa batalha poderia ser:
+A) Para ver terminada, essa batalha, não parece que já estejamos tão próximos.
+B) Não estamos próximos, ao que parece, de que seja vista essa batalha terminada.
+C) Nada faz crer que cheguemos a ver, proximamente, o arremate dessa batalha.
+D) Não nos parece que estamos aptos a ver quão próximo é o fim dessa batalha.
+E) Não estamos nada próximos, parece, de ver a que fim chegará essa batalha.
+assunto: Gramática | tema_fino: reescrita e correção | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Acaso e planejamento “Deus não joga dados com o Universo”, disse o físico Albert Einstein, para nos assegurar que existe um plano por trás de, literalmente, tudo, e que o comportamento da matéria é lógico e previsível. A física quântica depois revelou que a matéria é mais maluca do que Einstein pensava e que o acaso rege o Universo mais do que gostaríamos de imaginar. Mas fiquemos com a palavra do velho. Deus não é um jogador, o Universo não está aí para ele jogar contra a sorte e contra Ele mesmo. Já os semideuses que controlam o capital especulativo do planeta Terra jogam com economias inteiras e podem destruir países com um lance de dados, ou uma ordem dos seus computadores, em segundos. Às vezes eles têm uma cara e um temperamento, aparecem nos jornais e na TV, mas quase sempre são operadores anônimos, com um poder sobre nossas vidas que o Deus de Einstein morreria de inveja. (Adaptado de: VERISSIMO, Luis Fernando. O mundo é bárbaro. Rio de Janeiro: Objetiva, 2008, p. 139)
+ENUNCIADO: Atente para as seguintes afirmações: I. Ao afirmar que “Deus não joga dados com o Universo”, Einstein referia-se, segundo o autor do texto, à ação de eventos imprevisíveis que acabam determinando nosso futuro dentro do Universo. II. A frase Mas fiquemos com a palavra do velho propõe que aceitemos como fato o eventual comportamento caprichoso da matéria, sujeita às intervenções do acaso. III. No segundo parágrafo do texto, afirma-se que o poder pragmático dos especuladores do mercado financeiro é de fazer inveja até mesmo ao Deus referido na famosa frase de Einstein. Em relação ao texto, está correto o que se afirma APENAS em
+A) I.
+B) II.
+C) II e III.
+D) I e II.
+E) III.
+assunto: Interpretação de texto | tema_fino: Interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Acaso e planejamento “Deus não joga dados com o Universo”, disse o físico Albert Einstein, para nos assegurar que existe um plano por trás de, literalmente, tudo, e que o comportamento da matéria é lógico e previsível. A física quântica depois revelou que a matéria é mais maluca do que Einstein pensava e que o acaso rege o Universo mais do que gostaríamos de imaginar. Mas fiquemos com a palavra do velho. Deus não é um jogador, o Universo não está aí para ele jogar contra a sorte e contra Ele mesmo. Já os semideuses que controlam o capital especulativo do planeta Terra jogam com economias inteiras e podem destruir países com um lance de dados, ou uma ordem dos seus computadores, em segundos. Às vezes eles têm uma cara e um temperamento, aparecem nos jornais e na TV, mas quase sempre são operadores anônimos, com um poder sobre nossas vidas que o Deus de Einstein morreria de inveja. (Adaptado de: VERISSIMO, Luis Fernando. O mundo é bárbaro. Rio de Janeiro: Objetiva, 2008, p. 139)
+ENUNCIADO: A tese resumida na frase a matéria é mais maluca do que Einstein pensava tem sua sustentação na frase
+A) existe um plano por trás de, literalmente, tudo.
+B) o acaso rege o Universo mais do que gostaríamos de imaginar.
+C) Deus não é um jogador.
+D) o Universo não está aí para ele jogar contra a sorte.
+E) controlam o capital especulativo do planeta Terra.
+assunto: Interpretação de texto | tema_fino: tese e argumentação | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Acaso e planejamento “Deus não joga dados com o Universo”, disse o físico Albert Einstein, para nos assegurar que existe um plano por trás de, literalmente, tudo, e que o comportamento da matéria é lógico e previsível. A física quântica depois revelou que a matéria é mais maluca do que Einstein pensava e que o acaso rege o Universo mais do que gostaríamos de imaginar. Mas fiquemos com a palavra do velho. Deus não é um jogador, o Universo não está aí para ele jogar contra a sorte e contra Ele mesmo. Já os semideuses que controlam o capital especulativo do planeta Terra jogam com economias inteiras e podem destruir países com um lance de dados, ou uma ordem dos seus computadores, em segundos. Às vezes eles têm uma cara e um temperamento, aparecem nos jornais e na TV, mas quase sempre são operadores anônimos, com um poder sobre nossas vidas que o Deus de Einstein morreria de inveja. (Adaptado de: VERISSIMO, Luis Fernando. O mundo é bárbaro. Rio de Janeiro: Objetiva, 2008, p. 139)
+ENUNCIADO: O verbo indicado entre parênteses deverá flexionar-se de modo a concordar com o termo sublinhado na frase:
+A) Não (dever) caber aos especuladores do mercado financeiro o controle de economias inteiras.
+B) É abusivo o controle que (exercer) sobre países inteiros uma arrogante iniciativa do capital especulativo.
+C) Uma simples ordem dos computadores, caprichosamente, (poder) exercer o controle da vida econômica de um país.
+D) Não (haver) de subordinar-se às leis do acaso, segundo Einstein, o planejamento que rege os comportamentos da matéria.
+E) Há economias inteiras que se (destruir) pela intervenção dos semideuses do mercado especulativo.
+assunto: Gramática | tema_fino: verbo e flexão | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Acaso e planejamento “Deus não joga dados com o Universo”, disse o físico Albert Einstein, para nos assegurar que existe um plano por trás de, literalmente, tudo, e que o comportamento da matéria é lógico e previsível. A física quântica depois revelou que a matéria é mais maluca do que Einstein pensava e que o acaso rege o Universo mais do que gostaríamos de imaginar. Mas fiquemos com a palavra do velho. Deus não é um jogador, o Universo não está aí para ele jogar contra a sorte e contra Ele mesmo. Já os semideuses que controlam o capital especulativo do planeta Terra jogam com economias inteiras e podem destruir países com um lance de dados, ou uma ordem dos seus computadores, em segundos. Às vezes eles têm uma cara e um temperamento, aparecem nos jornais e na TV, mas quase sempre são operadores anônimos, com um poder sobre nossas vidas que o Deus de Einstein morreria de inveja. (Adaptado de: VERISSIMO, Luis Fernando. O mundo é bárbaro. Rio de Janeiro: Objetiva, 2008, p. 139)
+ENUNCIADO: Na frase quase sempre são operadores anônimos, com um poder sobre nossas vidas que o Deus de Einstein morreria de inveja, o segmento sublinhado pode ser substituído, sem prejuízo para a correção, a clareza e a coerência, por:
+A) um tal poder sobre nós que faria morrer de inveja o Deus de Einstein.
+B) um poder tal sobre o destino que matasse o Deus de Einstein de inveja.
+C) um tamanho poder sobre a vida que faria mortal inveja no Deus de Einstein.
+D) um poder mortal sobre nós, mais alto e invejável que o do Deus de Einstein.
+E) um poder maior sobre nós, de inveja mortal até para o Deus de Einstein.
+assunto: Gramática | tema_fino: semântica | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Raciocínio Lógico-Matemático | gabarito: D | anulada: false
+ENUNCIADO: Na sequência (100.000; 90.000; 81.000; 72.900; ...), o segundo termo não inteiro é o que está na posição
+A) 6.
+B) 5.
+C) 7.
+D) 8.
+E) 9.
+assunto: Sequências e padrões | tema_fino: Sequências e padrões | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Raciocínio Lógico-Matemático | gabarito: D | anulada: false
+ENUNCIADO: Considere a afirmação abaixo. Se contratei um empréstimo com juros maiores do que antes, então pagarei um montante maior. A afirmação que corresponde à negação lógica desta é
+A) Se não paguei um montante maior, então não contratei um empréstimo com juros maiores.
+B) Contratei um empréstimo com juros maiores do que antes ou pagarei um montante maior.
+C) Se contratei um empréstimo com juros menores do que antes, então pagarei um montante maior.
+D) Contratei um empréstimo com juros maiores do que antes e não pagarei um montante maior.
+E) Não contratei um empréstimo com juros maiores do que antes ou não pagarei um montante maior.
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Raciocínio Lógico-Matemático | gabarito: E | anulada: false
+ENUNCIADO: Uma motocicleta foi vendida por R$ 18.500,00, com lucro de 8% sobre a venda. O custo desta motocicleta foi de
+A) R$ 16.480,00.
+B) R$ 17.340,00.
+C) R$ 18.010,00.
+D) R$ 16.760,00.
+E) R$ 17.020,00. 4 @carla_gabola
+assunto: Porcentagem | tema_fino: Porcentagem | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Raciocínio Lógico-Matemático | gabarito: A | anulada: false
+ENUNCIADO: Em um programa de ampliação do acervo das bibliotecas públicas de um município, foram comprados R$ 960,00 de livros ao custo unitário de R$ 24,00 e, com o dobro desse dinheiro, foram comprados livros ao custo unitário de R$ 16,00. O custo médio unitário dos livros comprados nesse programa foi igual a
+A) R$ 18,00.
+B) R$ 20,00.
+C) R$ 22,00.
+D) R$ 21,00.
+E) R$ 17,00.
+assunto: Matemática | tema_fino: raciocínio quantitativo | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Raciocínio Lógico-Matemático | gabarito: E | anulada: false
+ENUNCIADO: Em um caminho há 21 caixas dispostas em uma linha reta. Cada caixa está a 10 metros de distância da caixa seguinte. Partindo de uma caixa em um dos extremos dessa linha reta, Roberto tem a tarefa de levar todas as caixas até a posição em que está a caixa do meio. Se Roberto transportar apenas uma caixa de cada vez, e evitar percursos desnecessários, a distância percorrida por ele ao concluir a tarefa, em metros, será igual a
+A) 2.200.
+B) 1.900.
+C) 1.800.
+D) 2.000.
+E) 2.100.
+assunto: Geometria e medidas | tema_fino: Geometria e medidas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Matemática Financeira | gabarito: B | anulada: false
+ENUNCIADO: João emprestou a quantia de R$ 23.500,00 a seu filho Roberto. Trataram que Roberto pagaria juros simples de 4% ao ano. Roberto pagou esse empréstimo para seu pai após 3 anos. O valor total dos juros pagos por Roberto foi
+A) R$ 3.410,00.
+B) R$ 2.820,00.
+C) R$ 2.640,00.
+D) R$ 3.120,00.
+E) R$ 1.880,00.
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Matemática Financeira | gabarito: C | anulada: false
+ENUNCIADO: O montante de um empréstimo de 4 anos da quantia de R$ 20.000,00, do qual se cobram juros compostos de 10% ao ano, será igual a
+A) R$ 26.000,00.
+B) R$ 28.645,00.
+C) R$ 29.282,00.
+D) R$ 30.168,00.
+E) R$ 28.086,00.
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Matemática Financeira | gabarito: E | anulada: false
+ENUNCIADO: Um empréstimo foi contratado com uma taxa nominal de juros de 6% ao trimestre e com capitalização mensal. A taxa efetiva desse empréstimo é igual a
+A) 6,2302%.
+B) 6,3014%.
+C) 6,1385%.
+D) 6,2463%.
+E) 6,1208%.
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Matemática Financeira | gabarito: C | anulada: false
+ENUNCIADO: Um empréstimo com juros compostos de 1,2% ao mês corresponde a uma taxa anual de
+A) (1,1212 − 1) × 100% .
+B) (1,10212 − 1) × 100% .
+C) (1,01212 − 1) × 100% .
+D) (1,001212 − 1) × 100% .
+E) (1,100212 − 1) × 100%
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Matemática Financeira | gabarito: A | anulada: false
+ENUNCIADO: A quantia de R$ 41.212,04 é o montante da aplicação de R$ 40.000,00, durante 3 meses, à uma taxa mensal de
+A) 1,0%.
+B) 0,9%.
+C) 0,8%.
+D) 1,1%.
+E) 1,2%.
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Considerando as ideias de supremacia constitucional e de controle de constitucionalidade das leis em face da Constituição, pode-se afirmar que o direito constitucional brasileiro
+A) acolhe ambas, mas permite que o controle de constitucionalidade de leis seja exercido apenas pelos Poderes Legislativo e Executivo, e não pelo Poder Judiciário, em razão do princípio democrático.
+B) acolhe ambas, mas apenas admite o controle de constitucionalidade de leis pelo Poder Judiciário desde que também seja exercido pelo poder Executivo através do veto.
+C) acolhe a ideia de supremacia constitucional, mas não permite o controle de constitucionalidade das leis.
+D) não acolhe ambas ideias, uma vez que vigem os princípios da legalidade e da supremacia da lei.
+E) acolhe ambas ideias, permitindo que o Poder Judiciário deixe de aplicar a lei inconstitucional.
+assunto: Direito Constitucional | tema_fino: controle de constitucionalidade | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: As normas constitucionais a respeito da organização do Estado brasileiro prescrevem que
+A) os Municípios não são dotados de autonomia, uma vez que a Constituição Federal não lhes garante o poder de dar-se uma Constituição própria.
+B) os Municípios não são dotados de autonomia, uma vez que não possuem Poder Judiciário, mas apenas Poder Legislativo e Poder Executivo.
+C) os Municípios são dotados de autonomia, mas as Câmaras de Vereadores devem limitar-se a regulamentar as leis federais e estaduais para a sua fiel execução.
+D) a União, os Estados e os Municípios são autônomos, mas não o Distrito Federal, que tem a natureza de autarquia federal.
+E) os Estados-membros são dotados de autonomia, tendo a Constituição Federal assegurado-lhes, inclusive, o exercício de competências legislativas exclusivas.
+assunto: Direito Constitucional | tema_fino: organização do Estado | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Um deputado estadual propôs projeto de lei instituindo regime de previdência complementar aos servidores titulares de cargos públicos estaduais efetivos, por intermédio de entidade fechada de previdência complementar, de natureza pública, que ofereceria aos participantes planos de benefícios somente na modalidade de contribuição definida. O mesmo projeto ainda alterou as normas do regime oficial de previdência obrigatória e fixou limite máximo para o pagamento de aposentadoria a servidores titulares de cargos públicos estaduais efetivos e para o pagamento de pensão a seus dependentes. A propositura determinou que o referido limite, que se aplicaria imediatamente a todos os servidores efetivos, inclusive àqueles titulares de cargos públicos anteriormente à aprovação da Lei, seria o valor máximo estabelecido para os benefícios do regime geral da previdência social. Nesse contexto, à luz da Constituição Federal, considere: I. O projeto de lei não poderia ter sido proposto por deputado estadual, uma vez que a matéria é de iniciativa exclusiva do Poder Executivo. II. É juridicamente admissível a instituição do limite previsto no projeto para pagamento de benefícios pelo regime obrigatório de previdência oficial e sua aplicação compulsória a todos os titulares de cargos públicos efetivos. III. É juridicamente inadmissível a instituição do regime de previdência complementar através de entidade de natureza pública, uma vez que a Constituição Federal prescreve a instituição por intermédio de natureza privada. Está correto o que se afirma em
+A) III, apenas.
+B) I, apenas.
+C) II e III, apenas.
+D) I e II, apenas.
+E) I, II e III.
+assunto: Direito Constitucional | tema_fino: poderes | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: Por força das normas constitucionais a respeito da estabilidade dos servidores públicos, o servidor público titular de
+A) cargo público em comissão, após três anos de efetivo exercício, apenas poderá perder o cargo (I) em razão de sentença judicial transitada em julgado, (II) mediante processo administrativo em que lhe seja assegurada ampla defesa e (III) mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.
+B) cargo público de provimento efetivo em virtude de concurso público, após três anos de sua posse, apenas poderá perder o cargo (I) em razão de sentença judicial transitada em julgado, (II) mediante processo administrativo em que lhe seja assegurada ampla defesa e (III) mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.
+C) cargo público de provimento efetivo em virtude de concurso público, que já tenha adquirido estabilidade após três anos de efetivo exercício, poderá ser posto em disponibilidade com remuneração proporcional ao tempo de serviço, caso seu cargo seja extinto ou declarada sua desnecessidade.
+D) cargo público de provimento efetivo em virtude de concurso publico, após três anos de efetivo exercício, pode ser exonerado, sem remuneração proporcional ao tempo de serviço, caso o respectivo cargo seja extinto ou declarado desnecessário.
+E) emprego público em virtude de concurso público deve, como condição para adquirir estabilidade após dois anos de efetivo exercício, ser submetido à avaliação especial de desempenho por comissão instituída para essa finalidade.
+assunto: Direito Constitucional | tema_fino: processo legislativo | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: Um deputado federal apresentou projeto de lei dispondo sobre aumento da remuneração de servidores públicos vinculados ao Poder Executivo. Aprovada a proposta, o projeto de lei foi encaminhado ao Presidente da República que, no entanto, expressou sua negativa em sancioná-lo, vetando o projeto por motivo de inconstitucionalidade da iniciativa legislativa. O Presidente do Congresso Nacional, ao ser comunicado do veto presidencial, rejeitou-o e promulgou a Lei. Nessa situação e considerando as disposições da Constituição Federal: I. O projeto de lei não poderia ter sido apresentado por deputado federal, uma vez que trata de matéria de iniciativa exclusiva do Presidente da República. II. O Presidente da República não poderia vetar o projeto de lei por motivo de inconstitucionalidade, uma vez que apenas o Poder Judiciário pode apreciar a inconstitucionalidade das leis. III. O Presidente do Congresso Nacional agiu de acordo com o direito ao rejeitar o veto presidencial e promulgar a lei aprovada pelo Poder Legislativo. Está correto o que se afirma APENAS em
+A) II e III.
+B) III.
+C) I e III.
+D) I.
+E) I e II.
+assunto: Direito Constitucional | tema_fino: controle de constitucionalidade | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,141 @@
+LOTE lote-55 — Maranhão 2º edital (FCC) — Analista Previdenciário – Economia
+15 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "MANAUSPREV"; cargo "Analista Previdenciário – Economia"; ano e concurso_ano 2021; esfera Municipal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+ATENÇÃO: este lote inclui 12 questões COMPLEMENTARES (Q49, Q50, Q51, Q52, Q53, Q54, Q55, Q56, Q57, Q58, Q59, Q60): MANAUSPREV Economia Q49-60, que não constavam na classificação do funil (corpus 1.058). Texto extraído do allq; gabarito conferido no gabarito oficial (Tipo 1, 12/12); classificação feita na montagem dos lotes.
+Gabaritos em ordem: D, C, B, C, D, D, E, E, B, D, C, C, A, E, C
+
+
+Q46 | Noções de Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: Brasileiro naturalizado, de 31 anos de idade, pretende concorrer a um cargo eletivo para exercício de mandato em órgãos do Poder Executivo ou Legislativo nas esferas federal ou estadual. Considerados esses elementos à luz da Constituição Federal, o interessado está apto a concorrer
+A) ao cargo de Vice-Presidente da República, mas não poderá concorrer ao cargo de Presidente da República.
+B) a todos os cargos do Poder Legislativo, mas, se eleito, não poderá concorrer aos cargos de Presidente da Câmara dos Deputados e de Presidente do Senado Federal.
+C) ao cargo de Governador, Vice-Governador e Senador.
+D) ao cargo de Governador, Deputado Estadual e Deputado Federal, mas, se eleito, não poderá concorrer ao cargo de Presidente da Câmara dos Deputados.
+E) a todos os cargos eletivos para exercício de mandato nas esferas estadual e federal.
+assunto: Direito Constitucional | tema_fino: poderes | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Noções de Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: Em relação às ações que se destinam a tutelar os direitos fundamentais, a Constituição Federal prevê que
+A) não é admitida a ação privada nos crimes de ação pública.
+B) o habeas data é a ação cabível para assegurar o conhecimento de informações relativas ao impetrante, mas não para a retificação de dados, que demanda processo sigiloso.
+C) o mandado de segurança coletivo pode ser impetrado por partido político, desde que tenha representação no Congresso Nacional.
+D) o mandado de injunção será concedido sempre que norma regulamentadora de dispositivo constitucional tornar inviável as prerrogativas inerentes à nacionalidade.
+E) apenas o Ministério Público e a Defensoria Pública são partes legítimas para a propositura de ação popular.
+assunto: Direito Constitucional | tema_fino: direitos e garantias fundamentais | tipo_distrator: ABSOLUTO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Noções de Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Considere as seguintes afirmações sobre o regime constitucional de Administração e servidores públicos: I. É garantido ao servidor público civil, o direito à livre associação sindical. II. A investidura em todo e qualquer cargo ou emprego público depende de aprovação prévia em concurso público. III. A lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão. IV. Os cargos, empregos e funções públicas são acessíveis somente a brasileiros natos e naturalizados e desde que preencham os requisitos estabelecidos em lei. À luz da Constituição Federal está correto o que se afirma APENAS em
+A) II e III.
+B) I e III.
+C) II e IV.
+D) I, II e IV.
+E) I, III e IV.
+assunto: Direito Constitucional | tema_fino: princípios da Administração Pública (art. 37) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: Os elementos dos atos administrativos identificam-se com os elementos do contrato administrativo no que se refere
+A) ao motivo, que consiste no pressuposto fático para a formalização do ato ou celebração do negócio jurídico, devendo sempre ser expresso e manifestado por escrito.
+B) à finalidade, que deve constar expressamente da legislação que fundamenta a prática do ato ou a celebração do contrato, inclusive para fins de anulação ou sustação pelos órgãos de controle.
+C) à competência do sujeito que representa a Administração pública, ainda que eventual vício possa ser sanável, nesse aspecto, em determinados casos.
+D) ao objeto, considerando que tanto o ato administrativo, quanto o contrato administrativo, devem ser formalizados e exteriorizados de forma vinculada ao que constar na legislação que autorizou sua edição ou formalização.
+E) à motivação, considerando que nenhum dos dois negócios jurídicos poderia ser celebrado sem expressa exposição acerca dos motivos e fundamentos para tanto.
+assunto: Atos administrativos | tema_fino: elementos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: A demonstração de lesão ao erário, com efetiva comprovação de desvio ou apropriação de recursos, é imprescindível para
+A) tipificação das modalidades de ato de improbidade, prescindindo-se, no entanto, da demonstração de culpa.
+B) imposição de penalidade a servidor, pela tipificação de infração disciplinar que também configure ato de improbidade.
+C) configuração das modalidades dolosas e culposas de ato de improbidade, aliada à demonstração de ofensa aos princípios da Administração pública.
+D) tipificação da modalidade de ato de improbidade de mesmo nome, que autoriza a aplicação de pena de perda dos valores acrescidos ilicitamente ao patrimônio do agente público responsável.
+E) presunção de culpa do servidor pela infração disciplinar homônima, ensejando, ademais, agravamento da pena.
+assunto: Improbidade administrativa | tema_fino: lesão ao erário | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: A Nova Lei de Licitações e Contratos, Lei federal n 14.133/2021 estabelece que
+A) a vedação ao sigilo do procedimento de licitação é obrigatória, sendo todos os atos praticados essencialmente públicos, salvo decisão judicial.
+B) o autor do projeto básico poderá participar da licitação para a contratação da respectiva obra, sob qualquer modalidade.
+C) os profissionais organizados sob a forma de cooperativa, qualquer que seja a natureza ou o regime de funcionamento ou de distribuição de receitas, poderão participar de procedimentos de licitação por ela regidos.
+D) a fase preparatória ou de planejamento da licitação demanda, além da necessidade de motivação da contratação, análise dos riscos que eventualmente possam comprometer o sucesso do certame.
+E) a aquisição de artigos de luxo somente pode ser feita nas hipóteses em que o cronograma de entrega seja mais eficiente que no caso de artigos comuns.
+assunto: Licitações | tema_fino: Lei nº 14.133/2021 | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: O processo administrativo regido pela Lei Federal n 9.784/1999
+A) sujeita-se ao princípio da inércia, não podendo ser instaurado de ofício.
+B) não admite a participação de terceiros interessados, considerando o caráter sigiloso decorrente das inafastáveis operações de tratamento de dados envolvidas.
+C) não admite delegação de competência de qualquer natureza, considerando que todas as matérias são sujeitas à competência exclusiva.
+D) admite que as provas ilícitas sejam sanadas, excepcionalmente, quando se prestarem à busca da verdade real.
+E) permite que o interessado apresente documentos mesmo após o encerramento da fase instrutória, se antes de proferida a decisão.
+assunto: Processo administrativo | tema_fino: Lei nº 9.784/1999 | tipo_distrator: INVERSAO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: E | anulada: false
+ENUNCIADO: Ulisses é analista do Poder Judiciário e Afrodite é professora de ensino superior lecionando em Universidade Federal de Administração, sendo ambos servidores públicos da União vinculados ao Regime Próprio da Previdência Social, e estão requerendo o direito à aposentadoria. Nesse caso, conforme regras contidas na Constituição Federal, Ulisses e Afrodite, respectivamente, devem contar com
+A) 70 e 65 anos de idade.
+B) 70 e 55 anos de idade.
+C) 65 e 57 anos de idade.
+D) 62 e 57 anos de idade.
+E) 65 e 62 anos de idade.
+assunto: Aposentadoria | tema_fino: idade mínima | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: B | anulada: false
+ENUNCIADO: Conforme regras previstas na Constituição Federal, o Regime de Previdência Complementar dos servidores públicos ocupantes de cargo efetivo
+A) oferecerá plano de benefícios nas modalidades de contribuição definida e variável.
+B) será instituído na União, nos Estados, no Distrito Federal e nos Municípios, por lei de iniciativa do respectivo Poder Executivo.
+C) será efetivado apenas por entidade aberta de previdência complementar.
+D) somente será efetivado por intermédio de entidade fechada de previdência complementar, de natureza pública.
+E) poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar, desvinculada da prévia e expressa opção do servidor.
+assunto: Previdência complementar | tema_fino: Constituição Federal | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: D | anulada: false
+ENUNCIADO: Nos termos da Lei n 9.717/1998, a contribuição da União, dos Estados, do Distrito Federal e dos Municípios, incluídas suas autarquias e fundações, aos regimes próprios de previdência social a que estejam vinculados seus servidores,
+A) não poderá ser inferior ao valor da metade da contribuição do segurado.
+B) não poderá exceder, a qualquer título, dois terços da contribuição do segurado.
+C) poderá exceder, quando houver déficit orçamentário comprovado, até o dobro da contribuição do segurado.
+D) não poderá ser inferior ao valor da contribuição do servidor ativo.
+E) não poderá ser superior ao triplo da contribuição do servidor ativo.
+assunto: Custeio | tema_fino: contribuição do ente | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: C | anulada: false
+ENUNCIADO: Conforme normas constitucionais, alteradas pela Emenda Constitucional n 103/2019,
+A) o regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, com contribuição exclusiva do respectivo ente federativo e de servidores ativos, observados critérios que preservem o equilíbrio financeiro e atuarial.
+B) o servidor público da Administração direta no exercício de mandato eletivo, que for segurado de regime próprio de previdência social, não permanecerá filiado a esse regime no ente federativo de origem, devendo migrar para o regime geral.
+C) é vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes sem previsão legal que extinga regime próprio de previdência social.
+D) poderão ser estabelecidos, por lei ordinária do ente federativo, idade e tempo de contribuição diferenciados para aposentadoria de servidores públicos em atividades exercidas com exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, sendo permitida a caracterização por categoria profissional ou ocupação.
+E) aplicam-se as regras contidas no artigo 40 da Constituição Federal para o Regime Próprio de Previdência Social da União, não cabendo qualquer requisito ou critério fixado para o Regime Geral de Previdência Social. Legislação Municipal
+assunto: Reforma da Previdência | tema_fino: EC nº 103/2019 | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: C | anulada: false
+ENUNCIADO: Conforme previsto na Lei Municipal n 870/2005 e suas alterações, o Regime Próprio de Previdência Social (RPPS) do Município de Manaus/AM, visa dar cobertura aos riscos a que estão sujeitos os beneficiários e compreende um conjunto de benefícios que atendam, dentre outras, à seguinte finalidade:
+A) Proteção à criança e ao adolescente.
+B) Cuidados com a maternidade.
+C) Aposentadoria compulsória.
+D) Auxílio-reclusão.
+E) Acidente em serviço.
+assunto: RPPS Manaus | tema_fino: benefícios | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: A | anulada: false
+ENUNCIADO: Nos termos da lei municipal que reestrutura o Regime Próprio de Previdência Social do Município de Manaus/AM, são beneficiários do regime, na condição de dependente do segurado:
+A) o companheiro, enquanto perdurar a união estável.
+B) o cônjuge, até o prazo de dois anos após a dissolução do casamento.
+C) os filhos desde que menores de dezoito anos, não emancipados de qualquer condição.
+D) o irmão ainda que emancipado, de qualquer condição, menor de dezoito anos.
+E) os avós inválidos, desde que a invalidez seja pré-existente ao óbito do segurado.
+assunto: RPPS Manaus | tema_fino: dependentes | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Direito Previdenciário e Legislação Previdenciária Estadual | gabarito: E | anulada: false
+ENUNCIADO: Sobre a estrutura organizacional da Manaus Previdência (MANAUSPREV), a legislação municipal dispõe:
+A) A MANAUSPREV é uma autarquia integrante da Administração Pública Municipal Indireta, dotada de personalidade jurídica de direito privado.
+B) O Conselho Municipal de Previdência é órgão colegiado consultivo, integrado por nove conselheiros titulares e respectivos suplentes.
+C) O Conselho Diretor é composto por Diretor-Presidente, Diretor de Administração e Finanças e Diretor de Previdência que serão nomeados pela Câmara Municipal para mandato de dois anos, sujeito a uma recondução.
+D) A indicação do Superintendente de Investimentos será efetuada pelo Prefeito Municipal e aprovada pelo Conselho Diretor, sendo nomeado para mandato de dois anos, admitida a recondução.
+E) O Quadro de Pessoal da MANAUSPREV é composto por cargos públicos, para provimento em caráter efetivo, por meio de concurso público de provas ou de provas e títulos, e em comissão, de livre nomeação e exoneração.
+assunto: MANAUSPREV | tema_fino: estrutura organizacional | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: Servidor público do Município de Manaus que praticar conduta reprovável, por ação ou omissão, e em desconformidade com dever jurídico a ele imposto,
+A) deverá responder a processo judicial, perdendo o cargo na hipótese de ser considerado culpado por crime contra Administração, hipótese em que a Administração pública está obstada de apurar os mesmos fatos.
+B) poderá responder a processo administrativo disciplinar, cuja instauração é ato de competência exclusiva do Chefe do Executivo.
+C) deverá responder a processo administrativo disciplinar, sendo competente para aplicar a pena de demissão, em tese cabível, o Prefeito Municipal.
+D) poderá responder a processo judicial, independentemente da natureza da infração cometida, em razão do controle judicial exercido sobre os atos da Administração.
+E) deverá responder a processo administrativo disciplinar, sendo competente para aplicar a pena de demissão, em tese cabível, todas as autoridades administrativas em relação a seus subordinados.
+assunto: Processo administrativo disciplinar | tema_fino: demissão | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,77 @@
+LOTE lote-32 — Maranhão 2º edital (FCC) — Analista Ambiental – Engenheiro Agrônomo
+8 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Engenheiro Agrônomo"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: E, C, C, D, B, C, D, E
+
+
+Q46 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: O Fósforo é absorvido principalmente como H2PO4. É absorvido como aniônio complexo, tal qual o nitrogênio dos nitratos e o enxofre dos sulfatos. Porém, ao contrário desses dois últimos, o fósforo do fosfato não sofre redução na célula, pois
+A) é incorporado na amilase como metal.
+B) é responsável pelo transporte interno de água e abertura de estômatos.
+C) é incorporado na parede celular, fazendo parte da celulose.
+D) faz parte da clorofila, no centro do anel de porfirina.
+E) é incorporado no trifosfato de adenosina.
+assunto: Fisiologia vegetal | tema_fino: fotossíntese | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q47 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Os terraços podem ser classificados quanto à função que exercem, à largura da base ou faixa de terra movimentada, ao processo de construção, à forma do perfil do terreno e ao alinhamento. Sobre os terraços, é correto afirmar:
+A) Os de escoamento são construídos sobre linhas marcadas em nível.
+B) Os de retenção ou infiltração são construídos sobre linhas marcadas em desnível.
+C) Quanto à função, podem ser de retenção ou infiltração (em nível) ou de escoamento (em gradiente).
+D) Os principais fatores que determinam a locação deles é a mecanização, espaçamento e bitola de trator.
+E) Devem começar a ser construídos sempre a partir da parte baixa do terreno.
+assunto: Agronomia | tema_fino: tema específico | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q48 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: O Sistema de Plantio Direto − SPD é uma tecnologia conservacionista que teve grande desenvolvimento a partir da década de 1990 no Brasil e já se encontra bastante difundida entre os agricultores, dispondo-se, atualmente, de sistemas adaptados a diferentes regiões e aos diferentes níveis tecnológicos. Nessa técnica
+A) conservacionista nunca se utiliza inseticidas nem herbicidas.
+B) de cultivo conservacionista o plantio é efetuado sempre com preparo convencional mas sem gradagem.
+C) é necessário manter o solo sempre coberto por plantas em desenvolvimento e por resíduos vegetais.
+D) os restos vegetais devem ser eliminados ou removidos para a semeadora colocar a semente mais profundamente.
+E) não há exigência de treinamento de mão de obra e nem equipamentos especializados, uma vez que não se realiza as operações de aração e gradagem.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q49 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Os ciclos de cultivo das plantas podem ser anual, bianual ou perene. É planta de cultivo perene:
+A) melão.
+B) pepino.
+C) alface.
+D) aspargo.
+E) feijão.
+assunto: Agronomia | tema_fino: tema específico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A figura abaixo representa o desenho esquemático da distribuição diamétrica em uma parcela amostral de um experimento com Hevea brasiliensis. (Floresta e Ambiente. 2013; 20(1):70-79) A exposição de partes dessa parcela a alguns fatores ambientais externos causa alterações na dinâmica estrutural dessa população, como aumento da densidade de plantas e incremento diamétrico. A influência desses fatores sobre o crescimento da floresta é denominado de
+A) distribuição balanceada.
+B) efeito de borda.
+C) impedimento edafo-climático.
+D) efeito sanfona.
+E) efeito pepita.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Em condições de viveiros de mudas, depois de germinadas nas sementeiras as mudas são transferidas, por meio de repicagem, para os recipientes definitivos (sacos plásticos, tubetes, vasos ou outros), onde irão se desenvolver no viveiro. Esse tipo de operação é recomendado para espécies
+A) onde haja necessidade de quebra de dormência.
+B) de altas taxas de germinação e rápido crescimento.
+C) com germinação baixa e irregular.
+D) com sementes aladas.
+E) de características fisiológicas C4.
+assunto: Ecologia | tema_fino: Ecologia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Materiais geológicos encontrados na crosta terrestre − rochas e solos − apresentam a capacidade de armazenar e transmitir volumes significativos de águas subterrâneas passíveis de serem explotados para uso na agricultura, processos industriais e, consumo humano. Estes reservatórios naturais são denominados de
+A) poços tubulares.
+B) aquicludes.
+C) aquifugos.
+D) aquíferos.
+E) zona vadosa.
+assunto: Solos e resíduos | tema_fino: Solos e resíduos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: A classe Insecta é considerada como a mais evoluída do Filo Arthropoda. A classificação em ordens é importante para o manejo e controle dos insetos. É correta a associação inseto − ordem, respectivamente:
+A) Mariposas Diptera.
+B) Barata doméstica Isoptera.
+C) Formigas Hemiptera.
+D) Percevejos Lepidoptera.
+E) Cupins Isoptera.
+assunto: Poda e fisiologia vegetal | tema_fino: Poda e fisiologia vegetal | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

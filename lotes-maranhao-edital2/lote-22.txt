@@ -1,0 +1,95 @@
+LOTE lote-22 — Maranhão 2º edital (FCC) — Agente Estadual de Trânsito
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "DETRAN-SP"; cargo "Agente Estadual de Trânsito"; ano e concurso_ano 2019; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: C, D, B, A, C, D, D, C, E, A
+
+
+Q51 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Quando o veículo estiver em movimento, deve-se manter o farol baixo aceso durante o dia, nas rodovias, considerando que: I. As cores e as formas dos veículos modernos contribuem para mascará-los no meio ambiente, dificultando a sua visualização a uma distância efetivamente segura para qualquer ação preventiva, mesmo em condições de boa luminosidade. II. O sistema de iluminação é elemento integrante da segurança ativa dos veículos. III. A velocidade das estradas é superior à das vias urbanas. Está correto o que consta de
+A) II, apenas.
+B) III, apenas.
+C) I e II, apenas.
+D) I e III, apenas.
+E) I, II e III.
+assunto: CTB | tema_fino: velocidade máxima | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: Durante a realização do curso teórico-técnico de formação para habilitação de condutores de veículos automotores, na estrutura curricular de direção defensiva para veículos de duas ou mais rodas, deve-se ministrar o conteúdo relativo
+A) à responsabilidade com a manutenção do veículo.
+B) à verificação das condições gerais da vítima.
+C) à manutenção preventiva do automóvel e da motocicleta, para preservação do meio ambiente.
+D) à abordagem teórica da condução de motocicletas com passageiro e ou cargas.
+E) às alternativas de solução para eventualidades mais comuns.
+assunto: CTB | tema_fino: habilitação e categorias da CNH | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Legislação de Trânsito | gabarito: B | anulada: false
+ENUNCIADO: A pessoa jurídica de direito público ou privado, habilitada para o exercício da atividade de vistoria de identificação veicular, sujeitar-se-á à sanção de advertência por escrito quando
+A) deixar de exigir do cliente a apresentação de documentos obrigatórios previstos na legislação de trânsito.
+B) apresentar, culposamente, informações não verdadeiras às autoridades de trânsito e ao DENATRAN.
+C) emitir laudo de vistoria de identificação veicular em desacordo com o respectivo regulamento técnico.
+D) realizar vistoria de identificação veicular em desacordo com o respectivo regulamento técnico.
+E) emitir laudos assinados por profissional não habilitado.
+assunto: CTB | tema_fino: órgãos executivos de trânsito (DENATRAN/SENATRAN) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: Para que um condutor possa voltar a dirigir, quando condenado por delito de trânsito, deverá ser submetido (e aprovado), entre outros, no exame
+A) de direção veicular, realizado na via pública, em veículo da categoria para a qual estiver habilitado.
+B) de noções de primeiros socorros.
+C) de reciclagem.
+D) oral, sobre legislação de trânsito.
+E) de saúde cognitiva.
+assunto: CTB | tema_fino: delitos de trânsito (reabilitação do condutor) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Quanto ao transporte de cargas ou de bicicletas, nos veículos classificados nas espécies automóvel, caminhonete, camioneta e utilitário, considere: I. A carga ou a bicicleta deverá estar acondicionada e afixada de modo que não exceda a largura máxima do veículo. II. Será admitido o transporte eventual de carga indivisível, desde que o balanço traseiro não exceda 40% do valor da distância entre os dois eixos do veículo. III. A carga, já considerada a altura do bagageiro ou do suporte, deverá ter altura máxima de 50 centímetros, e suas dimensões não devem ultrapassar o comprimento da carroçaria e a largura da parte superior da carroçaria. IV. Será admitida a circulação do veículo com compartimento de carga aberto, apenas durante o transporte de carga indivisível, que ultrapasse o comprimento da caçamba ou do compartimento de carga. Está correto o que consta APENAS de
+A) III e IV.
+B) I e II.
+C) I, III e IV.
+D) I, II e III.
+E) II, III e IV.
+assunto: CTB | tema_fino: transporte de cargas e bicicletas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: O condutor estrangeiro, pretendendo continuar a dirigir veículo automotor no âmbito territorial brasileiro, deverá submeter-se aos Exames de Aptidão Física e Mental e Avaliação Psicológica, nos termos do artigo 147 do CTB, respeitada a sua categoria, com vistas à obtenção da Carteira Nacional de Habilitação, após o prazo de sua estada regular no Brasil, igual a
+A) 120 dias.
+B) 60 dias.
+C) 90 dias.
+D) 180 dias.
+E) 360 dias.
+assunto: CTB | tema_fino: habilitação e categorias da CNH | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Legislação de Trânsito | gabarito: D | anulada: false
+ENUNCIADO: No caso de comprovada a existência de outro veículo automotor circulando com placa idêntica à do veículo original (clonagem), a troca da placa, com a substituição dos caracteres alfanuméricos, será realizada mediante a instauração de processo administrativo pelo órgão executivo de trânsito da unidade da federação em que estiver registrado o veículo. A instauração do processo administrativo terá início com a apresentação de requerimento pelo proprietário do veículo, acompanhado da documentação comprobatória da existência de veículo clone. Tal requerimento deverá ser instruído com uma série de documentos. Dessa série de documentos a serem entregues em cópia reprográfica, poderão ser solicitados os originais para conferência, no curso do processo administrativo, dos seguintes documentos:
+A) Cadastro de Pessoa Física − CPF para pessoas naturais; a imagem do veículo, no caso de infração registrada por sistema automático metrológico de fiscalização; e o microfilme do Auto de Infração de Trânsito lavrado por Agente de Trânsito.
+B) documento de identificação pessoal do requerente; Certificado de Registro de Veículo (CRV); e o recurso interposto perante o órgão autuador.
+C) contrato social e suas alterações; o Cadastro Nacional da Pessoa Jurídica (CNPJ) para pessoas jurídicas; e o Certificado de Registro e Licenciamento do Veículo (CRLV).
+D) documento de identificação pessoal do requerente; o Cadastro de Pessoa Física (CPF) para pessoas naturais; e a notificação de autuação por infração de trânsito que incidiu indevidamente sobre o veículo.
+E) laudo de vistoria de identificação veicular; laudo pericial elaborado pelo Instituto de Criminalística com as características do veículo; e o Certificado de Registro de Veículo (CRV).
+assunto: CTB | tema_fino: infrações em geral | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Legislação de Trânsito | gabarito: C | anulada: false
+ENUNCIADO: Considerando a Resolução n 254 do CONTRAN, que estabelece os requisitos para os vidros de segurança e critérios para aplicação de inscrições, pictogramas e películas nas áreas envidraçadas dos veículos automotores, de acordo com o Artigo 111 do CTB:
+A) a transparência dos vidros que não interferem nas áreas envidraçadas indispensáveis à dirigibilidade do veículo, não poderá ser inferior a 22%.
+B) a transmissão luminosa não poderá ser inferior a 60% para os vidros incolores dos para-brisas e a 50% para os para-brisas coloridos e demais vidros indispensáveis à dirigibilidade.
+C) consideram-se áreas envidraçadas indispensáveis à dirigibilidade do veículo, a área do para-brisa, excluindo a faixa periférica de serigrafia destinada a dar acabamento ao vidro e à área ocupada pela banda dégradé, caso existente, conforme estabelece a NBR 9491, e também as áreas envidraçadas situadas nas laterais dianteiras do veículo, respeitando o campo de visão do condutor.
+D) a aplicação de película não refletiva nas áreas envidraçadas dos veículos automotores será permitida, desde que atendidas as condições de transmissão luminosa não inferior a 60% para os vidros incolores dos para-brisas e não inferior a 50% para os para-brisas coloridos e demais vidros indispensáveis à dirigibilidade do veículo.
+E) fora das áreas envidraçadas indispensáveis à dirigibilidade do veículo, a aplicação de inscrições, pictogramas ou painéis decorativos de qualquer espécie será permitida, desde que o veículo possua espelhos retrovisores externos direito e esquerdo e que a transparência não seja inferior a 20%.
+assunto: CTB | tema_fino: CONTRAN: competências e normas | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Legislação de Trânsito | gabarito: E | anulada: false
+ENUNCIADO: A Resolução n 358 do CONTRAN regulamenta o credenciamento de instituições ou entidades públicas ou privadas para o processo de capacitação, qualificação e atualização de profissionais, e de formação, qualificação, atualização e reciclagem de candidatos e condutores e dá outras providências. É uma exigência para o exercício da atividade de examinador de trânsito, observadas as disposições contidas no Artigo 152 do CTB,
+A) ter curso de ensino médio completo.
+B) ter 3 anos de habilitação compatível com a categoria a ser examinada.
+C) ter no mínimo 1 ano nas categorias A e D.
+D) ter no mínimo 18 anos de idade.
+E) não ter sofrido penalidade de suspensão do direito de dirigir ou cassação da CNH e não ter cometido nenhuma infração de trânsito gravíssima nos últimos 12 meses.
+assunto: CTB | tema_fino: infrações gravíssimas | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Legislação de Trânsito | gabarito: A | anulada: false
+ENUNCIADO: A Resolução n 357 do CONTRAN estabelece as diretrizes para a elaboração do Regimento Interno das Juntas Administrativas de Recursos de Infrações (JARI). Quanto à composição, a JARI, órgão colegiado, terá necessariamente
+A) representante servidor do órgão ou entidade que impôs a penalidade.
+B) quatro integrantes, no mínimo.
+C) dois integrantes com conhecimento na área de trânsito com, no mínimo, nível médio de escolaridade.
+D) representante de entidade representativa da sociedade ligada à área jurídica.
+E) um integrante com conhecimento na área de trânsito com, no mínimo, nível superior de escolaridade. PROVA DISCURSIVA-REDAÇÃO Instruções Gerais: Conforme Edital no 01/19 Capítulo 10, item 10.3 Na Prova Discursiva-Redação para todos os Empregos Públicos, o candidato deverá desenvolver texto dissertativo a partir da proposta única, sobre assunto de interesse geral; 10.4.4 Na aferição do critério de correção gramatical, por ocasião da avaliação do desempenho na Prova Discursiva-Redação, os candidatos devem usar as normas ortográficas em vigor a partir de 1 de janeiro de 2016, implementadas pelo Acordo Ortográfico da Língua Portuguesa. 10.4.5 Será atribuída nota ZERO à Prova Discursiva-Redação que: a) fugir à modalidade de texto solicitada e/ou ao tema proposto; b) não atender aos critérios dispostos nos quesitos 10.4.1 - Conteúdo, 10.4.2 - Estrutura e 10.4.3 - Expressão; c)apresentar textos sob forma não articulada verbalmente (apenas com desenhos, números e palavras soltas ou em versos) ou qualquer fragmento de texto escrito fora do local apropriado; d) for assinada fora do local apropriado; e) apresentar qualquer sinal que, de alguma forma, possibilite a identificação do candidato; f) for escrita a lápis, em parte ou em sua totalidade; g) estiver em branco; h) apresentar letra ilegível e/ou incompreensível; i) não atender aos requisitos definidos na grade correção/máscara de critério pela Banca Examinadora. 10.4.6 Na Prova Discursivaserá considerado na correção pela Banca Examinadora. 10.4.7 Na Prova Discursiva-Redação deverão ser rigorosamente observados os limites mínimo de 20 (vinte) linhas e máximo de 30 (trinta) linhas, sob pena de perda de pontos a serem atribuídos à Redação. 10.4.8 A Prova Discursiva-Redação terá caráter habilitatório e classificatório e será avaliada na escala de 0 (zero) a 10 (dez) pontos, considerando-se habilitado o candidato que nela obtiver nota igual ou superior a 6 (seis) pontos. Observação: NÃO é necessária e/ou obrigatória a colocação de título na sua Redação. 1 Cidades ativas são aquelas em que a população pode fazer escolhas mais saudáveis e sustentáveis. Para que isso seja possível, as cidades devem proporcionar acesso a espaços públicos e serviços de qualidade a todas as pessoas, garantindo que possam passear, descansar, brincar e se exercitar em praças, parques e equipamentos. (Disponível em: www.archdaily.com.br) 2 O planejamento da rede de mobilidade não apenas enfrenta desafios, como, por exemplo, a conexão entre espaços públicos e principais destinos, mas também questões como a integração social de uma comunidade. Considerando as ideias expostas em 1 e 2, redija um texto dissertativo-argumentativo a respeito do tema: Espaço urbano e qualidade de vida PROVA DISCURSIVA-REDAÇÃO
+assunto: CTB | tema_fino: penalidades e multas | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 

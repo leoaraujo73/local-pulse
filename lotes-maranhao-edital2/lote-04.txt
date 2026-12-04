@@ -1,0 +1,50 @@
+LOTE lote-04 — Maranhão 2º edital (FCC) — Fiscal Estadual Agropecuário – Engenheiro Agrônomo
+5 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Fiscal Estadual Agropecuário – Engenheiro Agrônomo"; ano e concurso_ano 2018; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, A, D, B, E
+
+
+Q56 | Defesa Agropecuária – Agronomia | gabarito: A | anulada: false
+ENUNCIADO: De acordo com o Decreto n 23.118, de 29 de maio de 2007, considere: I. O manejo integrado é um conjunto de práticas agronômicas baseadas no manejo das populações de pragas, patógenos e plantas invasoras. II. As práticas agronômicas do manejo integrado visam minimizar a utilização de agrotóxico e manter a população dos agentes abaixo do nível de dano econômico. III. As práticas agronômicas do manejo individualizado buscam viabilizar a conservação do equilíbrio do agroecossistema, com maior produção e menor custo. IV. O manejo integrado é feito, exclusivamente, no pós-colheita para maximizar os benefícios do agrotóxico. V. O manejo integrado, sendo um conjunto de práticas agrárias, procura distribuir melhor as embalagens e resíduos de fertilizantes. Está correto o que se afirma APENAS em
+A) I e II.
+B) I e III.
+C) II e III.
+D) IV e V.
+E) II e IV.
+assunto: Fitossanidade | tema_fino: manejo integrado de pragas (Decreto 23.118/2007) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Defesa Agropecuária – Agronomia | gabarito: A | anulada: false
+ENUNCIADO: A Portaria AGED n 165, de 23 de março de 2012, classifica o fungo Fusarium guttiforme, tendo o abacaxizeiro seu principal hospe-deiro como praga prioritária para o Estado do
+A) Maranhão.
+B) Piauí.
+C) Ceará.
+D) Rio Grande do Norte.
+E) Sergipe.
+assunto: Fitossanidade | tema_fino: fusariose do abacaxi | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Defesa Agropecuária – Agronomia | gabarito: D | anulada: false
+ENUNCIADO: O Sistema Integrado de Medidas Fitossanitárias para o Manejo de Risco de Xanthomonas axonopodis pv.citri em Frutos Cítricos, visa um enfoque de sistemas para o manejo de risco de pragas, permitindo a redução e o controle dos riscos de introdução e estabelecimento desta praga, além de representar uma medida equivalente menos restritiva para o comércio. Essa praga é causadora da doença conhecida como
+A) Podridão Floral ou “Estrelinha”.
+B) Greening (Huanglongbing/HLB).
+C) Clorose Variegada dos Citros.
+D) Cancro Cítrico.
+E) Morte Súbita dos Citros.
+assunto: Fitossanidade | tema_fino: cancro cítrico | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Defesa Agropecuária – Agronomia | gabarito: B | anulada: false
+ENUNCIADO: De acordo com a Resolução Mercosul GMC/RES n 48/2005, que dispõe sobre o Sistema Integrado de Medidas Fitossanitárias para o Manejo de Risco de Xanthomonas Axonopodis PV. citri em Frutos Cítricos, está correto afirmar:
+A) Ponto de Controle: o objetivo é controlar o cumprimento das medidas e identificar os pontos de controle: local de produção e a planta de embalagem.
+B) Sistema de Certificação Fitossanitária: ferramenta necessária para assegurar a origem da fruta que será comercializada, permitindo conhecer, nas distintas etapas do processo de produção, se a mesma cumpriu com as exigências requeridas.
+C) Eficácia de Medidas: o enfoque de sistema pode ser desenvolvido ou ser avaliado de maneira quantitativa ou qualitativa, ou uma combinação de ambas.
+D) Medidas de manejo do cultivo: com base na informação obtida a partir de programas de vigilância, de onde se obtém o nível da praga numa área, e tendo em conta as condições climáticas durante os estados fenológicos mais favoráveis para a ocorrência da doença, são determinadas as medidas de manejo mais adequadas para cada situação.
+E) O Manejo integrado do minador da folha: realiza-se através do controle químico e biológico, com o objetivo de diminuir a quantidade de lesões provocadas pelo mesmo, para evitar a entrada da bactéria através dessas lesões.
+assunto: Fitossanidade | tema_fino: cancro cítrico | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Defesa Agropecuária – Agronomia | gabarito: E | anulada: false
+ENUNCIADO: Atualmente, ocorre em todos os estados das regiões Sul, Sudeste e Centro-Oeste; em Rondônia e no Amazonas, na região Norte; e na Bahia, na região Nordeste, exigindo medidas rigorosas de manejo e controle. O fungo e a doença a que o texto faz referência são, correta e respectivamente,
+A) Sphaceloma fawceti − Verrugose.
+B) Phyllocoptruta oleivora − Falsa Ferrugem.
+C) Brevipalpus phoenicis − Leprose.
+D) Corticium salmonicolor − Rubelose.
+E) Guignardia citricarpa − Pinta Preta.
+assunto: Fitossanidade | tema_fino: pinta preta dos citros | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

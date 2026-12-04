@@ -1,0 +1,244 @@
+LOTE lote-11 — Maranhão 2º edital (FCC) — Técnico de Fiscalização Agropecuária
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "AGED-MA"; cargo "Técnico de Fiscalização Agropecuária"; ano e concurso_ano 2018; esfera Estadual; escolaridade Médio; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, D, D, B, E, E, C, A, C, A, B, E, C, B, A, D, C, E, C, B, B, A, B, C, A
+
+
+Q1 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Na cerimônia de entrega do Prêmio Melhores do Agronegócio 2017, o presidente da Embrapa, Maurício Lopes, disse que a chegada e a difusão de novas tecnologias vão revolucionar o futuro do campo brasileiro. Ele anunciou que a Embrapa Gado de Corte está lançando um cabresto com sensores para ser colocado no boi. A ferramenta é capaz de transmitir para o computador alguns sinais, como a temperatura do corpo, por exemplo, possibilitando ao pecuarista atuar com antecedência sobre problemas da boiada. “É uma das últimas palavras em tecnologia.” O presidente da Embrapa disse, ainda, que a agricultura de precisão será determinante para o futuro do agronegócio. Em resposta a uma provocação do jornalista Bruno Blecher, Maurício Lopes disse acreditar que a carne do futuro poderá mesmo ser produzida em laboratório. Há dez anos, um simples bifinho custava US$ 120 mil. Hoje, ele sai por US$ 5 mil, afirma. “Resta saber se alguém vai querer comer.” (Adaptado de: NASCIMENTO, Sebastião. Novas tecnologias vão definir o futuro do agro, diz presidente da Embrapa. Disponível em: http://revistagloborural.globo.com)
+ENUNCIADO: O texto tem o claro propósito de
+A) registrar comentários feitos pelo presidente da Embrapa por ocasião de sua presença em um evento, o que se constata pelo emprego recorrente de disse.
+B) defender que a Embrapa Gado de Corte deve ser premiada por desenvolver um cabresto com sensores, descrito pelo autor como uma das últimas palavras em tecnologia.
+C) mostrar como a Embrapa estimulará a agricultura de precisão, o que se explicita na afirmação a chegada e a difusão de novas tecnologias vão revolucionar o futuro do campo brasileiro.
+D) mensurar os benefícios do consumo da carne produzida em laboratório para a saúde das pessoas no futuro, como se faz patente ao longo do último parágrafo.
+E) criticar a pouca utilidade prática da tecnologia desenvolvida no Brasil, como se nota na descrição do produto da Embrapa, no segundo parágrafo.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Na cerimônia de entrega do Prêmio Melhores do Agronegócio 2017, o presidente da Embrapa, Maurício Lopes, disse que a chegada e a difusão de novas tecnologias vão revolucionar o futuro do campo brasileiro. Ele anunciou que a Embrapa Gado de Corte está lançando um cabresto com sensores para ser colocado no boi. A ferramenta é capaz de transmitir para o computador alguns sinais, como a temperatura do corpo, por exemplo, possibilitando ao pecuarista atuar com antecedência sobre problemas da boiada. “É uma das últimas palavras em tecnologia.” O presidente da Embrapa disse, ainda, que a agricultura de precisão será determinante para o futuro do agronegócio. Em resposta a uma provocação do jornalista Bruno Blecher, Maurício Lopes disse acreditar que a carne do futuro poderá mesmo ser produzida em laboratório. Há dez anos, um simples bifinho custava US$ 120 mil. Hoje, ele sai por US$ 5 mil, afirma. “Resta saber se alguém vai querer comer.” (Adaptado de: NASCIMENTO, Sebastião. Novas tecnologias vão definir o futuro do agro, diz presidente da Embrapa. Disponível em: http://revistagloborural.globo.com)
+ENUNCIADO: No 2 parágrafo, as formas verbais anunciou e está lançando combinam-se para enfatizar que o cabresto com sensores
+A) já tem tradição no mercado.
+B) ainda não deixou de ser um projeto.
+C) foi bem avaliado pelo consumidor.
+D) deve ser visto como uma novidade.
+E) não tem autorização para ser vendido.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Na cerimônia de entrega do Prêmio Melhores do Agronegócio 2017, o presidente da Embrapa, Maurício Lopes, disse que a chegada e a difusão de novas tecnologias vão revolucionar o futuro do campo brasileiro. Ele anunciou que a Embrapa Gado de Corte está lançando um cabresto com sensores para ser colocado no boi. A ferramenta é capaz de transmitir para o computador alguns sinais, como a temperatura do corpo, por exemplo, possibilitando ao pecuarista atuar com antecedência sobre problemas da boiada. “É uma das últimas palavras em tecnologia.” O presidente da Embrapa disse, ainda, que a agricultura de precisão será determinante para o futuro do agronegócio. Em resposta a uma provocação do jornalista Bruno Blecher, Maurício Lopes disse acreditar que a carne do futuro poderá mesmo ser produzida em laboratório. Há dez anos, um simples bifinho custava US$ 120 mil. Hoje, ele sai por US$ 5 mil, afirma. “Resta saber se alguém vai querer comer.” (Adaptado de: NASCIMENTO, Sebastião. Novas tecnologias vão definir o futuro do agro, diz presidente da Embrapa. Disponível em: http://revistagloborural.globo.com)
+ENUNCIADO: A partir da leitura do 4 parágrafo, conclui-se que Maurício Lopes
+A) considera que o principal problema a ser enfrentado pela carne produzida em laboratório no futuro será seu alto custo.
+B) hesita em opinar sobre a carne do futuro por duvidar que a carne produzida em laboratório se torne acessível.
+C) tem convicção de que a carne produzida em laboratório será bem aceita por parte do mercado consumidor.
+D) foi incitado a emitir sua opinião sobre a possibilidade de a carne do futuro ser produzida em laboratório.
+E) suscitou a discussão acerca da carne do futuro porque é um entusiasta da carne produzida em laboratório.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Na cerimônia de entrega do Prêmio Melhores do Agronegócio 2017, o presidente da Embrapa, Maurício Lopes, disse que a chegada e a difusão de novas tecnologias vão revolucionar o futuro do campo brasileiro. Ele anunciou que a Embrapa Gado de Corte está lançando um cabresto com sensores para ser colocado no boi. A ferramenta é capaz de transmitir para o computador alguns sinais, como a temperatura do corpo, por exemplo, possibilitando ao pecuarista atuar com antecedência sobre problemas da boiada. “É uma das últimas palavras em tecnologia.” O presidente da Embrapa disse, ainda, que a agricultura de precisão será determinante para o futuro do agronegócio. Em resposta a uma provocação do jornalista Bruno Blecher, Maurício Lopes disse acreditar que a carne do futuro poderá mesmo ser produzida em laboratório. Há dez anos, um simples bifinho custava US$ 120 mil. Hoje, ele sai por US$ 5 mil, afirma. “Resta saber se alguém vai querer comer.” (Adaptado de: NASCIMENTO, Sebastião. Novas tecnologias vão definir o futuro do agro, diz presidente da Embrapa. Disponível em: http://revistagloborural.globo.com)
+ENUNCIADO: Uma frase escrita em conformidade com as informações do texto e com a norma-padrão da língua é:
+A) Os custos da produção de carne em laboratório alterarão-se de maneira consideravel nesses últimos dez anos.
+B) Os sinais captados pelos sensores do cabresto oferecem ao pecuarista informações relevantes sobre o estado da boiada.
+C) Os avanços na produção de carne em laboratório, são crucial na medida que esta será a alimentação do futuro.
+D) Não há dúvida que a agricultura de precisão carece de estimulo, considerando de que o futuro do agronegócio depende dela.
+E) O campo brasileiro permanecerá estaguinado enquanto não se emplementar novas e mais avançadas tecnologias.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Na cerimônia de entrega do Prêmio Melhores do Agronegócio 2017, o presidente da Embrapa, Maurício Lopes, disse que a chegada e a difusão de novas tecnologias vão revolucionar o futuro do campo brasileiro. Ele anunciou que a Embrapa Gado de Corte está lançando um cabresto com sensores para ser colocado no boi. A ferramenta é capaz de transmitir para o computador alguns sinais, como a temperatura do corpo, por exemplo, possibilitando ao pecuarista atuar com antecedência sobre problemas da boiada. “É uma das últimas palavras em tecnologia.” O presidente da Embrapa disse, ainda, que a agricultura de precisão será determinante para o futuro do agronegócio. Em resposta a uma provocação do jornalista Bruno Blecher, Maurício Lopes disse acreditar que a carne do futuro poderá mesmo ser produzida em laboratório. Há dez anos, um simples bifinho custava US$ 120 mil. Hoje, ele sai por US$ 5 mil, afirma. “Resta saber se alguém vai querer comer.” (Adaptado de: NASCIMENTO, Sebastião. Novas tecnologias vão definir o futuro do agro, diz presidente da Embrapa. Disponível em: http://revistagloborural.globo.com)
+ENUNCIADO: Uma forma verbal na voz passiva está em:
+A) “É uma das últimas palavras em tecnologia.”
+B) A ferramenta é capaz de transmitir para o computador alguns sinais...
+C) … a chegada e a difusão de novas tecnologias vão revolucionar o futuro do campo brasileiro.
+D) … a Embrapa Gado de Corte está lançando um cabresto de sensores...
+E) ... a carne do futuro poderá mesmo ser produzida em laboratório.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Na cerimônia de entrega do Prêmio Melhores do Agronegócio 2017, o presidente da Embrapa, Maurício Lopes, disse que a chegada e a difusão de novas tecnologias vão revolucionar o futuro do campo brasileiro. Ele anunciou que a Embrapa Gado de Corte está lançando um cabresto com sensores para ser colocado no boi. A ferramenta é capaz de transmitir para o computador alguns sinais, como a temperatura do corpo, por exemplo, possibilitando ao pecuarista atuar com antecedência sobre problemas da boiada. “É uma das últimas palavras em tecnologia.” O presidente da Embrapa disse, ainda, que a agricultura de precisão será determinante para o futuro do agronegócio. Em resposta a uma provocação do jornalista Bruno Blecher, Maurício Lopes disse acreditar que a carne do futuro poderá mesmo ser produzida em laboratório. Há dez anos, um simples bifinho custava US$ 120 mil. Hoje, ele sai por US$ 5 mil, afirma. “Resta saber se alguém vai querer comer.” (Adaptado de: NASCIMENTO, Sebastião. Novas tecnologias vão definir o futuro do agro, diz presidente da Embrapa. Disponível em: http://revistagloborural.globo.com)
+ENUNCIADO: A frase Há dez anos, um simples bifinho custava US$ 120 mil está reescrita em conformidade com a norma-padrão da língua em:
+A) Se foi dez anos de quando um simples bifinho custava US$ 120 mil.
+B) Fazem dez anos, que um simples bifinho custava US$ 120 mil.
+C) Decorrido dez anos, um simples bifinho custava US$ 120 mil.
+D) A cerca de dez anos, um simples bifinho custava US$ 120 mil.
+E) Dez anos atrás, um simples bifinho custava US$ 120 mil.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: Há correspondência correta entre tempos e modos verbais na seguinte frase:
+A) É preciso que se aumente o investimento em pesquisa para que o agronegócio brasileiro não precisasse importar tanto maquinário.
+B) Se houvesse maior difusão das novas tecnologias, o agronegócio brasileiro será uma das principais áreas a se beneficiar.
+C) O presidente da Embrapa demonstrou convicção ao defender que as novas tecnologias revolucionarão o futuro do agronegócio.
+D) A agricultura de precisão já esteja sendo necessária nos dias atuais, mas talvez tivesse sido mais determinante para o futuro do agronegócio.
+E) Quando a carne produzida em laboratório tiver amplo consumo é que poderíamos dizer se os recursos gastos em seu desenvolvimento sejam válidos. Atenção: Considere o poema abaixo para responder às questões de números 8 a 10. Visitante ao penetrar neste país deixe a alma entreaberta quem dorme em São Luís acorda poeta. (Adaptado de: CASSAS, Luís Augusto. A poesia sou eu − Poesia reunida. Rio de Janeiro, Imago, 2012, v. 2, p. 410)
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Visitante ao penetrar neste país deixe a alma entreaberta quem dorme em São Luís acorda poeta. (Adaptado de: CASSAS, Luís Augusto. A poesia sou eu − Poesia reunida. Rio de Janeiro, Imago, 2012, v. 2, p. 410)
+ENUNCIADO: Com a palavra visitante, o eu poético
+A) nomeia seu interlocutor, a quem dirige um conselho.
+B) critica o turista que não escolhe São Luís como seu destino.
+C) satiriza o compatriota insatisfeito com sua terra natal.
+D) invoca o poeta nascido em São Luís, cuja sensibilidade é especial.
+E) censura a alienação do turista, alheio às mazelas do lugar que visita.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Visitante ao penetrar neste país deixe a alma entreaberta quem dorme em São Luís acorda poeta. (Adaptado de: CASSAS, Luís Augusto. A poesia sou eu − Poesia reunida. Rio de Janeiro, Imago, 2012, v. 2, p. 410)
+ENUNCIADO: No poema, a cidade de São Luís é apresentada como
+A) destino de quem busca ascensão econômica.
+B) capital de escritores profissionais.
+C) lugar propício ao aflorar da inspiração.
+D) local estratégico em termos de geopolítica.
+E) paisagem destituída de atributos naturais.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Visitante ao penetrar neste país deixe a alma entreaberta quem dorme em São Luís acorda poeta. (Adaptado de: CASSAS, Luís Augusto. A poesia sou eu − Poesia reunida. Rio de Janeiro, Imago, 2012, v. 2, p. 410)
+ENUNCIADO: A oração ao penetrar neste país exprime circunstância de
+A) tempo.
+B) concessão.
+C) lugar.
+D) finalidade.
+E) causa. Atenção: Considere o texto abaixo para responder às questões de números 11 a 13. Diógenes de Sínope viveu no ano 336 a.C., em Corinto. Alexandre Magno, rei da Macedônia, foi ao seu encontro, para satisfazer o desejo de falar com o grande sábio. Ao encontrá-lo, disse-lhe: − Sou Alexandre, rei da Macedônia. E aproximou-se tanto do velho filósofo, que sua sombra se projetou sobre ele. Respondeu Diógenes: − Eu sou Diógenes, o cínico. Alexandre, vendo o estado de fragilidade material do velho filósofo, que não acreditava em bens materiais, disse-lhe: − Ó Diógenes, formula um desejo, e eu farei com que ele se cumpra, por mais difícil que seja! Entre os dois, estabeleceu-se um silêncio. Diógenes encontrava-se na mesma posição, à sombra do rei da Macedônia. E respondeu: − Afasta-te, não me tapes o sol. Alexandre atendeu ao pedido e afastou-se rapidamente. A resposta de Diógenes ficou para a história, como expressão de humildade, desapego e desprendimento. Ele não queria mais do que a luz do sol, um bem que não precisava do poder do rei para ser usufruído. (Adaptado de: NETO, Aureliano. Sei lá, a vida tem sempre razão. www.oprogressonet.com)
+assunto: Língua Portuguesa | tema_fino: análise sintática (orações subordinadas) | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: Diógenes de Sínope viveu no ano 336 a.C., em Corinto. Alexandre Magno, rei da Macedônia, foi ao seu encontro, para satisfazer o desejo de falar com o grande sábio. Ao encontrá-lo, disse-lhe: − Sou Alexandre, rei da Macedônia. E aproximou-se tanto do velho filósofo, que sua sombra se projetou sobre ele. Respondeu Diógenes: − Eu sou Diógenes, o cínico. Alexandre, vendo o estado de fragilidade material do velho filósofo, que não acreditava em bens materiais, disse-lhe: − Ó Diógenes, formula um desejo, e eu farei com que ele se cumpra, por mais difícil que seja! Entre os dois, estabeleceu-se um silêncio. Diógenes encontrava-se na mesma posição, à sombra do rei da Macedônia. E respondeu: − Afasta-te, não me tapes o sol. Alexandre atendeu ao pedido e afastou-se rapidamente. A resposta de Diógenes ficou para a história, como expressão de humildade, desapego e desprendimento. Ele não queria mais do que a luz do sol, um bem que não precisava do poder do rei para ser usufruído. (Adaptado de: NETO, Aureliano. Sei lá, a vida tem sempre razão. www.oprogressonet.com)
+ENUNCIADO: No último parágrafo, o autor
+A) contesta o rótulo de sábio atribuído a Diógenes de Sínope.
+B) propõe uma reflexão sobre os significados de riqueza e autoridade.
+C) confirma a postura altruísta de Alexandre Magno, rei da Macedônia.
+D) questiona a validade histórica do encontro entre Diógenes e Alexandre.
+E) sugere que os ricos estão moralmente impedidos de desfrutar da luz solar.
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Diógenes de Sínope viveu no ano 336 a.C., em Corinto. Alexandre Magno, rei da Macedônia, foi ao seu encontro, para satisfazer o desejo de falar com o grande sábio. Ao encontrá-lo, disse-lhe: − Sou Alexandre, rei da Macedônia. E aproximou-se tanto do velho filósofo, que sua sombra se projetou sobre ele. Respondeu Diógenes: − Eu sou Diógenes, o cínico. Alexandre, vendo o estado de fragilidade material do velho filósofo, que não acreditava em bens materiais, disse-lhe: − Ó Diógenes, formula um desejo, e eu farei com que ele se cumpra, por mais difícil que seja! Entre os dois, estabeleceu-se um silêncio. Diógenes encontrava-se na mesma posição, à sombra do rei da Macedônia. E respondeu: − Afasta-te, não me tapes o sol. Alexandre atendeu ao pedido e afastou-se rapidamente. A resposta de Diógenes ficou para a história, como expressão de humildade, desapego e desprendimento. Ele não queria mais do que a luz do sol, um bem que não precisava do poder do rei para ser usufruído. (Adaptado de: NETO, Aureliano. Sei lá, a vida tem sempre razão. www.oprogressonet.com)
+ENUNCIADO: No texto, há oposição de sentido entre os segmentos:
+A) sábio / filósofo
+B) foi ao seu encontro / aproximou-se
+C) fragilidade material / desprendimento
+D) sua sombra se projetou / estabeleceu-se um silêncio
+E) bens materiais / luz do sol
+assunto: Língua Portuguesa | tema_fino: interpretação de texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Diógenes de Sínope viveu no ano 336 a.C., em Corinto. Alexandre Magno, rei da Macedônia, foi ao seu encontro, para satisfazer o desejo de falar com o grande sábio. Ao encontrá-lo, disse-lhe: − Sou Alexandre, rei da Macedônia. E aproximou-se tanto do velho filósofo, que sua sombra se projetou sobre ele. Respondeu Diógenes: − Eu sou Diógenes, o cínico. Alexandre, vendo o estado de fragilidade material do velho filósofo, que não acreditava em bens materiais, disse-lhe: − Ó Diógenes, formula um desejo, e eu farei com que ele se cumpra, por mais difícil que seja! Entre os dois, estabeleceu-se um silêncio. Diógenes encontrava-se na mesma posição, à sombra do rei da Macedônia. E respondeu: − Afasta-te, não me tapes o sol. Alexandre atendeu ao pedido e afastou-se rapidamente. A resposta de Diógenes ficou para a história, como expressão de humildade, desapego e desprendimento. Ele não queria mais do que a luz do sol, um bem que não precisava do poder do rei para ser usufruído. (Adaptado de: NETO, Aureliano. Sei lá, a vida tem sempre razão. www.oprogressonet.com)
+ENUNCIADO: E aproximou-se tanto do velho filósofo, que sua sombra se projetou sobre ele. A atuação combinada dos vocábulos em destaque articula as orações, na ordem dada, numa relação de
+A) conformidade e proporção.
+B) intensidade e condição.
+C) causa e consequência.
+D) proporção e conformidade.
+E) condição e causa.
+assunto: Língua Portuguesa | tema_fino: conjunções e coesão | tipo_distrator: CONCEITO_VIZINHO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: O emprego dos verbos está plenamente de acordo com a norma-padrão da língua na frase:
+A) Entre os maiores filósofos da Grécia Antiga, destacam-se Diógenes, um mendigo que se mantêm firme em sua busca pela virtude.
+B) Há certos bens cuja essência é tão afeita aos humildes que não pode ser ao menos compreendida pelos prepotentes.
+C) Conforme o que constam em alguns registros, Diógenes foi aprisionado por piratas, que o vendeu como escravo.
+D) Existe relatos segundo os quais três itens constituía os únicos pertences de Diógenes: um alforje, um bastão e uma tigela.
+E) Para Diógenes, ter autodomínio e liberdade resultariam em felicidade, por isso convinham evitar o desejo e o apego.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: Uma frase escrita em conformidade com a norma-padrão da língua é:
+A) Alexandre atendeu prontamente à solicitação de Diógenes, sobre quem não exerciam influência os valores materialistas.
+B) Apiedando-se da pobreza extrema que Diógenes se encontrava, Alexandre tomou à decisão de concedê-lo um pedido.
+C) O rei da Macedônia aproximou-se tanto do filósofo, que sua sombra chegou à encobrir-lhe, causando-lhe certo incomodo.
+D) Alexandre prometeu realizar um desejo de Diógenes, e ambos se poram em silêncio, o qual quebrou-se com uma resposta disconcertante.
+E) Um dos maiores ensinamentos de Diógenes reside no fato que os bens que atribuía valor, não podiam ser adiquiridos com dinheiro.
+assunto: Língua Portuguesa | tema_fino: gramática normativa | tipo_distrator: INVERSAO | formato: GRAMATICA | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Noções de Informática | gabarito: D | anulada: false
+ENUNCIADO: Para otimizar as configurações do sistema operacional Windows 7, em português, uma recomendação é: clicar no botão Iniciar e no campo Pesquisar programas e arquivos digitar  I e pressionar a tecla Enter. Na janela Configuração do Sistema que se abre, na aba Inicialização do sistema, verificar se o Windows 7 foi selecionado. Em seguida, clicar em Opções Avançadas e, na janela que se abre, marcar a opção Número de processadores. Selecionar de preferência o maior número possível de processadores propostos e clicar em Ok. Ao fechar a janela e abrir a anterior, clicar em Aplicar e, em seguida, em Ok. Reiniciar o computador. (Adaptado de: http://br.com.net/faq/2510-como-deixar-o-seu-windows-7-mais-veloz) Preenche corretamente a lacuna I:
+A) cmd
+B) regedit
+C) suporte
+D) msconfig
+E) system
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Noções de Informática | gabarito: C | anulada: false
+ENUNCIADO: Um Técnico de Fiscalização estava utilizando um computador com o sistema operacional Windows 7, em português, mas o mouse parou de funcionar. O Técnico ativou as teclas para mouse para mover o ponteiro do mouse usando o teclado numérico. A partir disto, o teclado numérico passou a funcionar conforme a lista abaixo. Para cima e para a esquerda 7 Para cima 8 Para cima e para a direita I  Para a esquerda 4 Para a direita 6 Para baixo e para a esquerda II  Para baixo III  Para baixo e para a direita IV  As lacunas I, II, III e IV, são correta e respectivamente preenchidas, com
+A) 5 − 3 − 2 − 1
+B) 9 − 0 − 1 − 2
+C) 9 − 1 − 2 − 3
+D) 0 − 5 − 1 − 3
+E) 5 − 1 − 2 − 3
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Noções de Informática | gabarito: E | anulada: false
+ENUNCIADO: A tecnologia de rede de computadores
+A) WiMax foi desenvolvida para funcionar em redes locais, tendo curto alcance, justamente o oposto do Wi-Fi, que foi desenvolvido para funcionar em redes metropolitanas. As duas tecnologias atuam de forma complementar.
+B) Wi-Fi permite o acesso à internet da casa ou da empresa de um usuário através de ondas do tipo bluetooth. O usuário poderá acessar a internet a até 1 km do aparelho receptor.
+C) 3G é uma das possibilidades de conexão de computadores usando banda larga sem fio. O sistema permite que voz, dados e imagens sejam transmitidos e acessados em alta velocidade, via satélite.
+D) Wi-Fi não precisa de cabeamento, pois o sinal de internet chega, por infravermelho, até o roteador através da infraestrutura sem fio da rede telefônica ou da TV a cabo.
+E) WiMax é uma evolução da Wi-Fi, sendo uma tecnologia que permite acesso sem fio à internet.
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Noções de Informática | gabarito: C | anulada: false
+ENUNCIADO: Não importa se um usuário utiliza Microsoft, MacOS, Android ou outro tipo de sistema operacional, pois ao se conectar na internet com um deles, já fica vulnerável a uma infinidade de ataques digitais e pode sofrer com um tipo de malware cuja invasão é realizada com o intuito de causar algum dano ou roubar informações. (Adaptado de: http://tecnologia.ig.com.br/2017-04-04/malware-cimes-ciberneticos.html) O malware referenciado no texto é um programa que, além de executar as funções para as quais foi aparentemente projetado, também executa outras funções maliciosas sem o conhecimento do usuário. Ataca através de programas que necessitam ser explicitamente executados para que sejam instalados, mas também pode ser instalado por atacantes que, após invadirem o computador, alteram programas já existentes para que também executem ações maliciosas. Este malware é denominado
+A) worn.
+B) rootkit.
+C) trojan.
+D) wanna cry.
+E) ransomware. Atenção: Utilize o texto abaixo para responder às questões de números 20 e 21 Ataques cibernéticos causaram prejuízo de US$ 280 bilhões às corporações A extorsão virtual, quando servidores de empresas são bloqueados e seus gestores só recebem acesso novamente mediante pagamento para os criminosos, também é um dos maiores problemas na América Latina, 28,1%, ficando atrás apenas do bloco de países Asiáticos, 35,1%. Os setores mais suscetíveis a essa modalidade de ataques cibernéticos são serviços financeiros (45,8%); cuidados da saúde (23,7%); energia (23,3%); bens de consumo (22,4%); educação (22,1%); viagem, turismo e lazer (19,8%); agricultura (17,9%); setor produtivo (16,3%); tecnologia, meios de comunicação e telecomunicações (13,0%); transporte (11,3%); imobiliário e construção (6,2%) e serviços profissionais (4,8%). (Disponível em: http://www.convergenciadigital.com.br)
+assunto: Informática | tema_fino: redes e internet | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Noções de Informática | gabarito: B | anulada: false
+TEXTO_BASE: Ataques cibernéticos causaram prejuízo de US$ 280 bilhões às corporações A extorsão virtual, quando servidores de empresas são bloqueados e seus gestores só recebem acesso novamente mediante pagamento para os criminosos, também é um dos maiores problemas na América Latina, 28,1%, ficando atrás apenas do bloco de países Asiáticos, 35,1%. Os setores mais suscetíveis a essa modalidade de ataques cibernéticos são serviços financeiros (45,8%); cuidados da saúde (23,7%); energia (23,3%); bens de consumo (22,4%); educação (22,1%); viagem, turismo e lazer (19,8%); agricultura (17,9%); setor produtivo (16,3%); tecnologia, meios de comunicação e telecomunicações (13,0%); transporte (11,3%); imobiliário e construção (6,2%) e serviços profissionais (4,8%). (Disponível em: http://www.convergenciadigital.com.br)
+ENUNCIADO: Considere que o texto foi digitado no Microsoft Word 2010, em português, e que o trecho que apresenta os percentuais foi reformatado como mostrado abaixo. Os setores mais suscetíveis a essa modalidade de ataques cibernéticos são: serviços financeiros (45,8%) cuidados da saúde (23,7%) energia (23,3%) bens de consumo (22,4%) educação (22,1%) viagem, turismo e lazer (19,8%) agricultura (17,9%) Após selecionar o trecho com os setores e seus percentuais, para que seja apresentado como uma tabela, ou seja, o texto seja transformado em tabela, deve-se utilizar o recurso Converter Texto em Tabela que encontra-se na
+A) janela que surge clicando-se com o botão esquerdo do mouse sobre o trecho selecionado.
+B) guia Inserir e em Tabela do grupo Tabelas.
+C) guia Layout da Página, no grupo Configurar Tabelas.
+D) janela que surge clicando-se com o botão direito do mouse sobre o trecho selecionado.
+E) janela que surge quando são pressionadas as teclas Windows e T.
+assunto: Informática | tema_fino: sistema operacional Windows | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Noções de Informática | gabarito: B | anulada: false
+TEXTO_BASE: Ataques cibernéticos causaram prejuízo de US$ 280 bilhões às corporações A extorsão virtual, quando servidores de empresas são bloqueados e seus gestores só recebem acesso novamente mediante pagamento para os criminosos, também é um dos maiores problemas na América Latina, 28,1%, ficando atrás apenas do bloco de países Asiáticos, 35,1%. Os setores mais suscetíveis a essa modalidade de ataques cibernéticos são serviços financeiros (45,8%); cuidados da saúde (23,7%); energia (23,3%); bens de consumo (22,4%); educação (22,1%); viagem, turismo e lazer (19,8%); agricultura (17,9%); setor produtivo (16,3%); tecnologia, meios de comunicação e telecomunicações (13,0%); transporte (11,3%); imobiliário e construção (6,2%) e serviços profissionais (4,8%). (Disponível em: http://www.convergenciadigital.com.br)
+ENUNCIADO: Considere que os dados dos percentuais foram copiados, com os devidos ajustes, do Microsoft Word 2010 para o Excel 2010, ambos em português, e foi criada uma planilha como mostra a figura abaixo. Para que na célula A14 fosse escrita a frase O percentual da área de agricultura é de 17,9% foi utilizada a função
+A) =STRING("O percentual da área de ";; " é de ";;A7; B7)
+B) =CONCATENAR("O percentual da área de "; A7; " é de "; B7; "%")
+C) =STRINGCAT("O percentual da área de "; A7; " é de "; B7; "%")
+D) =PROCURAR("O percentual da área de ", ?, " é de ", ?,A7, B7)
+E) =CONCATENAR("O percentual da área de ", A7, " é de ", B7, "%")
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Noções de Informática | gabarito: A | anulada: false
+ENUNCIADO: No Microsoft Outlook 2013, em português, a tecla de atalho para se criar uma mensagem de e-mail é
+A) Ctrl+Shift+M
+B) Ctrl+M
+C) Ctrl+Shift+A
+D) Ctrl+Shift+Q
+E) Ctrl+K
+assunto: Informática | tema_fino: pacote Office (Word/Excel/Outlook) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Atualidades e Conhecimentos do Maranhão | gabarito: B | anulada: false
+ENUNCIADO: É a maior bacia hidrográfica do Maranhão e ocupa cerca de 29,84% da área total do Estado; abriga 83 municípios, que juntos somam 1.681.307 habitantes − o que representa 25,6% da população maranhense, segundo dados do Instituto Brasileiro de Geografia e Estatística − IBGE. O principal rio desta bacia tem pouco mais de 900 quilômetros de extensão e deságua na baía de São Marcos onde há extensa área de mangues. Trata-se da bacia hidrográfica do rio
+A) Itapecuru.
+B) Mearim.
+C) Turiaçu.
+D) Pindaré.
+E) Grajaú.
+assunto: Atualidades | tema_fino: Maranhão (geografia, economia e história) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Atualidades e Conhecimentos do Maranhão | gabarito: C | anulada: false
+ENUNCIADO: Segundo o Instituto Maranhense de Estudos Socioeconômicos e Cartográficos − IMESC as projeções de crescimento do Produto Interno Bruto − PIB maranhense em 2017 foram favoráveis. Um dos fatores para o crescimento do PIB maranhense foi
+A) o início da exploração de petróleo na bacia do Parnaíba.
+B) a expansão do extrativismo do babaçu.
+C) o bom desempenho do setor agropecuário.
+D) a implantação de novas indústrias têxteis e de confecções.
+E) o aumento das exportações de minérios
+assunto: Atualidades | tema_fino: Maranhão (geografia, economia e história) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Atualidades e Conhecimentos do Maranhão | gabarito: A | anulada: false
+ENUNCIADO: Sobre a agropecuária maranhense é correto afirmar que
+A) a nova fronteira agrícola em expansão no centro-sul do estado tem exercido forte pressão sobre o cerrado.
+B) o leste do estado abriga importante atividade relacionada ao cultivo de eucaliptos para a indústria
+C) a principal área de pecuária bovina do estado ocupa pastagens cultivadas em substituição à caatinga.
+D) o moderno cultivo comercial do arroz transformou o estado no maior produtor nacional do cereal em 2017.
+E) a agricultura familiar reduziu o espaço no estado que, atualmente, precisa importar café e mandioca do Piauí.
+assunto: Atualidades | tema_fino: Maranhão (geografia, economia e história) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

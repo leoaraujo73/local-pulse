@@ -1,0 +1,113 @@
+LOTE lote-29 — Maranhão 2º edital (FCC) — Analista Ambiental – Biólogo
+12 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "SEMA-MA"; cargo "Analista Ambiental – Biólogo"; ano e concurso_ano 2016; esfera Estadual; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, B, C, C, D, B, E, C, D, E, D, C
+
+
+Q49 | Conhecimentos Específicos | gabarito: A | anulada: false
+ENUNCIADO: Em relação à Lei n 9.605/1998, que trata dos Crimes Ambientais, é correto afirmar:
+A) Não é crime o abate de animal, quando realizado em estado de necessidade, para saciar a fome do agente ou de sua família.
+B) É crime o abate de animal, para proteger lavouras, pomares e rebanhos, mesmo com autorização de autoridade competente.
+C) Não é crime danificar floresta, mesmo de preservação permanente, em necessidade de abrigo e alimentação do agente.
+D) É crime cortar árvores em floresta de preservação permanente, mesmo com autorização de autoridade competente.
+E) Não é crime provocar incêndio em mata, floresta, e outras formas de vegetação, desde que não tenha sido intencional.
+assunto: Lei 9.605/1998 | tema_fino: Crimes ambientais | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q50 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: Licenciamento Ambiental, de acordo com a Resolução CONAMA n 237/1997, é um
+A) estudo referente aos aspectos ambientais relacionados à localização, instalação, operação e ampliação de uma atividade e/ou empreendimento que possa causar degradação ambiental e deve ser apresentado na forma de Relatório Ambiental.
+B) procedimento administrativo pelo qual o órgão ambiental competente licencia a localização, instalação, ampliação e a operação de empreendimentos e atividades utilizadoras de recursos ambientais, que possam causar degradação ambiental.
+C) procedimento administrativo do órgão ambiental competente que visa estabelecer as condições, restrições e medidas de controle ambiental que deverão ser obedecidas pelo empreendedor, pessoa física ou jurídica, utilizador de recursos naturais.
+D) ato administrativo realizado pelo órgão competente ambiental para detecção de qualquer impacto ambiental na área de influência do empreendimento, que afete diretamente, no todo ou em parte, o território de dois ou mais Estados.
+E) estudo de impacto ambiental e seu relatório (EIA/RIMA), feitos por órgão competente, para a verificação de qualquer impacto que possa causar degradação ambiental, por empreendimentos ou atividades utilizadoras de recursos naturais.
+assunto: Licenciamento ambiental (Res. CONAMA 237/1997) | tema_fino: Licenciamento ambiental (Res. CONAMA 237/1997) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q51 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Conforme a Resolução CONAMA n 303/2002, constitui Área de Preservação Permanente, em toda sua extensão:
+A) Praias.
+B) Restingas.
+C) Manguezais.
+D) Tabuleiros e Chapadas.
+E) Encostas.
+assunto: APP (Res. CONAMA 303/2002) | tema_fino: APP (Res. CONAMA 303/2002) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q52 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Segundo a Lei n 11.959/2009, sobre a Política Nacional de Desenvolvimento Sustentável da Aquicultura e da Pesca, entre os atos administrativos adotados pela autoridade competente estão:
+A) Licença, para importação de espécies aquáticas ornamentais e de aquicultura, em qualquer fase do ciclo vital, e para pesquisa.
+B) Autorização, para o pescador profissional, amador ou esportivo, para o aquicultor e para a operação de empresa pesqueira.
+C) Cessão, para uso de espaços físicos em corpos d’água sob jurisdição da União, dos Estados e do Distrito Federal, para fins de aquicultura.
+D) Autorização, para exploração por particular de infraestrutura e de terrenos públicos destinados à exploração de recursos pesqueiros.
+E) Concessão, para operação de embarcação de pesca ou de esporte e recreio, quando utilizada na pesca esportiva, e torneios de pesca amadora.
+assunto: Desenvolvimento sustentável | tema_fino: Eco-92 | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q53 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: De acordo com o Marco Regulatório da Política Estadual de Recursos Hídricos, Lei n 8.149/2004, a Gerência de Estado de Meio Ambiente e Recursos Naturais deverá exigir do outorgado, quando do uso de recursos hídricos superficiais, a obrigatoriedade de
+A) reconhecer a água como bem econômico, incentivando sua racionalização e indicando seu uso e real valor.
+B) suspender a outorga no caso de necessidade premente de água para atender a situações de calamidade.
+C) atender a necessidade de usos prioritários da água, de interesse coletivo, se não houver fontes alternativas.
+D) recuperar e manter a mata ciliar, segundo critérios e áreas definidos nos regulamentos e na licença ambiental.
+E) reunir e divulgar informações sobre disponibilidade e qualidade das águas utilizadas através de outorga.
+assunto: Recursos hídricos | tema_fino: outorga e gestão (Leis 9.433/1997 e 8.149/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q54 | Conhecimentos Específicos | gabarito: B | anulada: false
+ENUNCIADO: A Lei n 12.187/2009, que trata da Política Nacional sobre Mudança do Clima − PNMC, propõe que o Brasil adotará, como compromisso nacional voluntário, a redução, até 2020, de suas emissões projetadas de gases de efeito estufa, em porcentagem, entre
+A) 25,5 e 30,3.
+B) 36,1 e 38,9.
+C) 15,9 e 25,0.
+D) 42,3 e 52,0.
+E) 32,6 e 39,1.
+assunto: Lei 12.187/2009 | tema_fino: Política Nacional sobre Mudança do Clima | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q55 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Considere as afirmações abaixo. I. A fixação dos limites de emissão de poluentes, sempre por poluente e por tipologia, para efeito de monitoramento e elaboração de relatórios. II. O uso do limite de emissão de poluentes como um dos instrumentos de controle ambiental, com aplicação associada a critérios de capacidade suporte. III. A utilização de fórmula matemática específica para a conversão da concentração medida para a condição referencial de oxigênio, sempre quando ocorrer injeção de oxigênio puro. IV. A possibilidade de diferenciação dos limites de emissão, em função do porte, localização e especificidades das fontes de emissão. Segundo a Resolução CONAMA n 436/2011, representam premissas para o estabelecimento de emissão de poluentes atmosféricos para fontes fixas o que consta em
+A) I, II, III e IV.
+B) I e III, apenas.
+C) II e III, apenas.
+D) III e IV, apenas.
+E) II e IV, apenas.
+assunto: Poluição | tema_fino: emissões e limites | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q56 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: Sobre o regime de outorga de direitos de uso de recursos hídricos no Estado do Maranhão:
+A) A captação de água de seu curso subterrâneo, por parte do poder público para abastecimento geral da área urbana do município independe de outorga em virtude da função social do serviço.
+B) Na hipótese de haver dois ou mais requerimentos de outorga que venham a apresentar conflitos para uso do recurso hídrico, pela impossibilidade de pleno atendimento, caberá à Agência Nacional das Águas deliberar sobre a alocação dos recursos hídricos mais conveniente aos interesses coletivos.
+C) Os prazos de vigência das outorgas de direito de uso de recursos hídricos serão fixados em razão da natureza e do porte do empreendimento, considerando, quando for o caso, o período de retorno do investimento, e serão limitados ao prazo máximo de trinta e cinco anos, renovável, sendo que este prazo poderá ser modificado por solicitação dos comitês de bacia hidrográfica.
+D) A outorga de direito de uso de recursos hídricos poderá ser suspensa parcial ou totalmente, em definitivo ou por prazo determinado, em razão da ausência de uso por um ano consecutivo.
+E) Na hipótese de a atividade não estar consolidada e ser passível de licenciamento ambiental, será vedada a concessão de outorga preventiva, até a finalização do processo de regularidade, com efetivação do licenciamento.
+assunto: Recursos hídricos | tema_fino: outorga e gestão (Leis 9.433/1997 e 8.149/2004) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q57 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: Um Estudo de Impacto Ambiental − EIA deve levar em consideração os seguintes critérios, conforme estabelece o Decreto n 13.494/1993: I. O potencial de impacto das ações a serem levadas a efeito nas diversas fases de realização do empreendimento, em geral definido pelo tipo ou gênero da atividade. II. O porte do empreendimento, que poderá ser caracterizado pela área de implantação, a extensão, o custo financeiro, a intensidade de utilização dos recursos ambientais. III. Os objetivos e as justificativas do projeto, sua relação e compatibilidade com as políticas setoriais e os programas governamentais. IV. A situação da qualidade ambiental da provável área de influência, determinada por sua fragilidade ambiental, seu grau de saturação em relação a um ou mais poluentes e seu estágio de degradação. Está correto o que se afirma APENAS em
+A) I, II e III.
+B) II, e IV.
+C) I e III.
+D) I, II e IV.
+E) III e IV.
+assunto: Poluição | tema_fino: emissões e limites | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q58 | Conhecimentos Específicos | gabarito: E | anulada: false
+ENUNCIADO: Para a execução da Política Estadual de Educação Ambiental no Estado do Maranhão, a Lei n 9.279/2010 estabelece as seguintes competências:
+A) Compete à Secretaria de Estado de Meio Ambiente e Recursos Naturais − SEMA elaborar, reproduzir e distribuir materiais educacionais regionais e contextualizados ao meio ambiente e culturas locais e revisar os materiais didáticos, para que sirvam de referência para a educação ambiental nas diversas etapas e modalidades de ensino da educação básica.
+B) Compete à Secretaria de Estado de Educação realizar a educação ambiental no processo de licenciamento, assim como no planejamento e execução de obras, nas atividades, nos processos produtivos e outras atividades de gestão ambiental.
+C) Compete ao Conselho Estadual de Educação e ao Conselho Estadual de Meio Ambiente desenvolver pesquisas e extensões sobre metodologias voltadas ao aprimoramento da abordagem da Educação Ambiental, bem como sobre práticas e tecnologias sustentáveis.
+D) Compete às Instituições educativas da rede pública e privada financiar e participar da negociação do financiamento de programas, planos e projetos de Educação Ambiental.
+E) Compete aos indivíduos, movimentos sociais, associações sem fins lucrativos, organizações, grupos, coletivos e redes participarem do desenvolvimento ou do acompanhamento de programas, planos e projetos de Educação Ambiental, em consonância com esta Política e participarem dos processos decisórios ambientais, exercendo o controle social sobre as ações da gestão pública e na proteção da sadia qualidade de vida ambiental para as presentes e futuras gerações.
+assunto: Lei 9.279/2010 | tema_fino: Educação Ambiental (MA) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q59 | Conhecimentos Específicos | gabarito: D | anulada: false
+ENUNCIADO: O Estado do Maranhão autoriza a exploração florestal em seu território, mediante as seguintes condições e exigências:
+A) O empreendedor de estabelecimentos minerários causadores de significativos impactos ambientais, como supressão de vegetação nativa, deslocamento de populações, utilização de áreas de preservação permanente, cavidades subterrâneas, deverá adotar medida compensatória em área não inferior à 75% àquela utilizada pelo empreendimento para extração do bem mineral.
+B) Fica obrigada ao registro e à renovação anual do cadastro, no Órgão Ambiental do Estado, a pessoa física ou jurídica que explore, produza, utilize, consuma, transforme, industrialize ou comercialize, sob qualquer forma, produtos e subprodutos da flora nativa e plantada, inclusive a pessoa física que utilize produtos ou subprodutos da flora para uso doméstico ou trabalhos artesanais.
+C) É vedada a comercialização de produtos ou subprodutos florestais de formação nativa, oriundos de desmatamento ou limpeza de terrenos, por pessoas físicas ou jurídicas.
+D) A exploração de vegetação nativa por pessoa física ou jurídica visando exclusivamente à composição de suprimento industrial, às atividades de carvoejamento, à obtenção de lenha, madeira e de outros produtos e subprodutos florestais, somente será realizada por meio de plano de manejo analisado e aprovado pelo Órgão Ambiental do Estado competente, que fiscalizará e monitorará sua aplicação.
+E) O interessado pelo uso alternativo do solo que contratar, às suas próprias expensas, profissional ou entidade legalmente habilitados, credenciados e conveniados com o órgão competente para elaborar e executar o projeto técnico correspondente, ficará dispensado de recomendações e informações técnicas relativas à proteção à biodiversidade, bem como de vistoria e fiscalizações futuras pelo órgão competente.
+assunto: Exploração florestal (MA) | tema_fino: Exploração florestal (MA) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q60 | Conhecimentos Específicos | gabarito: C | anulada: false
+ENUNCIADO: De acordo com o que dispõe a lei que instituiu o Sistema Estadual de Unidades de Conservação da Natureza do Maranhão:
+A) Integram o grupo de Unidades de Proteção Integral as seguintes categorias de unidades de conservação: Estação Ecológica, Reserva Biológica, Parque Nacional, Monumento Natural, Áreas de Relevante Interesse Ecológico e a Área de Proteção Ambiental.
+B) O objetivo básico das Unidades de Conservação de Proteção Integral é compatibilizar a conservação da natureza com o uso sustentável de parcela de seus recursos naturais.
+C) Em se tratando de unidade de conservação deve ser elaborado um Plano de Manejo que abranja a área correspondente à unidade de conservação, sua zona de amortecimento e os corredores ecológicos, incluindo medidas com o fim de promover sua integração à realidade econômica e social do entorno.
+D) O Plano de Manejo deve ser elaborado no prazo de dois anos a partir da data de criação da Unidade de Conservação, sendo possível promover alterações sobre as atividades ou modalidades de utilização constante no plano somente após mais dois anos de vigência do mesmo.
+E) A Estação Ecológica, como Unidade de Conservação de Proteção Integral, tem como objetivo a preservação da natureza e a realização de pesquisas científicas, sendo públicos a posse e o domínio de sua área. Havendo áreas particulares incluídas em seus limites, estas deverão ser cedidas, a título gratuito, ao Poder Público, constituído uma restrição legal ao direito de propriedade.
+assunto: Lei 9.985/2000 | tema_fino: SNUC | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

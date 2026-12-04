@@ -1,0 +1,230 @@
+LOTE lote-54 — Maranhão 2º edital (FCC) — Analista Previdenciário – Economia
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FCC"; orgao "MANAUSPREV"; cargo "Analista Previdenciário – Economia"; ano e concurso_ano 2021; esfera Municipal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao vazio.
+Gabaritos em ordem: A, C, B, B, E, D, E, A, C, D, A, E, A, E, C, D, E, A, B, A, D, C, B, D, A
+
+
+Q21 | Economia | gabarito: A | anulada: false
+ENUNCIADO: Considere os seguintes dados sobre agregados monetários informados pelo Banco Central do Brasil, relativos ao final de junho/2021: (R$ milhões) − Papel-moeda emitido: 340.096 − Depósitos à vista: 334.213 − Reservas bancárias: 82.117 − Papel-moeda em poder do público: 282.843 A base monetária era de
+A) R$ 422.213 milhões.
+B) R$ 674.309 milhões.
+C) R$ 617.056 milhões.
+D) R$ 622.939 milhões.
+E) R$ 364.960 milhões.
+assunto: Economia | tema_fino: agregados monetários e base monetária | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Economia | gabarito: C | anulada: false
+ENUNCIADO: Sob as condições da teoria quantitativa da moeda na equação de trocas, tem-se que
+A) uma variação positiva na quantidade de moeda levará a uma variação negativa na renda nacional, se sua velocidade de circulação for estável.
+B) uma política monetária expansionista trará impacto nulo no nível de preços, se o nível do produto e a velocidade de circulação da moeda forem estáveis.
+C) a multiplicação do estoque de moeda pela sua velocidade de circulação resulta na apuração da renda nominal.
+D) o pleno emprego faz com que uma política monetária tenha efeito sobre a renda apenas no longo prazo.
+E) a velocidade de circulação da moeda é instável, o que leva a uma ineficácia da política monetária para influenciar a renda nominal.
+assunto: Economia | tema_fino: teoria quantitativa da moeda | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Economia | gabarito: B | anulada: false
+ENUNCIADO: Um órgão dentro do Banco Central do Brasil que ganhou destaque na última década é o Comitê de Estabilidade Financeira. Esse colegiado
+A) define a meta para a Taxa Selic.
+B) define diretrizes e estratégias para a mitigação do risco sistêmico no Sistema Financeiro Nacional (SFN).
+C) trata do risco do Sistema Financeiro Nacional, desconsiderando-se as interações deste com outras jurisdições.
+D) define orientações e diretrizes estratégicas para a execução da política monetária.
+E) propõe ao Conselho Monetário Nacional o valor do Adicional Contracíclico de Capital Principal relativo ao Brasil, requerido das instituições financeiras.
+assunto: Economia | tema_fino: política monetária | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Economia | gabarito: B | anulada: false
+ENUNCIADO: Considere as seguintes competências: I. Regulamentar, com observância da política definida pelo Conselho Monetário Nacional, as matérias expressamente previstas na Lei n 6.385/1976, e na lei de sociedades por ações. II. Definir a política a ser observada na organização e no funcionamento do mercado de valores mobiliários. III. Fiscalizar as atividades e os serviços do mercado de valores mobiliários. IV. Regular a utilização do crédito no mercado de valores mobiliários. São competências da Comissão de Valores Mobiliários o que se encontra contido APENAS em
+A) I, II e III.
+B) I e III.
+C) I, II e IV.
+D) II e IV.
+E) III e IV.
+assunto: Economia | tema_fino: sistema financeiro nacional | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Economia | gabarito: E | anulada: false
+ENUNCIADO: Em condições de concorrência perfeita, sobre a aplicação de um imposto (lump-sum) sobre o preço do bem transacionado em um mercado,
+A) o imposto não afeta o equilíbrio de mercado, se o governo direcionar o valor arrecadado para melhorias na infraestrutura do país.
+B) a quantidade demandada no mercado será igual à do equilíbrio sem aplicação do imposto.
+C) como o tributo elevará o preço do bem, os produtores venderão maior quantidade do bem.
+D) a elasticidade-renda da demanda determina sozinha a cunha fiscal.
+E) a cunha fiscal tem seu valor determinado pela elasticidade-preço da demanda e elasticidade-preço da oferta.
+assunto: Economia | tema_fino: microeconomia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q26 | Economia | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a teoria microeconômica convencional, na presença de falhas de mercado, a atuação do governo pode promover ganhos de bem-estar. Portanto,
+A) bens públicos, no sentido microeconômico do termo, são bens e serviços que o governo impediu o setor privado de fornecer à sociedade.
+B) a ocorrência de externalidades positivas, tais como uma pandemia, prescinde da atuação do governo para coordenar as ações individuais na direção do bem comum.
+C) a regulação do preço cobrado por um monopólio natural leva a uma redução do bem-estar dos consumidores se for equiparado ao seu custo marginal de produção.
+D) a regulação dos mercados por parte do governo pode ser benéfica na presença de poder de mercado, como monopólios naturais ou legais que podem impor perdas substanciais de bem-estar aos consumidores.
+E) o atual risco de crise de abastecimento de energia elétrica no Brasil levou à adoção de sobretaxas nas tarifas de consumo, o que equivale a um imposto de Pigou, dado o seu efeito positivo sobre o meio ambiente.
+assunto: Economia | tema_fino: microeconomia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q27 | Economia | gabarito: E | anulada: false
+ENUNCIADO: Sobre a estrutura tributária de um país,
+A) o critério de capacidade de contribuição propõe atribuir a cada indivíduo um ônus equivalente aos benefícios percebidos pelos programas governamentais.
+B) o princípio básico da equidade dá o mesmo tratamento contributivo a indivíduos considerados desiguais.
+C) o critério de benefício propõe repartir o ônus tributário em função das respectivas capacidades individuais de contribuição.
+D) o princípio da neutralidade refere-se à melhoria que o tributo promove sobre as decisões de alocação de recursos por parte dos mercados.
+E) a produtividade dos tributos em contribuir com a receita fiscal é medida pelos coeficientes de elasticidade de receita em relação à renda nacional para diferentes alternativas de tributação.
+assunto: Economia | tema_fino: microeconomia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q28 | Economia | gabarito: A | anulada: false
+ENUNCIADO: Sustenta-se sobre o comportamento do balanço de pagamentos sob diferentes regimes cambiais:
+A) Sob um sistema de taxas de câmbio fixas, um banco central permanece sempre de sobreaviso, pronto para comprar ou vender a moeda corrente interna em troca de moedas estrangeiras a um preço predeterminado.
+B) Na presença de ampla liquidez no mercado financeiro internacional, uma contração da renda agrava um desequilíbrio das contas externas em um regime de câmbio fixo.
+C) Em um regime de flutuação cambial plena e livre mobilidade de capitais, a taxa de juros determina a renda nacional por meio do investimento.
+D) Em um regime de câmbio flutuante, com livre mobilidade de capitais, a política monetária é passiva.
+E) Um regime de taxa de câmbio fixa busca manter a taxa de câmbio real constante no longo prazo, horizonte temporal este em que se admite que os preços domésticos e internacionais sejam flexíveis.
+assunto: Economia | tema_fino: política monetária | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q29 | Economia | gabarito: C | anulada: false
+ENUNCIADO: Considere uma economia aberta em que o governo recolha impostos e efetue gastos. A despesa agregada da economia é representada pela seguinte relação: Y = C + I + G + X − M, cujas variáveis equivalem, respectivamente, à renda interna bruta, ao consumo agregado, ao investimento, aos gastos do governo, às exportações e às importações. A partir da contabilidade nacional,
+A) o produto nacional líquido equivale ao produto interno bruto descontado das reservas internacionais detidas pelo Banco Central.
+B) os investimentos agregados brutos equivalem ao valor da formação bruta de capital fixo descontada a depreciação do estoque de capital.
+C) o equilíbrio macroeconômico fundamental expressa a identidade entre o valor agregado dos investimentos e a somatória da poupança nacional e do déficit em transações correntes do balanço de pagamentos (M − X).
+D) o produto interno bruto, medido pela ótica da produção, equivale à soma do valor de mercado dos bens e serviços finais e intermediários.
+E) a mensuração do PIB pela ótica da despesa considera, em seu cálculo, o valor dos salários, lucros, juros e outras remunerações aos fatores de produção.
+assunto: Economia | tema_fino: microeconomia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q30 | Economia | gabarito: D | anulada: false
+ENUNCIADO: A restrição externa de um país consiste no volume de divisas estrangeiras que o país consegue atrair para si, via comércio ou fluxos de capital, de forma a financiar suas importações. No que concerne às relações econômicas internacionais de um país,
+A) “a lei do preço único” garante que os ganhos de comércio sejam partilhados por todos os países, uma vez que promove a livre concorrência e impede a exploração de ganhos de arbitragem.
+B) uma melhoria nos termos de troca entre o país e o resto do mundo implica, ceteris paribus, um agravamento da restrição externa.
+C) uma queda no diferencial entre as taxas de juros doméstica e internacional leva, ceteris paribus e em condições normais, a um relaxamento da restrição externa via maior influxo de capitais ao país.
+D) de acordo com a teoria das vantagens comparativas, a competitividade comercial das nações varia de acordo com diferenças internacionais de clima, de disponibilidade de fatores de produção e de capacidade tecnológica.
+E) a hipótese da deterioração dos termos de troca alega que o desenvolvimento econômico elevaria a demanda mundial por bens primários em detrimento dos bens manufaturados, uma vez que o fator terra é limitado enquanto a tecnologia baratearia crescentemente os bens manufaturados.
+assunto: Economia | tema_fino: microeconomia | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q31 | Economia | gabarito: A | anulada: false
+ENUNCIADO: Considerando-se os instrumentos da política fiscal e seus efeitos sobre a distribuição de renda,
+A) teoricamente, uma estrutura tributária regressiva pode ser corrigida por uma regressividade maior do lado do gasto público, implicando um efeito positivo na distribuição dos benefícios.
+B) os conceitos de déficit público representam cálculos “acima da linha”, em que se explicitam o efeito do déficit na variação da dívida pública, pela ótica do seu financiamento.
+C) a progressividade dos impostos sobre a renda pessoal é não apenas uma possibilidade teórica, como é imune, na prática, a isenções, deduções e abatimentos concedidos pelo governo.
+D) o conceito de dívida líquida do setor público é um cálculo “acima da linha”, dado pela soma das dívidas interna e externa do setor público, em todos os níveis de governo, junto ao setor privado.
+E) a distribuição dos benefícios dos gastos públicos varia de intensidade, de acordo com a natureza dos bens produzidos, entre públicos e semipúblicos.
+assunto: Economia | tema_fino: política fiscal | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q32 | Economia | gabarito: E | anulada: false
+ENUNCIADO: Com relação ao funcionamento de uma economia aberta pequena, com livre mobilidade de capitais, nível de preços internos fixo, regime de taxas de câmbio flutuantes,
+A) uma contração monetária provoca a depreciação da moeda nacional, reduzindo as exportações líquidas e, consequentemente, elevando a renda nacional.
+B) uma política fiscal expansionista não afeta a taxa de câmbio.
+C) a política monetária não afeta a taxa de câmbio devido à livre mobilidade de capitais, deixando a renda nacional inalterada.
+D) uma contração fiscal tem efeito final positivo sobre a renda nacional.
+E) uma expansão monetária provoca a depreciação da moeda nacional, favorecendo as exportações líquidas e, consequentemente, a renda nacional.
+assunto: Economia | tema_fino: política monetária | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q33 | Noções de Investimento em RPPS | gabarito: A | anulada: false
+ENUNCIADO: A lavagem de dinheiro é combatida nacional e internacionalmente. Essa prática consiste em “um conjunto de operações comerciais ou financeiras que buscam a incorporação na economia de cada país, de modo transitório ou permanente, de recursos, bens e valores de origem ilícita e que se desenvolvem por meio de um processo dinâmico que envolve, teoricamente, três fases independentes que, com frequência, ocorrem simultaneamente.” (Conselho de Controle de Atividades Financeiras − COAF) Na fase de
+A) colocação do dinheiro no sistema econômico, busca-se o distanciamento dos fundos de sua origem, evitando uma associação direta deles com o crime.
+B) ocultação, as organizações criminosas buscam investir em empreendimentos que facilitem suas atividades.
+C) integração, busca-se dificultar o rastreamento contábil dos recursos ilícitos.
+D) colocação do dinheiro no sistema econômico, os ativos são incorporados formalmente ao sistema econômico, buscando legitimar o dinheiro ilegal.
+E) ocultação, distanciam-se os fundos de sua origem, a exemplo do fracionamento dos valores que transitam pelo sistema financeiro.
+assunto: RPPS | tema_fino: investimentos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q34 | Noções de Investimento em RPPS | gabarito: E | anulada: false
+ENUNCIADO: Constitui alocação possível para os recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios, nos termos da Lei n 9.717/1998, sujeita a limites específicos:
+A) Cotas dos fundos da classe “Ações − BDR Nível I”, nos termos da regulamentação estabelecida pela Comissão de Valores Mobiliários, consideradas no segmento de renda variável e investimentos estruturados.
+B) Letras Imobiliárias Garantidas e cotas de Fundos de Investimento Imobiliário (FII) negociadas nos pregões de bolsa de valores, que se incluem no segmento de renda fixa.
+C) Cotas de fundos de investimento classificados como ações, constituídos sob a forma de condomínio aberto, conforme regulamentação estabelecida pela CVM, e Cotas de classe sênior de fundos de investimento em direitos creditórios (FIDC), que se incluem no segmento de renda variável e investimentos estruturados.
+D) Cotas de Fundos de Investimento em Participações (FIP), constituídos sob a forma de condomínio fechado, aplicações que são consideradas no segmento de renda fixa.
+E) Cotas de fundos de investimento e cotas de fundos de investimento em cotas de fundos de investimento classificados como “Renda Fixa − Dívida Externa”, que são considerados no segmento de investimentos no exterior.
+assunto: RPPS | tema_fino: investimentos | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q35 | Matemática Financeira | gabarito: C | anulada: false
+ENUNCIADO: Jorge, conforme orientação do gerente de um banco, aplica 2/5 de seu capital a uma taxa de juros simples de 9% ao ano, durante o período de 9 meses. Na mesma data, ele aplica todo o restante do capital a uma taxa de juros compostos de 5% ao semestre, durante 1 ano. Dado que o valor dos juros referente à aplicação com a taxa de juros compostos foi igual a R$ 1.230,00, obtém-se que o valor dos juros, em reais, referente à aplicação com a taxa de juros simples é igual a
+A) 840,00
+B) 600,00
+C) 540,00
+D) 720,00
+E) 1.080,00
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q36 | Matemática Financeira | gabarito: D | anulada: false
+ENUNCIADO: Dois títulos de valores nominais iguais são descontados, em uma mesma data, em um banco 4 meses antes de seus vencimentos. Para um dos títulos, utilizou-se a operação de desconto comercial simples a uma taxa de desconto de 12% ao ano e para o outro título utilizou-se a operação de desconto racional simples a uma taxa de desconto, também, de 12% ao ano. Sabendo-se que o valor do desconto segundo a operação de desconto racional simples foi de R$ 800,00, então o valor da soma dos respectivos valores atuais foi, em reais, de
+A) 40.800,00
+B) 39.936,00
+C) 39.950,00
+D) 39.968,00
+E) 41.600,00
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q37 | Matemática Financeira | gabarito: E | anulada: false
+ENUNCIADO: Em um período em que a taxa de inflação foi igual a 12%, um investidor obteve em uma aplicação uma taxa real de juros de 5%. Portanto, se ele aplicou no início do período R$ 15.000,00, então no final do período o correspondente valor do montante foi, em reais, igual a
+A) 18.000,00
+B) 17.550,00
+C) 17.000,00
+D) 16.800,00
+E) 17.640,00
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q38 | Matemática Financeira | gabarito: A | anulada: false
+ENUNCIADO: Um equipamento adquirido por uma empresa no início de um ano deverá ser pago por meio de 3 prestações de valores iguais, sendo que a primeira deverá ser paga no ato da compra, a segunda deverá ser paga no final de 1 ano e a terceira no final de 2 anos. Considerando a taxa de juros compostos de 10% ao ano e que o valor do equipamento à vista é de R$ 39.720,00, obtém-se que o valor, em reais, de cada prestação é igual a
+A) 14.520,00
+B) 16.020,00
+C) 14.564,00
+D) 14.641,00
+E) 15.270,00
+assunto: Matemática financeira | tema_fino: juros e taxas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q39 | Matemática Financeira | gabarito: B | anulada: false
+ENUNCIADO: Um analista financeiro é encarregado de examinar os dois fluxos de caixa abaixo que correspondem a 2 projetos de financiamento X e Y, sendo que, em ambos os casos, a taxa interna de retorno positiva anual é de 10%. Os dois fluxos apresentam o mesmo valor de desembolso D no ano 0, e P corresponde ao valor da parcela do projeto Y no ano 2. Projeto X Projeto Y Ano R$ R$ 0 −D −D 1 12.705,00 0,00 2 12.705,00 P O valor da parcela P, em reais, é igual a
+A) 25.410,00
+B) 26.680,50
+C) 23.715,35
+D) 26.045,25
+E) 27.951,00
+assunto: Porcentagem | tema_fino: Porcentagem | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q40 | Matemática Financeira | gabarito: A | anulada: false
+ENUNCIADO: Uma proposta de emenda ao projeto de Lei do Orçamento Anual em dispositivo que incide sobre o serviço da dívida foi aprovada com a indicação de que os recursos necessários foram provenientes de anulação de despesa. Essa aprovação pode ser considerada
+A) legal, uma vez que há previsão constitucional para a alteração de dispositivo do projeto de Lei do Orçamento Anual por meio de anulação de despesa.
+B) ilegal, uma vez que a alteração não poderia ter sido mediante anulação de despesa.
+C) legal, mas a alteração deveria ter sido no projeto da Lei de Diretrizes Orçamentárias.
+D) ilegal, uma vez que não há previsão legal para alteração do projeto de Lei do Orçamento Anual, em dispositivo que incida sobre o serviço da dívida.
+E) legal, mas a alteração deveria ter sido no projeto do Plano Plurianual.
+assunto: Matemática | tema_fino: orçamento e despesas | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q41 | Matemática Financeira | gabarito: D | anulada: false
+ENUNCIADO: Um determinado ente da federação apurou e verificou que, num período de 12 meses, a relação entre despesas correntes e receitas correntes superou 95%. Nesse caso, a Constituição federal prevê, enquanto permanecer a situação, aplicar mecanismo de ajuste fiscal de modo
+A) obrigatório para vedação à criação de cargo, emprego ou função que implique aumento de despesa.
+B) facultativo para vedação à contratação de pessoal para reposições decorrentes de vacâncias de cargos efetivos.
+C) obrigatório para vedação à concessão ou ampliação de incentivo ou benefício de natureza tributária.
+D) facultativo para vedação à alteração de estrutura de carreira que implique aumento de despesa.
+E) obrigatório para vedação à concessão, a qualquer título, de vantagem, aumento, reajuste ou adequação de remuneração de membros de Poder.
+assunto: Porcentagem | tema_fino: Porcentagem | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q42 | Matemática Financeira | gabarito: C | anulada: false
+ENUNCIADO: Um determinado ente da federação contabilizou gastos com: I. pensionistas. II. proventos de aposentadoria. III. indenização por demissão de servidores. IV. incentivos à demissão voluntária. V. encargos sociais. O cômputo para a apuração dos gastos com pessoal desse ente, nos termos ditados pela Lei de Responsabilidade Fiscal, deve considerar os itens
+A) I, II, III, IV e V.
+B) IV e V, apenas.
+C) I, II e V, apenas.
+D) I e II, apenas.
+E) III, IV e V, apenas
+assunto: Matemática | tema_fino: problemas de idade | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q43 | Matemática Financeira | gabarito: B | anulada: false
+ENUNCIADO: Um determinado ente da federação consignou em seu orçamento ajuda financeira a uma empresa de fins lucrativos. Segundo a Lei n 4.320/1964, essa ajuda pode ser considerada
+A) legal, desde que a empresa atue na área da educação, saúde ou assistência social.
+B) legal, desde que se trate de subvenção cuja concessão tenha sido expressamente autorizada em lei especial.
+C) ilegal, uma vez que não há possibilidade para concessão de recursos públicos a empresas de fins lucrativos.
+D) ilegal, uma vez que ajuda a empresa de fins lucrativos é despesa extraorçamentária.
+E) legal, sendo a despesa classificada como transferência de capital.
+assunto: Matemática | tema_fino: orçamento e despesas | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA | tipo_linha: PROPRIA | armadilha: 
+
+Q44 | Matemática Financeira | gabarito: D | anulada: false
+ENUNCIADO: Considere as seguintes operações: I. Operação de crédito entre instituição financeira estatal e outro ente da federação, inclusive suas entidades da administração indireta, que não se destinem a financiar, direta ou indiretamente, despesas correntes. II. Operação de crédito entre instituição financeira estatal e outro ente da federação, inclusive suas entidades da Administração indireta, que não se destinem a refinanciar dívidas não contraídas junto à própria instituição concedente. III. Assunção direta de compromisso, confissão de dívida ou operação assemelhada, com fornecedor de bens, mercadorias ou serviços, mediante emissão, aceite ou aval de título de crédito por empresas estatais dependentes. IV. Recebimento de lucros e dividendos de empresa em que o Poder Público detenha, direta ou indiretamente, a maioria do capital social com direito a voto, na forma da legislação; Nos termos da Lei de Responsabilidade Fiscal, há permissão legal para as operações indicadas nos itens
+A) I, III e IV, apenas.
+B) I, II e IV, apenas.
+C) II, III e IV, apenas.
+D) I, II, III e IV.
+E) I, II e III, apenas.
+assunto: Estatística básica | tema_fino: Estatística básica | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q45 | Noções de Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Uma professora de ensino fundamental, que ingressou na rede privada em 2020, sem vínculo ou exercício de atividade laboral remunerada anterior, pretende manter-se na carreira até o momento de aposentar-se. Considerando esses elementos à luz das regras atuais previstas na Constituição Federal, além de comprovar tempo mínimo de efetivo exercício das funções, para que referida professora faça jus à aposentadoria, deverá cumprir
+A) os requisitos de tempo mínimo de contribuição e idade mínima, que, no seu caso, é 57 anos.
+B) somente o requisito de tempo mínimo de contribuição.
+C) somente o requisito de idade mínima, que, no seu caso, é 57 anos.
+D) somente o requisito de idade mínima, que, no seu caso, é 62 anos.
+E) os requisitos de tempo mínimo de contribuição e idade mínima, que, no seu caso, é 62 anos.
+assunto: Previdência | tema_fino: aposentadoria (regras constitucionais) | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
