@@ -1,0 +1,264 @@
+LOTE lote-29 — Receita Federal (FGV) — todos — Raciocínio Lógico-Matemático e Estatística
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: E, D, E, A, D, B, A, A, C, D, A, C, B, C, A, B, A, C, A, E, C, B, D, C, E
+
+Q1 | Raciocínio Lógico-Matemático e Estatística | gabarito: E | anulada: false
+ENUNCIADO: Uma partícula está situada na origem de uma reta vertical e se move aos saltos ao longo dessa reta, segundo a seguinte regra probabilística: se ela está a uma distância d da origem, ela tem probabilidade igual a 1/(d+1) de saltar uma unidade para cima, e tem probabilidade igual a d/(d+1) de saltar uma unidade para baixo. Seja X3 a posição da partícula após três saltos e seja E(X3) a sua média. O valor de E(X3) é igual a:
+A) 2;
+B) 1;
+C) 2/3;
+D) 5/4;
+E) 4/3.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q21.
+assunto: Probabilidade: valor esperado de saltos | tema_fino: Probabilidade: valor esperado de saltos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Sônia atrasou por 50 dias o pagamento de uma conta no valor de R$ 1.000,00. Ela verificou que pagaria 0,2% de juros diários de multa, mas não sabia se os juros eram compostos ou simples. Usando a aproximação (1+x)ⁿ ≅ 1+nx+n(n-1)x²/2, ela concluiu que a diferença entre juros compostos e juros simples corresponderia a um valor situado entre:
+A) R$ 3,00 e R$ 3,50;
+B) R$ 3,50 e R$ 4,00;
+C) R$ 4,00 e R$ 4,50;
+D) R$ 4,50 e R$ 5,00;
+E) R$ 5,00 e R$ 5,50.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q22.
+assunto: Juros simples x compostos (aproximação) | tema_fino: Juros simples x compostos (aproximação) | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Raciocínio Lógico-Matemático e Estatística | gabarito: E | anulada: false
+ENUNCIADO: Seja C uma circunferência, seja q um quadrado inscrito em C e seja Q um quadrado circunscrito a C. A razão entre a área de Q e a área de q é igual a:
+A) 4;
+B) 4/3;
+C) 3;
+D) 5/4;
+E) 2.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q23.
+assunto: Geometria: áreas de quadrados inscrito/circunscrito | tema_fino: Geometria: áreas de quadrados inscrito/circunscrito | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: Uma duplicata tem valor de face de R$ 1.210,00 e pode ser descontada com dois meses de antecedência por R$ 1.000,00. Considerando-se um desconto racional, os juros compostos mensais que estão sendo praticados são iguais a:
+A) 10%;
+B) 10,5%;
+C) 11%;
+D) 11,5%;
+E) 12%.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q24.
+assunto: Desconto racional e juros compostos | tema_fino: Desconto racional e juros compostos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Um grupo de 50 pessoas praticam ao menos um dos seguintes esportes: futebol, vôlei, surfe. Há 12 pessoas que só são surfistas, 2 que só jogam futebol e 10 que só jogam vôlei. Além disso, 9 se dedicam ao futebol e ao surfe, 12 se dedicam ao futebol e ao vôlei e 11 praticam o vôlei e o surfe. O total dos que fazem os três esportes é igual a:
+A) 6;
+B) 5;
+C) 4;
+D) 3;
+E) 2.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q25.
+assunto: Conjuntos: interseção de três esportes | tema_fino: Conjuntos: interseção de três esportes | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: A duas rodadas do término do campeonato de basquete, o Detrês lidera a competição e precisa de uma vitória ou dois empates para se sagrar campeão. Ele joga uma partida fora de casa e outra em casa. O Detrês ganhou 15 dos 30 jogos anteriores fora de casa, tendo perdido 10 e empatado 5 partidas. Já em casa, ele ganhou 20, perdeu 6 e empatou 4 das últimas 30 partidas. Com base nessas estatísticas, a probabilidade do Detrês ganhar o campeonato situa-se entre:
+A) 90% e 95%;
+B) 85% e 90%;
+C) 80% e 85%;
+D) 75% e 80%;
+E) 70% e 75%.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q26.
+assunto: Probabilidade com estatísticas de jogos | tema_fino: Probabilidade com estatísticas de jogos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: Seja X1 uma variável aleatória com distribuição normal de probabilidade, de média 2 e desvio-padrão 4. Seja X2 uma variável aleatória com distribuição normal de probabilidade de média 1 e desvio-padrão igual a 2. É correto afirmar que:
+A) P{X1 <3,6}=P{X2 <1,8};
+B) P{X1 <3,6}=1-P{X2 <1,8};
+C) P{X1 <1,8}=P{X2 <3,6};
+D) P{X1 <1,8}=1-P{X2 <3,6};
+E) P{X1 <-1,8}=P{X2 <-3,6}.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q27.
+assunto: Distribuição normal: padronização | tema_fino: Distribuição normal: padronização | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: Um conjunto A é constituído por uma sequência ordenada de números inteiros consecutivos. O conjunto tem um número par de elementos. A soma da metade dos menores números de A vale 35 e a soma da metade dos maiores números de A vale 60. O número de elementos de A é igual a:
+A) 10;
+B) 12;
+C) 14;
+D) 16;
+E) 18.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q30.
+assunto: Sequência de inteiros consecutivos | tema_fino: Sequência de inteiros consecutivos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Edson e Roberto fazem uma aposta jogando dois dados, ambos regulares. Edson ganha a aposta se saírem dois números maiores do que 3. Caso contrário, ganha Roberto. Eles pretendem fazer um jogo honesto. Se perder, Edson pagará a Roberto 10 reais. Então, se perder, Roberto deverá pagar a Edson
+A) 18 reais.
+B) 24 reais.
+C) 30 reais.
+D) 42 reais.
+E) 46 reais.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q26.
+assunto: probabilidade - jogo honesto com dados | tema_fino: probabilidade - jogo honesto com dados | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Ana vai passar o fim de semana em sua casa de praia. A previsão do tempo diz que a probabilidade de chuva no sábado é de 30%, e a probabilidade de chuva no domingo é de 40%. Nesse caso, a probabilidade de que Ana consiga ir à praia no fim de semana sem pegar chuva é de
+A) 46%.
+B) 55%.
+C) 63%.
+D) 88%.
+E) 92%.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q27.
+assunto: probabilidade de eventos independentes | tema_fino: probabilidade de eventos independentes | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: Um quadro-negro de forma retangular tem lados horizontais de 81,0cm e lados verticais de 70,2cm. Deseja-se traçar linhas horizontais e verticais igualmente espaçadas, de modo a cobrir inteiramente o quadro-negro de quadrados. O número mínimo de quadrados que se obtém dessa forma é igual a
+A) 195.
+B) 209.
+C) 216.
+D) 252.
+E) 280.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q28.
+assunto: MDC aplicado - quadrados no quadro-negro | tema_fino: MDC aplicado - quadrados no quadro-negro | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Sejam A = (34, 52) e B = (10, 7) dois pontos no plano cartesiano. Considere o ponto C = (x, y) situado no segmento que une A a B e tal que a distância de C a A seja o dobro da distância de C a B. A soma x + y das coordenadas de C vale
+A) 38.
+B) 39.
+C) 40.
+D) 41.
+E) 42.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q30.
+assunto: geometria analítica - ponto que divide segmento | tema_fino: geometria analítica - ponto que divide segmento | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: A quantidade de anagramas da palavra SAUDADE nos quais todas as vogais estejam juntas é igual a
+A) 98.
+B) 144.
+C) 186.
+D) 204.
+E) 288.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q31.
+assunto: análise combinatória - anagramas com vogais juntas | tema_fino: análise combinatória - anagramas com vogais juntas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Uma pequena amostra de 11 salários (medidos em quantidades de salários mínimos) de trabalhadores de terceiro setor mostrou os seguintes resultados: 2,0 2,3 2,7 3,4 3,9 2,8 2,3 1,8 1,5 3,3 1,5 A diferença, em quantidade de salários mínimos, entre os valores da média e da mediana desses dados é igual a
+A) 0,0.
+B) 0,1.
+C) 0,2.
+D) 0,3.
+E) 0,4.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q32.
+assunto: média x mediana | tema_fino: média x mediana | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: Uma amostra aleatória de tamanho n = 64 de uma variável aleatória suposta normalmente distribuída com média desconhecida μ e variância 100 foi observada e revelou uma média amostral igual a 44,65. Lembrando que se Z tem distribuição normal padrão, P[- 1,96 < Z < 1,96] = 0,95, o intervalo de 95% de confiança para μ será dado por
+A) (42,2; 47,1)
+B) (41,2; 48,1)
+C) (40,2; 49,1)
+D) (39,2; 50,1)
+E) (38,2; 51,1)
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q34.
+assunto: intervalo de confiança para a média | tema_fino: intervalo de confiança para a média | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: Uma reta de regressão linear simples foi obtida a partir do modelo Y = αX + β + e pelo método de mínimos quadrados usual e mostrou as seguintes estimativas dos coeficientes: a = 3,4 e b = 0,5; além disso, obteve-se um coeficiente de correlação amostral igual a 0,9. Com base nesses dados, avalie se as afirmativas a seguir estão corretas.
+I. A porcentagem da variação total dos dados que é explicada pela regressão é menor do que 60%.
+II. A reta de regressão obtida ajusta bem o modelo.
+III. O intercepto a = 3,4 mostra que a valor grandes de x correspondem valores grandes de y.
+Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) I e II, apenas.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q35.
+assunto: regressão linear - coeficiente de correlação | tema_fino: regressão linear - coeficiente de correlação | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: A Mega-Sena é um jogo de apostas no qual são sorteadas 6 dentre 60 bolas numeradas de 1 a 60. Cecília fez uma aposta, escolhendo os números 1, 2, 3, 4, 5 e 6. Cecília está acompanhando o sorteio e viu que as três primeiras bolas sorteadas foram as de número 1, 2 e 3. A chance de Cecília acertar os seis números e ganhar na Mega-Sena é agora de uma em
+A) 29.260.
+B) 38.482.
+C) 61.245.
+D) 83.998.
+E) 102.063.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q20.
+assunto: combinatória/probabilidade Mega-Sena | tema_fino: combinatória/probabilidade Mega-Sena | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: O número de anagramas que podem ser formados com as letras da palavra DEMOCRACIA em que todas as vogais estejam juntas e todas as consoantes também estejam juntas é igual a
+A) 3600.
+B) 4800.
+C) 7200.
+D) 12300.
+E) 14400.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q23.
+assunto: anagramas com vogais e consoantes juntas | tema_fino: anagramas com vogais e consoantes juntas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: Três candidatos disputam uma eleição presidencial. Segundo pesquisas eleitorais, os candidatos A, B e C têm 41%, 34% e 7% das preferências, respectivamente. Votos em branco correspondem a 10% dos eleitores, enquanto votos nulos correspondem a 8%. Votos brancos e nulos não são considerados votos válidos. Segundo as pesquisas, o percentual de votos válidos do candidato A é igual a
+A) 50,0%.
+B) 50,4%.
+C) 48,8%.
+D) 52,2%.
+E) 47,5%.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q24.
+assunto: percentual de votos válidos | tema_fino: percentual de votos válidos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Raciocínio Lógico-Matemático e Estatística | gabarito: E | anulada: false
+ENUNCIADO: A partida decisiva Maiorais x Geniais envolve uma grande incógnita. O goleiro Pegatudo, dos Geniais, está machucado, e a probabilidade de sua presença em campo é de 60%. Das últimas 10 partidas entre as equipes com Pegatudo no gol, os Geniais ganharam 7 e perderam 3. Porém, nas últimas 4 vezes em que Pegatudo esteve ausente, os Maiorais venceram 3 e só perderam 1. Usando esses dados, a probabilidade que os Geniais saiam vencedores do confronto é estimada em
+A) 76%.
+B) 68%.
+C) 60%.
+D) 58%.
+E) 52%.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q25.
+assunto: probabilidade total | tema_fino: probabilidade total | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Um triângulo equilátero feito de cartolina tem vértices A, B e C. Corta-se o triângulo em linha reta com uma tesoura, indo de A até o ponto D situado no lado oposto BC e tal que a distância de D a B é o triplo da distância de D a C. Se a área do triângulo ABC vale 24 cm², então a área do triângulo restante ABD vale
+A) 16.
+B) 17.
+C) 18.
+D) 19.
+E) 20.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q26.
+assunto: área de triângulo | tema_fino: área de triângulo | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: Uma equipe de trabalho reúne 4 auditores e 6 analistas. Se três pessoas dessa equipe forem selecionadas aleatoriamente para formar um pequeno grupo de trabalho, a probabilidade de que esse grupo seja formado por dois analistas e um auditor é igual a
+A) 0,2.
+B) 0,5.
+C) 0,6.
+D) 0,7.
+E) 0,8.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q28.
+assunto: probabilidade combinatória | tema_fino: probabilidade combinatória | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Numa população, 50% das pessoas têm uma certa característica C. Se 4 pessoas forem aleatoriamente selecionadas, com reposição, a probabilidade de que mais de uma tenha a característica C é igual a
+A) 0,3125.
+B) 0,3650.
+C) 0,4245.
+D) 0,6875.
+E) 0,7225.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q29.
+assunto: distribuição binomial | tema_fino: distribuição binomial | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Suponha que uma amostra aleatória simples X1, X2, …, Xn, de tamanho n, será observada de uma variável populacional normalmente distribuída com média μ e variância σ². Considere as estatísticas média amostral e soma dos quadrados dos desvios, dadas, respectivamente, por X̅ e Q = Σ (Xi − X̅)², com i de 1 até n. Avalie se as seguintes afirmativas estão corretas:
+I. X̅ tem distribuição normal com média μ e variância σ²/n.
+II. X̅ e Q são fortemente correlacionadas.
+III. Q/σ² tem distribuição qui-quadrado com (n – 1) graus de liberdade. Está correto o que se afirma em
+A) I, apenas.
+B) I e II, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q30.
+assunto: média amostral e qui-quadrado | tema_fino: média amostral e qui-quadrado | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Raciocínio Lógico-Matemático e Estatística | gabarito: E | anulada: false
+ENUNCIADO: Suponha que p seja a proporção populacional de trabalhadores com rendimentos salariais mensais de mais do que 5 salários mínimos e que se deseja testar uma hipótese nula simples p = p0. Uma amostra aleatória simples de tamanho 1600 foi observada e mostrou que, nessa amostra, 320 trabalhadores tinham rendimentos salariais mensais de mais do que 5 salários. Um intervalo de 95% de confiança aproximado para p resulta então em (0,18; 0,22). Avalie se, com base nesses dados, as seguintes afirmativas são falsas (F) ou verdadeiras (V).
+I. Se p0 = 0,2 a hipótese nula deve ser rejeitada ao nível de significância de 5%.
+II. Se p0 = 0,15 a hipótese nula não deve ser rejeitada ao nível de significância de 5%.
+III. Se p0 = 0,23 fica inconclusiva a decisão ao nível de significância de 5%. As afirmativas são, respectivamente,
+A) V, V e V.
+B) V, V e F.
+C) V, F e F.
+D) F, F e V.
+E) F, F e F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q31.
+assunto: intervalo de confiança e teste de hipótese | tema_fino: intervalo de confiança e teste de hipótese | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

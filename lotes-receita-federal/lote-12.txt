@@ -1,0 +1,84 @@
+LOTE lote-12 — Receita Federal (FGV) — todos — Direito Penal
+8 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: A, C, C, E, B, C, C, D
+
+Q1 | Direito Penal | gabarito: A | anulada: false
+ENUNCIADO: A Lei nº 4.729/1965 criminalizava a sonegação fiscal, cominando pena de detenção de 6 (seis) meses a 2 (dois) anos, além de multa de duas a cinco vezes o valor do tributo. Essa Lei veio a ser revogada pela Lei nº 8.137/1990, cujo Art. 1º aumentou a pena para 2 (dois) a 5 (cinco) anos de reclusão e multa. Em relação à essa mudança legislativa, assinale a afirmativa correta.
+A) O Art. 1º da Lei nº 8.137/1990 não pode ser aplicado às condutas praticadas antes da sua vigência.
+B) O Art. 1º da Lei nº 8.137/1990 pode ser aplicado às condutas praticadas antes da sua vigência.
+C) O Art. 1º da Lei nº 8.137/1990 pode ou não ser aplicado às condutas praticadas antes da sua vigência, a critério do Juiz.
+D) O Art. 1º da Lei nº 8.137/1990, por ser lei penal excepcional, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se aos fatos praticados durante sua vigência.
+E) O Art. 1º da Lei nº 8.137/1990, por ser lei penal temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se aos fatos praticados durante sua vigência.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q59.
+assunto: Lei penal no tempo: irretroatividade da lei mais grave | tema_fino: Lei penal no tempo: irretroatividade da lei mais grave | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Penal | gabarito: C | anulada: false
+ENUNCIADO: Desdêmona é empresária e foi denunciada por sonegação de ICMS devido pela sua empresa, por não ter escriturado regularmente notas fiscais referentes às vendas feitas para determinado cliente. O valor total do ICMS sonegado é de R$ 9.000,00 (nove mil reais). A procuradoria fazendária daquele Estado da Federação não ajuizou ação de execução fiscal, pois esse valor sonegado fica aquém do patamar legal mínimo para tanto. Nessa hipótese, é correto afirmar que a conduta de Desdêmona é
+A) típica.
+B) atípica por erro de tipo.
+C) atípica pela insignificância.
+D) atípica pela adequação social.
+E) atípica pois é autolesiva.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q60.
+assunto: Insignificância em sonegação de ICMS de R$ 9 mil | tema_fino: Insignificância em sonegação de ICMS de R$ 9 mil | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Penal | gabarito: C | anulada: false
+ENUNCIADO: Em relação aos crimes contra a ordem tributária tipificados nos artigos 1º e 2º da Lei nº 8.137/1990, é correto afirmar que o contribuinte pode ser punido
+A) só se ele quiser o resultado da supressão ou de redução do tributo.
+B) só se ele assumir o risco de produzir o resultado da supressão ou de redução do tributo.
+C) se ele quiser ou assumir o risco de produzir o resultado da supressão ou de redução do tributo.
+D) só se ele der causa ao resultado por impudência, negligência ou imperícia.
+E) se ele, de qualquer forma, der causa ao resultado da supressão ou redução do tributo, independentemente da sua vontade.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q61.
+assunto: Elemento subjetivo nos crimes contra a ordem tributária | tema_fino: Elemento subjetivo nos crimes contra a ordem tributária | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Penal | gabarito: E | anulada: false
+ENUNCIADO: Tiago foi denunciado pelo Ministério Público pelos crimes de falsificação de documento particular (Art. 298 do Código Penal) e estelionato (Art. 171 do Código Penal), em concurso material (Art. 69 do Código Penal), por ter protocolizado pedido de restituição e declaração de compensação de tributos junto à Administração Fazendária, buscando auferir saldo de compensação de créditos inexistentes, cujo valor seria superior àquele dos débitos de sua empresa. Nesse caso, com relação ao crime de falsificação de documento particular imputado, é correto afirmar que
+A) trata-se de um crime autônomo que é sempre punível.
+B) trata-se de um crime-fim que é sempre punível.
+C) trata-se de um crime-meio que é sempre punível.
+D) trata-se de um crime-meio, que é punível se o crime-fim também o for.
+E) trata-se de um crime-meio, que é punível se ele não se exaurir no crime-fim, não sendo por este absorvido.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q62.
+assunto: Consunção: falsificação como crime-meio do estelionato | tema_fino: Consunção: falsificação como crime-meio do estelionato | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Penal | gabarito: B | anulada: false
+ENUNCIADO: João dos Santos é empresário e suprimiu contribuição previdenciária, ao omitir receitas auferidas e demais fatos geradores de contribuições sociais previdenciárias nos documentos comerciais e tributários da sua empresa. É correto afirmar que essa conduta caracteriza crime de
+A) apropriação indébita previdenciária.
+B) sonegação de contribuição previdenciária.
+C) crime contra a ordem tributária.
+D) descaminho.
+E) falsificação de documento público.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q63.
+assunto: Sonegação de contribuição previdenciária (art. 337-A CP) | tema_fino: Sonegação de contribuição previdenciária (art. 337-A CP) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Penal | gabarito: C | anulada: false
+ENUNCIADO: Antônio teve auto de infração lavrado em seu desfavor pela omissão do recolhimento de tributo, por ter prestado declarações falsas sobre seus rendimentos tributáveis às autoridades fazendárias, na sua declaração anual de ajuste do Imposto sobre a Renda – Pessoa Física. Nesse mesmo ensejo, foi confeccionada representação fiscal para fins penais, que veio a ser apensada ao precitado auto de infração. Antônio interpôs recurso administrativo dessa autuação, ora pendente de julgamento. A esse respeito, assinale a afirmativa correta.
+A) Antônio pode ser denunciado pelo Ministério Público a qualquer tempo.
+B) Antônio pode ser denunciado pelo Ministério Público só quando este receber a representação fiscal para fins penais.
+C) Antônio pode ser denunciado pelo Ministério Público só quando houver lançamento definitivo do tributo.
+D) Antônio pode ser denunciado pelo Ministério Público mesmo se os tributos e acessórios forem pagos.
+E) Antônio pode ser denunciado pelo Ministério Público mesmo se o crédito tributário for extinto por decisão judicial.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q64.
+assunto: Lançamento definitivo como condição para denúncia tributária | tema_fino: Lançamento definitivo como condição para denúncia tributária | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Penal | gabarito: C | anulada: false
+ENUNCIADO: Sobre os crimes em espécie, diante das situações hipotéticas apresentadas a seguir, assinale a afirmativa correta.
+A) Mário fez declaração falsa sobre fatos, para eximir-se parcialmente do pagamento do tributo devido, razão pela qual deve responder por crime tributário, desde que efetuado o lançamento definitivo do tributo suprimido.
+B) Moisés, servidor público, valeu-se de interposta pessoa para patrocinar o interesse ilegítimo de seu amigo Marcelo, a pedido deste, perante o órgão público em que trabalha. Nesse caso, Moisés e Marcelo incidem no mesmo tipo penal.
+C) Moacir, ordenador de despesas, após inscrever em restos a pagar montante superior ao permitido em lei, no exercício financeiro subsequente, deixou de promover o cancelamento respectivo. Assim, deve responder por crime único.
+D) Márcio, no exercício da função pública, emitiu certidão com informações em desacordo com a realidade, alterando a verdade sobre fato juridicamente relevante, devendo responder pela falsidade material.
+E) Marcos, servidor público comissionado, nos 180 primeiros dias do mandato do Chefe do Poder Executivo, executou ato que acarretou aumento de despesa total com pessoal, devendo ser responsabilizado por crime contra as finanças públicas.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q79.
+assunto: Crimes em espécie: tributário e funcionais | tema_fino: Crimes em espécie: tributário e funcionais | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Penal | gabarito: D | anulada: false
+ENUNCIADO: Para fins de incidência da lei brasileira, o Código Penal regulamenta o tempo e o lugar do crime. De acordo com o referido diploma normativo, assinale a afirmativa correta.
+A) A lei brasileira é aplicável aos crimes ocorridos a bordo de embarcações e aeronaves públicas estrangeiras, quando atracadas em porto ou em pouso em solo nacional.
+B) Para fins de aplicação da lei penal no tempo e no espaço, considera-se praticado o crime no lugar e no momento da ação e do resultado.
+C) A lei temporária é aplicada ao fato praticado durante sua vigência, embora decorrido o período de sua duração, exceto se cessadas as circunstâncias que a determinaram.
+D) As embarcações brasileiras, de natureza pública ou privada, que estejam em alto-mar ou em mar territorial brasileiro, são consideradas extensão do território nacional.
+E) O atentado à vida do presidente da República é o caso de extraterritorialidade condicionada da lei penal brasileira, devendo o autor do fato ingressar em território nacional.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q80.
+assunto: Tempo e lugar do crime no Código Penal | tema_fino: Tempo e lugar do crime no Código Penal | tipo_distrator: INVERSAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 

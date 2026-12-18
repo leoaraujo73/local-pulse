@@ -1,0 +1,77 @@
+LOTE lote-38 — Receita Federal (FGV) — Auditor-Fiscal — Comércio Internacional
+7 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "Auditor-Fiscal"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: B, C, E, D, B, A, A
+
+Q1 | Comércio Internacional | gabarito: B | anulada: false
+ENUNCIADO: A área formada pelo território dos países membros na qual fica excluída a imposição de qualquer medida que constitua obstáculo ou restrição à liberdade de circulação interna de bens entre eles define
+A) Mercado Comum.
+B) Área de Livre Comércio.
+C) Comunidade Econômica.
+D) União Econômica e Financeira.
+E) Organismo Regional de Comércio.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q43.
+assunto: área de livre comércio | tema_fino: área de livre comércio | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Comércio Internacional | gabarito: C | anulada: false
+ENUNCIADO: O transporte multimodal pode ser entendido como
+A) o transporte realizado por dois ou mais meios de transporte distintos, podendo ser atribuída ao operador do transporte multimodal a responsabilidade pela unitização e desunitização da carga, mas não pela consolidação e desconsolidação.
+B) o transporte realizado por dois ou mais meios de transporte distintos, podendo ser atribuída ao operador do transporte multimodal a responsabilidade pela consolidação e desconsolidação da carga, mas não pela unitização e desunitização.
+C) o transporte realizado por dois ou mais meios de transporte distintos, podendo ser atribuída ao operador do transporte multimodal a responsabilidade pela unitização e desunitização da carga, e, também, pela consolidação e desconsolidação da carga.
+D) o transporte de mercadoria por qualquer modalidade de transporte, encerrando-se, por natureza, a responsabilidade do operador de transporte multimodal no momento da entrega da mercadoria no ponto de chegada ao ponto de destino.
+E) o transporte de mercadorias por duas ou mais modalidades diferentes de transporte, responsabilizando-se o operador de transporte multimodal apenas pela entrega da carga a cada responsável pelo veículo transportador de escolha do exportador.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q44.
+assunto: transporte multimodal | tema_fino: transporte multimodal | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Comércio Internacional | gabarito: E | anulada: false
+ENUNCIADO: Controvérsias surgidas entre países integrantes do Mercado Comum do Sul (Mercosul) ou entre particulares, no que diz respeito à interpretação ou à aplicação do tratado, serão resolvidas conforme dispõe o Protocolo de Olivos. Em relação ao tema, é correto afirmar que
+A) as controvérsias surgidas entre particulares são resolvidas por um Tribunal Arbitral ad hoc criado especialmente para que nenhuma controvérsia deixe de ser solucionada em prazo razoável.
+B) os particulares podem submeter suas reclamações ao Tribunal Arbitral Permanente de Revisão, que as acolherá e deliberará pela maioria absoluta de seus membros no prazo de 60 dias.
+C) apenas as controvérsias surgidas entre Estados-Membros são solucionadas pelo Tribunal Arbitral ad hoc do Mercosul, não havendo, em absoluto, decisões sobre reclamações de particulares.
+D) as controvérsias entre Estados-Membros sobre a interpretação ou a aplicação do Tratado de Assunção e do Protocolo de Ouro Preto são sempre decididas pela unanimidade dos seus membros.
+E) as reclamações de particulares são analisadas pela Seção Nacional do Grupo Mercado Comum (GMC) e posteriormente encaminhadas ao Grupo de Especialistas designado pelo GMC, se consideradas procedentes.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q45.
+assunto: Protocolo de Olivos: reclamações de particulares | tema_fino: Protocolo de Olivos: reclamações de particulares | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Comércio Internacional | gabarito: D | anulada: false
+ENUNCIADO: Partindo-se do entendimento de que a prática do dumping é danosa à economia do país importador de produtos estrangeiros, é correto afirmar que
+A) a discriminação de preços entre o mercado exportador e o mercado interno do país importador pode ser compensada com a proposta de acordo de preços encaminhada ao país importador.
+B) conforme dispõe o Acordo Geral sobre Tarifas Aduaneiras e Comércio (GATT), o dumping pode ser aceito por países que protegem o consumidor, visto constituir uma forma de estímulo à redução de preços no mercado interno.
+C) a prática do dumping é danosa, na medida em que os agentes de produção do país importador reduzem os preços de seus produtos com o fim de enfrentarem e anularem a concorrência externa.
+D) o caráter predatório do dumping se caracteriza, basicamente, pela eliminação da concorrência no país importador e o consequente domínio do mercado, seguido da elevação do preço dos produtos.
+E) a aplicação dos direitos antidumping é obrigatória, tendo em vista o objetivo de proteger o mercado produtor e obedecem a critérios econômicos de avaliação do dano causado à indústria nacional.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q46.
+assunto: dumping predatório | tema_fino: dumping predatório | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Comércio Internacional | gabarito: B | anulada: false
+ENUNCIADO: O estabelecimento de cotas de importação pelos países, câmbios diferenciados por operação, tarifas aduaneiras protecionistas, tratamentos preferenciais a certos países em detrimento de outros e o tratamento tributário mais oneroso para produtos importados caracterizam
+A) barreiras ao comércio internacional admitidas pelo Acordo Geral sobre Tarifas Aduaneiras e Comércio (GATT), uma vez que são consideradas mecanismos de defesa em períodos de crise econômica no país importador.
+B) barreiras ao comércio internacional, vedadas pelo GATT, por afrontarem o objetivo principal visado pelo acordo, qual seja, a liberdade nas transações comerciais, fundada na eliminação de obstáculos às trocas de mercadorias.
+C) medidas protecionistas, sempre admitidas pelo Acordo, nos casos em que certos países, diante da concorrência internacional danosa, optarem por adotar temporariamente essas medidas, em lugar dos direitos antidumping.
+D) mecanismos de proteção do mercado interno, permitidos pelo GATT, adotados como alternativas ao lento e custoso processo de apuração da prática do dumping, sobretudo por países em visas de desenvolvimento.
+E) mecanismos protecionistas adotados por certos países, em detrimento da apuração, obrigatória segundo determina o GATT/94, em processos de apuração da prática do dumping ou da concessão de subsídios.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q47.
+assunto: barreiras ao comércio e GATT | tema_fino: barreiras ao comércio e GATT | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Comércio Internacional | gabarito: A | anulada: false
+ENUNCIADO: Reduzir procedimentos pouco eficientes nas operações de comércio exterior, estabelecer boas práticas governamentais, como a coordenação entre órgãos de governo, o uso de gerenciamento de riscos e o emprego de tecnologias e padrões internacionais, são objetivos do
+A) Acordo sobre Facilitação do Comércio.
+B) Acordo sobre Barreiras Técnicas ao Comércio.
+C) Acordo Geral sobre Tarifas Aduaneiras e Comércio.
+D) Protocolo de Ouro Preto, de 1994, sobre o Mercosul.
+E) Acordo sobre a Implementação do artigo VII do GATT.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q48.
+assunto: Acordo sobre Facilitação do Comércio | tema_fino: Acordo sobre Facilitação do Comércio | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Comércio Internacional | gabarito: A | anulada: false
+ENUNCIADO: Avalie se na entrega de determinada moeda específica de um país, como pagamento de uma importação ou de uma exportação, que configura um negócio jurídico bilateral envolvendo operações de compra e venda no mercado internacional, ocorre a incidência de:
+I. IOF – Imposto sobre Operações de Crédito, Câmbio e Seguros e sobre Operações relativas a Títulos e Valores Imobiliários.
+II. IPI – Imposto sobre Produtos Industrializados.
+III. ICMS – Imposto sobre a Circulação de Mercadorias e Prestação de Serviços Interestaduais e Intermunicipais. Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) I e II, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q50.
+assunto: tributação de operação de câmbio | tema_fino: tributação de operação de câmbio | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,235 @@
+LOTE lote-22 — Receita Federal (FGV) — todos — Legislação Tributária
+22 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: E, D, A, E, C, B, E, B, D, B, C, D, A, A, A, D, B, B, A, C, D, D
+
+Q1 | Legislação Tributária | gabarito: E | anulada: false
+ENUNCIADO: José Lavratura e Márcio Pregão, respectivamente tabelião e leiloeiro público não remunerados pelo erário, tendo iniciado recentemente suas atuações, precisam definir a forma como irão recolher o Imposto sobre a Renda decorrente dessas suas atividades. Diante desse cenário, assinale a afirmativa correta.
+A) Tanto José Lavratura como Márcio Pregão deverão ter suas rendas decorrentes de suas atividades como tabelião e leiloeiro tributadas pelo IRPJ.
+B) José Lavratura deverá ter suas rendas decorrentes de suas atividades como tabelião tributadas pelo IRPJ, mas Márcio Pregão deverá ter suas rendas decorrentes de suas atividades como leiloeiro tributadas pelo IRPF.
+C) Márcio Pregão deverá ter suas rendas decorrentes de suas atividades como leiloeiro tributadas pelo IRPJ, mas José Lavratura deverá ter suas rendas decorrentes de suas atividades como tabelião tributadas pelo IRPF.
+D) José Lavratura e Márcio Pregão poderão optar por ter suas rendas decorrentes de suas atividades como tabelião e leiloeiro tributadas pelo IRPF ou pelo IRPJ.
+E) Tanto José Lavratura como Márcio Pregão deverão ter suas rendas decorrentes de suas atividades como tabelião e leiloeiro tributadas pelo IRPF.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q43.
+assunto: IRPF de tabelião e leiloeiro | tema_fino: IRPF de tabelião e leiloeiro | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Legislação Tributária | gabarito: D | anulada: false
+ENUNCIADO: Acerca do regime de apuração do IRPJ, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+( ) O IRPJ será determinado com base no lucro real, presumido ou arbitrado, por períodos de apuração quadrimestrais.
+( ) A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determinados sobre a base de cálculo estimada.
+( ) A base de cálculo estimada do IRPJ, em cada mês, será determinada por meio da aplicação de percentual sobre a receita bruta auferida mensalmente, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos.
+As afirmativas são, respectivamente,
+A) V, V e V.
+B) V, V e F.
+C) F, F e V.
+D) F, V e V.
+E) F, F e F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q44.
+assunto: IRPJ - lucro real, presumido e arbitrado | tema_fino: IRPJ - lucro real, presumido e arbitrado | tipo_distrator: NUMERO_ALTERADO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Legislação Tributária | gabarito: A | anulada: false
+ENUNCIADO: Engenharia de Motores Ltda. é uma sociedade empresária que atua adquirindo de particulares automóveis usados com graves problemas no motor e realiza serviços de retificação de tais motores. Depois de retificados os motores, revende com lucro os automóveis usados para lojas de automóveis. Diante desse cenário, o IPI incidente sobre tais produtos será calculado sobre
+A) a diferença de preço entre a aquisição e a revenda.
+B) o preço corrente do mercado varejista da praça em que o estabelecimento revendedor estiver domiciliado.
+C) o preço corrente do mercado atacadista da praça em que o estabelecimento revendedor estiver domiciliado.
+D) o valor total da operação de que decorrer a saída do estabelecimento industrial ou equiparado a industrial.
+E) o valor total da operação de que decorrer a saída do estabelecimento industrial ou equiparado a industrial acrescido do valor das matérias-primas e dos produtos intermediários utilizados.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q45.
+assunto: IPI sobre veículos usados retificados - base de cálculo | tema_fino: IPI sobre veículos usados retificados - base de cálculo | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Legislação Tributária | gabarito: E | anulada: false
+ENUNCIADO: Decreto do Presidente da República publicado no Diário Oficial da União, em 05/12/2022, reduziu a alíquota de IPI incidente sobre determinado produto, estabelecendo que produziria seus efeitos a partir de 15/12/2022. Acerca desse cenário, assinale a afirmativa correta.
+A) Decreto do Presidente da República não poderia alterar a alíquota de IPI.
+B) A alteração de alíquota do IPI somente poderia ser feita por lei ordinária.
+C) A produção de efeitos de tal Decreto não poderia ocorrer nem antes do exercício financeiro seguinte, nem antes de decorridos noventa dias da data da publicação do Decreto.
+D) A produção de efeitos de tal Decreto poderia ocorrer antes do exercício financeiro seguinte, mas não antes de decorridos noventa dias da data da publicação do Decreto.
+E) A produção de efeitos de tal Decreto poderia ocorrer a partir de 15/12/2022.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q46.
+assunto: IPI - alteração de alíquota por decreto e anterioridade | tema_fino: IPI - alteração de alíquota por decreto e anterioridade | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Legislação Tributária | gabarito: C | anulada: false
+ENUNCIADO: Marta, possuidora com animus domini (ânimo de proprietária) de imóvel rural com área de reserva legal correspondente a 20% do imóvel, deseja receber o devido tratamento tributário de ITR referente à área do imóvel rural por ela possuído. Diante desse cenário, assinale a afirmativa correta.
+A) A área tributável deste imóvel, para fins de ITR, é composta pela área total do imóvel excluída de metade da área de reserva legal.
+B) A área de reserva legal deve ser informada em Ato Declaratório Ambiental (ADA) protocolado por Marta perante a Secretaria Especial da Receita Federal do Brasil (SERFB).
+C) Se a fiscalização ambiental constatar que os dados do ADA não coincidem com a realidade, deve ser lavrado novo ADA contendo os dados reais, o qual será encaminhado à SERFB para apurar o ITR efetivamente devido.
+D) Se a área de reserva legal também se enquadrar, ainda que parcialmente, como de preservação ambiental, poderá ser excluída em duplicidade da área total do imóvel, para fins de apuração da área tributável.
+E) Marta, por ser possuidora e não proprietária do imóvel rural, não tem legitimidade para discutir perante o Fisco federal questões atinentes ao ITR incidente sobre o imóvel.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q47.
+assunto: ITR - área de reserva legal e ADA | tema_fino: ITR - área de reserva legal e ADA | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Legislação Tributária | gabarito: B | anulada: false
+ENUNCIADO: O Município Alfa deseja celebrar convênio com a União visando a receber delegação das atribuições de fiscalização, lançamento de ofício e cobrança do ITR. Acerca desse cenário, assinale a afirmativa correta.
+A) A celebração do convênio entre o Município Alfa e a União é feita por intermédio da Secretaria Especial da Receita Federal do Brasil, mediante prévia anuência do Ministério das Cidades.
+B) O termo de opção para celebração do convênio de ITR será exercido exclusivamente por meio eletrônico, com assinatura eletrônica do Município Alfa, mediante utilização de certificado digital válido.
+C) O Município Alfa, no exercício das atribuições delegadas pelo convênio, poderá, por lei tributária municipal específica, deliberar sobre a concessão de isenções do ITR.
+D) O Município Alfa, no exercício das atribuições delegadas pelo convênio, poderá, por legislação tributária específica, dispor sobre as obrigações acessórias relativas ao ITR, inclusive estabelecendo forma, prazo e condições para o seu cumprimento.
+E) O convênio somente poderá ser denunciado pelo Município Alfa a partir do 1º dia do exercício financeiro seguinte àquele em que houve a adesão.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q48.
+assunto: ITR - convênio de delegação ao município | tema_fino: ITR - convênio de delegação ao município | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Legislação Tributária | gabarito: E | anulada: false
+ENUNCIADO: A União decidiu criar, por meio da Lei nº 10.168/2000, uma Contribuição de Intervenção de Domínio Econômico (CIDE) destinada a financiar o Programa de Estímulo à Interação Universidade-Empresa para o Apoio à Inovação. Acerca desta CIDE, assinale a afirmativa correta.
+A) Tal CIDE é devida pela pessoa física signatária de contratos que impliquem transferência de tecnologia, firmados com residentes ou domiciliados no exterior.
+B) Aplica-se tal CIDE quando o contratante for autarquia municipal e o contratado for instituição de ensino situada no exterior, para o oferecimento de curso de treinamento para servidores municipais da respectiva autarquia.
+C) Compete à Financiadora de Estudos e Projetos (FINEP) a administração e a fiscalização desta CIDE.
+D) Tal CIDE sujeita-se, subsidiariamente, às disposições da legislação da CIDE-Combustíveis.
+E) Tal CIDE não incide sobre a remuneração pela licença de uso ou de direitos de comercialização ou distribuição de programa de computador, salvo quando envolverem a transferência da correspondente tecnologia.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q49.
+assunto: CIDE-remessas (Lei 10.168/2000) | tema_fino: CIDE-remessas (Lei 10.168/2000) | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Legislação Tributária | gabarito: B | anulada: false
+ENUNCIADO: Acerca do Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários – IOF, assinale (V) para a afirmativa verdadeira e (F) para a falsa.
+( ) Na incidência do IOF sobre operações de seguro, as seguradoras, ao cobrarem o prêmio do segurado, não são contribuintes do imposto, mas apenas responsáveis tributárias pela cobrança do imposto e pelo seu recolhimento ao Tesouro Nacional.
+( ) Exclui-se da incidência do IOF sobre as operações de crédito a operação de crédito externo, mas sem prejuízo da incidência do IOF sobre operações de câmbio.
+( ) No caso de alienação de direitos creditórios resultantes de vendas a prazo a empresas de factoring, contribuinte é o adquirente pessoa física ou jurídica.
+As afirmativas são, respectivamente,
+A) V, V e V.
+B) V, V e F.
+C) F, F e V.
+D) F, V e V.
+E) F, F e F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q50.
+assunto: IOF - contribuinte e responsável | tema_fino: IOF - contribuinte e responsável | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Legislação Tributária | gabarito: D | anulada: false
+ENUNCIADO: 100% Lucros Ltda., sociedade empresária brasileira, possui uma filial sediada em país estrangeiro qualificado pela Secretaria Especial da Receita Federal do Brasil (SERFB) como sendo de tributação favorecida (paraíso fiscal). Diante dessa situação, assinale a afirmativa correta.
+A) A tributação dos lucros auferidos pela filial estrangeira, perante o ordenamento jurídico brasileiro, rege-se pelo sistema da territorialidade.
+B) Realizado o balanço da filial estrangeira no exterior e verificados lucros, estes estarão na esfera de disponibilidade de 100% Lucros Ltda. no momento em que esta tomar a decisão sobre o destino de tais lucros.
+C) A disponibilidade dos lucros auferidos pela filial estrangeira somente ocorre com sua remessa efetiva, pela filial estrangeira, à 100% Lucros Ltda. localizada no Brasil.
+D) Os lucros auferidos pela filial estrangeira serão considerados disponibilizados para 100% Lucros Ltda. na data do balanço no qual tiverem sido apurados.
+E) Integrarão o lucro operacional de 100% Lucros Ltda. apenas os resultados de lucros produzidos no Brasil, e não os lucros auferidos pela filial estrangeira, a serem tributados apenas no exterior.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q51.
+assunto: lucros de filial no exterior - disponibilidade | tema_fino: lucros de filial no exterior - disponibilidade | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Legislação Tributária | gabarito: B | anulada: false
+ENUNCIADO: A Contribuição para o PIS/Pasep e da COFINS admite uma série de exclusões de valores de sua base de cálculo. Assinale o único valor abaixo indicado que não está autorizado a ser excluído da base de cálculo dessas contribuições.
+A) Montante de vendas canceladas.
+B) Montante de devoluções de vendas, na hipótese do regime de apuração não-cumulativa.
+C) Montante de descontos incondicionais concedidos.
+D) Montante de receita auferida pela pessoa jurídica revendedora, na revenda de mercadorias em relação às quais a contribuição seja exigida da empresa vendedora, na condição de substituta tributária.
+E) Montante de ICMS destacado no documento fiscal.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q52.
+assunto: PIS/Pasep e Cofins - exclusões da base de cálculo | tema_fino: PIS/Pasep e Cofins - exclusões da base de cálculo | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Legislação Tributária | gabarito: C | anulada: false
+ENUNCIADO: Assinale a opção que apresenta os únicos rendimentos não qualificados como isentos ou não tributáveis quanto à tributação pelo Imposto de Renda.
+A) Contribuições pagas no valor de até R$ 100.000,00 por pessoa pelos empregadores relativas a programas de previdência privada em favor de seus empregados e de seus dirigentes.
+B) O montante dos depósitos, dos juros, da correção monetária e das quotas-partes creditados em contas individuais pelo Programa de Integração Social – PIS e pelo Programa de Formação do Patrimônio do Servidor Público – Pasep.
+C) Pensão no valor de R$ 7.000,00 paga à viúva de servidor público federal que, após a concessão da pensão, foi acometida por moléstia profissional.
+D) Os valores pagos de até R$ 30.000,00 por pessoa, referentes a serviços médicos, hospitalares e dentários mantidos, ressarcidos ou pagos pelo empregador em benefício de seus empregados.
+E) Os ganhos líquidos auferidos por pessoa física em operações no mercado à vista de ações nas bolsas de valores cujo valor das alienações realizadas em cada mês seja igual ou inferior a R$ 20.000,00 para o conjunto de ações.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q53.
+assunto: imposto de renda - rendimentos isentos ou não tributáveis | tema_fino: imposto de renda - rendimentos isentos ou não tributáveis | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Legislação Tributária | gabarito: D | anulada: false
+ENUNCIADO: A Contribuição Social sobre o Lucro Líquido (CSLL) é uma das principais fontes de custeio da seguridade social em nosso país, possuindo uma sistemática bastante similar àquela do IRPJ. Acerca de tal contribuição, assinale a afirmativa correta.
+A) Existe isenção de CSLL sobre a receita decorrente da venda, no mercado interno, de livros por editoras.
+B) O valor da CSLL pode ser deduzido para efeito de determinação do lucro real.
+C) A pessoa jurídica pode optar por apurar o IRPJ pelo lucro presumido e a CSLL pelo lucro real.
+D) A pessoa jurídica não pode compensar sua própria base de cálculo negativa se entre a data da apuração e a da compensação houver ocorrido, cumulativamente, modificação de seu controle societário e do ramo de atividade.
+E) A CSLL pode ser cobrada de entidades beneficentes de assistência social na área da educação que atendam aos requisitos legais para gozar de imunidade tributária, por não se tratar de imposto, mas sim de contribuição social.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q54.
+assunto: CSLL - sistemática | tema_fino: CSLL - sistemática | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Legislação Tributária | gabarito: A | anulada: false
+ENUNCIADO: Por meio da Lei nº 10.336/2001, a União instituiu a chamada CIDE-Combustíveis. Acerca dessa contribuição, assinale a afirmativa correta.
+A) As alíquotas previstas para essa CIDE se dão em unidades de medidas, a saber, o metro cúbico e a tonelada.
+B) As operações de comercialização, no mercado interno, de álcool etílico combustível, por não se tratar de produto composto por hidrocarbonetos, não configuram fato gerador dessa CIDE.
+C) O contribuinte dessa CIDE que seja formulador de combustível líquido, derivados de petróleo e derivados de gás natural, pode ser pessoa física.
+D) Tal CIDE devida na comercialização dos combustíveis sobre os quais incide não integra a receita bruta do vendedor.
+E) Na hipótese de importação, o pagamento dessa CIDE deve ser efetuado na data da entrega da mercadoria.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q55.
+assunto: CIDE-combustíveis (Lei 10.336/2001) | tema_fino: CIDE-combustíveis (Lei 10.336/2001) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Legislação Tributária | gabarito: A | anulada: false
+ENUNCIADO: Acerca da sistemática do Imposto sobre a Exportação (IE) presente na Constituição Federal de 1988 e no Código Tributário Nacional, assinale a afirmativa correta.
+A) O contribuinte do IE, além do exportador, pode ser aquele a quem a lei equiparar ao exportador.
+B) O IE se submete à anterioridade anual, mas não à anterioridade nonagesimal.
+C) O IE se submete à anterioridade nonagesimal, mas não à anterioridade anual.
+D) As alíquotas do IE podem ser aumentadas por ato normativo infralegal independentemente de previsão de teto em lei.
+E) O IE não pode incidir sobre a exportação de produtos nacionalizados, mas apenas sobre a exportação de produtos nacionais.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q56.
+assunto: imposto de exportação - anterioridade e contribuinte | tema_fino: imposto de exportação - anterioridade e contribuinte | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Legislação Tributária | gabarito: A | anulada: false
+ENUNCIADO: José, necessitando de recursos para um tratamento de saúde, resolveu alienar as únicas criptomoedas de sua propriedade constantes de sua carteira digital. Tendo-as adquirido por R$ 5.000,00, alienou-as por R$ 30.000,00. Tampouco realizou qualquer outra operação de alienação de bens ou direitos naquele mês. Diante desse cenário, assinale a afirmativa correta.
+A) O ganho de capital auferido nesta operação é isento do imposto sobre a renda.
+B) O ganho de capital auferido ultrapassa em R$ 10.000,00 o limite de isenção de imposto sobre a renda para esse tipo de operação.
+C) O ganho de capital em operações com criptomoedas é calculado tomando-se por base a diferença entre o valor da alienação, acrescido de 50%, e o custo de aquisição.
+D) O ganho de capital em operações com criptomoedas é calculado tomando-se por base a diferença entre o valor da alienação, acrescido de 25%, e o custo de aquisição.
+E) Por ausência de expressa previsão legal, a alienação de criptomoedas ainda não configura fato gerador de imposto de renda no Brasil.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q35.
+assunto: ganho de capital com criptomoedas (IR) | tema_fino: ganho de capital com criptomoedas (IR) | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Legislação Tributária | gabarito: D | anulada: false
+ENUNCIADO: A sociedade empresária ABC Ltda., tributada quanto ao IRPJ com base no lucro real, alega que a inserção do valor da Contribuição Social sobre o Lucro Líquido – CSLL na base de cálculo do IRPJ é indevida, razão pela qual ingressa com medida judicial com o fito de poder deduzir a CSLL da base de cálculo do IRPJ. Diante desse cenário, e à luz da jurisprudência do Supremo Tribunal Federal, a inserção do valor da CSLL na base de cálculo do IRPJ
+A) é indevida, pois viola a reserva de lei complementar em matéria tributária para dispor sobre normas gerais relativas à regra-matriz do IRPJ.
+B) é indevida, pois viola o princípio da capacidade contributiva, ao não permitir ao contribuinte deduzir, na apuração do valor do tributo, todos os gastos e despesas imprescindíveis à manutenção da fonte produtiva da renda.
+C) é indevida, pois viola o conceito constitucional de renda, já que o valor pago a título de CSLL constitui despesa operacional necessária à manutenção da atividade empresarial, e não renda.
+D) é devida, pois o valor pago a título de CSLL, pela circunstância de ser utilizado para solver obrigação tributária, não perde a característica de corresponder à parte dos lucros ou da renda do contribuinte.
+E) é devida, pois existe lacuna legal sobre a indedutibilidade da CSLL na base de cálculo do IRPJ.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q36.
+assunto: CSLL na base de cálculo do IRPJ | tema_fino: CSLL na base de cálculo do IRPJ | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Legislação Tributária | gabarito: B | anulada: false
+ENUNCIADO: A Fazenda Esperança é imóvel rural que tem 75% de sua área no território do Município Alfa e 25% no território do Município Beta (onde está situada a sede do imóvel); 20% da área da Fazenda Esperança é reserva legal devidamente cadastrada perante os órgãos competentes. João, proprietário do referido imóvel e residente em sua sede, é titular de outros imóveis rurais, mas não está declarando nem recolhendo devidamente o ITR da Fazenda Esperança, tendo sofrido execução fiscal para cobrança dessa dívida de ITR. Em relação ao tema, assinale a afirmativa correta.
+A) O domicílio tributário do contribuinte para fins de ITR, nesse caso, é o Município Alfa, onde situada a maior parte do imóvel, vedada a eleição de qualquer outro.
+B) As informações cadastrais deste imóvel rural integram o Cadastro de Imóveis Rurais – CAFIR, administrado pela Secretaria Especial da Receita Federal do Brasil, que poderá, a qualquer tempo, solicitar informações visando à sua atualização.
+C) O valor do ITR desse imóvel será apurado aplicando-se sobre o Valor da Terra Nua – VTN a alíquota correspondente, considerados a área total do imóvel e o Grau de Utilização - GU.
+D) O ITR é tributo sujeito a lançamento por declaração.
+E) Ocorrendo adjudicação, para fins fundiários, de imóvel rural penhorado em execução fiscal, o imóvel passará a integrar o patrimônio específico do ente federado União, com carta de adjudicação e registro imobiliário expedidos em seu nome.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q37.
+assunto: ITR: CAFIR e apuração | tema_fino: ITR: CAFIR e apuração | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Legislação Tributária | gabarito: B | anulada: false
+ENUNCIADO: A sociedade empresária Theta Ltda. pretende estabelecer entre seus empregados um programa de incentivo a doações ao Fundo de Amparo à Criança e ao Adolescente. Segundo esse programa, a sociedade antecipa ao Fundo de Amparo o valor correspondente à doação voluntária que o empregado desejar realizar. Por sua vez, o empregado deverá reembolsar à sociedade o valor da doação antecipado, no ano seguinte, em cinco parcelas, devidamente atualizadas monetariamente e a juros baixíssimos, mediante desconto em folha de pagamento. Diante desse cenário, assinale a afirmativa correta.
+A) Tal pagamento da sociedade ao Fundo de Amparo no lugar do empregado será considerado adiantamento de salário, submetendo-se à tributação pelo IRPF.
+B) Havendo uma operação de mútuo feneratício entre a sociedade e seu empregado, sobre tal operação deverá incidir o IOF.
+C) Por se tratar de uma doação do empregado ao Fundo de Amparo, não incide tributação por impostos federais na operação entre a sociedade e o empregado, mas apenas a tributação pelo ITCMD, de competência estadual.
+D) Apesar de se tratar de uma operação de empréstimo com a cobrança de encargos entre a sociedade e o empregado, tais encargos não serão registrados como receita financeira da pessoa jurídica.
+E) A devolução do valor principal emprestado, sem os encargos, constitui receita para a pessoa jurídica empregadora.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q38.
+assunto: mútuo entre empresa e empregado: IOF | tema_fino: mútuo entre empresa e empregado: IOF | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Legislação Tributária | gabarito: A | anulada: false
+ENUNCIADO: Avalie se os entes abaixo listados são (S) ou não são (N) considerados contribuintes da Contribuição para o PIS/Pasep incidente sobre a receita ou o faturamento, ao realizarem suas atividades típicas:
+1. Serviço Nacional de Aprendizagem Comercial (Senac).
+2. Sindicato dos Empregadores da Construção Civil do Município Alfa.
+3. Condomínio de proprietários de imóveis comerciais. A classificação correta é
+A) 1 – N; 2 – N; 3 – N.
+B) 1 – N; 2 – S; 3 – N.
+C) 1 – N; 2 – S; 3 – S.
+D) 1 – S; 2 – N; 3 – S.
+E) 1 – S; 2 – S; 3 – S.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q39.
+assunto: contribuintes do PIS/Pasep sobre receita | tema_fino: contribuintes do PIS/Pasep sobre receita | tipo_distrator: EXCECAO_REGRA | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Legislação Tributária | gabarito: C | anulada: false
+ENUNCIADO: Entre as opções de atividades abaixo elencadas, assinale a única que corresponde a uma hipótese de incidência do Imposto sobre Produtos Industrializados (IPI).
+A) O preparo de refrigerantes, à base de extrato concentrado, por meio de máquinas, automáticas ou não, em restaurantes, bares e estabelecimentos similares, para venda direta a consumidor.
+B) A confecção de vestuário, por encomenda direta do consumidor ou usuário, em oficina.
+C) O preparo de produtos alimentares acondicionados em embalagens especiais de apresentação para revenda ao comércio varejista.
+D) A manipulação em farmácia, para venda direta a consumidor, de medicamentos oficinais e magistrais, mediante receita médica.
+E) A montagem de óculos, mediante receita médica.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q40.
+assunto: hipóteses de incidência do IPI | tema_fino: hipóteses de incidência do IPI | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Legislação Tributária | gabarito: D | anulada: false
+ENUNCIADO: A arrecadação com a CIDE-Combustíveis é uma importante fonte de custeio para pagamento de subsídios, auxílios e financiamento de projetos e programas de relevante interesse social. A respeito dessa CIDE, assinale a afirmativa correta.
+A) O importador pessoa física de gasolina não é contribuinte dessa CIDE.
+B) A administração e a fiscalização dessa CIDE competem à autarquia federal Agência Nacional do Petróleo, Gás Natural e Biocombustíveis – ANP.
+C) As alíquotas dessa CIDE são ad valorem.
+D) Tal CIDE não incide sobre as receitas de exportação, para o exterior, de álcool etílico combustível.
+E) Decreto do Presidente da República poderá reduzir as alíquotas desta CIDE, mas não as restabelecer.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q41.
+assunto: CIDE-Combustíveis | tema_fino: CIDE-Combustíveis | tipo_distrator: INVERSAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Legislação Tributária | gabarito: D | anulada: false
+ENUNCIADO: O Hospital Beneficente Alfa, portador do Certificado de Entidade Beneficente de Assistência Social (CEBAS), envia médicos, seus empregados, para realizarem curso de especialização no exterior, fornecendo-lhes cartão de crédito corporativo internacional para poderem custear gastos, em moeda estrangeira, com alimentação e estadia no exterior enquanto durar o curso. Diante desse cenário e acerca da incidência de IOF sobre tais gastos realizados no exterior, assinale a afirmativa correta.
+A) Sendo a titular de tal cartão de crédito corporativo uma entidade imune, o IOF não deve incidir sobre tais gastos realizados no exterior mediante cartão de crédito corporativo internacional.
+B) Os gastos relacionados com treinamento de seus médicos no exterior não se relacionam com as finalidades essenciais de tal entidade, razão pela qual, embora imune, deve recolher como contribuinte o IOF incidente sobre essa operação.
+C) Por se tratar de hipótese de operação de crédito externo, o IOF não incide no caso.
+D) O IOF incide no caso, pois o contribuinte é a administradora do cartão de crédito, sendo a entidade imune aquela que meramente suporta o encargo financeiro do imposto na fatura do cartão de crédito.
+E) Por configurar imposto sobre a produção e a circulação, e não sobre patrimônio, renda ou serviços, o IOF não está abarcado pela imunidade tributária de impostos que beneficia tal entidade.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q42.
+assunto: IOF em cartão corporativo de entidade imune | tema_fino: IOF em cartão corporativo de entidade imune | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

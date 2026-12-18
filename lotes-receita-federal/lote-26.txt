@@ -1,0 +1,275 @@
+LOTE lote-26 — Receita Federal (FGV) — todos — Língua Portuguesa
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: A, E, C, B, B, D, A, D, C, A, E, E, B, A, E, C, C, A, C, A, C, B, C, D, E
+
+Q1 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: “Aquele candidato estava mexendo no celular; vou tomar a prova dele!”
+ENUNCIADO: Essa é uma afirmação de um fiscal de prova, que é formulada, passando de uma premissa diretamente a uma conclusão, assumindo como verdadeira uma ideia intermediária. Assinale a opção que indica corretamente a ideia intermediária omitida.
+A) Há um grande engarrafamento na nossa frente; vamos desviar pela estrada de terra à direita – Vai demorar bastante para liberarem o trânsito.
+B) Segui a orientação do médico durante todo esse tempo; fiquei curado em menos de uma semana – Os remédios utilizados eram importados de ótimos laboratórios.
+C) Soou a sirene que marca o final do concurso; vamos recolher as provas – Temos ainda muito trabalho a fazer.
+D) O candidato estudou bastante nos últimos meses; os resultados dele foram ótimos – Os estudos do candidato foram orientados por outros candidatos experientes.
+E) A pesquisa mostrou que este emprego é dos mais procurados; vou inscrever-me para concorrer a uma vaga – A pesquisa foi encomendada pela direção da empresa.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q14. Observação: questão com defeito no caderno original (comando e alternativas desencontrados); gabarito A é o oficial da banca, mantido após recursos.
+assunto: entimema - ideia intermediária omitida | tema_fino: entimema - ideia intermediária omitida | tipo_distrator: FORA_DO_COMANDO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: E | anulada: false
+TEXTO_BASE: Um site especializado publicou o seguinte texto sobre uma das atribuições do auditor fiscal: “Segundo o Art. 6º da Lei nº 10.593/2002 é atribuição dos ocupantes do cargo de Auditor-Fiscal da Receita Federal do Brasil: elaborar e proferir decisões ou delas participar em processo administrativo-fiscal, bem como em processos de consulta, restituição ou compensação de tributos e contribuições e de reconhecimento de benefícios fiscais.”
+ENUNCIADO: A elaboração de um texto supõe cuidados com aspectos diversos. Sobre a estruturação desse pequeno segmento textual, assinale a afirmativa correta.
+A) O vocábulo inicial “Segundo” supõe a existência de uma outra atribuição antes citada.
+B) O termo “bem como” mostra valor comparativo.
+C) O termo “delas” se refere possivelmente ao termo “atribuições”, ausente desse segmento textual.
+D) O termo “processo administrativo-fiscal” poderia estar na forma plural “processos administrativos-fiscais”.
+E) “consulta”, “restituição”, “compensação” e “reconhecimento” documentam o processo de nominalização.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q15.
+assunto: estrutura textual - nominalização | tema_fino: estrutura textual - nominalização | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: A origem dos tributos
+
+Atualmente a atividade tributária tem assumido o papel de prover os recursos destinados ao governo para a realização dos fins almejados e revertidos para o bem-estar da coletividade, porém nem sempre foi assim.
+
+Na antiguidade a tributação se destinava basicamente a custear guerras e a prover o sustento de uma classe governante que excedia em seus gastos com luxo e obras suntuosas para o seu mero deleite.
+
+Em comunidades primitivas, quando a terra passou a ser um bem de muito valor e objeto constante de disputa entre diversas tribos, as tribos vencedoras exigiam vantagens tributárias tais como, contribuições em ouro, escravos e mercadorias a título de despojos de Guerra.
+
+Na Pérsia no governo de Ciro, no século VI a. C foi implantado um eficiente sistema de correio que permitia o acompanhamento da arrecadação e controle. Tem origem na Pérsia a mais antiga taxa de prestação de serviço público, referente à expedição de carta de correspondência.
+
+Nos antigos impérios a população pagava a “décima”, que correspondia a 10% sobre a produção devida ao Estado para as obras públicas.
+
+No Egito antigo o império instituiu uma administração altamente especializada e centralizada e dentre as carreiras públicas, a de escriba real que controlavam a arrecadação de tributos, estava no topo da carreira. O regime tributário no Egito incidia sobre os camponeses que tinham a obrigação de pagarem a título de imposto uma contribuição sobre o montante da produção.
+
+Na Grécia antiga os tributos serviam para custear as despesas de guerra e para isso o Estado cobrava impostos sobre estrangeiros, assim como a conquista de novas áreas servia para aumentar o controle da arrecadação tributária naquela região.
+
+No império Romano a arrecadação de impostos também teve grande importância, pois sua riqueza e expansão foram conquistadas sobre bases tributárias. A expansão do império Romano resultou na anexação de territórios fora da Itália, sendo que as cidades provinciais pagavam os tributos diretos e permanentes sobre as pessoas, e sobre a produção da terra, bem como sobre exploração das minas. O atual sistema de múltiplos impostos foi herdado dos romanos. (Alessandro Leôncio Frazão) Um texto obedece a uma determinada estruturação, que, segundo seu autor, é mais conveniente. Assinale a observação adequada sobre a estruturação desse texto.
+A) Tratando-se de um texto histórico, cada parágrafo mostra sucessão cronológica e uma contínua retomada de informações anteriormente fornecidas.
+B) O critério de paragrafação do texto é fundamentado na diferença cronológica e na noção de progresso aplicada aos impostos.
+C) O parágrafo final do texto mostra um ponto de chegada do sistema de impostos, caracterizado pela multiplicidade e pela ligação mais próxima ao sistema atual de cobrança.
+D) O primeiro parágrafo mostra a etapa mais antiga do sistema de impostos, em oposição a todos os citados na sequência do texto.
+E) O título selecionado para o texto abrange todos os tópicos abordados nos diversos parágrafos, encaminhados a justificar o sistema atual de cobrança de impostos.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q1.
+assunto: estruturação/paragrafação do texto | tema_fino: estruturação/paragrafação do texto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: “Os tributos são tão antigos quanto a própria humanidade, sua origem não pode ser definida com exatidão, mas acompanha a própria evolução humana, desde épocas pré-históricas quando o homem passou a fixar-se em apenas um local para caça e guarda de alimentos, sendo, portanto, dono daquele pedaço de terra. No início os tributos eram ofertas voluntárias dos homens como forma de presentear ou homenagear seus Deuses e Líderes. Com o passar do tempo, pelo que se pode ver, as disputas por terras por meio de centenas de guerras foram responsáveis pela evolução da humanidade com o surgimento de grandes civilizações. A partir dessa época os tributos passaram a ser obrigatórios e exigidos pelos reis para financiar seus exércitos e com isso conquistar mais terras.” (Ederson Leandro Pereira Farias) O texto acima mostra a opinião e as informações do autor do texto sobre alguns temas ligados aos tributos. Sobre a estruturação envolvendo informações e opiniões, assinale a opção adequada.
+A) O enunciador reivindica a paternidade das informações prestadas, como frutos da sua própria opinião.
+B) O autor do texto apresenta sua própria opinião travestida de uma aparência de opinião geral.
+C) O autor do texto o apresenta como fruto de seu próprio trabalho de pesquisa, não identificando as fontes.
+D) O enunciador apresenta informações de origem alheia, acompanhadas de comentários sobre elas.
+E) O autor do texto apresenta informações diversas, colocando as divergências em destaque.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q2.
+assunto: informação x opinião no texto | tema_fino: informação x opinião no texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: Num artigo sobre tributos, aparece o seguinte segmento: “No Brasil, a história dos tributos divide-se em três momentos sendo: colonial, imperial e republicano, respectivamente nessa ordem. Os tributos existem desde o descobrimento de nossa terra, quando boa parte da exploração nativa era enviada para Portugal, época conhecida como Brasil-Colônia. O ‘Quinto do pau-brasil’ é considerado o primeiro tributo brasileiro e decorreu da exploração da árvore nativa pau-brasil (SANTOS 2015). A partir de então, os tributos foram sendo implementados e moldados até chegarmos aos dias atuais.” Sobre a organização linguística desse segmento, assinale a observação adequada.
+A) Na primeira frase do texto, a forma de gerúndio é perfeitamente dispensável, podendo ser substituída por uma vírgula.
+B) O segmento “respectivamente nessa ordem” é redundante, pois o advérbio “respectivamente” já indica a mesma ordem de termos anteriores.
+C) O segmento “desde o descobrimento de nossa terra" faz supor que o leitor presumido do texto é o brasileiro nato e os estrangeiros naturalizados.
+D) O segmento “boa parte da exploração nativa” qualifica e quantifica a parte da exploração nativa.
+E) O segmento “época conhecida como Brasil-Colônia” se refere a um antecedente claramente definido nos segmentos anteriores.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q3.
+assunto: organização linguística/redundância | tema_fino: organização linguística/redundância | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: D | anulada: false
+ENUNCIADO: “A sonegação é muito antiga no Brasil e até já criou expressões na língua popular brasileira que muitos nem se dão conta de que surgiram por conta dos tributos, como o ‘Quinto dos Infernos’ que se referia à quinta parte ou os 20% que os demais países deveriam pagar para Portugal quando compravam produtos do Brasil na época da colônia. Ou ainda o ‘Santo do Pau Oco’ que eram as imagens de santos feitas em madeira ‘oca’ pois no interior delas os garimpeiros saíam com ouro dos garimpos sem pagar os tributos.” Sobre a construção desse parágrafo, assinale a observação inadequada.
+A) O corpo do parágrafo corresponde à explicitação do conteúdo da tese argumentativa do mesmo parágrafo.
+B) O conteúdo básico do parágrafo mostra expressões enumeradas, acompanhadas das explicações etimológicas de seus termos.
+C) As expressões citadas, por serem de ocorrência historicamente antiga, comprovam a afirmação inicial.
+D) As expressões citadas no parágrafo estão organizadas em confrontação, documentando a tese exposta.
+E) O ato de sonegar está presente nas duas expressões selecionadas para o texto.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q4.
+assunto: construção do parágrafo argumentativo | tema_fino: construção do parágrafo argumentativo | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: “O surgimento do imposto de renda ocorreu relativamente tarde no desenvolvimento dos povos. A instituição de um real imposto sobre a renda exige um modelo econômico que possa ser avaliado e monitorado, para possibilitar o controle, a fiscalização e a cobrança do tributo. O sistema econômico de trocas de produtos ou serviços por outros produtos ou serviços dificultava a medição da renda. Com a criação da moeda, houve uma unidade para determinar o acréscimo do patrimônio das pessoas, possibilitando determinar a renda e tributá-la. Em vez de a riqueza ser avaliada apenas pelos bens que o indivíduo possuía, pôde ser medida pelo produto desses bens, isto é, pela renda.” (A História do Imposto de Renda – Cristóvão Barcellos da Nóbrega) Observe os dois primeiros períodos desse texto: “O surgimento do imposto de renda ocorreu relativamente tarde no desenvolvimento dos povos. / A instituição de um real imposto sobre a renda exige um modelo econômico que possa ser avaliado e monitorado, para possibilitar o controle, a fiscalização e a cobrança do tributo.” A relação lógica entre esses períodos pode ser explicada adequadamente do seguinte modo:
+A) o primeiro período mostra uma consequência do segundo.
+B) o segundo período traz uma ampliação das informações contidas no primeiro.
+C) o segundo período situa cronológica e espacialmente os fatos informados no primeiro.
+D) o segundo período dá forma objetiva à informação dada de forma geral no primeiro período.
+E) o primeiro período mostra uma ideia concessiva em relação ao segundo.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q5.
+assunto: relação lógica entre períodos | tema_fino: relação lógica entre períodos | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: D | anulada: false
+ENUNCIADO: O conteúdo programático desta prova inclui operações de re-escritura da frase. Assinale a opção em que a modificação ocorrida da primeira frase está corretamente indicada.
+A) A inteligência é uma construção do sujeito para enriquecer os objetos externos / A inteligência é uma construção do sujeito para o enriquecimento dos objetos externos = transformação de uma oração reduzida em oração desenvolvida.
+B) Errar é humano. Culpar o computador é ainda mais humano / Errar é humano, embora culpar o computador seja ainda mais humano = substituir um sinal de pontuação por um conector adequado.
+C) Não há exceções à regra de que todos gostam de ser a exceção da regra / Não há exceções à regra de que todos gostam de ser a exceção dela = substituição de um termo repetido por um hiperônimo.
+D) O arquiteto deseja sempre realizar o projeto e o pagamento do serviço / O arquiteto deseja sempre realizar o projeto e receber o pagamento = modificar um termo para restabelecer o paralelismo na frase.
+E) Não basta fugir, é preciso fugir na direção certa / Não basta fugir, é preciso fazê-lo na direção certa = substituição de um termo repetido por um sinônimo.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q6.
+assunto: reescritura de frase | tema_fino: reescritura de frase | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: “Por ocasião do octogésimo aniversário do imposto de renda no Brasil, a Receita Federal editou um livro sobre a trajetória desse imposto e criou, na sua página na internet, um sítio com a Memória da Receita Federal, contando não só a evolução do imposto de renda como relevantes temas da história tributária brasileira.” Assinale a opção que mostra informações corretas sobre o gênero e o tipo textuais desse fragmento textual.
+A) Texto descritivo, de tipo jornalístico, da responsabilidade de um observador, com predominância de identificar ou localizar uma realidade qualquer.
+B) Texto descritivo, de tipo informativo, da responsabilidade de um especialista, com predominância de qualificar uma realidade qualquer.
+C) Tipo dissertativo, de caráter expositivo-informativo, da responsabilidade de uma autoridade, com predominância de expor fatos.
+D) Tipo dissertativo, de caráter argumentativo, da responsabilidade de um argumentador, com predominância de defender uma tese.
+E) Tipo narrativo, de caráter realista, da responsabilidade de um narrador, com predominância de relato de fatos em sequência cronológica.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q7.
+assunto: gênero e tipo textual | tema_fino: gênero e tipo textual | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: Foi prevenido aos candidatos deste concurso que as informações gramaticais do conteúdo programático seriam consideradas sob o ponto de vista textual. Nesse caso, assinale a opção em que a preposição “a” tem seu papel textual corretamente identificado.
+A) Introduzir um objeto direto preposicionado: Amar a Deus sobre todas as coisas.
+B) Introduzir um objeto indireto: Chegar à eternidade na flor da idade.
+C) Preceder um complemento nominal: Decidiu entregar à sorte a sua decisão.
+D) Introduzir um adjunto adverbial: Deu bom-dia a todos os presentes.
+E) Evitar a ambiguidade na frase: O turista cumprimentou a todos os presentes.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q8.
+assunto: função textual da preposição a | tema_fino: função textual da preposição a | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: Observe a estruturação das três frases abaixo:
+- Pagaram o imposto no prazo.
+- Pagou-se o imposto no prazo.
+- Alguém pagou o imposto no prazo. Sobre essa estruturação, assinale a afirmação correta.
+A) As duas primeiras frases estão na voz passiva.
+B) Em todas as frases o sujeito não é identificado.
+C) As duas últimas frases mostram o agente da ação verbal.
+D) O sujeito é indeterminado na terceira frase.
+E) As duas últimas frases mostram sujeito claro.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q9.
+assunto: voz verbal e sujeito indeterminado | tema_fino: voz verbal e sujeito indeterminado | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: Sabemos todos que a repetição de palavras idênticas num texto é um problema sempre corrigido pelos professores de redação. Assinale a frase abaixo em que a repetição de palavras idênticas não é identificada como um problema de escrita.
+A) O ruim de ser incluído entre os ricos é viver com os ricos.
+B) Como a maior parte dos ricos, o principal uso da riqueza consiste na exibição da riqueza.
+C) Um idiota pobre é um idiota. Um idiota rico é um rico.
+D) Ame teu vizinho, mas não derrube a cerca do teu vizinho.
+E) O que a Câmara faz, faz a Câmara.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q10.
+assunto: repetição de palavras como recurso | tema_fino: repetição de palavras como recurso | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: “Em certa ocasião, George Bernard Shaw (dramaturgo) enviou a Winston Churchill (primeiro ministro inglês) dois ingressos para a estreia de uma de suas peças, a ocorrer nesse mesmo dia, com a seguinte mensagem: ‘Traga um amigo, se você tiver um’. Churchill respondeu com uma nota dizendo que não poderia comparecer naquela noite. ‘Mas’, acrescentou, ‘ficarei honrado de comparecer a uma segunda apresentação, se houver uma.” Sobre a significação e a estruturação desse pequeno texto, assinale a única afirmativa correta.
+A) Trata-se de um pequeno texto descritivo de uma situação humorística.
+B) Com a resposta, Churchill aludia ao possível fracasso da peça apresentada.
+C) A nota de Bernard Shaw fazia uma homenagem a Churchill, que não foi bem interpretada.
+D) O emprego de aspas simples dentro do texto marca a existência de um diálogo.
+E) As notas dos dois personagens foram escritas em rigoroso paralelismo.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q1.
+assunto: Interpretação de texto humorístico (Shaw/Churchill) | tema_fino: Interpretação de texto humorístico (Shaw/Churchill) | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: A frase a seguir está formulada no discurso indireto: “Churchill respondeu com uma nota dizendo que não poderia comparecer naquela noite.” Em discurso direto, a nota de Churchill deveria estar escrita do seguinte modo:
+A) Não poderei comparecer esta noite.
+B) Naquela noite não poderei comparecer.
+C) Nesta noite não vou poder comparecer.
+D) Não vou poder comparecer esta noite.
+E) Essa noite não vou poder comparecer.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q2.
+assunto: Discurso indireto para direto | tema_fino: Discurso indireto para direto | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: “Os piores inimigos do capitalismo não são os socialistas e os comunistas. São os capitalistas que abusam do capitalismo.” Sobre esse fragmento, assinale a única afirmativa correta.
+A) A tese desse pequeno texto argumentativo é a de que socialistas e comunistas são os piores inimigos do capitalismo.
+B) O argumento principal na defesa da tese é uma constatação apoiada em estudos.
+C) A segunda frase do texto expressa uma opinião que retifica o que foi expresso anteriormente.
+D) A tese desse pequeno texto representa um acréscimo a uma opinião alheia.
+E) A primeira frase atua como contra-argumentação, opondo-se a uma ideia generalizada.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q3.
+assunto: Argumentação: tese e contra-argumentação | tema_fino: Argumentação: tese e contra-argumentação | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: “Empresa não é família. Aliás, não conheço nenhuma família que corte 20% dos membros quando entre em crise. Família divide o bife, põe mais água no feijão e não demite os filhos.” A ideia básica defendida nesse texto é a de que
+A) não se devem empregar parentes em uma empresa.
+B) as famílias são mais fraternas que as empresas.
+C) as famílias e as empresas têm relações diferentes entre seus componentes.
+D) as empresas familiares são mais humanas que aquelas que se fundamentam somente em relações econômicas.
+E) as empresas capitalistas mostram crueldade no tratamento de seus funcionários.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q4.
+assunto: Ideia central: empresa x família | tema_fino: Ideia central: empresa x família | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: Um economista fez a seguinte observação: “Recessão é quando você aperta o cinto. Depressão é quando você não tem cinto para apertar. Quando você perde as calças, você está no negócio das empresas aéreas.” Em relação à estruturação ou significação desse pensamento, assinale a afirmativa correta.
+A) A expressão metafórica “apertar o cinto” equivale a “passar fome”.
+B) A recessão econômica é o estágio mais grave da depressão.
+C) O terceiro período não segue a mesma linha estrutural dos dois anteriores.
+D) O negócio das empresas aéreas se mostra em situação econômica melhor do que as que estão em depressão.
+E) A expressão “perder as calças” não está em linguagem figurada como “apertar os cintos”.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q5.
+assunto: Metáfora e estrutura do pensamento (recessão/depressão) | tema_fino: Metáfora e estrutura do pensamento (recessão/depressão) | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: O economista Mário Henrique Simonsen é autor do seguinte pensamento: “Combater a inflação congelando preços equivale a tentar curar a febre pela destruição dos termômetros.” Sobre esse texto de Simonsen, assinale a observação adequada.
+A) Trata-se de uma crítica aos que seguem “receitas” clássicas sem muito critério.
+B) Mostra uma comparação didática para esclarecer uma solução encontrada no terreno econômico.
+C) Indica uma crítica aos que em lugar de fazer algo, preferem dizer como fazer.
+D) Elogia aqueles que, de forma adequada, trocam os fins pelos meios.
+E) Compara o combate à inflação à destruição dos termômetros.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q6.
+assunto: Analogia: inflação e termômetros (Simonsen) | tema_fino: Analogia: inflação e termômetros (Simonsen) | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: “Um diamante é um pedaço de carvão que se saiu bem sob pressão.” Essa frase, que faz parte de um conjunto de citações sobre “negócios”, faz referência ao(à)
+A) método de trabalhar com pressão sobre os demais.
+B) modificação que pode ocorrer com as pessoas.
+C) processo real da formação de um diamante.
+D) mudança que o trabalho pode fazer nas pessoas.
+E) valor do trabalho para o progresso humano.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q7.
+assunto: Sentido figurado: diamante e pressão | tema_fino: Sentido figurado: diamante e pressão | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: “Sucede muitas vezes alcançar-se muito mais entrando pela porta do criado do que por qualquer das outras”. (Napoleão Bonaparte) No terreno do trabalho, as palavras de Napoleão aconselham a que o empregado
+A) comece por baixo e alcance promoções.
+B) tenha sempre alguém influente a defendê-lo.
+C) seja humilde no trato social.
+D) procure ser solidário com os demais.
+E) deixe o orgulho de lado.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q8.
+assunto: Interpretação: porta do criado (Napoleão) | tema_fino: Interpretação: porta do criado (Napoleão) | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: Um restaurante tem a seguinte placa na parede: wi-fi ? Só depois de meia hora de conversa. Os dizeres da placa
+A) elogiam o status tecnológico dos clientes.
+B) exigem a conversa fraterna entre cliente e garçom.
+C) criticam a falta de mútua atenção entre os clientes.
+D) mostram o desperdício de tempo das pessoas.
+E) exibem o nível de atendimento do restaurante.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q9.
+assunto: Interpretação de placa: wi-fi e conversa | tema_fino: Interpretação de placa: wi-fi e conversa | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: Leia o texto publicitário a seguir. “Acho que a atração pela nossa marca... deve-se à transparência das coisas que fazemos. Os investidores podem tocar, ver e sentir o produto. Você não tem que ser um técnico para descobrir a vantagem que a lingerie oferece.” Nesse caso, a maior vantagem do produto oferecido é
+A) a perfeição nos processos de fabricação.
+B) a possibilidade do contato físico antes da compra.
+C) a honestidade seguida na publicidade do produto.
+D) o conhecimento intuitivo da qualidade do produto.
+E) a utilização de material de qualidade superior.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q10.
+assunto: Texto publicitário: transparência do produto | tema_fino: Texto publicitário: transparência do produto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: Assinale a opção que apresenta o segmento textual que deve ser incluído entre os textos descritivos.
+A) “Nós estamos em meio a uma corrida entre a destreza humana quanto aos meios e a sandice humana quanto aos fins.”
+B) “Conhecimento é poder, mas poder para o mal não menos que para o bem.”
+C) “A felicidade é a satisfação ulterior de um desejo pré-histórico.”
+D) “Não se pode sustentar que a civilização por si mesma faz os homens mais felizes do que eles são na condição selvagem.”
+E) “Antes de os portugueses descobrirem o Brasil, o Brasil tinha descoberto a felicidade.”
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q1.
+assunto: Tipologia textual: segmento descritivo | tema_fino: Tipologia textual: segmento descritivo | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Língua Portuguesa | gabarito: D | anulada: false
+ENUNCIADO: “Trabalhar pelo preço oferecido por outro e para o lucro deste, sem interesse algum pelo trabalho – sendo o preço do trabalho ajustado pela competição hostil, com um lado pedindo o mais possível e o outro pagando o menos que puder –, não é, mesmo quando os salários são elevados, um estado satisfatório para seres humanos de inteligência cultivada, que deixaram de julgar-se inferiores àqueles a quem servem.” John Stuart Mill (1848) Todos os segmentos sublinhados foram substituídos por outros de mesmo sentido; assinale a opção em que a substituição proposta modifica o sentido original ou fica estruturalmente inadequada.
+A) e para o lucro deste / e para o seu lucro.
+B) sem interesse algum pelo trabalho / desinteressado pelo trabalho.
+C) pela competição hostil / por meio de uma competição hostil.
+D) mesmo quando os salários são elevados / ainda que os salários fossem elevados.
+E) àqueles a quem servem / aos patrões.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q2.
+assunto: Substituição de segmento e alteração de sentido | tema_fino: Substituição de segmento e alteração de sentido | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: “Esta, acreditamos, é a grande característica da nossa era. Pela nossa habilidade em mecânica, o que se passou foi que na administração das coisas externas nós superamos todas as outras eras; mas em tudo o que diz respeito à pura natureza moral, na verdadeira dignidade da alma e do caráter, nós somos talvez inferiores à maioria das eras civilizadas [....] Os homens perderam toda a crença no invisível, e acreditam, e têm esperanças, e trabalham apenas no visível: ou, para dizê-lo com outras palavras: esta não é uma era religiosa. Somente o material, o imediatamente prático, não o divino e espiritual, é importante para nós. [....] Nossa verdadeira divindade é o mecanismo.” (Thomas Carlyle. 1829) Sobre os vocábulos ou segmentos sublinhados, assinale a afirmativa correta.
+A) O adjetivo “pura” se relaciona a “pureza”, que qualifica a nossa natureza moral.
+B) O segmento “para dizê-lo com outras palavras” indica a inclusão de uma retificação em relação a um termo anterior.
+C) O uso dos colchetes com pontos em seu interior indica ao leitor que algo foi censurado no texto original.
+D) A segunda forma do demonstrativo “esta” se explica pelo fato de referir-se à localização espacial de algo.
+E) A forma inicial do pronome demonstrativo “Esta” se explica por ser um termo catafórico, ou seja, refere-se a um termo posterior.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q3.
+assunto: Vocábulos, demonstrativo e catáfora em texto | tema_fino: Vocábulos, demonstrativo e catáfora em texto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 

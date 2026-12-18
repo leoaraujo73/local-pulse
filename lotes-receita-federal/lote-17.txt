@@ -1,0 +1,184 @@
+LOTE lote-17 — Receita Federal (FGV) — todos — Fluência em Dados
+16 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: B, E, B, B, C, D, A, C, B, B, A, C, E, A, C, D
+
+Q1 | Fluência em Dados | gabarito: B | anulada: false
+ENUNCIADO: A Análise de Componentes Principais (PCA) é uma técnica de transformação de dados que tem como objetivo encontrar as direções de maior variação nos dados, geralmente representadas pelos chamados componentes principais, e gerar novas representações dos dados. Assinale o objetivo principal dessa técnica.
+A) Discretização dos dados.
+B) Redução da dimensionalidade dos dados.
+C) Normalização dos dados.
+D) Padronização dos dados.
+E) Cálculo de distâncias entre os dados.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q56.
+assunto: análise de componentes principais (PCA) | tema_fino: análise de componentes principais (PCA) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Fluência em Dados | gabarito: E | anulada: false
+ENUNCIADO: O objetivo principal do uso de técnicas de Agrupamento (Clustering) em Análise de Dados é dividir um grande conjunto de dados em subconjuntos, agrupando elementos similares em categorias distintas. Assinale a opção que indica o tipo de algoritmo que não se enquadra nessa descrição.
+A) K-Means.
+B) Gaussian Mixture Models (GMM).
+C) DBSCAN.
+D) K-Medoids.
+E) Regressão Linear.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q57.
+assunto: agrupamento/clustering - algoritmo que não se enquadra | tema_fino: agrupamento/clustering - algoritmo que não se enquadra | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Fluência em Dados | gabarito: B | anulada: false
+ENUNCIADO: Considere a seguinte série temporal: {130, 140, 135, 145, 141, 148, 144, X}. Aplicando o método de previsão de médias móveis de dois pontos de dados, o valor para a projeção do oitavo item (X) será
+A) 148.
+B) 146.
+C) 122.
+D) 138.
+E) 141.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q58.
+assunto: série temporal - médias móveis | tema_fino: série temporal - médias móveis | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Fluência em Dados | gabarito: B | anulada: false
+ENUNCIADO: A análise de dados prescritiva é uma técnica de análise de dados que
+A) se concentra na descrição de dados passados e presentes, com o objetivo de encontrar tendências e padrões que possam ser usados para prever eventos futuros.
+B) usa modelos matemáticos e estatísticos para identificar a melhor solução possível para um determinado problema.
+C) se concentra em identificar as causas subjacentes de um problema e em encontrar maneiras de corrigi-las.
+D) usa algoritmos de aprendizado de máquina para identificar padrões e tendências em grandes conjuntos de dados.
+E) usa modelos de aprendizado profundo para identificar padrões em dados não estruturados.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q59.
+assunto: análise prescritiva x descritiva/preditiva/diagnóstica | tema_fino: análise prescritiva x descritiva/preditiva/diagnóstica | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Fluência em Dados | gabarito: C | anulada: false
+ENUNCIADO: Suponha que um modelo de classificação binária foi treinado para distinguir e-mails de spam de e-mails legítimos. O modelo foi testado em um conjunto de dados de teste com 200 e-mails, sendo 100 e-mails de spam e 100 e-mails legítimos. A matriz de confusão é dada por 80 verdadeiros positivos, 85 verdadeiros negativos, 15 falsos positivos (erro tipo 1) e 20 falsos negativos (erro tipo 2). Nessas condições, o F1-Score do modelo deve ser aproximadamente igual a
+A) 0,74.
+B) 0,78.
+C) 0,82.
+D) 0,86.
+E) 0,90.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q60.
+assunto: classificação binária - F1-score | tema_fino: classificação binária - F1-score | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Fluência em Dados | gabarito: D | anulada: false
+ENUNCIADO: No contexto do desenvolvimento de chatbots baseados em prompt textuais, uma habilidade importante é a resolução de ambiguidades, visando à compreensão completa do texto. Assinale a técnica de NLP adequada nesse tipo de desenvolvimento.
+A) Processamento de Voz.
+B) Reconhecimento de Imagem.
+C) Aprendizado de Máquina.
+D) Análise Semântica.
+E) Tokenização.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q62.
+assunto: NLP em chatbots - análise semântica | tema_fino: NLP em chatbots - análise semântica | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Fluência em Dados | gabarito: A | anulada: false
+ENUNCIADO: Assinale a opção que melhor descreve a diferença entre os frameworks Apache Spark e Apache Hadoop, no contexto do processamento de Big Data.
+A) O processamento de dados no Spark é mais rápido do que no Hadoop, pois ele é baseado em memória e utiliza RDDs, enquanto o Hadoop é baseado em disco e utiliza MapReduce.
+B) O processamento de dados no Hadoop é mais rápido do que no Spark, pois o Hadoop é mais escalável e utiliza clusters maiores, enquanto o Spark é limitado pelo tamanho do cluster.
+C) O Spark é mais adequado para cargas de trabalho mais pesadas, enquanto o Hadoop é melhor para cargas de trabalho mais leves e interativas.
+D) O Spark e o Hadoop utilizam as mesmas técnicas de processamento de dados, mas o Spark é mais adequado para casos de uso em que a latência é um fator crítico, enquanto o Hadoop é mais adequado para casos de uso em que a capacidade de processamento em lote é mais importante.
+E) O Hadoop é uma tecnologia mais recente que oferece melhorias, em relação ao Spark, em termos de desempenho e velocidade de processamento.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q63.
+assunto: Apache Spark x Apache Hadoop | tema_fino: Apache Spark x Apache Hadoop | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Fluência em Dados | gabarito: C | anulada: false
+ENUNCIADO: Considere um banco de dados relacional em que as operações de insert e update efetuadas numa certa tabela devem ser monitoradas e anotadas, como subsídio aos procedimentos de auditoria da empresa. Essa tabela é utilizada por uma série de aplicações, em diferentes tipos de transações, e iniciadas por um número considerável de usuários. Nesse cenário, assinale o mecanismo mais adequado para a implementação desse monitoramento.
+A) Cursores.
+B) Stored procedures.
+C) Triggers.
+D) Utilitários de exportação de dados.
+E) Views.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q67.
+assunto: banco de dados - triggers para auditoria | tema_fino: banco de dados - triggers para auditoria | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Fluência em Dados | gabarito: B | anulada: false
+ENUNCIADO: Bancos de dados NoSQL são usualmente divididos em categorias de store. Assinale a opção que apresenta o tipo de store que privilegia velocidade, capacidade de leitura e escrita e estruturas de dados flexíveis, sem a necessidade de esquemas estabelecidos previamente.
+A) Document.
+B) Key Value.
+C) Wide-Column.
+D) Graph.
+E) Full Text.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q68.
+assunto: NoSQL - tipo de store key-value | tema_fino: NoSQL - tipo de store key-value | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Fluência em Dados | gabarito: B | anulada: false
+ENUNCIADO: No contexto dos algoritmos utilizados em análise de dados, considere os passos a seguir:
+1. recebe os dados de treinamento como entrada, que incluem atributos e categorias;
+2. calcula a probabilidade de cada categoria ocorrer com base na quantidade de exemplos de cada categoria no conjunto de dados;
+3. calcula a probabilidade condicional para cada atributo, ou seja, a probabilidade de um atributo dada uma categoria;
+4. para uma nova entrada, calcula a probabilidade de cada categoria dada a entrada;
+5. seleciona a categoria com a maior probabilidade condicional como a previsão para a nova entrada;
+6. repete os passos 4 e 5 para todas as entradas desconhecidas. Assinale o algoritmo que é implementado nos passos acima.
+A) Regressão Logística.
+B) Naive Bayes.
+C) K-Means.
+D) Random Forest.
+E) Regressão Linear.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q71.
+assunto: algoritmo Naive Bayes | tema_fino: algoritmo Naive Bayes | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Fluência em Dados | gabarito: A | anulada: false
+ENUNCIADO: Luiz, médico dermatologista, criou um modelo de IA para auxiliar na detecção de câncer de pele com visão computacional. Como um modelo de classificação binária, ele terá 4 possíveis saídas: verdadeiro positivo (paciente com câncer, detectado corretamente), verdadeiro negativo (paciente sem câncer, detectado corretamente), falso positivo (paciente sem câncer, detectado incorretamente) e falso negativo (paciente com câncer, não detectado pelo modelo). Levando em consideração que um modelo de IA seria utilizado como uma ferramenta de auxílio ao diagnóstico de câncer de pele, os erros de “tipo 1” (falso positivo) seriam tolerados, já que haveria uma análise posterior realizada por um médico especialista. No entanto, os erros “tipo 2” (falso negativo) seriam os mais críticos, uma vez que podem resultar em um diagnóstico tardio ou falho, comprometendo a saúde do paciente. Tomando o cenário como base, julgue os itens a seguir:
+I. A métrica mais importante nesse caso seria a Sensibilidade (Recall ou Revocação);
+II. A métrica mais importante nesse caso seria a Precisão (Precision);
+III. Ao ajustar o modelo para minimizar erros de "tipo 2", geralmente os erros de "tipo 1" tendem a aumentar;
+IV. Luiz deveria submeter seu modelo a um treinamento mais longo, independentemente do overfitting. Estão corretas as afirmativas
+A) I e III, apenas.
+B) II e III, apenas.
+C) I e IV, apenas.
+D) II e IV, apenas.
+E) III e IV, apenas.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q72.
+assunto: recall x precisão em classificação binária | tema_fino: recall x precisão em classificação binária | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Fluência em Dados | gabarito: C | anulada: false
+ENUNCIADO: Responsible AI (IA Responsável) e Explainable AI (IA Explicável) são conceitos importantes no desenvolvimento de sistemas de inteligência artificial. A IA Explicável refere-se à capacidade de explicar como uma decisão foi tomada pelo modelo de IA, permitindo que os usuários entendam o processo de tomada de decisão. Já a IA Responsável envolve garantir que a IA seja desenvolvida e implementada de forma ética e legalmente responsável. Nesse contexto, sobre Responsible AI, assinale a afirmativa incorreta.
+A) A Responsible AI envolve garantir que a IA seja desenvolvida e implementada de forma ética e legalmente responsável.
+B) A Responsible AI considera as implicações sociais e os potenciais efeitos negativos que o sistema pode ter sobre as pessoas.
+C) A Responsible AI é sinônimo de IA Explicável, pois ambas se referem à tomada de decisões éticas e transparentes.
+D) Uma IA pode ser responsável, mas ainda ser opaca e não explicável, tornando difícil para os usuários entenderem como as decisões são tomadas.
+E) A Responsible AI leva em consideração o ciclo de vida da IA, desde a concepção até a desativação, e sua responsabilidade ética em cada fase.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q73.
+assunto: IA Responsável x IA Explicável | tema_fino: IA Responsável x IA Explicável | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Fluência em Dados | gabarito: E | anulada: false
+ENUNCIADO: As principais plataformas de computação em nuvem, como Amazon Web Services (AWS), Microsoft Azure e Google Cloud Platform (GCP), oferecem soluções de Big Data para ajudar as empresas a coletar, armazenar, processar e analisar grandes quantidades de dados. As opções a seguir apresentam conjuntos de serviços que estão diretamente relacionados a soluções de Big Data oferecidas pelas plataformas de computação em nuvem elencadas acima, à exceção de uma. Assinale-a.
+A) Armazenamento de dados: AWS S3, Azure Blob Storage e Google Cloud Storage.
+B) Processamento de dados: AWS EMR, Azure HDInsight e Google Cloud DataProc.
+C) Análise de Dados: AWS Athena, Azure Data Lake Analytics e Google BigQuery.
+D) Streaming de Dados: AWS Kinesis, Azure Stream Analytics e Google Cloud Pub/Sub.
+E) Aplicações: AWS Elastic Beanstalk, Azure App Service e Google App Engine.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q74.
+assunto: serviços de nuvem para Big Data | tema_fino: serviços de nuvem para Big Data | tipo_distrator: FORA_DO_COMANDO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Fluência em Dados | gabarito: A | anulada: false
+ENUNCIADO: Em relação ao processamento de linguagem natural (PLN), analise as afirmativas a seguir.
+I. O PLN envolve a compreensão e a geração de linguagem natural humana.
+II. A tarefa principal do PLN é traduzir textos de uma língua para outra.
+III. O PLN não é utilizado para tarefas de processamento de voz.
+IV. O PLN é aplicado em sistemas de recuperação de informações e assistentes virtuais. Estão corretas as afirmativas
+A) I e IV, apenas.
+B) II e III, apenas.
+C) I e III, apenas.
+D) I, II e III.
+E) I, II e IV.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q75.
+assunto: processamento de linguagem natural | tema_fino: processamento de linguagem natural | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Fluência em Dados | gabarito: C | anulada: false
+ENUNCIADO: No âmbito de bancos dados, especialmente NoSQL, o Teorema CAP sustenta que há três requerimentos básicos que existem numa relação especial quando se projeta uma aplicação com uma arquitetura distribuída. Basicamente, respalda a tese de que não se pode obter os três simultaneamente. Esses três requerimentos são
+A) Consistency, Atomic transactions e Partition.
+B) Concurrency Partition, Availability e Tolerance.
+C) Consistency, Availability e Partition Tolerance.
+D) Consistency, Atomic transactions e Persistency.
+E) Caching, Availability e Persistency.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q79.
+assunto: Teorema CAP (NoSQL) | tema_fino: Teorema CAP (NoSQL) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Fluência em Dados | gabarito: D | anulada: false
+ENUNCIADO: Os principais Sistemas Gerenciadores de Bancos de Dados oferecem total suporte à linguagem SQL; um aspecto importante da implementação do SQL é o tratamento para valores nulos, quando a lógica admite três estados.
+T – true
+F – false
+? – unknown Nesse contexto, considere as expressões lógicas a seguir.
+I. (T OR F) AND (? OR T)
+II. T AND ((? OR F) OR ?)
+III. NOT (? AND (? AND ?)) Com relação às expressões acima, está correto afirmar que o valor final é unknown (?) em
+A) I, apenas.
+B) I e II, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q80.
+assunto: lógica ternária e NULL em SQL | tema_fino: lógica ternária e NULL em SQL | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

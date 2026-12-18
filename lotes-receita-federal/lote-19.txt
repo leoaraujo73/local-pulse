@@ -1,0 +1,214 @@
+LOTE lote-19 — Receita Federal (FGV) — todos — Legislação Aduaneira
+21 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: B, D, A, C, C, E, D, B, A, C, E, A, E, A, B, B, C, D, D, E, B
+
+Q1 | Legislação Aduaneira | gabarito: B | anulada: false
+ENUNCIADO: Nos termos do Art. 1º do Decreto-Lei nº 37/1966, o Imposto de Importação incide sobre mercadoria estrangeira e tem como fato gerador sua entrada no território nacional. Dada, porém, a dificuldade de se estabelecer o momento exato em que a mercadoria cruza a linha divisória do território nacional, para fins de lançamento considera-se ocorrido o fato gerador do imposto
+A) o momento em que o importador ingressa no Siscomex com o pedido de licenciamento para importar.
+B) a data do registro da Declaração de Importação no Sistema integrado de Comércio Exterior (Siscomex).
+C) a data do desembaraço Aduaneiro, visto que só nesse momento a mercadoria é disponibilizada ao importador.
+D) somente quando o importador recebe a mercadoria desembaraçada pelo Auditor-Fiscal da Receita Federal do Brasil.
+E) o momento em que é concedido o licenciamento da importação, quando também serão pagos os tributos devidos.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q57.
+assunto: imposto de importação - momento do fato gerador | tema_fino: imposto de importação - momento do fato gerador | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Legislação Aduaneira | gabarito: D | anulada: false
+ENUNCIADO: A importadora Alfa contrata, com sociedade empresária alemã, a aquisição de 30 equipamentos para prospecção de água e instalação de poços artesianos em residências e condomínios. Tratando-se de cliente antigo, o vendedor concede ao importador um desconto de 3% sobre o preço normal de venda no mercado internacional. No ato de fiscalização da mercadoria, a autoridade aduaneira rejeita o desconto, cobrando os tributos sobre o preço integral. A exigência da Receita
+A) é correta, visto que, segundo o Acordo de Valoração Aduaneira, o limite máximo de desconto permitido é de 2%.
+B) é correta, tendo em vista a divergência de valores na comparação com o preço de bens transacionados em outras operações idênticas.
+C) é correta, pois, embora o Acordo sobre Valoração Aduaneira não estabeleça limites para o desconto, não é razoável um desconto de 3%.
+D) não é correta, uma vez que o percentual é razoável, cabendo, nesse caso, à Receita provar a ocorrência de possível subfaturamento.
+E) não é correta, uma vez que o acordo GATT prevê como um de seus objetivos a liberdade das trocas e a eliminação de barreiras ao comércio.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q58.
+assunto: valoração aduaneira - desconto no preço | tema_fino: valoração aduaneira - desconto no preço | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Legislação Aduaneira | gabarito: A | anulada: false
+ENUNCIADO: Nos termos da legislação em vigor, é contribuinte do Imposto de Importação
+A) o destinatário de mercadoria despachada por via postal que admite o seu recebimento.
+B) o beneficiário de entreposto aduaneiro ao receber a mercadoria para armazenamento.
+C) o transportador, no caso de extravio de mercadoria declarada e não chegada ao país.
+D) o encomendante de mercadoria importada por trading company por ele contratada.
+E) o responsável pelo armazém de carga, em casos de extravio de mercadoria depositada.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q59.
+assunto: imposto de importação - contribuinte | tema_fino: imposto de importação - contribuinte | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Legislação Aduaneira | gabarito: C | anulada: false
+ENUNCIADO: Constitui base de cálculo do Imposto de Exportação
+A) o valor CIF, tal como declarado pelo exportador ao registrar a operação no Siscomex, podendo a autoridade aduaneira contestar esse valor com base em exportações idênticas.
+B) o preço pago ou a pagar pelo importador no país estrangeiro, sendo acrescentado a este o valor do frete e do seguro devidos quando do transporte internacional da mercadoria.
+C) o preço normal da mercadoria a ser exportada, em condições de livre concorrência no mercado internacional, sendo considerado para esse fim o valor FOB (free on board) da mercadoria.
+D) o preço efetivamente pago pela mercadoria no mercado interno do país, acrescido do IPI e do ICMS quando devidos, não sendo incluídas as contribuições para o PIS/PASEP e para a COFINS.
+E) o preço de aquisição da mercadoria no mercado interno e, quando for de difícil apuração, deve ser considerado o valor normalmente pago por bem similar no mercado internacional.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q60.
+assunto: imposto de exportação - base de cálculo FOB | tema_fino: imposto de exportação - base de cálculo FOB | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Legislação Aduaneira | gabarito: C | anulada: false
+ENUNCIADO: Considerando que é vedado aos entes políticos instituir impostos sobre livros, jornais, periódicos e o papel destinado a sua impressão, como previsto no Art. 150, Inc. VI, Al. d, da Constituição da República, é correto afirmar que
+A) a imunidade prevista no dispositivo citado não alcança os livros de histórias infantis em quadrinhos, importados, que não sejam impressos em papel.
+B) por se tratar de imunidade, a interpretação do dispositivo deve ser restritiva, cabendo à Receita a discricionariedade para conceder ou não o benefício.
+C) o benefício alcança, também, componentes eletrônicos destinados, exclusivamente, a integrar a unidade didática com fascículos periódicos impressos.
+D) por extensão, CDs, disquetes e outros equipamentos semelhantes, ainda que importados sem gravação, gozam, igualmente, da imunidade.
+E) legislação recente dispensou as pessoas jurídicas importadoras de papel para a impressão de livros de promoverem o registro especial na Receita.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q61.
+assunto: imunidade de livros e componentes eletrônicos | tema_fino: imunidade de livros e componentes eletrônicos | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Legislação Aduaneira | gabarito: E | anulada: false
+ENUNCIADO: Acera do Imposto sobre Produtos Industrializados (IPI) vinculado à importação, assinale a afirmativa correta.
+A) Tem como fato gerador a entrada da mercadoria no território nacional e, neste caso, incide no momento do registro da Declaração de Importação no Siscomex.
+B) Obedece aos princípios da seletividade e da não cumulatividade, mas não ao princípio da vedação ao confisco, conforme disposto literalmente na Constituição.
+C) Incide, em regra, sobre produtos industrializados, embora também incida, como exceção, sobre petróleo bruto importado por empresas petrolíferas particulares.
+D) Tem fato gerador idêntico ao do Imposto de Importação, embora neste caso específico seja devida a cobrança somente no momento da entrega da mercadoria ao importador.
+E) Tem como fato gerador, segundo a legislação pertinente, o desembaraço aduaneiro, assim entendido como a etapa final do despacho aduaneiro de importação.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q63.
+assunto: IPI vinculado à importação - fato gerador | tema_fino: IPI vinculado à importação - fato gerador | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Legislação Aduaneira | gabarito: D | anulada: false
+ENUNCIADO: Sociedade empresária holandesa com sucursal no Brasil importa draga e acessórios próprios para a prestação de serviços de desobstrução do canal de acesso ao porto de Paranaguá. Os equipamentos devem retornar ao exterior tão logo termine o prazo concedido para sua permanência no território nacional. A esse respeito, assinale a afirmativa correta.
+A) A draga e seus acessórios estarão sujeitos ao pagamento proporcional do Imposto de Importação mediante fórmula específica que leva em consideração o tempo de permanência no país e o grau de depreciação do bem.
+B) Tais bens são isentos do Imposto de Importação, tendo em vista que prestarão serviço relativo à infraestrutura de transporte, sujeitando-se, no entanto, ao recolhimento do IPI vinculado, por se tratar de produto industrializado.
+C) A draga e seus acessórios estão isentos do pagamento de tributos, devendo permanecer no país pelo prazo mínimo de 1 (um) ano e máximo de 5 (cinco) anos e não podem prestar outros serviços diferentes do que foi autorizado.
+D) A sociedade empresária beneficiária deve recolher o Imposto de Importação proporcional ao tempo de permanência dos equipamentos no país, à razão de 1% (um por cento) ao mês, sob o regime aduaneiro especial de admissão temporária para utilização econômica.
+E) Em hipótese alguma, a sociedade empresária beneficiária do regime aduaneiro especial poderá transferir esse benefício para outra empresa, tendo em vista o fato de se tratar de sociedade empresária estrangeira prestando serviço no Brasil.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q64.
+assunto: admissão temporária para utilização econômica | tema_fino: admissão temporária para utilização econômica | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Legislação Aduaneira | gabarito: B | anulada: false
+ENUNCIADO: Nos termos do que dispõe o Decreto-Lei nº 37/1966, e o Regulamento Aduaneiro aprovado pelo Decreto nº 6.759/2009, são três as modalidades clássicas de drawback, a saber, suspensão, isenção e restituição. Em relação ao tema, assinale a afirmativa correta.
+A) As modalidades suspensão e restituição são autorizadas pela Receita Federal do Brasil mediante a emissão de Ato Concessório.
+B) As modalidades suspensão e isenção são autorizadas pela Secretaria de Comércio Exterior, mediante a emissão de Ato Concessório.
+C) A modalidade restituição, também chamada de reposição de estoque, é a que mais se aproxima do conceito internacional de drawback.
+D) A modalidade suspensão permite a reposição do estoque do importador na mesma quantidade dos bens utilizados.
+E) Por disposição legal, e com o fim de proteger a indústria nacional, todas as modalidades de drawback são autorizadas pela Receita Federal.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q65.
+assunto: drawback - modalidades e órgão autorizador | tema_fino: drawback - modalidades e órgão autorizador | tipo_distrator: TROCA_NORMATIVA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Legislação Aduaneira | gabarito: A | anulada: false
+ENUNCIADO: O retorno de uma mercadoria objeto de exportação fora do prazo estipulado para permanência no exterior enseja
+A) a cobrança apenas de multa, tendo em vista que a mercadoria não se torna estrangeira pelo fato de não haver cumprido o prazo determinado.
+B) a cobrança de tributos e multas, visto constituir-se em irregularidade prevista no Decreto-Lei nº 37/1966 e no Regulamento Aduaneiro.
+C) a exigência do pagamento do Imposto de Importação e demais tributos devidos, uma vez que excedendo o prazo a mercadoria se desnacionaliza.
+D) a apreensão da mercadoria, nos termos do Decreto-Lei nº 37/1966, e do Regulamento Aduaneiro aprovado pelo Decreto nº 6.759/2009.
+E) a re-exportação da mercadoria ou a sua reimportação definitiva, mediante o pagamento de tributos e multas previstos no Decreto-Lei nº 37/1966.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q66.
+assunto: retorno de mercadoria exportada fora do prazo | tema_fino: retorno de mercadoria exportada fora do prazo | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Legislação Aduaneira | gabarito: C | anulada: false
+ENUNCIADO: Em relação às características do Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária – Reporto, assinale a afirmativa correta.
+A) O regime se estende ao transporte de mercadorias por via ferroviária e aérea, sendo que, neste último caso, limitado às operações em aeroportos internacionais.
+B) Podem habilitar-se ao regime fiscal previsto no enunciado o operador portuário, mas não o concessionário de transporte ferroviário, ainda que internacional.
+C) Pode habilitar-se ao regime a empresa que explora instalações portuárias de uso privativo misto ou exclusivo, incluindo as que operam com embarcações off shore.
+D) O regime prevê a isenção total dos tributos federais, entre eles incluídos o Imposto de Importação, o IPI e as contribuições para o PIS/PASEP-Importação e para a COFINS-Importação.
+E) Em caso de descumprimento das normas relativas ao regime, sujeita-se o infrator ao pagamento da multa de 100% calculada sobre o valor do bem importado.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q67.
+assunto: Reporto - características do regime | tema_fino: Reporto - características do regime | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Legislação Aduaneira | gabarito: E | anulada: false
+ENUNCIADO: Segundo o Art. 675, do Regulamento Aduaneiro, aprovado pelo Decreto nº 6.759/2009, as penalidades em matéria aduaneira são aplicadas isolada ou cumulativamente. Essas penalidades consistem
+A) no perdimento da mercadoria e na proibição temporária de transacionar com a Fazenda.
+B) no perdimento da moeda e na proibição de viajar ao exterior, quando se tratar de viajante.
+C) na aplicação de multas, que, no entender de alguns doutrinadores, constituem as sanções políticas.
+D) na suspensão do cadastro de importadores e exportadores junto à Receita Federal do Brasil.
+E) no perdimento do veículo, da mercadoria e da moeda, na multa e nas sanções administrativas.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q68.
+assunto: penalidades aduaneiras - Regulamento Aduaneiro art. 675 | tema_fino: penalidades aduaneiras - Regulamento Aduaneiro art. 675 | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Legislação Aduaneira | gabarito: A | anulada: false
+ENUNCIADO: Acerca do despacho Aduaneiro de mercadoria importada, é correto afirmar que
+A) toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do Imposto de Importação, deverá ser submetida a despacho de importação.
+B) não se consideram estrangeiras as mercadorias nacionais ou nacionalizadas, reimportadas, ressalvadas as que forem enviadas em consignação e que não encontrem comprador.
+C) o despacho Aduaneiro de Importação só pode ser realizado na chamada zona primária, que compreende o interior dos portos, dos aeroportos e os pontos de fronteira alfandegados.
+D) as informações prestadas pelo importador em sua declaração não surtem efeitos fiscais nos casos de interrupção do despacho de importação e de abandono da mercadoria pelo consignatário.
+E) entre outras exigências, a declaração de importação será instruída com a via original do conhecimento de carga, não se admitindo como comprovante da importação qualquer outro documento.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q70.
+assunto: despacho aduaneiro de importação | tema_fino: despacho aduaneiro de importação | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Legislação Aduaneira | gabarito: E | anulada: false
+ENUNCIADO: As atividades exercidas pelas alfândegas e pelos Auditores-Fiscais da Receita Federal do Brasil, no que se refere ao controle e à fiscalização das operações típicas de comércio exterior, têm precedência sobre as atividades desenvolvidas pelas demais autoridades do país,
+A) exceto nos casos de apreensão, em flagrante, de mercadoria pela Polícia Federal.
+B) excetuadas as autoridades de saúde, nos casos de produtos químicos e alimentícios.
+C) nos limites estabelecidos pelo Ministro da Fazenda, conforme dispõe a Constituição.
+D) nos termos e nos limites estabelecidos por lei ordinária ou por Medida Provisória.
+E) sempre que se manifestarem interesses conflitantes sobre fatos de natureza fiscal.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q51.
+assunto: precedência das alfândegas/auditores-fiscais | tema_fino: precedência das alfândegas/auditores-fiscais | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Legislação Aduaneira | gabarito: A | anulada: false
+ENUNCIADO: Por definição, o fato gerador do Imposto de Importação é a entrada do produto importado no território aduaneiro. Para fins de cálculo do imposto, porém, a lei considera ocorrido o fato gerador
+A) na data do registro da Declaração de Importação da mercadoria no Siscomex.
+B) no momento da efetiva descarga da mercadoria no ponto de chegada ao país.
+C) no momento em que se comprova o extravio de mercadoria importada.
+D) na data do licenciamento, no Siscomex, com vistas à liberação da mercadoria.
+E) na data do desembaraço aduaneiro de mercadoria despachada para consumo.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q52.
+assunto: fato gerador do Imposto de Importação | tema_fino: fato gerador do Imposto de Importação | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Legislação Aduaneira | gabarito: B | anulada: false
+ENUNCIADO: Segundo a Constituição da República de 1988 e a legislação aduaneira, considera(m)-se contribuinte(s) do Imposto de Importação
+A) toda pessoa física ou jurídica, ainda que ingresse irregularmente com mercadoria estrangeira no país.
+B) toda pessoa, física ou jurídica, que ingresse no país com mercadoria ou produto sujeito a tributos.
+C) o importador de mercadoria estrangeira e o viajante, este em relação aos bens conduzidos na bagagem.
+D) o importador e, nas importações por via postal, a empresa de correios, caso o destinatário se recuse a receber a mercadoria.
+E) todos os brasileiros, incluindo aqueles que introduzam mercadoria, clandestinamente, no país.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q53.
+assunto: contribuinte do Imposto de Importação | tema_fino: contribuinte do Imposto de Importação | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Legislação Aduaneira | gabarito: B | anulada: false
+ENUNCIADO: Nos termos da legislação em vigor e de decisões judiciais de Tribunais Superiores, a Taxa de Utilização do Siscomex incide
+A) no momento em que é emitida a Fatura Comercial, documento que comprova a venda.
+B) no momento em que a Declaração de Importação é registrada no Sistema Integrado de Comércio Exterior.
+C) na atracação do navio e é calculada sobre o valor constante do Conhecimento de Carga.
+D) no momento em que a mercadoria chega ao porto, aeroporto ou ponto de fronteira.
+E) apenas nos casos em que a mercadoria importada é transportada por via marítima.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q54.
+assunto: Taxa de Utilização do Siscomex | tema_fino: Taxa de Utilização do Siscomex | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Legislação Aduaneira | gabarito: C | anulada: false
+ENUNCIADO: Os Regimes Aduaneiros Especiais se caracterizam
+A) pela suspensão do Imposto de Importação, do IPI, do ICMS, do PIS-Importação e da Cofins-Importação.
+B) pela dispensa total e definitiva de todos os tributos devidos, seja na importação, seja na exportação.
+C) em regra, pela suspensão dos tributos, pelo prazo previsto em lei e pela finalidade econômica do bem.
+D) pela suspensão de tributos, que se converte em isenção após cumpridas as condições previstas em lei.
+E) pela isenção total dos tributos federais, estaduais e municipais, conforme convênio CONFAZ.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q55.
+assunto: regimes aduaneiros especiais: suspensão | tema_fino: regimes aduaneiros especiais: suspensão | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Legislação Aduaneira | gabarito: D | anulada: false
+ENUNCIADO: É devido o Imposto de Importação sobre a entrada de mercadoria estrangeira no território nacional na seguinte hipótese:
+A) retorno ao país de mercadoria devolvida por defeito técnico, para fins de reparo ou substituição.
+B) produto exportado que retorna ao país por erro comprovado de expedição, acompanhado da documentação correspondente.
+C) qualquer bem exportado em caráter definitivo que retorna ao país por motivo de guerra, comoção interna ou calamidade pública.
+D) mercadoria estrangeira em regime de trânsito aduaneiro via terrestre para o Paraguai extraviada durante o transporte.
+E) bens declarados como amostra comercial, sem valor considerável, conduzidos por viajante que regressa ao país.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q57.
+assunto: II devido: extravio em trânsito aduaneiro | tema_fino: II devido: extravio em trânsito aduaneiro | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Legislação Aduaneira | gabarito: D | anulada: false
+ENUNCIADO: O regime aduaneiro especial do REPEX consiste na
+A) autorização para importação de petróleo bruto, gasolina e óleo diesel, com o fim de se manter no país estoque estratégico desses bens.
+B) autorização para importação de petróleo bruto, pela Petrobras, com vistas a manter estoque estratégico desses produtos.
+C) importação de petróleo bruto e gás natural, com o fim de atender eventual necessidade no país dos referidos hidrocarbonetos.
+D) importação de petróleo, basicamente para fornecimento a mercados estrangeiros, em regra, para países limítrofes.
+E) importação em períodos de crise energética, não podendo, em hipótese alguma, ser exportado a outros países.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q58.
+assunto: regime REPEX | tema_fino: regime REPEX | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Legislação Aduaneira | gabarito: E | anulada: false
+ENUNCIADO: Uma filial de sociedade empresária estrangeira estabelecida no Brasil pretende importar máquinas e equipamentos com o objetivo de participar, em consórcio com sociedade empresária brasileira, de obras de infraestrutura no país. Tais bens deverão retornar ao exterior após a realização dos trabalhos. Nesse caso, trata-se de importação sob o regime aduaneiro
+A) geral de importação, pois equivale ao despacho para consumo.
+B) especial de admissão temporária para aperfeiçoamento ativo.
+C) especial de admissão temporária para aperfeiçoamento passivo.
+D) geral de importação, já que os bens prestarão serviços no país.
+E) especial de admissão temporária para utilização econômica.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q59.
+assunto: admissão temporária para utilização econômica | tema_fino: admissão temporária para utilização econômica | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Legislação Aduaneira | gabarito: B | anulada: false
+ENUNCIADO: Os recintos aduaneiros são os locais onde se depositam mercadorias importadas ou destinadas ao exterior, localizados na zona secundária do território aduaneiro, como, por exemplo, os entrepostos aduaneiros. Eles operam
+A) como qualquer armazém, depósito ou entreposto de zona primária e, tendo em vista a jurisdição natural e legal dos serviços aduaneiros, suas operações se encontram sob o controle do órgão local de entrada da mercadoria.
+B) sob o controle aduaneiro da repartição da jurisdição onde se encontram e, sob os aspectos jurídico e tributário, caracterizam-se como uma extensão da zona primária, tendo em vista as obrigações legais a que se sujeitam.
+C) nos mesmos moldes que um armazém de zona primária localizado em portos, aeroportos ou pontos de fronteira, e estão sob o controle da repartição de zona primária de entrada ou pela qual deverá sair a mercadoria a ser exportada.
+D) sob a responsabilidade do beneficiário do regime, que providenciará a emissão da Declaração de Importação ou de Exportação, quando solicitada pela alfândega da jurisdição, obrigando-se, ainda, ao pagamento dos tributos, se devidos.
+E) sob o aspecto jurídico, como recintos aduaneiros de zona secundária, em razão da natureza da sua finalidade, podendo ainda ser utilizados como depósitos públicos de mercadoria importada ou de mercadoria destinada à exportação.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q60.
+assunto: recintos aduaneiros de zona secundária | tema_fino: recintos aduaneiros de zona secundária | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

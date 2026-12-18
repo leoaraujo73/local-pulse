@@ -1,0 +1,237 @@
+LOTE lote-10 — Receita Federal (FGV) — todos — Direito Constitucional
+23 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: B, E, C, A, E, A, A, E, D, E, B, C, A, E, D, E, D, C, D, A, B, A, B
+
+Q1 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Com o objetivo de aperfeiçoar o sistema de controle externo no âmbito do Estado Alfa, a Assembleia Legislativa promulgou emenda constitucional dispondo sobre situações específicas em que ocorreria a sua fiscalização sobre atos do Poder Executivo. Essas situações abrangem:
+1. a necessidade de autorização prévia da Assembleia Legislativa para a celebração de convênios pelo Poder Executivo;
+2. a previsão de recurso hierárquico, direcionado ao Poder Legislativo, para as decisões de indeferimento de licença ambiental pelo Poder Executivo; e
+3. a possibilidade de o Poder Legislativo suspender a eficácia dos regulamentos do Poder Executivo, sem prévia decisão do Poder Judiciário, que contrariem a lei. À luz da sistemática constitucional, é correto afirmar, em relação às três situações descritas na emenda constitucional, que
+A) apenas as situações 2 e 3 são inconstitucionais.
+B) apenas as situações 1 e 2 são inconstitucionais.
+C) apenas a situação 3 é inconstitucional.
+D) apenas a situação 1 é inconstitucional.
+E) as três situações são inconstitucionais.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q10.
+assunto: controle externo e separação de poderes | tema_fino: controle externo e separação de poderes | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Maria, servidora pública ocupante de cargo de provimento efetivo no âmbito do Poder Executivo da União, almejava concorrer a um cargo eletivo nas próximas eleições municipais. Antes, porém, buscou se inteirar dos efeitos que a posse no cargo eletivo municipal acarretaria em relação ao seu cargo efetivo, tendo concluído corretamente que, em se tratando de cargo eletivo do
+A) Poder Executivo municipal, não será afastada do cargo efetivo e continuará a receber a remuneração correspondente a este último.
+B) Poder Executivo municipal, será afastada do cargo efetivo e não poderá optar pela remuneração correspondente a este último.
+C) Poder Legislativo municipal, será afastada do cargo efetivo, não podendo optar pela remuneração correspondente a este último.
+D) Poder Legislativo municipal, será sempre afastada do cargo efetivo, mas pode optar pela remuneração correspondente a este último.
+E) Poder Executivo ou do Poder Legislativo municipal, neste último caso se não houver compatibilidade de horários, será afastada do cargo efetivo, mas pode optar pela remuneração.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q11.
+assunto: servidor efetivo em mandato eletivo municipal | tema_fino: servidor efetivo em mandato eletivo municipal | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: A República Federativa do Brasil celebrou três tratados internacionais de proteção aos direitos humanos. O primeiro deles foi aprovado, em cada Casa do Congresso Nacional, em dois turnos de votação, por três quintos dos votos dos respectivos membros. O segundo foi aprovado, em cada Casa do Congresso Nacional, pelo voto da maioria absoluta dos respectivos membros. O terceiro, por sua vez, foi aprovado, em cada Casa do Congresso Nacional, pelo voto da maioria simples dos respectivos membros. João, estudante de direito, constatou que os três tratados internacionais colidiam materialmente com o Art. X da Constituição da República, que dispõe sobre a organização de um colegiado do Poder Executivo, e com o Art. Y da Lei federal nº 123, que integrou a eficácia de um direito fundamental. A partir dessa constatação, questionou o seu professor a respeito dos efeitos da incorporação desses tratados à ordem interna. O professor respondeu corretamente que, com a sua incorporação à ordem interna,
+A) apenas o primeiro e o segundo tratados revogaram o Art. X da Constituição da República e o Art. Y da Lei nº 123.
+B) os três tratados revogaram o Art. X da Constituição da República e não recepcionaram o Art. Y da Lei nº 123.
+C) apenas o primeiro tratado revogou o Art. X da Constituição da República, mas não recepcionou o Art. Y da Lei nº 123.
+D) nenhum dos três tratados pode ser aplicado na ordem interna, já que colidem com o Art. X da Constituição da República.
+E) os três tratados têm natureza infraconstitucional, mas supralegal, de modo que não afetaram a eficácia do Art. X da Constituição da República e revogaram o Art. Y da Lei nº 123.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q12.
+assunto: tratados de direitos humanos e hierarquia | tema_fino: tratados de direitos humanos e hierarquia | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: A partir de proposta elaborada unilateralmente por técnicos do Poder Executivo, o Governador do Estado Alfa tornou público o projeto de lei de diretrizes orçamentárias (LDO) para o exercício financeiro X e o encaminhou ao Poder Legislativo. O processo legislativo foi célere e dele resultou a LDO para o exercício financeiro X. O Poder Judiciário do Estado Alfa, que considerara baixos os limites estabelecidos na LDO, submeteu sua proposta orçamentária anual ao Governador do Estado, com observância desses limites. Este último agente, ao integralizar o projeto de lei orçamentária anual (PLOA), promoveu pequena redução na proposta do Poder Judiciário, o que, a seu ver, era necessário para preservar o equilíbrio orçamentário, considerando o elevado risco de não realização de parte da receita estimada para o exercício financeiro X. À luz dessa narrativa, é correto afirmar que
+A) foram praticadas duas irregularidades em relação ao Poder Judiciário, pois ele não participou, conjuntamente com as demais estruturas de poder, da definição dos limites estipulados na LDO, e a sua proposta, embora harmônica com a LDO, foi alterada pelo Poder Executivo ao encaminhá-la ao Legislativo.
+B) não foi praticada irregularidade em relação ao Poder Judiciário, pois a LDO é de iniciativa privativa do Governador do Estado, somente havendo obrigação de ser ouvido o Poder Judiciário em relação ao PLOA, o que foi feito, cabendo ao Poder Executivo zelar pelo equilíbrio orçamentário.
+C) foi praticada uma única irregularidade em relação ao Poder Judiciário, consistente no encaminhamento da PLOA, pelo Governador do Estado, abrangendo aquela estrutura, quando o correto seria a mera ciência, cabendo ao Poder Judiciário realizar tal encaminhamento.
+D) foi praticada uma única irregularidade em relação ao Poder Judiciário, pois as alterações promovidas em sua proposta pelo Poder Executivo deveriam ter sido antecedidas de comunicação, somente sendo possível a alteração unilateral caso não houvesse correção.
+E) foi praticada uma única irregularidade em relação ao Poder Judiciário, consistente na alteração da proposta pelo Poder Executivo, embora tenham sido observados os limites estabelecidos na LDO.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q13.
+assunto: orçamento do Judiciário: LDO e PLOA | tema_fino: orçamento do Judiciário: LDO e PLOA | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: O Município Alfa editou a Lei nº X, autorizando a criação da sociedade de economia mista Beta, cuja maior parte do capital social pertenceria a Alfa e teria competência para prestar serviço público típico da edilidade, em regime não concorrencial, podendo fiscalizar atividades privadas e aplicar sanções ao particular. Ato contínuo, Beta foi efetivamente criada pelo Poder Executivo de Alfa. À luz da sistemática constitucional, é correto afirmar que a Lei nº X é
+A) inconstitucional, considerando que a Lei nº X não criou Beta, apenas autorizando a sua criação, o que significa dizer que o exercício do poder de polícia está sendo exercido por ente criado com observância das regras do direito empresarial.
+B) constitucional, pois o poder de polícia é exercido por todos os entes da administração pública indireta, quer desempenhem atividades econômicas em sentido estrito, em regime concorrencial, quer prestem serviços públicos.
+C) inconstitucional, pois o Município Alfa não pode transferir o exercício do poder de polícia a entes da administração pública indireta com personalidade jurídica de direito privado.
+D) inconstitucional, pois as sociedades de economia mista somente podem desempenhar atividades econômicas em sentido estrito, mas não atuar na prestação de serviços públicos.
+E) constitucional, pois a extensão a Beta de regras do regime de direito público mostra-se adequada em razão de suas características e da atividade que desempenha.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q14.
+assunto: poder de polícia por sociedade de economia mista | tema_fino: poder de polícia por sociedade de economia mista | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: O Partido Político Alfa, que contava com representantes apenas na Câmara dos Deputados, ajuizou Ação Direta de Inconstitucionalidade (ADI) da Medida Provisória nº X. No curso do processo de controle concentrado de constitucionalidade, a Medida Provisória nº X foi convertida, sem qualquer alteração de forma e conteúdo, na Lei nº Y. Apesar dessa conversão, o Partido Político Alfa não promoveu o aditamento da petição inicial, o que não configurou óbice a que o Supremo Tribunal Federal (STF) apreciasse o mérito da causa. À luz da sistemática afeta ao controle concentrado de constitucionalidade, é correto afirmar que a narrativa acima
+A) não apresenta qualquer irregularidade.
+B) apresenta irregularidade apenas em relação à legitimidade ativa para o ajuizamento da ADI, o que não poderia ter sido feito por Alfa.
+C) apresenta irregularidade apenas em relação ao não aditamento da inicial, que deveria ter ocorrido, e ao julgamento pelo STF, que não deveria ser realizado.
+D) apresenta irregularidade apenas em relação à apreciação do mérito pelo STF, pois, em se tratando de medida provisória, a análise deveria permanecer adstrita ao plano liminar.
+E) apresenta irregularidade em relação ao objeto inicial, já que a medida provisória, em razão da precariedade da sua vigência, não pode ser impugnada por esse meio, e, de modo correlato, em relação aos desdobramentos subsequentes.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q15.
+assunto: ADI contra MP convertida em lei | tema_fino: ADI contra MP convertida em lei | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: João, professor de direito constitucional, explicou aos seus alunos que os direitos fundamentais da pessoa humana, consagrados pela Constituição da República, são potencialmente colidentes com outros direitos, titularizados por pessoa diversa, ou com interesses de contornos difusos ou coletivos. Por fim, João questionou Pedro, seu aluno, a respeito da teoria sobre os direitos fundamentais que explica a forma como são individualizados e a sua influência na solução das colisões identificadas, considerando a explicação inicial. Pedro respondeu corretamente que a explicação de João se ajusta à teoria
+A) externa, segundo a qual o direito fundamental apresenta um conteúdo prima facie, que antecede a posição definitiva, somente delineada após a identificação das restrições que deve sofrer.
+B) externa, segundo a qual a máxima de concordância prática entre os direitos fundamentais se torna efetiva quando, em caso de colisão, é identificado, entre os sentidos imanentes de cada qual, o que deve preponderar.
+C) interna, que encampa a dualidade existencial entre direito e restrição, apregoando a necessidade da ponderação de interesses para identificar a solução para a colisão entre direitos fundamentais em um caso concreto.
+D) interna, segundo a qual o direito fundamental possui um sentido imanente, assumindo contornos provisórios até o surgimento da colisão a ser superada, momento em que serão consideradas as restrições que influirão no surgimento da posição definitiva.
+E) interna, segundo a qual os direitos fundamentais ocupam posições definitivas, de modo que quaisquer restrições que lhes sejam impostas em caso de colisão devem ser argumentativamente justificadas com base na relevância do bem jurídico tutelado.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q16.
+assunto: teoria externa dos direitos fundamentais | tema_fino: teoria externa dos direitos fundamentais | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Maria e Joana, estudiosas do Direito Constitucional, travaram intenso debate a respeito da força normativa das normas programáticas, concluindo corretamente, ao fim, que normas dessa natureza
+A) somente terão força normativa, produzindo algum efeito na realidade, após sua integração pela legislação infraconstitucional.
+B) somente adquirem eficácia após sua integração pela legislação infraconstitucional, não ostentando, até então, a natureza de verdadeiras normas.
+C) somente podem ser utilizadas, no controle de constitucionalidade, quando inexistir norma de eficácia plena que possa ser utilizada como paradigma de confronto.
+D) a exemplo de qualquer norma de eficácia contida, não ensejam o surgimento de posições jurídicas definitivas, já que seu alcance será delineado pela legislação infraconstitucional.
+E) possuem eficácia, mas de modo limitado, devendo direcionar a interpretação dos demais comandos da ordem jurídica, além de revogar as normas infraconstitucionais preexistentes que se mostrem incompatíveis com elas.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q31.
+assunto: Normas programáticas: eficácia e força normativa | tema_fino: Normas programáticas: eficácia e força normativa | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: João, pessoa com deficiência, compareceu à Secretaria de Assistência Social do Município Alfa e solicitou o acesso ao seu cadastro. Ato contínuo, constatou que seus dados estavam incorretos, principalmente em relação à sua deficiência, o que o impedia de participar dos programas assistenciais existentes. Ao solicitar a retificação dos seus dados, foi surpreendido com a negativa do Diretor, sob o argumento escrito de que não estavam sendo apreciados requerimentos de pessoas não filiadas ao mesmo partido político do Prefeito Municipal. A decisão foi mantida, pelo próprio Prefeito, após a interposição do recurso hierárquico cabível. Por entender que a decisão era manifestamente ilegal, havendo prova pré-constituída de sua existência, João consultou um(a) advogado(a) a respeito da ação constitucional passível de ser ajuizada. O(A) advogado(a) respondeu, corretamente, que a referida ação é
+A) o mandado de segurança ou o habeas data, conforme a livre escolha de João.
+B) o mandado de segurança.
+C) o direito de petição.
+D) o habeas data.
+E) a reclamação.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q32.
+assunto: Habeas data: retificação de dados cadastrais | tema_fino: Habeas data: retificação de dados cadastrais | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Maria, de nacionalidade portuguesa, tem residência permanente no Brasil há pouco mais de duas décadas. Como pretende concorrer a um cargo eletivo, procurou um(a) advogado(a) e solicitou informações a respeito dessa possibilidade. O(A) advogado(a) respondeu corretamente que Maria, à luz da ordem constitucional, com observância das condicionantes que sejam estabelecidas em tratado internacional,
+A) pode se alistar como eleitora, mas não concorrer a cargo eletivo.
+B) pode concorrer a qualquer cargo eletivo, em igualdade de condições com o brasileiro nato.
+C) pode concorrer a cargo eletivo se requerer sua naturalização de modo concomitante com o alistamento eleitoral.
+D) não pode concorrer a cargo eletivo, pois é, peremptoriamente, vedado a qualquer estrangeiro o registro de candidatura.
+E) pode concorrer a cargo eletivo, salvo nos casos previstos na Constituição de 1988, se houver reciprocidade em favor de brasileiros.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q33.
+assunto: Português residente: reciprocidade e direitos políticos | tema_fino: Português residente: reciprocidade e direitos políticos | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Um grupo de pessoas, com destacada vida pública e elevado prestígio social, decidiu adotar as providências necessárias para constituir um partido político e lançar candidatos nas eleições que seriam realizadas dois anos depois. Um(a) advogado(a) informou corretamente ao grupo que, observados os demais requisitos estabelecidos pela ordem jurídica, os partidos políticos
+A) adquirem personalidade jurídica com o registro dos seus estatutos no Tribunal Superior Eleitoral, sendo a filiação partidária uma condição de elegibilidade.
+B) adquirem personalidade jurídica na forma da lei civil, devendo posteriormente registrar seus estatutos no Tribunal Superior Eleitoral, sendo a filiação partidária uma condição de elegibilidade.
+C) adquirem personalidade jurídica com o registro dos seus estatutos no Tribunal Superior Eleitoral, sendo a filiação partidária condição de elegibilidade, mas não requisito para o recebimento de cotas do fundo partidário.
+D) adquirem personalidade jurídica com o seu reconhecimento pelo Tribunal Superior Eleitoral, não sendo a filiação partidária uma condição de elegibilidade, mas requisito para o recebimento de cotas do fundo partidário.
+E) adquirem personalidade jurídica na forma da lei civil, devendo comunicar o início de atividades ao Tribunal Superior Eleitoral, sendo admitidas candidaturas autônomas, sem filiação partidária, apenas para o Executivo.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q34.
+assunto: Partidos políticos: personalidade jurídica e filiação | tema_fino: Partidos políticos: personalidade jurídica e filiação | tipo_distrator: TROCA_NORMATIVA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: Apesar da grande resistência do Prefeito Municipal, que vetara o projeto apresentado e aprovado pela totalidade dos membros da Câmara Municipal, a Lei nº XX do Município Alfa veio a ser promulgada. Esse diploma normativo detalhou os requisitos a serem observados pela propaganda comercial veiculada no território municipal e ainda dispôs sobre as atribuições da Secretária Municipal de Ordem Pública, que também criara, na fiscalização dessa propaganda. A Lei nº XX, do Município Alfa é
+A) constitucional, por dispor sobre matéria de interesse local e sobre a atribuição de órgão municipal.
+B) inconstitucional, por apresentar vício de iniciativa, embora disponha sobre matéria de interesse local.
+C) inconstitucional por dispor sobre matéria de competência legislativa privativa da União e apresentar vício de iniciativa.
+D) constitucional, pois os entes federativos têm competência para legislar sobre a matéria, em proteção ao consumidor, e por dispor sobre a atribuição de órgão municipal.
+E) inconstitucional por dispor sobre matéria de competência legislativa concorrente entre a União, os Estados e o Distrito Federal, embora não apresente vício de iniciativa.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q35.
+assunto: Competência municipal: propaganda comercial e vício de iniciativa | tema_fino: Competência municipal: propaganda comercial e vício de iniciativa | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Para permitir a ingerência do Poder Legislativo na escolha dos titulares dos cargos que integram os órgãos de cúpula de determinadas autarquias especiais, foi aprovada a Lei federal nº XX. De acordo com esse diploma normativo, o Senado Federal deveria aprovar previamente a escolha desses agentes, que seria realizada pelo Presidente da República. A Lei federal nº XX é
+A) constitucional, pois a lei ordinária pode dispor sobre os cargos cujos titulares devem ser previamente aprovados pela referida Casa Legislativa.
+B) inconstitucional, pois somente a lei complementar pode dispor sobre os cargos cujos titulares devem ser previamente aprovados pela referida Casa Legislativa.
+C) inconstitucional, pois, embora a lei ordinária possa dispor sobre a matéria, a competência para aprovar a escolha desses agentes é do Congresso Nacional, não de uma de suas Casas.
+D) inconstitucional, por afronta à separação dos poderes, pois, com exceção das situações expressamente previstas na ordem constitucional, compete privativamente ao Presidente da República realizar as nomeações, sem prévia aprovação.
+E) constitucional, pois a Lei federal nº XX tão somente reproduziu, em parte, a Constituição de 1988, já que qualquer nomeação para órgãos de cúpula da administração indireta deve ser previamente aprovada pelo Senado Federal.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q36.
+assunto: Aprovação pelo Senado de dirigentes de autarquias especiais | tema_fino: Aprovação pelo Senado de dirigentes de autarquias especiais | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: João, Juiz de Direito, teve uma severa briga com seu vizinho, causando-lhe lesões corporais gravíssimas. Como ele já tinha preenchido os requisitos exigidos para a aposentadoria voluntária, debateu com seu(sua) advogado(a) a respeito da melhor estratégia de defesa para o futuro processo criminal, considerando as regras vigentes em relação ao foro por prerrogativa de função. Ao final, concluíram, corretamente, que João será processado e julgado
+A) por um Juiz de Direito.
+B) pelo Tribunal de Justiça.
+C) pelo Tribunal de Justiça, e, mesmo que se aposente no curso da relação processual, o processo será mantido no Tribunal.
+D) pelo Juiz de Direito ou pelo Tribunal de Justiça, conforme deliberado por este órgão, considerando as exigências da instrução.
+E) pelo Tribunal de Justiça, mas, caso se aposente no curso da relação processual, o processo será encaminhado a um Juiz de Direito.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q37.
+assunto: Foro por prerrogativa de função e aposentadoria do juiz | tema_fino: Foro por prerrogativa de função e aposentadoria do juiz | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: Após sofrer uma sanção disciplinar aplicada pelo Conselho Nacional de Justiça (CNJ), Maria, Juíza Federal, decidiu ingressar com uma ação visando à anulação da respectiva decisão, a qual, ao se ver, teria afrontado diversos direitos fundamentais. À luz dessa narrativa, o foro competente é
+A) um Juiz Federal, mas apenas se Maria interpuser mandado de segurança.
+B) o Supremo Tribunal Federal, mas apenas se Maria interpuser mandado de segurança.
+C) um Juiz Federal, qualquer que seja a ação proposta por Maria, incluindo eventual ação declaratória de nulidade ajuizada em face da União.
+D) o Supremo Tribunal Federal, qualquer que seja a ação ajuizada por Maria, incluindo eventual ação declaratória de nulidade ajuizada em face da União.
+E) o Superior Tribunal de Justiça, que, por imposição constitucional, deve apreciar as ações ajuizadas em detrimento das decisões disciplinares proferidas pelo CNJ.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q38.
+assunto: Foro para ação contra decisão disciplinar do CNJ | tema_fino: Foro para ação contra decisão disciplinar do CNJ | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Maria foi convidada para integrar a Administração Pública direta do Município Beta. Embora tenha ficado muito empolgada com o convite, já que, até então, não lograra êxito em ser aprovada em um concurso para ocupar um cargo de provimento efetivo, teve sérias dúvidas em relação ao respectivo regime previdenciário, caso viesse a desempenhar trabalho temporário ou a ocupar cargo em comissão. Ao se inteirar sobre a temática, Maria foi corretamente informada de que estaria sujeita ao
+A) regime próprio de previdência social, se viesse a desempenhar trabalho temporário e, ao regime geral de previdência social, caso viesse a ocupar cargo em comissão.
+B) regime próprio de previdência social, se viesse a ocupar cargo em comissão e, ao regime geral de previdência social, caso viesse a desempenhar trabalho temporário.
+C) regime próprio de previdência social, em ambos os casos, se o Município Beta o tivesse criado até a entrada em vigor da Emenda Constitucional nº 103/2019.
+D) regime próprio ou geral de previdência social, conforme a opção realizada por Maria no momento da nomeação.
+E) regime geral de previdência social, em ambos os casos, o que não poderia ser excepcionado pelo Município Beta.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q39.
+assunto: Regime previdenciário: temporário e cargo em comissão | tema_fino: Regime previdenciário: temporário e cargo em comissão | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: A Lei nº XX, do Estado Alfa, foi editada com o objetivo de disseminar responsabilidade no manejo dos recursos administrativos pela população em geral, o que se devia à alarmante estatística de que 90% das irresignações eram infundadas. Para tanto, exigiu que, nos processos administrativos em que ocorresse a aplicação de multa aos administrados, a admissibilidade do recurso estava condicionada ao depósito prévio de 50% do valor da penalidade. Irresignada com o teor da Lei nº XX, a Associação dos Comerciantes do Estado Alfa consultou um(a) advogado(a) a respeito da sua compatibilidade com a ordem constitucional, sendo-lhe respondido, corretamente, que o referido diploma normativo é
+A) inconstitucional, pois os processos administrativos são direcionados aos atos internos da Administração Pública, não podendo resultar em penalidades aos administrados.
+B) constitucional, caso o referido diploma normativo tenha assegurado a possibilidade de o depósito prévio ser substituido pelo arrolamento de bens.
+C) constitucional, pois compete aos Estados legislar sobre o processo administrativo estadual e a medida se ajusta ao princípio da proporcionalidade.
+D) inconstitucional, na medida em que o depósito prévio, nos recursos administrativos, afronta a gratuidade inerente ao direito de petição.
+E) constitucional, pois compete ao Estado instituir taxas e outras exações tributárias pelos serviços que presta.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q40.
+assunto: Depósito prévio em recurso administrativo e direito de petição | tema_fino: Depósito prévio em recurso administrativo e direito de petição | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: O Governador do Estado Beta solicitou que a Procuradoria-Geral do Estado adotasse as providências necessárias para que o Supremo Tribunal Federal (STF) reconhecesse a constitucionalidade da Lei estadual nº X. Afinal, esse diploma normativo, que apresentava grande relevância para a arrecadação tributária estadual, vinha tendo a sua inconstitucionalidade sistematicamente reconhecida por diversos órgãos jurisdicionais. Foi corretamente esclarecido ao Governador do Estado que
+A) não era possível submeter uma pretensão, da natureza da almejada, ao STF.
+B) poderia ser ajuizada apenas uma ação declaratória de constitucionalidade.
+C) poderia ser ajuizada apenas uma arguição de descumprimento de preceito fundamental.
+D) poderia ser ajuizada apenas uma reclamação constitucional, o que exigiria que a constitucionalidade da Lei estadual nº X já tivesse sido reconhecida pelo STF.
+E) poderia ser ajuizada uma pretensão, da natureza da almejada, apenas se a Constituição Estadual contivesse norma semelhante à norma da Constituição da República de 1988.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q47.
+assunto: Controle concentrado: constitucionalidade de lei estadual | tema_fino: Controle concentrado: constitucionalidade de lei estadual | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: Determinado ente federativo celebrou contrato de concessão de serviço público, no qual foi autorizada a incidência de reajuste da respectiva tarifa, em alguns itens do pacote de serviços, em percentual superior ao índice inflacionário estipulado, o que fora autorizado pela respectiva agência reguladora, conforme permissivo da lei de regência. Por outro lado, a média ponderada dos reajustes realizados nos distintos itens que compõem o pacote de serviços não ultrapassou o índice de inflação. Por entender que o reajuste acima da inflação, ainda que de alguns itens, era irrazoável, sendo flagrantemente prejudicial aos usuários do serviço, um legitimado à tutela coletiva desses interesses ingressou com a ação judicial cabível para que fosse reconhecida a injuridicidade desse critério de reajuste, considerando a sistemática constitucional. À luz dessa narrativa e dos balizamentos oferecidos pela Constituição da República de 1988, o Juiz de Direito deve julgar o pedido
+A) procedente, considerando a afronta ao princípio da modicidade tarifária, que é um limitador à autonomia contratual e ao juízo de valor da agência reguladora.
+B) improcedente, considerando que o princípio da inafastabilidade da tutela jurisdicional não é aplicável aos atos contratuais e normativos relacionados à concessão de serviços públicos.
+C) procedente, sendo plenamente possível a revisão pelo Poder Judiciário, à luz do princípio da razoabilidade, da totalidade das regras chanceladas pelas agências reguladoras afetas à disciplina do setor regulado.
+D) improcedente, pois a complexidade técnica da matéria pressupõe conhecimento especializado e qualificado, não sendo possível que o Poder Judiciário invalide as medidas adotadas, sob pena de ofensa à separação dos poderes.
+E) procedente, considerando que as agências reguladoras não podem praticar atos que onerem de modo excessivo os usuários, sendo obrigação do poder público arcar com as despesas necessárias à preservação do equilíbrio contratual.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q48.
+assunto: Concessão, reajuste tarifário e agência reguladora | tema_fino: Concessão, reajuste tarifário e agência reguladora | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: A União editou a Lei Ordinária nº XX, que estabeleceu um prazo decadencial para que fosse rediscutido o indeferimento, o cancelamento ou a cessação de certo benefício previdenciário do regime geral de previdência social. Com isso, almejava-se diminuir o quantitativo de litígios a respeito dessa temática e contribuir para a estabilidade das relações jurídicas. À luz da sistemática estabelecida pela Constituição da República de 1988, é correto afirmar que a Lei nº XX é formalmente
+A) constitucional, pois a matéria é de competência da União, e materialmente inconstitucional, por afrontar o núcleo essencial do direito à previdência social.
+B) inconstitucional, pois a matéria deveria ser veiculada em lei complementar, e materialmente constitucional, pois o acesso aos direitos sociais pode estar vinculado aos prazos estabelecidos pelo legislador.
+C) constitucional, pois a matéria pode ser disciplinada em lei ordinária, e materialmente constitucional, pois os direitos sociais devem ter sua conformação estabelecida pela legislação infraconstitucional.
+D) inconstitucional, pois a matéria deveria ser veiculada em lei complementar, e materialmente inconstitucional, na medida em que a legislação infraconstitucional não pode estabelecer condicionantes à fruição de direitos sociais.
+E) inconstitucional, pois a matéria deveria ser veiculada em lei complementar, e materialmente inconstitucional, considerando que o prazo é definido pela ordem constitucional e possui natureza prescricional.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q49.
+assunto: Prazo decadencial previdenciário e espécie normativa | tema_fino: Prazo decadencial previdenciário e espécie normativa | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Em razão de uma insatisfação generalizada dos usuários do serviço de fornecimento de energia elétrica, já que as empresas concessionárias do serviço estavam promovendo a instalação de medidores externos, um grupo de Deputados Estaduais apresentou projeto de lei vedando essa prática no Estado Alfa. Após o processo legislativo regular, foi promulgada a Lei nº X, que reproduziu os termos da proposição inicial. A associação das empresas do setor, irresignada com o teor da Lei nº X, consultou o seu advogado a respeito da compatibilidade desse diploma normativo com a Constituição da República, sendo-lhe corretamente respondido que ele é
+A) inconstitucional, apenas por ostentar vício de iniciativa.
+B) inconstitucional, por incursionar em temática de competência legislativa da União.
+C) constitucional, pois o Estado tem competência para legislar sobre a concessão de serviços públicos estaduais.
+D) constitucional, pois todos os entes federativos possuem competência para legislar sobre proteção do consumidor.
+E) inconstitucional, por incursionar em temática afeta ao interesse local, de competência legislativa dos Municípios.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q50.
+assunto: Competência legislativa sobre medidores de energia | tema_fino: Competência legislativa sobre medidores de energia | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: O Prefeito do Município Alfa almejava criar uma fundação estatal para desempenhar determinadas atividades que reputava relevantes para a coletividade, mas entendia que esse ente deveria estar submetido a regime de direito privado. Ao consultar sua assessoria a respeito dessa possibilidade, foi corretamente respondido ao Chefe do Poder Executivo que a fundação estatal
+A) pode estar sujeita ao regime de direito privado, conforme o estatuto de sua criação ou autorização e da atividade prestada, que deve ter conteúdo econômico ou ser passível de delegação.
+B) sempre está sujeita a regime de direito privado, já que sua criação, embora autorizada em lei, ocorre em harmonia com a legislação privada, que passa a reger o seu funcionamento.
+C) está sujeita a regime de direito público, já que será criada após a promulgação da Constituição da República de 1988, estando sujeita aos princípios regentes da atividade estatal.
+D) sempre está sujeita ao regime de direito público e integra a administração pública indireta, ainda que desenvolva atividade econômica em sentido estrito.
+E) está sujeita a regime de direito público ou de direito privado, conforme a opção do gestor, com abstração da atividade desenvolvida pelo respectivo ente.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q51.
+assunto: Fundação estatal e regime jurídico | tema_fino: Fundação estatal e regime jurídico | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: O Governador do Estado Delta, com o objetivo de estimular a ocupação do solo, solicitou ao Secretário de Estado da área que adotasse as medidas necessárias à alienação de três mil hectares de terras públicas, de modo que pudessem ser construídos loteamentos no local. Na ocasião, o Governador do Estado questionou o Secretário a respeito da necessidade, ou não, de haver prévia autorização legislativa para a referida alienação. O Secretário, analisando a questão exclusivamente com base na Constituição da República de 1988, com abstração da legislação infraconstitucional, respondeu corretamente que era
+A) necessária a autorização do Senado Federal.
+B) necessária a autorização do Congresso Nacional.
+C) necessária a autorização da Assembleia Legislativa de Delta.
+D) desnecessária a autorização legislativa, considerando a destinação a ser dada às terras.
+E) desnecessária a autorização legislativa, considerando o princípio da separação dos poderes.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q52.
+assunto: Alienação de terras públicas e autorização legislativa | tema_fino: Alienação de terras públicas e autorização legislativa | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

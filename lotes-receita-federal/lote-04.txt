@@ -1,0 +1,104 @@
+LOTE lote-04 — Receita Federal (FGV) — todos — Contabilidade Geral
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, D, C, A, B, D, A, B, D, E
+
+Q1 | Contabilidade Geral | gabarito: D | anulada: false
+ENUNCIADO: De acordo com o Pronunciamento Técnico CPC 00 (R2) - Estrutura Conceitual para Relatório Financeiro, muitos investidores, credores por empréstimos e outros credores, existentes e potenciais, não podem exigir que as entidades forneçam informações diretamente a eles, sendo, portanto, os principais usuários aos quais se destinam relatórios financeiros para fins gerais. Nesse sentido, em relação aos relatórios financeiros para fins gerais, de acordo com o Pronunciamento, assinale a afirmativa correta.
+A) Destinam-se a apresentar o valor da entidade que reportam.
+B) Baseiam -se em representações exatas e precisas do que se propõem a apresentar.
+C) São completos, de modo que os usuários não precisam considerar informações de outras fontes.
+D) Incluem informações adicionais que são úteis a um subconjunto específico de principais usuários.
+E) Não são do interesse da administração da entidade que reporta, uma vez que esta obtém, internamente, as informações financeiras de que precisa.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q1.
+assunto: CPC 00 (R2): relatórios financeiros para fins gerais | tema_fino: CPC 00 (R2): relatórios financeiros para fins gerais | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Contabilidade Geral | gabarito: D | anulada: false
+ENUNCIADO: Uma sociedade empresária que presta serviços de auditoria possui um terreno que é mantido para valorização de capital a longo prazo. Em relação à mensuração do terreno no balanço patrimonial da sociedade empresária, ela deve
+A) usar o método do custo.
+B) usar o método do valor justo.
+C) usar o método do custo de reposição
+D) escolher entre o método do valor justo e o método do custo.
+E) escolher entre o método do valor justo e o método do valor presente.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q3.
+assunto: Propriedade para investimento: terreno para valorização (CPC 28) | tema_fino: Propriedade para investimento: terreno para valorização (CPC 28) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Contabilidade Geral | gabarito: C | anulada: false
+ENUNCIADO: Em 01/01/X0, uma sociedade empresária contrai um empréstimo bancário de longo prazo no valor de R$100.000. Pelo empréstimo, ela reconhece e paga juros trimestrais de R$10.000. Na elaboração de sua Demonstração dos Fluxos de Caixa, os contadores da sociedade empresária optam por não seguir o encorajamento do Pronunciamento Técnico CPC 03 (02) - Demonstração dos Fluxos de Caixa, evidenciando o fato em nota explicativa. Assinale a opção que indica o impacto gerado na Demonstração dos Fluxos de Caixa da sociedade empresária, em 31/12/X0.
+A) Aumento de R$60.000 na atividade operacional.
+B) Aumento de R$60.000 na atividade de investimento.
+C) Aumento de R$60.000 na atividade de financiamento.
+D) Aumento de R$100.000 na atividade de financiamento e diminuição de R$40.000 na atividade operacional.
+E) Aumento de R$100.000 na atividade de investimento e diminuição de R$40.000 na atividade operacional.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q5.
+assunto: DFC (CPC 03): juros pagos e classificação das atividades | tema_fino: DFC (CPC 03): juros pagos e classificação das atividades | tipo_distrator: CONCEITO_VIZINHO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Contabilidade Geral | gabarito: A | anulada: false
+ENUNCIADO: De acordo com a modificação trazida pela Lei nº 11.941/2009 à Lei nº 6.404/1976, no balanço patrimonial, as aplicações em instrumentos financeiros e em direitos e títulos de crédito, classificados no ativo circulante ou no ativo realizável, a longo prazo, são avaliadas pelo seu valor justo no seguinte caso:
+A) são aplicações destinadas à negociação ou disponíveis para venda.
+B) são aplicações relevantes para a entidade.
+C) dizem respeito a créditos com sociedades controladas.
+D) representam investimentos em bancos de primeira linha.
+E) dizem respeito a vendas a crédito com empresas no exterior.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q7.
+assunto: Instrumentos financeiros avaliados a valor justo (Lei 6.404/1976) | tema_fino: Instrumentos financeiros avaliados a valor justo (Lei 6.404/1976) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Contabilidade Geral | gabarito: B | anulada: false
+ENUNCIADO: Em 01/12/X0, uma sociedade empresária adquiriu ações de emissão própria para mantê-las em tesouraria por R$100.000. Na aquisição, incorreu em custos de transação de R$15.000. Assinale a opção que indica a contabilização da aquisição pela sociedade empresária.
+A) D- Capital Social: R$115.000; C- Ações em tesouraria: R$115.000.
+B) D- Ações em tesouraria: R$115.000; C- Caixa: R$115.000.
+C) D- Despesas: R$115.000; C- Capital Social: R$115.000.
+D) D- Ações em tesouraria: R$100.000; D- Despesas: R$15.000; C- Caixa: R$115.000.
+E) D- Despesas: R$15.000; D- Capital Social: R$100.000; C- Caixa: R$15.000; C- Ações em tesouraria: R$100.000.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q8.
+assunto: Ações em tesouraria e custos de transação: lançamento | tema_fino: Ações em tesouraria e custos de transação: lançamento | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Contabilidade Geral | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a legislação contábil, no exercício em que o montante do dividendo obrigatório ultrapassar a parcela realizada do lucro líquido do exercício, a assembleia-geral poderá, por proposta dos órgãos de administração, destinar o excesso à constituição de reserva de lucros a realizar. Em relação à determinação da parcela realizada do lucro líquido do exercício, analise as seguintes contas: I. lucro inflacionário. II. resultado líquido positivo da equivalência patrimonial. III. lucro líquido na venda de estoque para empresa controlada. IV. ganhos líquidos decorrentes da realização da Reserva de Reavaliação, constituída enquanto permitida. V. ganhos líquidos em contabilização de ativo e passivo pelo valor de mercado, cujo prazo de realização financeira ocorre após o término do exercício social seguinte. Considera-se realizada a parcela do lucro líquido do exercício que exceder da soma dos valores apresentados somente em
+A) I e III.
+B) I e V.
+C) II e IV.
+D) II e V.
+E) III e IV.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q2.
+assunto: Reserva de lucros a realizar e parcela realizada | tema_fino: Reserva de lucros a realizar e parcela realizada | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Contabilidade Geral | gabarito: A | anulada: false
+ENUNCIADO: A Cia. Varejista Alfa comprou da Cia. Industrial Beta um estoque de mercadorias para revenda por R$1.000.000, para pagamento em 60 dias. A Cia. Varejista Alfa fez um acordo com o Banco X para que este antecipasse o valor para a Cia. Industrial Beta, configurando uma operação de “Risco Sacado”. No acordo, foi estabelecido que a Cia. Varejista Alfa pagaria o montante devido ao Banco X na data do vencimento. Além disso, foram mantidas as condições inicialmente estabelecidas na compra. Considerando a melhor qualidade da informação de acordo com a essência sobre a forma, a dívida deve ser apresentada no Balanço Patrimonial da Cia. Varejista Alfa, após o acordo com o banco, na conta
+A) fornecedores, no passivo.
+B) financiamentos, no passivo.
+C) outras contas a pagar, no passivo.
+D) retenções contratuais, no patrimônio líquido.
+E) reserva para contingências, no patrimônio líquido.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q3.
+assunto: Risco sacado: apresentação da dívida | tema_fino: Risco sacado: apresentação da dívida | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Contabilidade Geral | gabarito: B | anulada: false
+ENUNCIADO: Em 31/12/X0, uma sociedade empresária apresentava a seguinte composição em seu patrimônio líquido: Capital Social: R$200.000; Reserva de Capital: R$50.000; Reserva Legal: R$40.000. O capital social da sociedade empresária era composto por 200.000 ações ordinárias, com valor nominal de R$1. Em X1, a sociedade adquiriu 10.000 ações para manter em tesouraria, por R$12.000. Além disso, em X1, a sociedade empresária constituiu reservas de contingências e de expansão no valor de R$8.000 e R$14.000, respectivamente. Ainda, a sociedade empresária apurou lucro líquido de R$50.000 e declarou distribuição de dividendos de 25% sobre o lucro ajustado, conforme o seu estatuto. O valor será transferido aos sócios no início de X2. Assinale a opção que indica, em 31/12/X1, o saldo do patrimônio líquido da sociedade empresária.
+A) R$315.500.
+B) R$317.500.
+C) R$319.500.
+D) R$321.000.
+E) R$323.000.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q4.
+assunto: Patrimônio líquido, reservas, tesouraria e dividendos | tema_fino: Patrimônio líquido, reservas, tesouraria e dividendos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Contabilidade Geral | gabarito: D | anulada: false
+ENUNCIADO: De acordo com o texto da NBC TG 47 – Receita de Contrato com Cliente, uma entidade deve divulgar em notas explicativas, para o período de relatório, as receitas reconhecidas de contratos com clientes que são divulgadas de forma separada das outras fontes de receitas, a menos que esses valores, de acordo com outras normas, sejam apresentados separadamente, na(o)
+A) balanço patrimonial.
+B) demonstração dos fluxos de caixa.
+C) demonstração do valor adicionado.
+D) demonstração do resultado abrangente.
+E) demonstração das mutações do patrimônio líquido.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q6.
+assunto: NBC TG 47: divulgação de receita de contratos | tema_fino: NBC TG 47: divulgação de receita de contratos | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Contabilidade Geral | gabarito: E | anulada: false
+ENUNCIADO: Em 31/12/2008, uma sociedade empresária apresentou, em seu balanço patrimonial – Resultado de Exercícios Futuros, valor igual a R$50.000. Assinale a opção que indica a apresentação deste montante no Balanço Patrimonial da sociedade empresária, após a adoção das modificações determinadas pela Lei nº 11.941/2009.
+A) Receita na demonstração do resultado do exercício.
+B) Despesa na demonstração do resultado do exercício.
+C) Patrimônio Líquido no balanço patrimonial.
+D) Passivo Circulante no balanço patrimonial.
+E) Passivo não Circulante no balanço patrimonial.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q7.
+assunto: Resultado de exercícios futuros após Lei 11.941/2009 | tema_fino: Resultado de exercícios futuros após Lei 11.941/2009 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

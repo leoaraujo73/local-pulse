@@ -1,0 +1,24 @@
+LOTE lote-34 — Receita Federal (FGV) — todos — Ética e Filosofia
+2 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, C
+
+Q1 | Ética e Filosofia | gabarito: D | anulada: false
+ENUNCIADO: Hoje, uma das problemáticas mais discutidas é a chamada pós-verdade. Trata-se da crescente dificuldade de estabelecer o que é verdadeiro ou não, o que tem consequências graves quando é preciso decidir qual a melhor forma de agir. A respeito do problema da pós-verdade, analise as afirmativas a seguir. I. É característica da pós-verdade que as afirmativas transmitidas por certos emissores tomadas como juízos de valor sejam verificadas e confirmadas como juízos de fato. II. É característica da pós-verdade que os juízos de fato sejam reconhecidos ou rejeitados em função das preferências pessoais de cada indivíduo ou grupo. III. É característica da pós-verdade que a indistinção da fronteira entre juízos de fato e juízos de valor torne-os equivalentes em certos casos. Está correto o que se afirma em
+A) I, apenas.
+B) III, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q39.
+assunto: Pós-verdade: juízos de fato e de valor | tema_fino: Pós-verdade: juízos de fato e de valor | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Ética e Filosofia | gabarito: C | anulada: false
+ENUNCIADO: O filósofo alemão Immanuel Kant, no seu texto seminal, Resposta à pergunta: que é ‘Esclarecimento’?, afirma que a emancipação do público em geral é favorecida quando se observa a distinção entre o uso público e o uso privado da razão. Assinale a opção que, segundo Kant, define corretamente um desses conceitos.
+A) O uso público da razão consiste na abdicação do entendimento individual em favor do bem coletivo.
+B) O uso privado da razão consiste na liberdade irrestrita que cada indivíduo tem de expressar suas posições pessoais.
+C) O uso público da razão consiste na discussão aberta de ideias em que cada indivíduo compartilha o que pensa.
+D) O uso privado da razão consiste em exercer o livre arbítrio visando à felicidade individual.
+E) O uso público da razão consiste em preservar a obediência em relação à função desempenhada pela autoridade.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q40.
+assunto: Kant: uso público e privado da razão | tema_fino: Kant: uso público e privado da razão | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

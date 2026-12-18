@@ -1,0 +1,462 @@
+LOTE lote-24 — Receita Federal (FGV) — todos — Língua Inglesa
+18 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: A, D, B, E, C, E, C, A, D, B, C, A, E, B, A, D, C, D
+
+Q1 | Língua Inglesa | gabarito: A | anulada: false
+TEXTO_BASE: Text I
+
+Trust and audit
+
+Trust is what auditors sell. They review the accuracy, adequacy or propriety of other people’s work. Financial statement audits are prepared for the owners of a company and presented publically to provide assurance to the market and the wider public. Public service audits are presented to governing bodies and, in some cases, directly to parliament.
+
+It is the independent scepticism of the auditor that allows shareholders and the public to be confident that they are being given a true and fair account of the organisation in question. The auditor’s signature pledges his or her reputational capital so that the audited body’s public statements can be trusted. […]
+
+Given the fundamental importance of trust, should auditors not then feel immensely valuable in the context of declining trust? Not so. Among our interviewees, a consensus emerged that the audit profession is under-producing trust at a critical time. One aspect of the problem is the quietness of audit: it is a profession that literally goes about its work behind the scenes. The face and processes of the auditor are rarely seen in the organisations they scrutinise, and relatively rarely in the outside world. Yet, if we listen to the mounting evidence of the importance of social capital, we know that frequent and reliable contacts between groups are important to strengthening and expanding trust.
+
+So what can be done? Our research suggests that more frequent dialogue with audit committees and a more ambitious outward facing role for the sector’s leadership would be welcome.
+
+But we think more is needed. Audit for the 21st century should be understood and designed as primarily a confidence building process within the audited organisation and across its stakeholders. If the audit is a way of ensuring the client’s accountability, much more needs to be done to make the audit itself exemplary in its openness and inclusiveness.
+
+Instead of an audit report being a trust-producing product, the audit process could become a trust-producing practice in which the auditor uses his or her position as a trusted intermediary to broker rigorous learning across all dimensions of the organisation and its stakeholders. The views of investors, staff, suppliers and customers could routinely be considered, as could questions from the general public; online technologies offer numerous opportunities to inform, involve and invite. From being a service that consists almost exclusively of external investigation by a warranted professional, auditing needs to become more co-productive, with the auditor’s role expanding to include that of an expert convenor who is willing to share the tools of enquiry. Audit could move from ‘black box’ to ‘glass box’.
+
+But the profession will still struggle to secure trust unless it can stake a stronger claim to supporting improvement. Does it increase the economic, social or environmental value of the organisations it reviews? It is one thing to believe in the accuracy of a financial statement audit, but it is another thing to believe in its utility.
+
+Adapted from: https://auditfutures.net/pdf/AuditFutures-RSA-EnlighteningProfessions.pdf
+ENUNCIADO: Based on Text I, mark the statements below as TRUE (T) or FALSE (F).
+I. In auditing, taking heed of what other parties have to say needs to be downplayed.
+II. Auditors are generally unobtrusive when carrying out their jobs.
+III. Trust is obtained when auditors eschew straightforward statements.
+The statements are, respectively,
+A) F – T – F.
+B) F – F – T.
+C) T – F – T.
+D) F – T – T.
+E) T – F – F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q16.
+assunto: compreensão de texto - auditoria e confiança (V/F) | tema_fino: compreensão de texto - auditoria e confiança (V/F) | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Inglesa | gabarito: D | anulada: false
+TEXTO_BASE: Text I
+
+Trust and audit
+
+Trust is what auditors sell. They review the accuracy, adequacy or propriety of other people’s work. Financial statement audits are prepared for the owners of a company and presented publically to provide assurance to the market and the wider public. Public service audits are presented to governing bodies and, in some cases, directly to parliament.
+
+It is the independent scepticism of the auditor that allows shareholders and the public to be confident that they are being given a true and fair account of the organisation in question. The auditor’s signature pledges his or her reputational capital so that the audited body’s public statements can be trusted. […]
+
+Given the fundamental importance of trust, should auditors not then feel immensely valuable in the context of declining trust? Not so. Among our interviewees, a consensus emerged that the audit profession is under-producing trust at a critical time. One aspect of the problem is the quietness of audit: it is a profession that literally goes about its work behind the scenes. The face and processes of the auditor are rarely seen in the organisations they scrutinise, and relatively rarely in the outside world. Yet, if we listen to the mounting evidence of the importance of social capital, we know that frequent and reliable contacts between groups are important to strengthening and expanding trust.
+
+So what can be done? Our research suggests that more frequent dialogue with audit committees and a more ambitious outward facing role for the sector’s leadership would be welcome.
+
+But we think more is needed. Audit for the 21st century should be understood and designed as primarily a confidence building process within the audited organisation and across its stakeholders. If the audit is a way of ensuring the client’s accountability, much more needs to be done to make the audit itself exemplary in its openness and inclusiveness.
+
+Instead of an audit report being a trust-producing product, the audit process could become a trust-producing practice in which the auditor uses his or her position as a trusted intermediary to broker rigorous learning across all dimensions of the organisation and its stakeholders. The views of investors, staff, suppliers and customers could routinely be considered, as could questions from the general public; online technologies offer numerous opportunities to inform, involve and invite. From being a service that consists almost exclusively of external investigation by a warranted professional, auditing needs to become more co-productive, with the auditor’s role expanding to include that of an expert convenor who is willing to share the tools of enquiry. Audit could move from ‘black box’ to ‘glass box’.
+
+But the profession will still struggle to secure trust unless it can stake a stronger claim to supporting improvement. Does it increase the economic, social or environmental value of the organisations it reviews? It is one thing to believe in the accuracy of a financial statement audit, but it is another thing to believe in its utility.
+
+Adapted from: https://auditfutures.net/pdf/AuditFutures-RSA-EnlighteningProfessions.pdf
+ENUNCIADO: Text I suggests auditors should invest in more
+A) dynamic surveys.
+B) unfounded records.
+C) provisional auditing.
+D) constant interactions.
+E) user-friendly programs.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q17.
+assunto: compreensão de texto - recomendação aos auditores | tema_fino: compreensão de texto - recomendação aos auditores | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Inglesa | gabarito: B | anulada: false
+TEXTO_BASE: Text I
+
+Trust and audit
+
+Trust is what auditors sell. They review the accuracy, adequacy or propriety of other people’s work. Financial statement audits are prepared for the owners of a company and presented publically to provide assurance to the market and the wider public. Public service audits are presented to governing bodies and, in some cases, directly to parliament.
+
+It is the independent scepticism of the auditor that allows shareholders and the public to be confident that they are being given a true and fair account of the organisation in question. The auditor’s signature pledges his or her reputational capital so that the audited body’s public statements can be trusted. […]
+
+Given the fundamental importance of trust, should auditors not then feel immensely valuable in the context of declining trust? Not so. Among our interviewees, a consensus emerged that the audit profession is under-producing trust at a critical time. One aspect of the problem is the quietness of audit: it is a profession that literally goes about its work behind the scenes. The face and processes of the auditor are rarely seen in the organisations they scrutinise, and relatively rarely in the outside world. Yet, if we listen to the mounting evidence of the importance of social capital, we know that frequent and reliable contacts between groups are important to strengthening and expanding trust.
+
+So what can be done? Our research suggests that more frequent dialogue with audit committees and a more ambitious outward facing role for the sector’s leadership would be welcome.
+
+But we think more is needed. Audit for the 21st century should be understood and designed as primarily a confidence building process within the audited organisation and across its stakeholders. If the audit is a way of ensuring the client’s accountability, much more needs to be done to make the audit itself exemplary in its openness and inclusiveness.
+
+Instead of an audit report being a trust-producing product, the audit process could become a trust-producing practice in which the auditor uses his or her position as a trusted intermediary to broker rigorous learning across all dimensions of the organisation and its stakeholders. The views of investors, staff, suppliers and customers could routinely be considered, as could questions from the general public; online technologies offer numerous opportunities to inform, involve and invite. From being a service that consists almost exclusively of external investigation by a warranted professional, auditing needs to become more co-productive, with the auditor’s role expanding to include that of an expert convenor who is willing to share the tools of enquiry. Audit could move from ‘black box’ to ‘glass box’.
+
+But the profession will still struggle to secure trust unless it can stake a stronger claim to supporting improvement. Does it increase the economic, social or environmental value of the organisations it reviews? It is one thing to believe in the accuracy of a financial statement audit, but it is another thing to believe in its utility.
+
+Adapted from: https://auditfutures.net/pdf/AuditFutures-RSA-EnlighteningProfessions.pdf
+ENUNCIADO: The opposite of quietness (3rd paragraph) is
+A) deafness.
+B) loudness.
+C) kindliness.
+D) dampness.
+E) shrewdness.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q18.
+assunto: vocabulário - antônimo de quietness | tema_fino: vocabulário - antônimo de quietness | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Inglesa | gabarito: E | anulada: false
+TEXTO_BASE: Text I
+
+Trust and audit
+
+Trust is what auditors sell. They review the accuracy, adequacy or propriety of other people’s work. Financial statement audits are prepared for the owners of a company and presented publically to provide assurance to the market and the wider public. Public service audits are presented to governing bodies and, in some cases, directly to parliament.
+
+It is the independent scepticism of the auditor that allows shareholders and the public to be confident that they are being given a true and fair account of the organisation in question. The auditor’s signature pledges his or her reputational capital so that the audited body’s public statements can be trusted. […]
+
+Given the fundamental importance of trust, should auditors not then feel immensely valuable in the context of declining trust? Not so. Among our interviewees, a consensus emerged that the audit profession is under-producing trust at a critical time. One aspect of the problem is the quietness of audit: it is a profession that literally goes about its work behind the scenes. The face and processes of the auditor are rarely seen in the organisations they scrutinise, and relatively rarely in the outside world. Yet, if we listen to the mounting evidence of the importance of social capital, we know that frequent and reliable contacts between groups are important to strengthening and expanding trust.
+
+So what can be done? Our research suggests that more frequent dialogue with audit committees and a more ambitious outward facing role for the sector’s leadership would be welcome.
+
+But we think more is needed. Audit for the 21st century should be understood and designed as primarily a confidence building process within the audited organisation and across its stakeholders. If the audit is a way of ensuring the client’s accountability, much more needs to be done to make the audit itself exemplary in its openness and inclusiveness.
+
+Instead of an audit report being a trust-producing product, the audit process could become a trust-producing practice in which the auditor uses his or her position as a trusted intermediary to broker rigorous learning across all dimensions of the organisation and its stakeholders. The views of investors, staff, suppliers and customers could routinely be considered, as could questions from the general public; online technologies offer numerous opportunities to inform, involve and invite. From being a service that consists almost exclusively of external investigation by a warranted professional, auditing needs to become more co-productive, with the auditor’s role expanding to include that of an expert convenor who is willing to share the tools of enquiry. Audit could move from ‘black box’ to ‘glass box’.
+
+But the profession will still struggle to secure trust unless it can stake a stronger claim to supporting improvement. Does it increase the economic, social or environmental value of the organisations it reviews? It is one thing to believe in the accuracy of a financial statement audit, but it is another thing to believe in its utility.
+
+Adapted from: https://auditfutures.net/pdf/AuditFutures-RSA-EnlighteningProfessions.pdf
+ENUNCIADO: “Unless” in “unless it can stake a stronger claim to supporting improvement” (7th paragraph) introduces a(n)
+A) plea.
+B) averral.
+C) account.
+D) foresight.
+E) condition.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q19.
+assunto: conectivo unless - condição | tema_fino: conectivo unless - condição | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Inglesa | gabarito: C | anulada: false
+TEXTO_BASE: Text II
+
+Global commerce
+
+Driverless vehicles whizz across five new berths at Tuas Mega Port, which sits on a swathe of largely reclaimed land at the western tip of Singapore. Unmanned cranes loom overhead, circled by camera-fitted drones. The berths are the first of 21 due by 2027. When it is completed in 2040, the complex will be the largest container port on Earth, boasts PSA International, its Singaporean owner.
+
+Tuas is a vision of the future on two fronts. It illustrates how port operators the world over are deploying clever technologies to meet the demand for their services in the face of obstacles to the development of new facilities, from lack of space to environmental concerns. More fundamentally, the city-state’s investment, with construction costs estimated at $15bn, is part of a wave of huge bets by the broader logistics industry on the rising importance of Asia, and South-East Asia in particular. The IMF expects the region’s five largest economies—Indonesia, Malaysia, Singapore, the Philippines and Thailand—to be the fastest-growing bloc in the world by trade volumes between 2022 and 2027. The result is that the map of global commerce and the blueprints for its critical nodes are being simultaneously redrawn.
+
+From: The Economist, January 14, 2023, pp. 57-58
+ENUNCIADO: As regards Text II, analyse the assertions below:
+I. The soil on which the port is being built was once parched.
+II. The industry is quite diffident about the success of the investment.
+III. From an international viewpoint the project described will have sweeping implications.
+Choose the correct answer:
+A) Only I is correct.
+B) Only II is correct.
+C) Only III is correct.
+D) Only II and III are correct.
+E) All three assertions are correct.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q20.
+assunto: compreensão de texto - porto de Tuas (afirmativas) | tema_fino: compreensão de texto - porto de Tuas (afirmativas) | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Inglesa | gabarito: E | anulada: false
+TEXTO_BASE: Text II
+
+Global commerce
+
+Driverless vehicles whizz across five new berths at Tuas Mega Port, which sits on a swathe of largely reclaimed land at the western tip of Singapore. Unmanned cranes loom overhead, circled by camera-fitted drones. The berths are the first of 21 due by 2027. When it is completed in 2040, the complex will be the largest container port on Earth, boasts PSA International, its Singaporean owner.
+
+Tuas is a vision of the future on two fronts. It illustrates how port operators the world over are deploying clever technologies to meet the demand for their services in the face of obstacles to the development of new facilities, from lack of space to environmental concerns. More fundamentally, the city-state’s investment, with construction costs estimated at $15bn, is part of a wave of huge bets by the broader logistics industry on the rising importance of Asia, and South-East Asia in particular. The IMF expects the region’s five largest economies—Indonesia, Malaysia, Singapore, the Philippines and Thailand—to be the fastest-growing bloc in the world by trade volumes between 2022 and 2027. The result is that the map of global commerce and the blueprints for its critical nodes are being simultaneously redrawn.
+
+From: The Economist, January 14, 2023, pp. 57-58
+ENUNCIADO: The overall position of the article is rather
+A) flimsy.
+B) gloomy.
+C) scornful.
+D) awkward.
+E) supportive.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q21.
+assunto: tom/posição do artigo | tema_fino: tom/posição do artigo | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Inglesa | gabarito: C | anulada: false
+TEXTO_BASE: Text II
+
+Global commerce
+
+Driverless vehicles whizz across five new berths at Tuas Mega Port, which sits on a swathe of largely reclaimed land at the western tip of Singapore. Unmanned cranes loom overhead, circled by camera-fitted drones. The berths are the first of 21 due by 2027. When it is completed in 2040, the complex will be the largest container port on Earth, boasts PSA International, its Singaporean owner.
+
+Tuas is a vision of the future on two fronts. It illustrates how port operators the world over are deploying clever technologies to meet the demand for their services in the face of obstacles to the development of new facilities, from lack of space to environmental concerns. More fundamentally, the city-state’s investment, with construction costs estimated at $15bn, is part of a wave of huge bets by the broader logistics industry on the rising importance of Asia, and South-East Asia in particular. The IMF expects the region’s five largest economies—Indonesia, Malaysia, Singapore, the Philippines and Thailand—to be the fastest-growing bloc in the world by trade volumes between 2022 and 2027. The result is that the map of global commerce and the blueprints for its critical nodes are being simultaneously redrawn.
+
+From: The Economist, January 14, 2023, pp. 57-58
+ENUNCIADO: The machines described in the first paragraph
+A) look somewhat rickety.
+B) have recently come apart.
+C) obviate physical exertion.
+D) are too strenuous to be run.
+E) were devised by Asian laymen.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q22.
+assunto: compreensão - máquinas do porto | tema_fino: compreensão - máquinas do porto | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Inglesa | gabarito: A | anulada: false
+TEXTO_BASE: Text II
+
+Global commerce
+
+Driverless vehicles whizz across five new berths at Tuas Mega Port, which sits on a swathe of largely reclaimed land at the western tip of Singapore. Unmanned cranes loom overhead, circled by camera-fitted drones. The berths are the first of 21 due by 2027. When it is completed in 2040, the complex will be the largest container port on Earth, boasts PSA International, its Singaporean owner.
+
+Tuas is a vision of the future on two fronts. It illustrates how port operators the world over are deploying clever technologies to meet the demand for their services in the face of obstacles to the development of new facilities, from lack of space to environmental concerns. More fundamentally, the city-state’s investment, with construction costs estimated at $15bn, is part of a wave of huge bets by the broader logistics industry on the rising importance of Asia, and South-East Asia in particular. The IMF expects the region’s five largest economies—Indonesia, Malaysia, Singapore, the Philippines and Thailand—to be the fastest-growing bloc in the world by trade volumes between 2022 and 2027. The result is that the map of global commerce and the blueprints for its critical nodes are being simultaneously redrawn.
+
+From: The Economist, January 14, 2023, pp. 57-58
+ENUNCIADO: The sentence “Driverless vehicles whizz across” (1st paragraph) introduces a sense of
+A) speed.
+B) height.
+C) weight.
+D) depth.
+E) size.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q23.
+assunto: vocabulário em contexto - whizz | tema_fino: vocabulário em contexto - whizz | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Inglesa | gabarito: D | anulada: false
+TEXTO_BASE: Text II
+
+Global commerce
+
+Driverless vehicles whizz across five new berths at Tuas Mega Port, which sits on a swathe of largely reclaimed land at the western tip of Singapore. Unmanned cranes loom overhead, circled by camera-fitted drones. The berths are the first of 21 due by 2027. When it is completed in 2040, the complex will be the largest container port on Earth, boasts PSA International, its Singaporean owner.
+
+Tuas is a vision of the future on two fronts. It illustrates how port operators the world over are deploying clever technologies to meet the demand for their services in the face of obstacles to the development of new facilities, from lack of space to environmental concerns. More fundamentally, the city-state’s investment, with construction costs estimated at $15bn, is part of a wave of huge bets by the broader logistics industry on the rising importance of Asia, and South-East Asia in particular. The IMF expects the region’s five largest economies—Indonesia, Malaysia, Singapore, the Philippines and Thailand—to be the fastest-growing bloc in the world by trade volumes between 2022 and 2027. The result is that the map of global commerce and the blueprints for its critical nodes are being simultaneously redrawn.
+
+From: The Economist, January 14, 2023, pp. 57-58
+ENUNCIADO: The use of the verb “loom” in “Unmanned cranes loom overhead” (1st paragraph) helps build an atmosphere that is rather
+A) flattering.
+B) reassuring.
+C) heartening.
+D) frightening.
+E) enchanting.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q24.
+assunto: vocabulário em contexto - loom | tema_fino: vocabulário em contexto - loom | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Inglesa | gabarito: B | anulada: false
+TEXTO_BASE: Text II
+
+Global commerce
+
+Driverless vehicles whizz across five new berths at Tuas Mega Port, which sits on a swathe of largely reclaimed land at the western tip of Singapore. Unmanned cranes loom overhead, circled by camera-fitted drones. The berths are the first of 21 due by 2027. When it is completed in 2040, the complex will be the largest container port on Earth, boasts PSA International, its Singaporean owner.
+
+Tuas is a vision of the future on two fronts. It illustrates how port operators the world over are deploying clever technologies to meet the demand for their services in the face of obstacles to the development of new facilities, from lack of space to environmental concerns. More fundamentally, the city-state’s investment, with construction costs estimated at $15bn, is part of a wave of huge bets by the broader logistics industry on the rising importance of Asia, and South-East Asia in particular. The IMF expects the region’s five largest economies—Indonesia, Malaysia, Singapore, the Philippines and Thailand—to be the fastest-growing bloc in the world by trade volumes between 2022 and 2027. The result is that the map of global commerce and the blueprints for its critical nodes are being simultaneously redrawn.
+
+From: The Economist, January 14, 2023, pp. 57-58
+ENUNCIADO: The word “swathe” (1st paragraph) can also be used elsewhere in the relation to
+A) lather.
+B) cloth.
+C) foam.
+D) tide.
+E) fire.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q25.
+assunto: vocabulário - swathe | tema_fino: vocabulário - swathe | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Inglesa | gabarito: C | anulada: false
+TEXTO_BASE: Text I
+Adding ethics to public finance
+Evolutionary moral psychologists point the way to garnering broader support for fiscal policies
+
+Policy decisions on taxation and public expenditures intrinsically reflect moral choices. How much of your hard-earned money is it fair for the state to collect through taxes? Should the rich pay more? Should the state provide basic public services such as education and health care for free to all citizens? And so on.
+
+Economists and public finance practitioners have traditionally focused on economic efficiency. When considering distributional issues, they have generally steered clear of moral considerations, perhaps fearing these could be seen as subjective. However, recent work by evolutionary moral psychologists suggests that policies can be better designed and muster broader support if policymakers consider the full range of moral perspectives on public finance. A few pioneering empirical applications of this approach in the field of economics have shown promise.
+
+For the most part, economists have customarily analyzed redistribution in a way that requires users to provide their own preferences with regard to inequality: Tell economists how much you care about inequality, and they can tell you how much redistribution is appropriate through the tax and benefit system. People (or families or households) have usually been considered as individuals, and the only relevant characteristics for these exercises have been their incomes, wealth, or spending potential.
+
+There are two — understandable but not fully satisfactory — reasons for this approach. First, economists often wish to be viewed as objective social scientists. Second, most public finance scholars have been educated in a tradition steeped in values of societies that are WEIRD (Western, Educated, Industrialized, Rich, and Democratic). In this context, individuals are at the center of the analysis, and morality is fundamentally about the golden rule — treat other people the way that you would want them to treat you, regardless of who those people are. These are crucial but ultimately insufficient perspectives on how humans make moral choices.
+
+Evolutionary moral psychologists during the past couple of decades have shown that, faced with a moral dilemma, humans decide quickly what seems right or wrong based on instinct and later justify their decision through more deliberate reasoning. Based on evidence presented by these researchers, our instincts in the moral domain evolved as a way of fostering cooperation within a group, to help ensure survival. This modern perspective harks back to two moral philosophers of the Scottish Enlightenment — David Hume and Adam Smith — who noted that sentiments are integral to people’s views on right and wrong. But most later philosophers in the Western tradition sought to base morality on reason alone.
+
+Moral psychologists have recently shown that many people draw on moral perspectives that go well beyond the golden rule. Community, authority, divinity, purity, loyalty, and sanctity are important considerations not only in many non-Western countries, but also among politically influential segments of the population in advanced economies, as emphasized by proponents of moral foundations theory.
+
+Regardless of whether one agrees with those broader moral perspectives, familiarity with them makes it easier to understand the underlying motivations for various groups’ positions in debates on public policies. Such understanding may help in the design of policies that can muster support from a wide range of groups with differing moral values.
+
+Adapted from: https://www.imf.org/en/Publications/fandd/issues/2022/03/Adding-ethics-to-public-finance-Mauro
+ENUNCIADO: Based on the text, mark the statements below as TRUE (T) or FALSE (F).
+I. The planning of fiscal strategies is impervious to moral considerations.
+II. Traditional public finance education based on the golden rule is wanting as regards moral choices.
+III. Since the 18th century, philosophers have been on the same page as regards moral dilemmas. The statements are, respectively,
+A) T – F – T.
+B) F – F – T.
+C) F – T – F.
+D) F – T – T.
+E) T – F – F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q11.
+assunto: compreensão do texto I (ética e finanças) | tema_fino: compreensão do texto I (ética e finanças) | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Língua Inglesa | gabarito: A | anulada: false
+TEXTO_BASE: Text I
+Adding ethics to public finance
+Evolutionary moral psychologists point the way to garnering broader support for fiscal policies
+
+Policy decisions on taxation and public expenditures intrinsically reflect moral choices. How much of your hard-earned money is it fair for the state to collect through taxes? Should the rich pay more? Should the state provide basic public services such as education and health care for free to all citizens? And so on.
+
+Economists and public finance practitioners have traditionally focused on economic efficiency. When considering distributional issues, they have generally steered clear of moral considerations, perhaps fearing these could be seen as subjective. However, recent work by evolutionary moral psychologists suggests that policies can be better designed and muster broader support if policymakers consider the full range of moral perspectives on public finance. A few pioneering empirical applications of this approach in the field of economics have shown promise.
+
+For the most part, economists have customarily analyzed redistribution in a way that requires users to provide their own preferences with regard to inequality: Tell economists how much you care about inequality, and they can tell you how much redistribution is appropriate through the tax and benefit system. People (or families or households) have usually been considered as individuals, and the only relevant characteristics for these exercises have been their incomes, wealth, or spending potential.
+
+There are two — understandable but not fully satisfactory — reasons for this approach. First, economists often wish to be viewed as objective social scientists. Second, most public finance scholars have been educated in a tradition steeped in values of societies that are WEIRD (Western, Educated, Industrialized, Rich, and Democratic). In this context, individuals are at the center of the analysis, and morality is fundamentally about the golden rule — treat other people the way that you would want them to treat you, regardless of who those people are. These are crucial but ultimately insufficient perspectives on how humans make moral choices.
+
+Evolutionary moral psychologists during the past couple of decades have shown that, faced with a moral dilemma, humans decide quickly what seems right or wrong based on instinct and later justify their decision through more deliberate reasoning. Based on evidence presented by these researchers, our instincts in the moral domain evolved as a way of fostering cooperation within a group, to help ensure survival. This modern perspective harks back to two moral philosophers of the Scottish Enlightenment — David Hume and Adam Smith — who noted that sentiments are integral to people’s views on right and wrong. But most later philosophers in the Western tradition sought to base morality on reason alone.
+
+Moral psychologists have recently shown that many people draw on moral perspectives that go well beyond the golden rule. Community, authority, divinity, purity, loyalty, and sanctity are important considerations not only in many non-Western countries, but also among politically influential segments of the population in advanced economies, as emphasized by proponents of moral foundations theory.
+
+Regardless of whether one agrees with those broader moral perspectives, familiarity with them makes it easier to understand the underlying motivations for various groups’ positions in debates on public policies. Such understanding may help in the design of policies that can muster support from a wide range of groups with differing moral values.
+
+Adapted from: https://www.imf.org/en/Publications/fandd/issues/2022/03/Adding-ethics-to-public-finance-Mauro
+ENUNCIADO: In the subtitle, “garnering” comes from the notion of
+A) storing grains.
+B) renting garrets.
+C) making garlands.
+D) lapidating garnets.
+E) charging garrisons.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q12.
+assunto: vocabulário: garnering | tema_fino: vocabulário: garnering | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Língua Inglesa | gabarito: E | anulada: false
+TEXTO_BASE: Text I
+Adding ethics to public finance
+Evolutionary moral psychologists point the way to garnering broader support for fiscal policies
+
+Policy decisions on taxation and public expenditures intrinsically reflect moral choices. How much of your hard-earned money is it fair for the state to collect through taxes? Should the rich pay more? Should the state provide basic public services such as education and health care for free to all citizens? And so on.
+
+Economists and public finance practitioners have traditionally focused on economic efficiency. When considering distributional issues, they have generally steered clear of moral considerations, perhaps fearing these could be seen as subjective. However, recent work by evolutionary moral psychologists suggests that policies can be better designed and muster broader support if policymakers consider the full range of moral perspectives on public finance. A few pioneering empirical applications of this approach in the field of economics have shown promise.
+
+For the most part, economists have customarily analyzed redistribution in a way that requires users to provide their own preferences with regard to inequality: Tell economists how much you care about inequality, and they can tell you how much redistribution is appropriate through the tax and benefit system. People (or families or households) have usually been considered as individuals, and the only relevant characteristics for these exercises have been their incomes, wealth, or spending potential.
+
+There are two — understandable but not fully satisfactory — reasons for this approach. First, economists often wish to be viewed as objective social scientists. Second, most public finance scholars have been educated in a tradition steeped in values of societies that are WEIRD (Western, Educated, Industrialized, Rich, and Democratic). In this context, individuals are at the center of the analysis, and morality is fundamentally about the golden rule — treat other people the way that you would want them to treat you, regardless of who those people are. These are crucial but ultimately insufficient perspectives on how humans make moral choices.
+
+Evolutionary moral psychologists during the past couple of decades have shown that, faced with a moral dilemma, humans decide quickly what seems right or wrong based on instinct and later justify their decision through more deliberate reasoning. Based on evidence presented by these researchers, our instincts in the moral domain evolved as a way of fostering cooperation within a group, to help ensure survival. This modern perspective harks back to two moral philosophers of the Scottish Enlightenment — David Hume and Adam Smith — who noted that sentiments are integral to people’s views on right and wrong. But most later philosophers in the Western tradition sought to base morality on reason alone.
+
+Moral psychologists have recently shown that many people draw on moral perspectives that go well beyond the golden rule. Community, authority, divinity, purity, loyalty, and sanctity are important considerations not only in many non-Western countries, but also among politically influential segments of the population in advanced economies, as emphasized by proponents of moral foundations theory.
+
+Regardless of whether one agrees with those broader moral perspectives, familiarity with them makes it easier to understand the underlying motivations for various groups’ positions in debates on public policies. Such understanding may help in the design of policies that can muster support from a wide range of groups with differing moral values.
+
+Adapted from: https://www.imf.org/en/Publications/fandd/issues/2022/03/Adding-ethics-to-public-finance-Mauro
+ENUNCIADO: The adjective in “is it fair for the state to collect through taxes” (1st paragraph) is equivalent in meaning to
+A) bewildering.
+B) befuddling.
+C) bemusing.
+D) beguiling.
+E) befitting.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q13.
+assunto: vocabulário: fair | tema_fino: vocabulário: fair | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Língua Inglesa | gabarito: B | anulada: false
+TEXTO_BASE: Text I
+Adding ethics to public finance
+Evolutionary moral psychologists point the way to garnering broader support for fiscal policies
+
+Policy decisions on taxation and public expenditures intrinsically reflect moral choices. How much of your hard-earned money is it fair for the state to collect through taxes? Should the rich pay more? Should the state provide basic public services such as education and health care for free to all citizens? And so on.
+
+Economists and public finance practitioners have traditionally focused on economic efficiency. When considering distributional issues, they have generally steered clear of moral considerations, perhaps fearing these could be seen as subjective. However, recent work by evolutionary moral psychologists suggests that policies can be better designed and muster broader support if policymakers consider the full range of moral perspectives on public finance. A few pioneering empirical applications of this approach in the field of economics have shown promise.
+
+For the most part, economists have customarily analyzed redistribution in a way that requires users to provide their own preferences with regard to inequality: Tell economists how much you care about inequality, and they can tell you how much redistribution is appropriate through the tax and benefit system. People (or families or households) have usually been considered as individuals, and the only relevant characteristics for these exercises have been their incomes, wealth, or spending potential.
+
+There are two — understandable but not fully satisfactory — reasons for this approach. First, economists often wish to be viewed as objective social scientists. Second, most public finance scholars have been educated in a tradition steeped in values of societies that are WEIRD (Western, Educated, Industrialized, Rich, and Democratic). In this context, individuals are at the center of the analysis, and morality is fundamentally about the golden rule — treat other people the way that you would want them to treat you, regardless of who those people are. These are crucial but ultimately insufficient perspectives on how humans make moral choices.
+
+Evolutionary moral psychologists during the past couple of decades have shown that, faced with a moral dilemma, humans decide quickly what seems right or wrong based on instinct and later justify their decision through more deliberate reasoning. Based on evidence presented by these researchers, our instincts in the moral domain evolved as a way of fostering cooperation within a group, to help ensure survival. This modern perspective harks back to two moral philosophers of the Scottish Enlightenment — David Hume and Adam Smith — who noted that sentiments are integral to people’s views on right and wrong. But most later philosophers in the Western tradition sought to base morality on reason alone.
+
+Moral psychologists have recently shown that many people draw on moral perspectives that go well beyond the golden rule. Community, authority, divinity, purity, loyalty, and sanctity are important considerations not only in many non-Western countries, but also among politically influential segments of the population in advanced economies, as emphasized by proponents of moral foundations theory.
+
+Regardless of whether one agrees with those broader moral perspectives, familiarity with them makes it easier to understand the underlying motivations for various groups’ positions in debates on public policies. Such understanding may help in the design of policies that can muster support from a wide range of groups with differing moral values.
+
+Adapted from: https://www.imf.org/en/Publications/fandd/issues/2022/03/Adding-ethics-to-public-finance-Mauro
+ENUNCIADO: The underlined expression in “regardless of who those people are” (4th paragraph) can be replaced without change in meaning by
+A) alike.
+B) despite.
+C) whereas.
+D) however.
+E) concerning.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q14.
+assunto: vocabulário: regardless of | tema_fino: vocabulário: regardless of | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Língua Inglesa | gabarito: A | anulada: false
+TEXTO_BASE: Text I
+Adding ethics to public finance
+Evolutionary moral psychologists point the way to garnering broader support for fiscal policies
+
+Policy decisions on taxation and public expenditures intrinsically reflect moral choices. How much of your hard-earned money is it fair for the state to collect through taxes? Should the rich pay more? Should the state provide basic public services such as education and health care for free to all citizens? And so on.
+
+Economists and public finance practitioners have traditionally focused on economic efficiency. When considering distributional issues, they have generally steered clear of moral considerations, perhaps fearing these could be seen as subjective. However, recent work by evolutionary moral psychologists suggests that policies can be better designed and muster broader support if policymakers consider the full range of moral perspectives on public finance. A few pioneering empirical applications of this approach in the field of economics have shown promise.
+
+For the most part, economists have customarily analyzed redistribution in a way that requires users to provide their own preferences with regard to inequality: Tell economists how much you care about inequality, and they can tell you how much redistribution is appropriate through the tax and benefit system. People (or families or households) have usually been considered as individuals, and the only relevant characteristics for these exercises have been their incomes, wealth, or spending potential.
+
+There are two — understandable but not fully satisfactory — reasons for this approach. First, economists often wish to be viewed as objective social scientists. Second, most public finance scholars have been educated in a tradition steeped in values of societies that are WEIRD (Western, Educated, Industrialized, Rich, and Democratic). In this context, individuals are at the center of the analysis, and morality is fundamentally about the golden rule — treat other people the way that you would want them to treat you, regardless of who those people are. These are crucial but ultimately insufficient perspectives on how humans make moral choices.
+
+Evolutionary moral psychologists during the past couple of decades have shown that, faced with a moral dilemma, humans decide quickly what seems right or wrong based on instinct and later justify their decision through more deliberate reasoning. Based on evidence presented by these researchers, our instincts in the moral domain evolved as a way of fostering cooperation within a group, to help ensure survival. This modern perspective harks back to two moral philosophers of the Scottish Enlightenment — David Hume and Adam Smith — who noted that sentiments are integral to people’s views on right and wrong. But most later philosophers in the Western tradition sought to base morality on reason alone.
+
+Moral psychologists have recently shown that many people draw on moral perspectives that go well beyond the golden rule. Community, authority, divinity, purity, loyalty, and sanctity are important considerations not only in many non-Western countries, but also among politically influential segments of the population in advanced economies, as emphasized by proponents of moral foundations theory.
+
+Regardless of whether one agrees with those broader moral perspectives, familiarity with them makes it easier to understand the underlying motivations for various groups’ positions in debates on public policies. Such understanding may help in the design of policies that can muster support from a wide range of groups with differing moral values.
+
+Adapted from: https://www.imf.org/en/Publications/fandd/issues/2022/03/Adding-ethics-to-public-finance-Mauro
+ENUNCIADO: When it is stated that “tradition [is] steeped in values of societies” (4th paragraph) it is implied that these values have been
+A) imbued.
+B) shunned.
+C) debased.
+D) withheld.
+E) overestimated.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q15.
+assunto: vocabulário: steeped in values | tema_fino: vocabulário: steeped in values | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Língua Inglesa | gabarito: D | anulada: false
+TEXTO_BASE: Text II
+How trade can become a gateway to climate resilience
+
+Most people don't think about climate change when they lift a café latte to their lips or nibble on a square of chocolate — but this could soon change.
+
+Based on current trajectories, around a quarter of Brazil’s coffee farms and 37% of Indonesia’s are likely to be lost to climate change. Swathes of Ghana and Côte d’Ivoire — where most of the world’s chocolate is sourced — will become too hot to grow cocoa by 2050.
+
+Climate-related droughts and deadly heatwaves across the world have coincided with severe storms, cyclones, hurricanes, and, of course, a pandemic. As a consequence of these shocks, millions of people have been left without homes, and a growing number of people now face starvation and a total collapse of livelihoods as growing and exporting staple crops becomes untenable.
+
+We must immediately rethink the shape of our economies, agricultural systems and consumption patterns. Our priority is to manufacture climate resilience in global economies and societies — and we must do it quickly.
+
+Trade can kickstart the emergence of climate-resilient economies, especially in the poorest countries. Trade has a multiplier effect on economies by driving production growth and fostering the expansion of export industries. By shifting focus to production and exports that increase climate resilience, there is potential to exponentially increase the land surface and trade processes prepared to withstand the climate crisis.
+
+Adapted from: https://www.weforum.org/agenda/2022/07/trade-can-be-a-gateway-to-climate-resilience
+ENUNCIADO: The aim of the text is to offer both
+A) an alert and a scolding.
+B) a query and a dismissal.
+C) a pledge and a grievance.
+D) a warning and a way out.
+E) a disclaimer and a solution.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q16.
+assunto: objetivo do texto II (comércio e clima) | tema_fino: objetivo do texto II (comércio e clima) | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Língua Inglesa | gabarito: C | anulada: false
+TEXTO_BASE: Text II
+How trade can become a gateway to climate resilience
+
+Most people don't think about climate change when they lift a café latte to their lips or nibble on a square of chocolate — but this could soon change.
+
+Based on current trajectories, around a quarter of Brazil’s coffee farms and 37% of Indonesia’s are likely to be lost to climate change. Swathes of Ghana and Côte d’Ivoire — where most of the world’s chocolate is sourced — will become too hot to grow cocoa by 2050.
+
+Climate-related droughts and deadly heatwaves across the world have coincided with severe storms, cyclones, hurricanes, and, of course, a pandemic. As a consequence of these shocks, millions of people have been left without homes, and a growing number of people now face starvation and a total collapse of livelihoods as growing and exporting staple crops becomes untenable.
+
+We must immediately rethink the shape of our economies, agricultural systems and consumption patterns. Our priority is to manufacture climate resilience in global economies and societies — and we must do it quickly.
+
+Trade can kickstart the emergence of climate-resilient economies, especially in the poorest countries. Trade has a multiplier effect on economies by driving production growth and fostering the expansion of export industries. By shifting focus to production and exports that increase climate resilience, there is potential to exponentially increase the land surface and trade processes prepared to withstand the climate crisis.
+
+Adapted from: https://www.weforum.org/agenda/2022/07/trade-can-be-a-gateway-to-climate-resilience
+ENUNCIADO: The position of the writer is that the situation described
+A) could be shrugged off.
+B) will not offer any harm.
+C) ought to shift promptly.
+D) should be taken lightly.
+E) needs to be overlooked.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q17.
+assunto: posição do autor do texto II | tema_fino: posição do autor do texto II | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Língua Inglesa | gabarito: D | anulada: false
+TEXTO_BASE: Text II
+How trade can become a gateway to climate resilience
+
+Most people don't think about climate change when they lift a café latte to their lips or nibble on a square of chocolate — but this could soon change.
+
+Based on current trajectories, around a quarter of Brazil’s coffee farms and 37% of Indonesia’s are likely to be lost to climate change. Swathes of Ghana and Côte d’Ivoire — where most of the world’s chocolate is sourced — will become too hot to grow cocoa by 2050.
+
+Climate-related droughts and deadly heatwaves across the world have coincided with severe storms, cyclones, hurricanes, and, of course, a pandemic. As a consequence of these shocks, millions of people have been left without homes, and a growing number of people now face starvation and a total collapse of livelihoods as growing and exporting staple crops becomes untenable.
+
+We must immediately rethink the shape of our economies, agricultural systems and consumption patterns. Our priority is to manufacture climate resilience in global economies and societies — and we must do it quickly.
+
+Trade can kickstart the emergence of climate-resilient economies, especially in the poorest countries. Trade has a multiplier effect on economies by driving production growth and fostering the expansion of export industries. By shifting focus to production and exports that increase climate resilience, there is potential to exponentially increase the land surface and trade processes prepared to withstand the climate crisis.
+
+Adapted from: https://www.weforum.org/agenda/2022/07/trade-can-be-a-gateway-to-climate-resilience
+ENUNCIADO: The adjective in “the poorest countries” (5th paragraph) is in the same form as
+A) All nations should be more attentive to the homeless.
+B) Ghana will be having a fine chocolate harvest in 2050.
+C) Brazil is one amongst many coffee-producing countries.
+D) It is hard to point out the most comfortable places on Earth.
+E) Hopefully by 2050 there will be fewer climate-related issues.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q18.
+assunto: superlativo em inglês | tema_fino: superlativo em inglês | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

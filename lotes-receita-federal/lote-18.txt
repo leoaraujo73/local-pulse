@@ -1,0 +1,94 @@
+LOTE lote-18 — Receita Federal (FGV) — todos — História e Geografia de Mato Grosso
+9 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, B, D, A, C, D, D, E, B
+
+Q1 | História e Geografia de Mato Grosso | gabarito: D | anulada: false
+ENUNCIADO: A respeito da reconfiguração do espaço mato-grossense durante a Era Vargas (1930-1945), analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) A expansão da fronteira agrícola pelo programa Marcha para o Oeste implementava uma política de colonização centralizada e nacionalista, com a proposta de ocupar os espaços vazios do interior do país e integrá-los ao restante da nação. ( ) A criação dos Territórios Federais de Ponta Porã e do Guaporé visava estimular a ocupação de áreas com reduzida densidade demográfica na fronteira entre o Brasil, o Paraguai e a Bolívia, por motivos de segurança regional. ( ) A reformulação urbanística de Cuiabá objetivava modernizar a capital mediante a abertura da Avenida Getúlio Vargas, da construção da Casa dos Governadores, do Hotel Central, do Cine Teatro Cuiabá e de outros prédios da administração estadual. As afirmativas são, respectivamente,
+A) V – V – F.
+B) V – V – V.
+C) F – V – V.
+D) V – F – V.
+E) F – V – F.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q21.
+assunto: Reconfiguração do espaço na Era Vargas | tema_fino: Reconfiguração do espaço na Era Vargas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | História e Geografia de Mato Grosso | gabarito: B | anulada: false
+ENUNCIADO: As afirmativas a seguir reconstituem corretamente etapas históricas da ocupação do espaço que corresponde ao atual Estado de Mato Grosso, à exceção de uma. Assinale-a.
+A) No período colonial, a ocupação foi iniciada por bandeirantes que perseguiam e aprisionavam populações ameríndias, como os Coxiponé, os Bororo, os Paresí e os Caiapó, para utilizá-los ou vendê-los como mão de obra compulsória.
+B) A Lei de Terras (1850) ordenou a apropriação territorial no Império brasileiro mediante a mensuração e o cadastro das terras, o que favoreceu os pequenos proprietários mato-grossenses que tomavam empréstimos com base na posse legalizada das terras.
+C) O projeto varguista da Marcha para o Oeste (1938) visava colonizar as terras da região Centro-Oeste até a Amazônia, mediante estradas, obras de infraestrutura e abertura de núcleos de colonização, como o de Nova Xavantina.
+D) No período 1964-1985, o governo militar promoveu o Projeto de Integração Nacional (PIN) visando à interligação das regiões Norte e Nordeste mediante infraestrutura rodoviária, como a Cuiabá-Santarém.
+E) A partir dos anos 1990, a sojicultura torna-se um dos principais vetores de ocupação de terras agrícolas, em função da demanda do mercado externo globalizado e da concessão de benefícios fiscais, como os da Lei Kandir (1996).
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q22.
+assunto: Etapas de ocupação do espaço mato-grossense | tema_fino: Etapas de ocupação do espaço mato-grossense | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | História e Geografia de Mato Grosso | gabarito: D | anulada: false
+ENUNCIADO: Leia o trecho da Instrução da rainha D. Maria Ana de Áustria para D. Antonio Rolim de Moura, de 1749. Por ser entendido que Mato Grosso é a chave e o propugnáculo do sertão do Brasil pela parte do Peru, e quanto é importante por esta causa que naquele distrito se faça população numerosa, e haja forças bastantes a conservar os confinantes em respeito, ordenei se fundasse naquelas paragens uma vila, e concedi diversos privilégios e isenções para convidar a gente que ali quisesse ir estabelecer-se; e que, para decência do Governo e pronta execução das ordens, se levantasse uma Companhia de Dragões e, ultimamente, determinei se erigisse Juiz de Fora no mesmo distrito. Encomendo-vos, que depois que a ela chegardes, considereis e me façais presente quais outras providências serão próprias para o fim proposto de aumentar e fortalecer a povoação daquele território. Apud MOURA, C. F. D. Antônio Rolim de Moura, Primeiro conde de Azambuja: biografia. Cuiabá: EdUFMT, 1982, p. 24. As instruções enviadas ao futuro governador da capitania de Mato Grosso faziam referência
+A) aos interesses da Coroa em assegurar o controle das áreas centrais da América do Sul conquistadas pelos colonos luso-brasileiros em função da assinatura do Tratado de Madri.
+B) à necessidade de garantir a militarização da capitania mato-grossense diante da eclosão da guerra brasílica e dos levantes sediciosos nos arraiais do Cuiabá e da Forquilha.
+C) ao favorecimento da migração de colonos e ameríndios castelhanos para povoar a região, em um contexto de expulsão dos padres jesuítas da América espanhola.
+D) ao estabelecimento de uma rede de povoações na área de fronteira com o Vice-Reino do Peru, para garantir um maior controle da região, sobretudo do vale do rio Guaporé.
+E) à criação de um aparato político-administrativo para enraizar a presença da Coroa na fronteira ocidental, com a transferência da sede do governo da capitania para Cuiabá e a formação de uma Companhia de Dragões.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q23.
+assunto: Instrução de 1749 a Antonio Rolim de Moura | tema_fino: Instrução de 1749 a Antonio Rolim de Moura | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | História e Geografia de Mato Grosso | gabarito: A | anulada: false
+ENUNCIADO: A historiografia e a arqueologia identificaram mais de vinte quilombos localizados entre as repartições de Mato Grosso, Cuiabá e Mojos (América espanhola) nos séculos XVIII e XIX, entre os quais destacava-se o do Quariterê, também conhecido como “Quilombo Grande” (1770). A respeito do Quilombo do Quariterê, assinale a afirmativa que descreve corretamente sua organização.
+A) Os quilombolas desenvolviam diversas atividades produtivas, manufatura de cestaria, tecidos, além do cultivo de milho, feijão, favas, mandioca, fumo e algodão.
+B) Os quilombolas escolheram se enraizar na atual fronteira entre Bolívia e Mato Grosso, isolados do convívio social ameríndio e luso-brasileiro, como medida de segurança em relação às perseguições escravistas.
+C) Os quilombolas eram hierarquizados com base em critérios étnicos, conservando as rivalidades e relações de dominação que existiam entre as nações africanas, sobretudo entre os “negros da Guiné” e os “negros de Benguela”.
+D) Os quilombolas haviam sido atraídos para o Quariterê pela sua fama de invencibilidade, chegando fugidos das capitanias do Grão-Pará e Maranhão, de São Paulo e do Rio de Janeiro.
+E) Os quilombolas replicavam na América suas estruturas políticas africanas, por isso reconheceram como liderança a representante de uma linhagem real de Benguela, a rainha Tereza.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q24.
+assunto: Organização do Quilombo do Quariterê | tema_fino: Organização do Quilombo do Quariterê | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | História e Geografia de Mato Grosso | gabarito: C | anulada: false
+ENUNCIADO: A possibilidade de o Brasil constituir um Estado nacional autônomo, desde a década de 1820, abriu espaço para disputas sobre os diversos projetos de nação independente em todo o Brasil, inclusive na província de Mato Grosso, onde eclodiu a revolta denominada “Rusgas” (1834). Essa revolta pode ser qualificada como um movimento de caráter
+A) nacionalista, pois liderada pelos grandes proprietários liberais, insatisfeitos com os altos preços do charque local e por serem preteridos na indicação para presidente da província.
+B) antilusitano, pois intencionava livrar a província de Mato Grosso da ação de uma elite de portugueses restauradores, substituindo-a por autoridades enviadas pelo governo regencial, tido como legítimo.
+C) nativista, pois o seu setor liberal exaltado defendia que a administração da província e o comando das armas deveriam ser exercidos pelos elementos da terra, não aceitando as nomeações da Regência.
+D) separatista, pois planejava o desmembramento da nova nação em repúblicas autônomas, seguindo o exemplo resultante do processo de independência na América espanhola.
+E) federalista, pois os “bicudos”, que organizaram a revolta, apoiavam o projeto de um Estado descentralizado e defendiam uma ampla autonomia local.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q25.
+assunto: Revolta das Rusgas de 1834 | tema_fino: Revolta das Rusgas de 1834 | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | História e Geografia de Mato Grosso | gabarito: D | anulada: false
+ENUNCIADO: O estado de Mato Grosso apresenta um elevado potencial para o desenvolvimento do turismo, destacando-se principalmente os segmentos do ecoturismo, pesca esportiva, de lazer e cultural. Sobre o setor turístico no estado do Mato Grosso, analise as afirmativas a seguir. I. Os municípios da região do Vale do Juruena apresentam a mais alta concentração espacial do segmento econômico do turismo no estado. II. O polo regional de Cuiabá/Várzea Grande é o principal centro receptor e redistribuidor de fluxos turísticos internacionais do estado. III. O polo turístico estadual situado na bacia do alto e médio rio Araguaia está associado aos atrativos das águas termais e das praias fluviais. Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q27.
+assunto: Turismo em Mato Grosso | tema_fino: Turismo em Mato Grosso | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | História e Geografia de Mato Grosso | gabarito: D | anulada: false
+ENUNCIADO: Leia o fragmento a seguir. A Chapada dos Guimarães corresponde a uma extensa superfície de relevo plano e pouco dissecado, posicionada no topo de uma região de planaltos na borda norte-noroeste da _____ do Paraná, no Estado de Mato Grosso. A Chapada é quase que totalmente delimitada por escarpas, estabelecendo conexão com superfícies de relevo mais baixas e aplanadas do entorno, denominadas genericamente de _____. Os solos da Chapada dos Guimarães tendem a ser muito profundos, com textura argilosa ou areno-argilosa de coloração vermelho-escura ou vermelho-amarela, denominados _____, com elevada concentração de óxido de ferro e alumínio. (Adaptado de: ROSS, Jurandyr L. S. Chapada dos Guimarães: borda da bacia do Paraná. Revista do Departamento de Geografia – USP, v. 28, 2014, p. 181-182) Assinale a opção que apresenta os termos que completam corretamente as lacunas do fragmento acima.
+A) Serra Residual – Planícies Marginais – Cambissolos
+B) Serra Residual – Depressões Periféricas – Latossolos
+C) Plataforma – Baixadas Intermontanas – Cambissolos
+D) Bacia Sedimentar – Depressões Periféricas – Latossolos
+E) Bacia Sedimentar – Baixadas intermontanas – Cambissolos
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q28.
+assunto: Chapada dos Guimarães: relevo e solos | tema_fino: Chapada dos Guimarães: relevo e solos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | História e Geografia de Mato Grosso | gabarito: E | anulada: false
+ENUNCIADO: De acordo com a proposição do geógrafo Aziz Ab’Saber, no estado de Mato Grosso incidem dois domínios morfoclimáticos principais: o Domínio dos Cerrados e o Domínio Equatorial Amazônico. A região situada no extremo noroeste do Estado do Mato Grosso é caracterizada pelo clima quente e úmido, com temperaturas médias em torno de 25°C, com pequena variação anual, e precipitação anual entre 2.000 e 2.500mm. Nessa região, a fisionomia vegetal predominante corresponde à
+A) floresta aluvial.
+B) savana lenhosa.
+C) savana florestada.
+D) savana arborizada.
+E) floresta ombrófila.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q29.
+assunto: Domínios morfoclimáticos e vegetação no noroeste de MT | tema_fino: Domínios morfoclimáticos e vegetação no noroeste de MT | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | História e Geografia de Mato Grosso | gabarito: B | anulada: false
+ENUNCIADO: Leia o fragmento a seguir. Na década de 1960, a Região Centro-Oeste iniciou um processo de modificação de sua estrutura produtiva, impulsionada pela ação estatal por meio dos programas de incentivo à modernização agropecuária e à integração da região aos outros mercados, elementos que tiveram importantes consequências em sua dinâmica demográfica e no processo de redistribuição espacial da população. (Adaptado de: CUNHA, José M. P. Dinâmica migratória e o processo de ocupação do Centro-Oeste brasileiro: o caso de Mato Grosso. R. Bras. Est. Pop., São Paulo, v. 23, n. 1, jan/jun. 2006, p. 88-89) Sobre as dinâmicas demográficas que caracterizaram o estado do Mato Grosso a partir dos anos 1960, analise as afirmativas a seguir. I. Nos anos 1980, os municípios localizados no extremo sul apresentaram as taxas de crescimento mais elevadas do estado do Mato Grosso. II. Nos anos 1990, houve um aumento dos fluxos de retorno dos migrantes que residiam no Mato Grosso para seus estados de origem. III. No início dos anos 2000, mais da metade da população do estado do Mato Grosso residia em áreas rurais. Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q30.
+assunto: Dinâmicas demográficas de MT desde 1960 | tema_fino: Dinâmicas demográficas de MT desde 1960 | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

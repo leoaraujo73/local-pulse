@@ -1,0 +1,104 @@
+LOTE lote-07 — Receita Federal (FGV) — todos — Direito Civil
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: A, C, D, C, D, B, E, D, E, D
+
+Q1 | Direito Civil | gabarito: A | anulada: false
+ENUNCIADO: Paula e Tereza, coproprietárias de um apartamento em Manaus, herdado quando do falecimento de seu pai, celebraram contrato de compra e venda do referido bem com Cristina, parcelando o valor do referido imóvel em 15 prestações mensais, as quais deveriam ser pagas mediante depósito bancário em conta indicada no título contratual ou diretamente à uma das credoras, sendo exigido a indicação da forma eleita até 5 dias antes do pagamento. Realizados todos os procedimentos extrajudiciais cabíveis, Cristina vinha adimplindo regularmente as prestações mensais até que, ao tempo do advento da sétima prestação, procurou ambas as credoras, pois pretendia quitar todas as prestações restantes de uma só vez. Paula prontamente atendeu Cristina, ficando, inclusive grata pelo adiantamento das prestações remanescentes, enquanto Tereza não se manifestou, pois encontrava-se em viagem ao exterior. Passados 10 dias da notificação e ante o silêncio de Tereza, Cristina efetua o pagamento diretamente à Paula, recebendo a quitação plena da obrigação, assim como a devida caução de ratificação de Tereza. Diante da situação narrada, assinale a afirmativa correta.
+A) O pagamento realizado por Cristina é válido e eficaz, pois feito à credora de obrigação indivisível e em conformidade com a previsão contratual.
+B) O pagamento realizado por Cristina é inválido, pois o adiantamento das prestações dependia da expressa concordância da credora Tereza.
+C) Ainda que Cristina tenha efetuado o pagamento integral à Paula, Tereza poderá exigir dela o novo pagamento correspondente à sua quota parte, pois a quitação dada por Paula não é eficaz em relação à quota parte de Tereza.
+D) Tereza poderá requerer perdas e danos em face de Cristina, em razão de a devedora ter alterado a forma de pagamento sem a sua anuência.
+E) O pagamento realizado por Cristina é válido, porém ineficaz perante à credora Tereza, pois a mesma não anuiu com o adiantamento das parcelas, independente da previsão contratual.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q51.
+assunto: Obrigação indivisível: pagamento a uma credora com caução | tema_fino: Obrigação indivisível: pagamento a uma credora com caução | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Civil | gabarito: C | anulada: false
+ENUNCIADO: Pedro e Ariel, sócios em um pequeno empreendimento no ramo de entretenimento, a Sextou, viram sua empresa enfrentar sérias dificuldades financeiras em razão da suspensão das atividades, em consequência da pandemia da Covid-19. Em razão disso, deixaram de adimplir algumas obrigações contratuais, incluindo as três últimas parcelas de um contrato de empreitada que haviam celebrado com a sociedade empresária Construir para reforma de um espaço destinado a eventos. Diante do inadimplemento da Sextou, a sociedade empresária Construir promove ação judicial com o intuito de receber as parcelas vencidas e não pagas da obra, que havia sido finalizada 20 dias antes da decretação da pandemia. A sociedade empresária Construir, tendo conhecimento da situação financeira da Sextou, bem como da interrupção das atividades sem previsão de retorno, requer a instauração do incidente de desconsideração da personalidade jurídica, com o intuito de alcançar o patrimônio pessoal dos sócios para a satisfação do seu crédito. Diante da hipótese narrada e de acordo com o disposto no Art. 50 do Código Civil, assinale a afirmativa correta.
+A) O inadimplemento da Sextou, somado à suspensão das suas atividades, é causa justificadora para o deferimento do pedido de desconsideração da personalidade jurídica.
+B) A interrupção das atividades comerciais da Sextou configura abuso da personalidade jurídica, ensejando a desconsideração.
+C) O inadimplemento, por si só, não configura abuso da personalidade, não sendo causa justificadora para a desconsideração da personalidade jurídica da empresa.
+D) As obrigações da Sextou serão estendidas aos sócios se ficar comprovado que ambos possuem patrimônio pessoal suficiente para arcar com tais obrigações sem comprometimento da subsistência individual e familiar.
+E) A interrupção das atividades da Sextou configura desvio de finalidade, independente da demonstração do propósito de lesar os credores.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q52.
+assunto: Desconsideração da personalidade jurídica (art. 50 CC) | tema_fino: Desconsideração da personalidade jurídica (art. 50 CC) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Civil | gabarito: D | anulada: false
+ENUNCIADO: Guilherme Santos alienou o veículo importado da marca Porshe, modelo 911, à Adriana Martins em 20 de dezembro de 2020, tendo o valor sido integralmente pago quando da tradição, ocorrida no mesmo dia da formalização do pacto. Em 1o de fevereiro de 2021, o veículo foi apreendido por autoridade policial em razão de ter sido furtado do seu verdadeiro proprietário, José, em outubro de 2020. Inconformada com o ocorrido e pretendendo ser ressarcida dos prejuízos sofridos, Adriana procura Guilherme, que apenas afirma não ter qualquer responsabilidade, pois o veículo havia sido devidamente entregue à Adriana na data acordada. Diante da situação hipotética, é correto afirmar que Adriana
+A) deverá suportar o prejuízo, pois após a tradição, Guilherme não tem mais responsabilidades sobre o contrato celebrado entre ambos.
+B) pode demandar pela evicção, requerendo a restituição integral do preço pago, bem como indenização pelas despesas do contrato, mas arcará com eventuais custas judiciais e honorários advocatícios.
+C) deverá suportar o prejuízo, pois o bem foi apreendido por autoridade administrativa e, sendo assim, não configura a evicção.
+D) pode demandar pela evicção, requerendo a restituição integral do preço pago, bem como indenização pelas despesas do contrato, custas judiciais e honorários advocatícios.
+E) deverá suportar o prejuízo, pois o contrato celebrado não previa a responsabilidade pela evicção.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q53.
+assunto: Evicção: veículo furtado apreendido | tema_fino: Evicção: veículo furtado apreendido | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Civil | gabarito: C | anulada: false
+ENUNCIADO: Com relação à vigência das leis, nos termos estabelecidos pelo Decreto-Lei no 4657 de 1942, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada, salvo se a própria lei estabelecer termo diverso. ( ) A lei nova, que estabeleça disposições especiais a par das já existentes, modifica a lei anterior. ( ) Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a simples correção, o prazo para início da sua vigência continua a ser contado da publicação original. As afirmativas são, na ordem apresentada, respectivamente,
+A) V – F – V.
+B) V – V – V.
+C) V – F – F.
+D) F – V – F.
+E) F – F – V.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q54.
+assunto: LINDB: vigência, lei especial e correção de publicação | tema_fino: LINDB: vigência, lei especial e correção de publicação | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Civil | gabarito: D | anulada: false
+ENUNCIADO: Com relação à disciplina jurídica da responsabilidade civil no Código Civil, analise os itens a seguir. I. O fato gerador da obrigação de indenizar é ato ilícito, de sorte que não haverá obrigação de indenizar se não for comprovado o ato ilícito. II. O fato gerador da obrigação de indenizar é ato ilícito, porém o ordenamento jurídico admite hipóteses de obrigação de indenizar decorrente de ato lícito. III. O fato gerador da obrigação de indenizar é o ato ilícito, que pode ser compreendido como conduta humana voluntária e antijurídica Está correto o que se afirma em
+A) I, apenas.
+B) I e II, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q55.
+assunto: Responsabilidade civil: ato ilícito e ato lícito | tema_fino: Responsabilidade civil: ato ilícito e ato lícito | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Civil | gabarito: B | anulada: false
+ENUNCIADO: Anderson da Rocha, motorista particular de Tereza Cristina, após avançar o semáforo, abalroou o veículo de Pedro Cruz. Anderson prontamente esclareceu que se responsabilizaria por todos os danos e prejuízos ocasionados. Na oportunidade, ainda explicou a Pedro Cruz, que estava com muita pressa, pois estava atrasado para encontrar Tereza Cristina, sua empregadora, no clube. Pedro Cruz, alguns dias após o acidente, entrou em contato com Anderson da Rocha, informando os valores do tratamento médico-hospitalar, o orçamento do conserto do veículo e pedindo um valor a título de danos morais como compensação pelas lesões corporais sofridas. Anderson da Rocha responde que, infelizmente, não tem como arcar com os valores indicados e que, relembrando o dia do acidente, tem certeza de que não foi o culpado, não devendo, portanto, indenizar. Diante da situação hipotética narrada, analise os itens a seguir. I. Tereza Cristina e Anderson da Rocha respondem objetivamente pelos danos causados a Pedro Cruz. II. Tereza Cristina, na condição de empregadora de Anderson da Rocha, responderá objetivamente pelos danos por ele causados a Pedro Cruz, uma vez demonstrada a culpa de Anderson da Rocha. III. Tereza Cristina, na condição de empregadora de Anderson da Rocha, independentemente da culpa do seu empregado, responderá objetivamente pelos danos por ele causados a Pedro Cruz. Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q56.
+assunto: Responsabilidade do empregador por ato do empregado | tema_fino: Responsabilidade do empregador por ato do empregado | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Civil | gabarito: E | anulada: false
+ENUNCIADO: João da Silva, solteiro, plenamente capaz, com o intuito de angariar parceiros comerciais para um novo empreendimento, celebrou contrato de mandato com Mário, solteiro, estudante de 17 anos, outorgando-o poderes para representá-lo na negociação e aquisição de insumos para a sua atividade empresária, junto aos potenciais fornecedores indicados pelo próprio João da Silva. A outorga de poderes foi formalizada por instrumento particular, contendo a indicação do lugar onde foi passado, a qualificação do outorgante e do outorgado, a data e o objetivo da outorga com a designação e a extensão dos poderes conferidos. Fato seguinte, Mário, em conformidade com os poderes a ele conferidos, celebra contrato de fornecimento de determinada mercadoria com a sociedade empresária ABC pelo prazo de 12 meses, informando, imediatamente ao mandante sobre o contrato celebrado. Diante da situação narrada, assinale a afirmativa correta.
+A) O contrato de mandato celebrado entre João da Silva e Mário é inválido, pois Mário é relativamente incapaz.
+B) O contrato celebrado entre Mário e a sociedade empresária ABC é válido, porém só obrigará João da Silva se comprovado que Mário atuou com a assistência de seu representante legal.
+C) O contrato de mandato celebrado entre João da Silva e Mário é válido, porém o contrato celebrado entre Mário e a sociedade empresária ABC é inválido, visto a incapacidade relativa de Mário.
+D) O contrato de mandato celebrado entre João da Silva e Mário não foi aperfeiçoado, pois Mário nunca aceitou expressamente o mandato.
+E) O contrato celebrado entre Mário e a sociedade empresária ABC é válido e obriga João da Silva nos exatos termos dos poderes conferidos por ele à Mário.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q57.
+assunto: Mandato outorgado a relativamente incapaz | tema_fino: Mandato outorgado a relativamente incapaz | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Civil | gabarito: D | anulada: false
+ENUNCIADO: Carol e Clarice, maiores e capazes, celebraram entre si contrato de empréstimo em dinheiro, pelo qual Carol emprestou quantia certa à Clarice em 20/01/2022 e Clarice se obrigou a restituir o valor em 20/03 do mesmo ano. Foi acordado que o empréstimo seria gratuito em razão da amizade de longa data entre as duas. No entanto, poucos dias após o aperfeiçoamento do contrato e a entrega do valor à Clarice, Carol descobre que a suposta amiga mantinha um relacionamento secreto com o seu cônjuge, Alexandre, com quem mantinha matrimônio segundo o regime da separação total de bens. Transtornada com a situação, Carol rompe sua amizade com Clarice e rompe a sociedade conjugal com Alexandre, inclusive com a propositura de ação de divórcio. Com o advento do termo, Alice não efetuou o pagamento à Carol. Fato seguinte, Carol, representada por um(a) advogado(a), devidamente constituído para esse fim, exigiu o pagamento da quantia devida, tendo como resposta a entrega de um documento de quitação assinado por Alexandre. Diante dos fatos hipoteticamente narrados, é correto afirmar que
+A) o pagamento efetuado por Clarice é válido e eficaz, posto ter sido realizado a quem de direito representava a credora Carol.
+B) diante das circunstâncias, o pagamento efetuado por Clarice é válido, pois Alexandre é qualificado como credor putativo.
+C) o pagamento efetuado por Clarice a Alexandre é inválido, pois o pagamento foi efetuado após a ruptura da relação matrimonial com a credora e, sendo assim, ele perdeu sua qualidade de representante da credora.
+D) o pagamento efetuado por Clarice a Alexandre é inválido pois, independentemente da ruptura da relação conjugal, um cônjuge não é representante do outro cônjuge, salvo se houver outorga de poderes para tal.
+E) o pagamento é válido, pois o crédito foi constituído na constância da relação conjugal e, consequentemente, Alexandre seria credor solidário.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q58.
+assunto: Pagamento a cônjuge da credora e credor putativo | tema_fino: Pagamento a cônjuge da credora e credor putativo | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Direito Civil | gabarito: E | anulada: false
+ENUNCIADO: Na ordem civil brasileira, após a superação da corrente negacionista, a indenização do dano moral consolidou-se de maneira irrefutável desde a entrada em vigor da Constituição da República de 1988, que previu, em seu Art. 5º, inciso V, o direito individual fundamental à indenização do dano material, moral ou à imagem, assegurando-se, também, a indenização do dano moral por ofensa à intimidade, à vida privada, à honra e à imagem das pessoas (Art. 5º, inciso X, da Constituição da República de 1988). Em constante evolução, o Superior Tribunal de Justiça tem firmado teses que estabelecem importantes vetores interpretativos acerca da indenização dos danos morais. Acerca da indenização de danos morais, assinale a opção que indica, corretamente, uma das teses estabelecidas pelo Superior Tribunal de Justiça.
+A) A fixação do valor devido a título de indenização por danos morais deve considerar o método trifásico, que conjuga os critérios da valorização das circunstâncias do caso e do interesse jurídico lesado.
+B) É possível a responsabilização por dano moral decorrente de abandono afetivo, mesmo antes do reconhecimento de paternidade, considerando a doutrina da proteção integral dos filhos.
+C) O prazo prescricional da pretensão reparatória de dano moral, por abandono afetivo, começa a fluir a partir da cessação da incapacidade absoluta do filho menor.
+D) A pessoa jurídica não pode sofrer dano moral, considerando que a sua natureza é de mero arranjo institucional, dotada de personalidade por ficção jurídica, não possuindo esfera existencial de dignidade humana a ser afetada por terceiros.
+E) O dano moral coletivo, aferível in re ipsa, portanto, sem a necessidade de prova de prejuízos morais concretos, é categoria autônoma de dano relacionado à violação injusta e intolerável de valores fundamentais da coletividade.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q75.
+assunto: Dano moral: teses do STJ | tema_fino: Dano moral: teses do STJ | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Direito Civil | gabarito: D | anulada: false
+ENUNCIADO: João e Maria foram procurados pelo síndico do condomínio em que moravam, para tratar das condutas de José, 16 anos, filho do casal. O síndico informou que a convivência condominial com José estava insuportável, pois ele tocava bateria em volume muito alto à tarde, todos os dias da semana. Disse o síndico, em tom ameaçador e violento, que se José fosse emancipado ele deixaria de aplicar multa por convivência antissocial e, ainda, cancelaria uma sessão de tortura psicológica que estava sendo organizada pelos vizinhos contra o menor, na saída do colégio, que ficava na esquina de casa. O síndico acreditava que José deveria ser responsável legalmente por seus atos para que ele, então, amadurecesse. Com o temor da ameaça, João e Maria emanciparam seu filho por meio de escritura pública. Tempos depois perceberam, contudo, que a emancipação só havia sido realizada por conta da ameaça e desejam, agora, revogar a emancipação. Sobre a hipótese apresentada, assinale a afirmativa correta.
+A) A emancipação é ato definitivo, irrevogável e irretratável e, portanto, não obstante o contexto desagradável, a lei protege o interesse de terceiros de boa-fé e é inviável, in casu, a sua desconstituição.
+B) O ato de emancipação é formal e solene, devendo ser celebrado por escritura pública, mas, a partir do momento em que a escritura é celebrada, o ato passa a ter caráter erga omnes e, portanto, para proteger direito de terceiros, in casu, não é passível de desconstituição, resguardado o direito à indenização integral pelo dano moral em face do síndico.
+C) A emancipação dos pais e por sentença do juiz fica sujeita à desconstituição por vício da vontade somente na hipótese de celebração por instrumento particular.
+D) A emancipação dos pais e por sentença do juiz fica sujeita à desconstituição por vício da vontade, razão pela qual pode a referida emancipação ser desconstituída.
+E) Ainda que o síndico tenha incutido receio real sobre o menor, tal ameaça não vicia a vontade dos pais, considerando que a ameaça não foi à vida dos pais e, sim, à de seu filho.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q76.
+assunto: Emancipação obtida por coação | tema_fino: Emancipação obtida por coação | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

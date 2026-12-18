@@ -1,0 +1,256 @@
+LOTE lote-30 — Receita Federal (FGV) — todos — Raciocínio Lógico-Matemático e Estatística
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, D, D, E, C, E, B, D, D, C, D, D, D, C, E, B, A, B, A, B, B, C, A, D, D
+
+Q1 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Numa regressão linear simples, verificou-se um coeficiente de correlação amostral igual a 0,756. Nesse caso, o coeficiente de determinação é aproximadamente igual a
+A) 0,48.
+B) 0,51.
+C) 0,54.
+D) 0,57.
+E) 0,60.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q32.
+assunto: coeficiente de determinação | tema_fino: coeficiente de determinação | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Considere as afirmativas: • Alguns homens gostam de ler. • Quem gosta de ler vai à livraria. A partir dessas afirmativas é correto concluir que:
+A) Todos os homens vão à livraria.
+B) Mulheres não gostam de ler.
+C) Quem vai à livraria gosta de ler.
+D) Se um homem não vai à livraria então não gosta de ler.
+E) Quem não gosta de ler não vai à livraria.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q11.
+assunto: Quantificadores e contrapositiva | tema_fino: Quantificadores e contrapositiva | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: O número 10 pode ser escrito como uma soma de parcelas inteiras e maiores que zero de diversas formas. Por exemplo, 8 + 2 e, também, 6 + 3 + 1. O número de maneiras em que o número 10 pode ser representado como uma soma de duas ou mais parcelas inteiras, maiores que zero e distintas, sem importar a ordem das parcelas, é
+A) 6.
+B) 7.
+C) 8.
+D) 9.
+E) 10.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q12.
+assunto: Partições de 10 em parcelas distintas | tema_fino: Partições de 10 em parcelas distintas | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Raciocínio Lógico-Matemático e Estatística | gabarito: E | anulada: false
+ENUNCIADO: Em uma sala de reuniões há uma mesa circular com cadeiras em volta. Nessa sala estão Abel, Daniel e Rafael que esperam Pedro, um amigo comum. Um dos três presentes diz: “Vamos nos sentar de forma a deixar para Pedro apenas um lugar que não tenha um de nós como vizinho.” Para cumprir o que foi dito, o número máximo de cadeiras em volta dessa mesa deve ser
+A) 6.
+B) 7.
+C) 8.
+D) 9.
+E) 10.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q13.
+assunto: Mesa circular e vizinhança | tema_fino: Mesa circular e vizinhança | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Sabe-se que 12 ≤ x ≤ 15 e 8 ≤ y ≤ 10. É correto concluir que:
+A) 2 ≤ x − y ≤ 4.
+B) 2 ≤ x − y ≤ 5.
+C) 2 ≤ x − y ≤ 7.
+D) 3 ≤ x − y ≤ 5.
+E) 4 ≤ x − y ≤ 5.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q14.
+assunto: Intervalos e diferença x-y | tema_fino: Intervalos e diferença x-y | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Raciocínio Lógico-Matemático e Estatística | gabarito: E | anulada: false
+ENUNCIADO: Considere uma operação entre números inteiros positivos a e b, representada pelo símbolo # e definida por: a#b = 2a + b Considere, agora, o conjunto M dos números inteiros x tais que x # 3 seja múltiplo de 5. É correto afirmar que, dos números a seguir, o único que pertence ao conjunto M é
+A) 2.
+B) 5.
+C) 13.
+D) 15.
+E) 21.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q15.
+assunto: Operação definida a#b e múltiplo de 5 | tema_fino: Operação definida a#b e múltiplo de 5 | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: Ângela, Bárbara e Carla marcaram de se encontrar às 18h30min. Ana foi a primeira a chegar e esperou 23 minutos até a chegada da segunda; Bárbara chegou 12 minutos antes de Carla e Carla chegou 17 minutos atrasada. Ana chegou às
+A) 18h07min.
+B) 18h12min.
+C) 18h14min.
+D) 18h17min.
+E) 18h23min.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q16.
+assunto: Horários de chegada e atrasos | tema_fino: Horários de chegada e atrasos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Um pote contém entre 150 e 200 balas. Miguel reparou que separando essas balas em grupos de 5 sobravam 2 balas, e que, separando em grupos de 7, sobravam também 2 balas. Se Miguel separasse as balas em grupos de 9 balas, sobrariam
+A) 0.
+B) 2.
+C) 4.
+D) 6.
+E) 8.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q17.
+assunto: Restos de divisão (grupos de 5, 7 e 9) | tema_fino: Restos de divisão (grupos de 5, 7 e 9) | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Considere as seguintes premissas: • Quem tem azar não sorri. • Quem é maratonista não está doente. • Quem não está doente, sorri. A partir dessas premissas é correto concluir que
+A) Quem não está doente é maratonista.
+B) Quem está doente não sorri.
+C) Quem não tem azar sorri.
+D) Quem é maratonista não tem azar.
+E) Quem sorri, não está doente.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q18.
+assunto: Silogismo e contrapositiva | tema_fino: Silogismo e contrapositiva | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Considere as sentenças a seguir. • Paulo é carioca ou Bernardo é paulista. • Se Sérgio é amazonense, então Paulo é carioca. Sabe-se que a primeira sentença é verdadeira e a segunda é falsa. É correto concluir que
+A) Paulo é carioca, Bernardo é paulista, Sérgio é amazonense.
+B) Paulo é carioca, Bernardo não é paulista, Sérgio é amazonense.
+C) Paulo não é carioca, Bernardo é paulista, Sérgio é amazonense.
+D) Paulo não é carioca, Bernardo é paulista, Sérgio não é amazonense.
+E) Paulo não é carioca, Bernardo não é paulista, Sérgio é amazonense.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q19.
+assunto: Lógica proposicional: disjunção e condicional falsa | tema_fino: Lógica proposicional: disjunção e condicional falsa | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Uma sequência de números inteiros é tal que cada termo, a partir do terceiro, é a soma do seu termo antecessor com o dobro do antecessor do antecessor. Sabe-se que o sexto termo dessa sequência é 85 e, o oitavo, é 341. O quarto termo da referida sequência é
+A) 15.
+B) 17.
+C) 19.
+D) 21.
+E) 23.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q20.
+assunto: Sequência por recorrência | tema_fino: Sequência por recorrência | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+TEXTO_BASE: Suponha que um banco concedeu um empréstimo de R$50.000,00 a um cliente, por um prazo de um ano, e que, ao final desse período, o cliente tenha se comprometido a pagar R$65.000,00 pelo empréstimo. Suponha ainda que a inflação no período tenha sido de 8%.
+ENUNCIADO: A taxa nominal de juros desse empréstimo foi de
+A) 22%.
+B) 25%.
+C) 28%.
+D) 30%.
+E) 35%.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q21.
+assunto: Taxa nominal de juros do empréstimo | tema_fino: Taxa nominal de juros do empréstimo | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+TEXTO_BASE: Suponha que um banco concedeu um empréstimo de R$50.000,00 a um cliente, por um prazo de um ano, e que, ao final desse período, o cliente tenha se comprometido a pagar R$65.000,00 pelo empréstimo. Suponha ainda que a inflação no período tenha sido de 8%.
+ENUNCIADO: A taxa real de juros desse empréstimo foi aproximadamente de
+A) 10%.
+B) 13%.
+C) 18%.
+D) 20%.
+E) 25%.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q22.
+assunto: Taxa real de juros (desconto da inflação) | tema_fino: Taxa real de juros (desconto da inflação) | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Uma amostra de idades de usuários de determinado serviço forneceu os seguintes dados: 23; 34; 30; 22; 34; 53; 34; 28; 30; 22 A soma dos valores da média, da moda e da mediana desses dados é igual a
+A) 93.
+B) 94.
+C) 95.
+D) 96.
+E) 97.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q23.
+assunto: Média, moda e mediana | tema_fino: Média, moda e mediana | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Raciocínio Lógico-Matemático e Estatística | gabarito: E | anulada: false
+ENUNCIADO: Uma mostra aleatória simples de 1.600 eleitores mostrou que 800 disseram que, se a eleição fosse naquele momento, votariam no candidato X. Um intervalo de 95% de confiança para p, a verdadeira proporção de leitores que pretendiam, naquele momento, votar em X, é aproximadamente dado por [use P[Z < 1,96] = 0,975]
+A) (0,45; 0,55).
+B) (0,465; 0,535).
+C) (0,468; 0,532).
+D) (0,471; 0,529).
+E) (0,475; 0,525).
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q26.
+assunto: Intervalo de confiança para proporção | tema_fino: Intervalo de confiança para proporção | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: Uma amostra aleatória de tamanho 16 de uma variável populacional normalmente distribuída com parâmetros desconhecidos será obtida para testar as seguintes hipóteses acerca do valor da média populacional: H0: μ ≤ μ0 versus H1: μ > μ0. A estatística de teste usual mais adequada a ser usada tem, quando μ = μ0, distribuição
+A) N(0, 1).
+B) t-student com 15 graus de liberdade.
+C) t-student com 16 graus de liberdade.
+D) qui-quadrado com 16 graus de liberdade.
+E) qui-quadrado com 15 graus de liberdade.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q27.
+assunto: Teste de média: distribuição t de Student | tema_fino: Teste de média: distribuição t de Student | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: Suponha que o número de carros que chega a uma praça de pedágio siga uma distribuição Poisson, com uma média de 2 carros por minuto. A probabilidade de que, num intervalo de 2 minutos, passe no máximo um carro é aproximadamente igual a [use e-4 = 0,0183]
+A) 0,09.
+B) 0,12.
+C) 0,17.
+D) 0,20.
+E) 0,22.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q28.
+assunto: Distribuição de Poisson | tema_fino: Distribuição de Poisson | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: Para se testar a independência entre dois atributos, dados amostrais serão organizados em uma tabela de contingência. O atributo A tem seis classes, o atributo B tem cinco. Se a amostra á suficientemente grande, será usada então uma estatística de teste que tem, sob a hipótese de independência, distribuição
+A) qui-quadrado com 30 graus de liberdade.
+B) qui-quadrado com 20 graus de liberdade.
+C) normal padrão.
+D) F-Snedecor com 5 graus de liberdade no numerador e 6 no denominador.
+E) F-Snedecor com 4 graus de liberdade no numerador e 5 no denominador.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q29.
+assunto: Qui-quadrado de independência: graus de liberdade | tema_fino: Qui-quadrado de independência: graus de liberdade | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: João contraiu um empréstimo de R$10.000,00 a uma taxa de juros de 2% ao mês sobre o saldo devedor. Ele pretende pagar R$5.000,00 ao final do primeiro mês e quitar a dívida ao final do segundo mês. Assim, ele terá de pagar, ao final do segundo mês, a quantia de
+A) R$5.304,00.
+B) R$5.352,00.
+C) R$5.408,00.
+D) R$5.422,00.
+E) R$5.452,00.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q30.
+assunto: Empréstimo com amortização parcial e juros | tema_fino: Empréstimo com amortização parcial e juros | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: Uma caixa na forma de um paralelepípedo tem dimensões de 12,32cm, 8,84cm e 4,16cm e está parcialmente cheia de areia. Quando apoiada sobre uma face de maior área, a areia atinge a altura uniforme de 1,04cm. Se a caixa se apoia sobre uma face de menor área, a altura uniforme atingida pela areia será de
+A) 2,92cm.
+B) 3,08cm.
+C) 3,54cm.
+D) 4,18cm.
+E) 4,36cm.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q12.
+assunto: Volume e altura da areia em paralelepípedo | tema_fino: Volume e altura da areia em paralelepípedo | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Raciocínio Lógico-Matemático e Estatística | gabarito: B | anulada: false
+ENUNCIADO: Um triângulo retângulo tem lados iguais a 15, 20 e 25. A altura relativa à hipotenusa é igual a
+A) 10.
+B) 12.
+C) 15.
+D) 18.
+E) 21.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q13.
+assunto: Altura relativa à hipotenusa | tema_fino: Altura relativa à hipotenusa | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Seja C um conjunto de números inteiros consecutivos. O menor elemento de C é igual a 10 e a soma dos elementos de C vale 420. O número de elementos de C é igual a
+A) 19.
+B) 20.
+C) 21.
+D) 22.
+E) 23.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q14.
+assunto: Soma de inteiros consecutivos | tema_fino: Soma de inteiros consecutivos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Raciocínio Lógico-Matemático e Estatística | gabarito: A | anulada: false
+ENUNCIADO: A parábola é o conjunto dos pontos do plano cartesiano que equidistam de um ponto F (foco) e de uma reta r (diretriz). A equação dos pontos (x,y), cujo foco F é o ponto (0,1) e a diretriz r é a reta y=0, é dada por
+A) 2y = x2 + 1
+B) 3y = 2x 2 + x + 2
+C) 4y = x2 + 4
+D) y = x2 + 2x – 1
+E) y = 2x 2 + 2x – 2
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q15.
+assunto: Equação da parábola por foco e diretriz | tema_fino: Equação da parábola por foco e diretriz | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: O produto de dois números inteiros positivos é 689. Ambos são diferentes de 1. A soma dos dois números vale
+A) 69.
+B) 68.
+C) 67.
+D) 66.
+E) 65.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q17.
+assunto: Fatoração e soma de dois inteiros | tema_fino: Fatoração e soma de dois inteiros | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Jair e Luís disputam uma corrida de alpinismo, cada um escalando uma escada vertical de 1500 degraus. As duas escadas estão postas lado a lado. Em certo momento, um torcedor calcula que Luís está no degrau 968, e que Jair está no degrau 966. Ocorre que esse cálculo é impreciso e a margem de erro é de 4 degraus, para cima ou para baixo. Com essas informações, a probabilidade de que Luís esteja de fato à frente de Jair é estimada em
+A) 35/64.
+B) 43/64.
+C) 47/81.
+D) 53/81.
+E) 36/49.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q18.
+assunto: Probabilidade com margem de erro | tema_fino: Probabilidade com margem de erro | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 

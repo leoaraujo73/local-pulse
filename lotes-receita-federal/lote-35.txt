@@ -1,0 +1,307 @@
+LOTE lote-35 — Receita Federal (FGV) — Auditor-Fiscal — Administração Geral e Pública
+24 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "Auditor-Fiscal"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, A, E, B, A, C, B, E, E, C, A, E, D, E, B, A, B, B, C, A, E, C, D, A
+
+Q1 | Administração Geral e Pública | gabarito: D | anulada: false
+ENUNCIADO: As informações levantadas durante a fase de iniciação de um projeto são condensadas e registradas em um único documento cujo objetivo é formalizar as necessidades do negócio, a compreensão das necessidades dos clientes e o novo produto (seja ele um bem ou um serviço) que será o resultado do projeto. Tal documento pode ser nomeado como
+A) Estrutura Analítica do Projeto.
+B) Termo Analítico do Projeto.
+C) Plano de Iniciação do Projeto.
+D) Termo de Abertura do Projeto.
+E) Plano de Gerenciamento do Projeto.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q46.
+assunto: gestão de projetos - termo de abertura | tema_fino: gestão de projetos - termo de abertura | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Administração Geral e Pública | gabarito: A | anulada: false
+ENUNCIADO: A aplicação do Desdobramento da Função Qualidade (QFD) envolve a construção de uma série de matrizes, sendo a mais utilizada denominada Casa da Qualidade. Com relação ao QFD, avalie as afirmativas a seguir.
+I. Os requisitos dos clientes são as expressões linguísticas da vontade dos clientes convertidas qualitativamente em necessidades reais.
+II. A matriz de correlações é o teto da matriz da qualidade e tem por objetivo cruzar as características de qualidade entre si, permitindo identificar como elas se relacionam.
+III. Na avaliação competitiva do cliente, o objetivo é identificar o desempenho percebido do produto final da empresa, após a inserção dos requisitos dos clientes, na visão do cliente, em comparação com os principais concorrentes.
+Está correto apenas o que se afirma em
+A) I e II.
+B) II e III.
+C) I e III.
+D) I.
+E) II.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q48.
+assunto: QFD e casa da qualidade | tema_fino: QFD e casa da qualidade | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Administração Geral e Pública | gabarito: E | anulada: false
+ENUNCIADO: A análise da matriz de participação de mercado/crescimento do mercado, também conhecida como Matriz BCG, é uma técnica de análise da carteira (portfólio) de negócios para a formulação de estratégias adequadas para melhor administrar suas carteiras de investimentos. Em relação à Matriz BCG, relacione cada um de seus quadrantes às suas características.
+1. Ponto de interrogação
+2. Vaca leiteira
+3. Bicho de estimação
+4. Estrela
+( ) Apresenta um desafio para as organizações, porque ele exige muito dinheiro para permanecer competitivo em mercados em crescimento.
+( ) É um produto que não atingiu uma base segura num mercado em expansão, mas altamente competitivo.
+( ) As estratégias de marketing para esse quadrante procuram defender a parcela de mercado mediante o reforço da lealdade do consumidor.
+( ) As estratégias de marketing para esse quadrante pretendem maximizar qualquer lucro potencial ao minimizar os gastos ou promover um diferencial para construir parcela de mercado.
+Assinale a opção que indica a relação correta, na ordem apresentada.
+A) 4 – 1 – 3 – 2
+B) 1 – 2 – 3 – 4
+C) 1 – 4 – 3 – 2
+D) 4 – 3 – 1 – 2
+E) 4 – 1 – 2 – 3
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q49.
+assunto: matriz BCG - quadrantes | tema_fino: matriz BCG - quadrantes | tipo_distrator: CONCEITO_VIZINHO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Administração Geral e Pública | gabarito: B | anulada: false
+ENUNCIADO: O Balanced Score Card (BSC) é um importante instrumento de gerenciamento que permite a medição e a gestão do desempenho. Com relação às perspectivas do BSC, analise as afirmativas as seguir.
+I. Perspectiva Financeira: representa metas a curto prazo, a fim de gerar retornos acima do capital investido na unidade de negócio.
+II. Perspectiva Clientes: representa metas para operações, logística, marketing e desenvolvimento de produtos e serviços da sociedade empresária.
+III. Perspectiva Processos Internos: desenvolve objetivos e medidas para orientar o aprendizado e o crescimento organizacional; os processos internos são prioritários para criar um clima que dê suporte à mudança, à inovação e ao crescimento organizacional.
+Está correto apenas o que se afirma em
+A) I.
+B) II.
+C) I e II.
+D) II e III.
+E) I e III.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q50.
+assunto: balanced scorecard - perspectivas | tema_fino: balanced scorecard - perspectivas | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Administração Geral e Pública | gabarito: A | anulada: false
+ENUNCIADO: Na reforma do Estado, as mudanças institucionais visavam a desenvolver uma estrutura organizacional moderna, ágil, permeável à participação popular. Uma dessas mudanças tinha um formato e um modo de contratualização específicos e tinha por objetivo a transformação de autarquias e fundações da administração direta e exclusiva do Estado, dotando-as de maior autonomia, modernização estrutural e controle de resultados. Esse processo descreve a constituição de
+A) uma agência executiva.
+B) uma agência reguladora.
+C) um consórcio público.
+D) uma organização da sociedade civil de interesse público.
+E) organizações sociais.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q51.
+assunto: reforma do Estado - agência executiva | tema_fino: reforma do Estado - agência executiva | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Administração Geral e Pública | gabarito: C | anulada: false
+ENUNCIADO: A comunicação na Administração Pública passou por mudanças paradigmáticas, ao se contrastar o modelo burocrático com o pós-burocrático. A respeito do tema, é correto afirmar que a comunicação, na perspectiva pós-burocrática de interação, está relacionada aos fatores apresentados a seguir, à exceção de um. Assinale-o.
+A) Auxílio à decisão e aos controles frente à descentralização e autonomia na gestão pública.
+B) Coordenação democrática, interna e externa dos atores envolvidos, estímulo à interação e à participação e iniciativas formuladas, discutidas e implementadas em rede.
+C) Desenvolvimento de caráter instrumental e formalístico, visando à publicidade dos atos.
+D) Flexibilidade, qualidade e inovação no uso dos meios adequados a cada fluxo comunicacional.
+E) Participação e interação na construção dos meios pelos atores envolvidos.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q52.
+assunto: comunicação pós-burocrática | tema_fino: comunicação pós-burocrática | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Administração Geral e Pública | gabarito: B | anulada: false
+ENUNCIADO: A política de formação de jovens empreendedores de periferias encontrava-se na fase de elaboração de indicadores de avaliação. Um assessor da secretaria sugeriu a construção de dois indicadores a serem mensurados a cada 6 meses após o término do curso: número de negócios próprios criados ainda em funcionamento e nível de renda e melhoria de qualidade de vida. Considerando-se os diferentes objetivos e fases na avaliação, entende-se que os indicadores propostos se relacionam à dimensão de
+A) custo-eficiência.
+B) efetividade transformacional.
+C) eficácia processual.
+D) insumo-produto.
+E) marco zero.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q53.
+assunto: indicadores de avaliação - efetividade | tema_fino: indicadores de avaliação - efetividade | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Administração Geral e Pública | gabarito: E | anulada: false
+ENUNCIADO: O mapa estratégico tem sido amplamente utilizado na gestão para resultados integrada ao planejamento de organizações públicas. A Receita Federal do Brasil desenvolveu um mapa estratégico para o período 2012-2015 no qual indicou como objetivo estratégico “reduzir litígios tributários e aduaneiros”. O objetivo elaborado refere-se, no mapa estratégico, à perspectiva
+A) de aprendizado e de crescimento.
+B) do cliente e da sociedade.
+C) financeira de resultados.
+D) de pessoas e recursos.
+E) dos processos internos.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q54.
+assunto: mapa estratégico - perspectiva do objetivo | tema_fino: mapa estratégico - perspectiva do objetivo | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Administração Geral e Pública | gabarito: E | anulada: false
+ENUNCIADO: No gerenciamento de riscos aduaneiros, um determinado operador econômico autorizado conseguiu descontinuar uma atividade que originou um risco e removeu a fonte dele. Assim, o mapa de risco do operador pode ser atualizado quanto a seus processos de trabalho, relacionados aos critérios de conformidade. No processo de gestão de risco, entende-se que o operador atuou na etapa de
+A) avaliação.
+B) comunicação.
+C) monitoramento.
+D) registro.
+E) tratamento.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q55.
+assunto: gestão de riscos - etapa de tratamento | tema_fino: gestão de riscos - etapa de tratamento | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Administração Geral e Pública | gabarito: C | anulada: false
+ENUNCIADO: Considerando a análise da capacidade de uma sociedade empresária cumprir suas obrigações financeiras de longo prazo, podemos lançar mão de indicadores de solvência de longo prazo. Assinale a opção que lista apenas medidas de análise de solvência de longo prazo das sociedades empresárias.
+A) Índice de Liquidez Imediata e Margem Líquida.
+B) Retorno sobre o Ativo e Giro do Capital Circulante Líquido.
+C) Índice de Endividamento Total e Cobertura de Caixa.
+D) Giro do Estoque e Índice de Liquidez Seca.
+E) Índice de Liquidez Corrente e Índice de Cobertura de Juros.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q39.
+assunto: indicadores de solvência de longo prazo | tema_fino: indicadores de solvência de longo prazo | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Administração Geral e Pública | gabarito: A | anulada: false
+ENUNCIADO: O processo administrativo é dinâmico e sua complexidade decorre da realidade organizacional e da exigência de inter-relações entre as principais funções administrativas. Tendo esta perspectiva, relacione as funções administrativas que formam o processo administrativo às atividades descritas.
+1. Planejamento
+2. Organização
+3. Direção
+4. Controle
+( ) Estabelecer a divisão do trabalho, alocar recursos, definir responsabilidades.
+( ) Motivar, liderar, comunicar e coordenar esforços.
+( ) Definir padrões, monitorar e avaliar desempenho.
+( ) Definir missão, objetivos e programar atividades. Assinale a opção que apresenta a relação correta, na ordem apresentada.
+A) 2 – 3 – 4 – 1.
+B) 3 – 4 – 2 – 1.
+C) 2 – 1 – 3 – 4.
+D) 4 – 3 – 1 – 2.
+E) 1 – 2 – 4 – 3.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q40.
+assunto: funções do processo administrativo | tema_fino: funções do processo administrativo | tipo_distrator: CONCEITO_VIZINHO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Administração Geral e Pública | gabarito: E | anulada: false
+ENUNCIADO: O Balance Scorecard (BSC) transforma a estratégia organizacional em um abrangente conjunto de indicadores que perfazem um sistema para a gestão estratégica. Para tanto, ele considera quatro perspectivas: financeira, dos processos, dos clientes e da aprendizagem e crescimento organizacional. Embora largamente difundida, a implementação do BSC nem sempre se dá como esperado. Entre as situações que estão na raiz de algumas dificuldades na implementação do BSC em algumas organizações, assinale (V) para a afirmativa verdadeira e (F) para a falsa.
+( ) Equilíbrio entre as medidas estratégicas internas e externas permitindo o alinhamento da organização à estratégia.
+( ) Falta de envolvimento da alta administração na implementação do BSC dificultando a mobilização para as mudanças necessárias.
+( ) Concentração da implementação do BSC em poucas pessoas sem torná-lo um processo contínuo e de toda organização. As afirmativas são, respectivamente,
+A) F, F e V.
+B) V, V e F.
+C) V, F e V.
+D) F, F e F.
+E) F, V e V.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q41.
+assunto: Balanced Scorecard: dificuldades | tema_fino: Balanced Scorecard: dificuldades | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Administração Geral e Pública | gabarito: D | anulada: false
+ENUNCIADO: Embora seja alvo de muitas críticas ao longo da evolução das teorias organizacionais, a departamentalização continua sendo um modelo de organização predominante em muitos setores. Há, no entanto, diferentes maneiras de definir a departamentalização e buscar adequá-la ao ambiente em que a organização atua. Considerando os tipos de departamentalização, assinale V para a afirmativa verdadeira e F para a falsa.
+( ) A departamentalização por produtos ou serviços é considerada adequada para promover a cooperação entre departamentos e, assim, facilitar a inovação em ambientes onde a tecnologia muda rapidamente.
+( ) A departamentalização funcional promove a cooperação entre especialistas com competências comuns, o que por sua vez pode dificultar a cooperação interdepartamental e a flexibilidade para responder às mudanças tecnológicas quanto estas são muito frequentes.
+( ) A departamentalização por processos facilita a adaptação à realidade local, incluindo delimitações geográficas, sendo recomendada para níveis estratégicos por sua flexibilidade às mudanças. As afirmativas são, respectivamente,
+A) V, F e V.
+B) F, F e V.
+C) F, V e V.
+D) V, V e F.
+E) V, F e F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q42.
+assunto: tipos de departamentalização | tema_fino: tipos de departamentalização | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Administração Geral e Pública | gabarito: E | anulada: false
+ENUNCIADO: A evolução dos programas de gestão da qualidade beneficiou-se do surgimento e da adoção de múltiplas técnicas ou ferramentais. Associe as técnicas ou ferramentas de qualidade citadas aos objetivos descritos de cada uma delas.
+1. Diagrama de causa e efeito
+2. Fluxograma
+3. Gráfico de Pareto
+4. Diagrama de correlação
+5. Gráfico de controle
+( ) Analisar a variabilidade de um processo considerando padrões mínimos e máximos esperados.
+( ) Mapear processos, identificando eventuais gargalos e o redesenho destes processos.
+( ) Identifica e hierarquiza as causas de determinados problemas que afetam a qualidade de um processo permitindo definir ações para sua minimização ou eliminação.
+( ) Permite priorizar quais os fatores que causam os maiores impactos na gestão da qualidade ao identificar os fatores críticos deste processo.
+( ) Analisar como dois fatores estão relacionados na determinação de um problema. Assinale a opção que apresenta a relação correta, na ordem apresentada.
+A) 1 – 2 – 3 – 5 – 4.
+B) 4 – 1 – 5 – 2 – 3.
+C) 5 – 1 – 4 – 2 – 3.
+D) 2 – 1 – 3 – 4 – 5.
+E) 5 – 2 – 1 – 3 – 4.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q43.
+assunto: ferramentas da qualidade | tema_fino: ferramentas da qualidade | tipo_distrator: CONCEITO_VIZINHO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Administração Geral e Pública | gabarito: B | anulada: false
+ENUNCIADO: Um dos principais desafios para a compreensão e gestão do comportamento organizacional reside no estudo da motivação para o trabalho e o alcance dos objetivos organizacionais. Considerando as contribuições teóricas sobre motivação, assinale (V) para a afirmativa verdadeira e (F) para a falsa.
+( ) Com base na teoria dos quatro impulsos, focada no conteúdo da motivação, podemos afirmar que todos temos impulsos proativos e reativos que definem nossas emoções e impedem que elas sejam racionalmente trabalhadas para a motivação e o foco em objetivos.
+( ) A teoria da equidade está baseada na premissa de que as pessoas comparam a relação entre esforços e recompensas e esperam que haja o mesmo tratamento para todos neste aspecto. De acordo com esta teoria, a percepção da equidade no ambiente de trabalho é um elemento decisivo para a motivação e o comprometimento com os objetivos organizacionais.
+( ) Na teoria da hierarquia de necessidades de Maslow, a principal fonte de motivação é o suprimento da próxima necessidade na hierarquia que, por sua vez, parte das necessidades fisiológicas, de segurança, de pertencimento, de estima e, finalmente, de autorrealização. As afirmativas são, respectivamente,
+A) V, F e V.
+B) F, V e V.
+C) F, V e F.
+D) V, V e V.
+E) F, F e V.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q44.
+assunto: teorias da motivação | tema_fino: teorias da motivação | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Administração Geral e Pública | gabarito: A | anulada: false
+ENUNCIADO: Considerando as técnicas e os métodos de avaliação e gestão de desempenho, a avaliação 360 graus surgiu com o objetivo de levar em conta a avaliação de todos aqueles que têm alguma forma de interação com o avaliado. Sobre a avaliação 360 graus, assinale (V) para a afirmativa verdadeira e (F) para a falsa.
+( ) Reunindo todas as avaliações consideradas, permite elaborar um plano de desenvolvimento individual, baseado nas diferentes perspectivas da avaliação.
+( ) Deve envolver todos os colaboradores internos que interagem com o avaliado, independentemente do nível hierárquico, e evitar que pessoas externas à organização interfiram na avaliação do colaborador.
+( ) Traz um conjunto de informações diversificadas que podem enriquecer a avaliação, mas que também são de complexa sistematização, além de ser dependente de um adequado treinamento dos avaliadores e suscetível a eventuais conluios na avaliação. As afirmativas são, respectivamente,
+A) V, F e V.
+B) F, V e F.
+C) F, F e V.
+D) V, V e F.
+E) V, V e V.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q45.
+assunto: avaliação 360 graus | tema_fino: avaliação 360 graus | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Administração Geral e Pública | gabarito: B | anulada: false
+ENUNCIADO: A avaliação de um projeto leva em conta indicadores de desempenho que podem ser agrupados em cinco níveis de avaliação de sucesso de um projeto, quais sejam: processo, projeto, produto ou serviço, negócio e estratégico. Relacione cada nível de sucesso de um projeto à descrição do escopo da sua avaliação.
+1. Nível de processo
+2. Nível de projeto
+3. Nível de produto ou serviços
+4. Nível de negócio
+5. Nível estratégico
+( ) Avalia a conformidade com as especificações e a satisfação do cliente.
+( ) Analisa o uso adequado das ferramentas de gestão de projetos.
+( ) Avalia o retorno sobre o investimento realizado no projeto.
+( ) Realiza a análise das vantagens competitivas decorrentes do projeto.
+( ) Avalia o atendimento do escopo, tempo e custo previstos. Assinale a opção que apresenta a relação correta, na ordem apresentada.
+A) 5 – 2 – 4 – 1 – 3
+B) 3 – 1 – 4 – 5 – 2
+C) 3 – 1 – 5 – 2 – 4
+D) 4 – 3 – 2 – 5 – 1
+E) 2 – 1 – 3 – 4 – 5
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q46.
+assunto: níveis de avaliação de sucesso de projeto | tema_fino: níveis de avaliação de sucesso de projeto | tipo_distrator: CONCEITO_VIZINHO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Administração Geral e Pública | gabarito: B | anulada: false
+ENUNCIADO: Em termos de descentralização e democratização de políticas públicas, a atuação do Estado-rede combina um conjunto de princípios, entre os quais destaca-se o da subsidiariedade. Assinale a opção que melhor explica esse princípio.
+A) Como medida para combater a corrupção e o nepotismo todas as ações e as decisões devem ser públicas.
+B) O Estado deve ser substituído pela sociedade em tudo que não seja essencial.
+C) A gestão pública deve ser modernizada por meio de investimentos em equipamentos, softwares e em treinamento e capacitação de pessoal.
+D) A implementação “de cima para baixo” é a mais adequada às políticas cooperativas e participativas.
+E) A boa remuneração dos servidores públicos é essencial, pois subsidia a atração dos melhores profissionais do mercado.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q47.
+assunto: subsidiariedade e Estado-rede | tema_fino: subsidiariedade e Estado-rede | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Administração Geral e Pública | gabarito: C | anulada: false
+ENUNCIADO: No desenvolvimento da accountability, segundo diferentes autores, há que se considerar dimensões tecnicistas e não tecnicistas que impactam a forma como vemos a atuação dos conselhos de políticas públicas. Muitos autores defendem a necessidade de uma accountability baseada na dialética e na argumentação crítica, de modo a compreender a ideia de que atribuições do conselho envolvem a contraposição de ideias, indo além das funções de controle. Em tal perspectiva, o pleno accountability depende do desenvolvimento de uma dimensão
+A) burocrática.
+B) tecnocrática.
+C) dialógica.
+D) circular.
+E) educativa.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q48.
+assunto: accountability dialógica | tema_fino: accountability dialógica | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Administração Geral e Pública | gabarito: A | anulada: false
+ENUNCIADO: As críticas ao chamado modelo racional-legal da Administração Pública estão nas bases do que se tem convencionado chamar paradigma pós-burocrático. Diferentes enfoques se desenvolveram apontando os limites da organização burocrática, tendo em vista a evolução da Administração Pública em direção ao atendimento das demandas contemporâneas da sociedade. Nesse contexto, uma importante abordagem é a do chamado “novo serviço público”. Considerando essa perspectiva, analise se as afirmativas a seguir estão coerentes com os princípios do “novo serviço público” e assinale (V) para a afirmativa verdadeira (coerente) e (F) para a falsa (não coerente).
+( ) A busca da eficiência e do desempenho não encerra os objetivos da Administração Pública que, além de eficiente executora, deve ser reconhecida como legítima, como elemento central do processo de governança pública, o que requer uma liderança compartilhada – dentro e fora da organização pública – que aprofunde o caráter democrático da Administração Pública.
+( ) Os mecanismos de mercado são os instrumentos mais adequados para a escolha pública, devendo o empreendedorismo e a adoção de práticas do setor privado estar no cerne da reforma da Administração Pública como forma de arbitrar os interesses individuais e permitir o avanço no combate dos problemas mais imediatos que assolam a população.
+( ) Os administradores públicos devem ter uma nova visão do papel do cidadão, não como mero usuário ou cliente, mas estimulando o engajamento cívico e adotando a colaboração como prática, considerando a prestação de serviços públicos como um processo de coprodução em que a responsabilidade é compartilhada em todas as suas etapas. As afirmativas são, respectivamente,
+A) V, F e V.
+B) F, V e V.
+C) F, F e V.
+D) V, V e F.
+E) V, F e F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q50.
+assunto: novo serviço público | tema_fino: novo serviço público | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Administração Geral e Pública | gabarito: E | anulada: false
+ENUNCIADO: No gerenciamento de riscos de uma autarquia pública, optou-se por um modelo que, sem ser um referencial completo, permitisse estabelecer claramente os papéis e as responsabilidades essenciais de cada gestor dentro da organização, visando, dessa forma, a protegê-la dos riscos, por meio de uma estrutura adequada de governança. Depreende-se do enunciado que a autarquia optou pelo modelo
+A) COSO-ERM de 2004
+B) COSO/GRC de 2017.
+C) EFQM excellence model.
+D) ISO-IEC 31010: 2009.
+E) três linhas de defesa.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q51.
+assunto: três linhas de defesa | tema_fino: três linhas de defesa | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Administração Geral e Pública | gabarito: C | anulada: false
+ENUNCIADO: Diante de acidente aéreo de grande impacto na mídia nacional, um governante percebeu que era chegado o momento de aprovar uma política que fosse mais restritiva em relação às práticas operacionais do setor e que promovesse maior segurança ao tráfego aéreo nacional. Contrariando a maioria das previsões, em um curto espaço de tempo, a ideia foi abraçada pelo governo federal, ganhou espaço na agenda e foi aprovada em poucas semanas. A formulação dessa política ocorreu em função do fenômeno conhecido como
+A) agentes no nível de rua.
+B) avaliação formativa.
+C) janela de oportunidade.
+D) monitoramento a posteriori.
+E) política redistributiva.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q52.
+assunto: janela de oportunidade (agenda) | tema_fino: janela de oportunidade (agenda) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Administração Geral e Pública | gabarito: D | anulada: false
+ENUNCIADO: O processo de compras governamentais tem evoluído com a incorporação de critérios que estimulam, entre outros, o desenvolvimento sustentável, a inovação tecnológica, a demanda de produtos locais e a acessibilidade. O poder de compra do Estado é reconhecido como um importante instrumento de política pública. E no caso da sustentabilidade, a legislação de contratações públicas tem amparado as condições para a sua promoção. A nova lei de licitações, a Lei nº 14.133 de 2021, por exemplo, consagra, em seu artigo 5º, o desenvolvimento nacional sustentável como um de seus princípios e, em seu artigo 11º, como um dos objetivos do processo licitatório. Sobre a sustentabilidade nos procedimentos de compras governamentais, analise os itens a seguir.
+I. A sustentabilidade nas contratações públicas se expressa exclusivamente na publicação dos instrumentos convocatórios.
+II. A busca da sustentabilidade nas compras governamentais deve considerar todo ciclo de vida de um produto na análise do seu custo, podendo também ser indutora de novos mercados para produtos sustentáveis.
+III. A prática de compras governamentais compartilhadas pode estimular ganhos de escala que viabilizem a contratação de produtos sustentáveis, reforçando a importância de que a sustentabilidade das contratações seja perseguida desde o seu planejamento. Está correto o que se afirma em
+A) I, II e III.
+B) I e II, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) II, apenas.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q53.
+assunto: sustentabilidade nas compras governamentais | tema_fino: sustentabilidade nas compras governamentais | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Administração Geral e Pública | gabarito: A | anulada: false
+ENUNCIADO: A diretoria de governança de uma autarquia federal está desenvolvendo um sistema de combate à corrupção e fraude, a partir das boas práticas apresentadas nos guias e referenciais do TCU. A equipe tem priorizado uma sistemática formal de divulgação de relatórios que tratem de casos de fraude e corrupção identificados e que sejam orientados para destinatários apropriados, de modo a preservar a integridade das evidências obtidas, garantir a confidencialidade dos dados e evitar a exposição e fragilização de auditores, investigadores e investigados. Entende-se que a equipe está desenvolvendo a noção de
+A) auditoria e apuração interna.
+B) gestão de canal de denúncia.
+C) controles reativos de detecção.
+D) prevenção de ilícitos éticos.
+E) termo circunstanciado administrativo.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q54.
+assunto: gestão de canal de denúncia | tema_fino: gestão de canal de denúncia | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,94 @@
+LOTE lote-15 — Receita Federal (FGV) — todos — Direito Tributário
+9 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: B, A, C, C, D, D, E, B, A
+
+Q1 | Direito Tributário | gabarito: B | anulada: false
+ENUNCIADO: O Simples Nacional é um regime especial unificado de arrecadação de tributos que atua como grande facilitador do cumprimento das obrigações tributárias por parte das Microempresas (ME) e Empresas de Pequeno Porte (EPP), pois abrange, em uma única cobrança, uma série de tributos devidos pelos sujeitos passivos tributários. A respeito das incidências de ICMS cujo recolhimento está abarcado pelo Simples Nacional, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O ICMS devido por EPP nas operações sujeitas ao regime de substituição tributária com carnes e suas preparações não está abarcado pelo regime do Simples Nacional. ( ) O ICMS devido por ME nas operações sujeitas ao regime de substituição tributária com telhas e caixas d’água está abarcado pelo regime do Simples Nacional. ( ) O ICMS devido por EPP nas operações sujeitas ao regime de substituição tributária com produtos cerâmicos não está abarcado pelo regime do Simples Nacional. As afirmativas são, respectivamente,
+A) V – V – F.
+B) V – F – V.
+C) V – F – F.
+D) F – V – F.
+E) F – F – V.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q56.
+assunto: Simples Nacional e ICMS em substituição tributária | tema_fino: Simples Nacional e ICMS em substituição tributária | tipo_distrator: EXCECAO_REGRA | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: Em 2016, lei do Estado Alfa, com estimativa de impacto orçamentário e financeiro e obediência às normas de responsabilidade fiscal, determinou que a concessionária estadual de gás canalizado não deveria cobrar ICMS na fatura de gás quando este fosse fornecido a entidades beneficentes de assistência social regularmente reconhecidas. Em 2017, contudo, o reconhecimento do benefício foi suspenso em representação de inconstitucionalidade proposta pelo Governador perante o Tribunal de Justiça estadual, sob alegação de que a lei não poderia ser cumprida enquanto não fosse obtida autorização do Conselho Nacional de Política Fazendária (CONFAZ) para tal benefício fiscal. Em 2020, a questão foi levada ao CONFAZ com pedido de reinstituição do benefício, nos termos da LC nº 160/2017. Acerca dessa situação específica e à luz do entendimento do Supremo Tribunal Federal, assinale a afirmativa correta.
+A) A concessão de tal benefício fiscal independe de qualquer autorização por convênio do CONFAZ.
+B) O convênio para reinstituição desse benefício dependeria do voto favorável de, ao menos, 2/3 (dois terços) das unidades federadas ou de, ao menos, 1/3 (um terço) das unidades federadas integrantes de cada uma das 5 regiões do país.
+C) O convênio para reinstituição desse benefício dependeria do voto favorável da unanimidade das unidades federadas.
+D) tal benefício, atendidas as exigências da LC nº 160/2017 e aprovado o convênio no CONFAZ, poderia ser concedido com prazo de fruição máximo até 31 de dezembro do décimo quinto ano posterior à produção de efeitos do respectivo convênio.
+E) O Estado Alfa, uma vez obtida a autorização por convênio do CONFAZ para concessão de tal benefício fiscal, somente poderá revogá-lo por meio de nova autorização do CONFAZ.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q57.
+assunto: Benefício de ICMS, CONFAZ e LC 160/2017 | tema_fino: Benefício de ICMS, CONFAZ e LC 160/2017 | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Tributário | gabarito: C | anulada: false
+ENUNCIADO: João (locador), firmou contrato de locação residencial com Maria (locatária), inserindo no contrato uma cláusula que transferia a responsabilidade tributária do recolhimento do IPTU e da taxa do serviço público de coleta domiciliar de lixo perante o Fisco Municipal para o locatário. Após firmado o contrato, João enviou cópia do contrato para a Secretaria Municipal de Fazenda, para ciência do órgão fazendário. Diante desse cenário, ciente de que o Código Tributário Municipal (CTM) local reproduz as mesmas normas do Código Tributário Nacional acerca da sujeição passiva, assinale a afirmativa correta.
+A) Sendo Maria locatária, é possuidora a qualquer título, razão pela qual pode ser cobrada diretamente pelo Fisco municipal.
+B) Sendo Maria locatária, é possuidora a qualquer título, razão pela qual pode ser cobrada pelo Fisco municipal apenas caso tais tributos não sejam recolhidos pelo locador.
+C) Tal transferência de responsabilidade tributária pelo recolhimento dos tributos prevista nesse contrato não é oponível ao Fisco Municipal.
+D) Maria é também contribuinte de direito, possuindo solidariamente relação jurídico-tributária com o Fisco municipal em razão desta locação.
+E) A transferência de responsabilidade tributária a Maria seria admissível apenas no caso da taxa do serviço público de coleta domiciliar de lixo, mas não do IPTU.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q58.
+assunto: Sujeição passiva: IPTU e taxa em locação | tema_fino: Sujeição passiva: IPTU e taxa em locação | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Tributário | gabarito: C | anulada: false
+ENUNCIADO: A entidade fechada de previdência complementar privada dos empregados de ABC S.A., sociedade empresária sediada em Cuiabá (MT), recebeu da referida sociedade empresária, única contribuinte para composição do fundo de pensão, a doação de um prédio comercial, tendo os valores com aluguéis das salas comerciais revertidos em favor do respectivo fundo de pensão. Acerca desse cenário, à luz do entendimento do Supremo Tribunal Federal, assinale a afirmativa correta.
+A) Sobre tal doação de ABC S.A. para a entidade fechada de previdência complementar privada de seus empregados pode incidir o ITCD.
+B) Incide IPTU sobre tal prédio comercial cujas salas comerciais são alugadas para reversão dos valores dos aluguéis em favor do respectivo fundo de pensão.
+C) Não incide IOF sobre as aplicações financeiras de tal entidade fechada de previdência complementar privada.
+D) Tal entidade fechada de previdência complementar privada é isenta do recolhimento da contribuição para o PIS, por expressa previsão em lei federal ordinária.
+E) Tal entidade fechada de previdência complementar privada é isenta do recolhimento de Imposto sobre a Renda de Pessoa Jurídica.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q59.
+assunto: Entidade fechada de previdência complementar e tributos | tema_fino: Entidade fechada de previdência complementar e tributos | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Tributário | gabarito: D | anulada: false
+ENUNCIADO: A competência tributária do Imposto sobre a Propriedade de Veículos Automotores (IPVA) é deferida pela Constituição Federal de 1988 aos Estados e ao Distrito Federal. Acerca desse tributo e também à luz do entendimento dos Tribunais Superiores, assinale a afirmativa correta.
+A) O IPVA, desde que devidamente previstas as hipóteses de incidência em lei estadual instituidora do tributo, pode incidir sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos.
+B) Os Estados e o Distrito Federal, ao exercerem a competência suplementar para legislar sobre IPVA, necessitam obedecer às regras gerais específicas sobre esse tributo presentes no Código Tributário Nacional.
+C) O IPVA poderá ter alíquotas mínimas fixadas pelo Congresso Nacional.
+D) A notificação do contribuinte para o recolhimento do IPVA perfectibiliza a constituição definitiva do crédito tributário, iniciando-se o prazo prescricional para a execução fiscal no dia seguinte à data estipulada para o vencimento da exação.
+E) A responsabilidade solidária do ex-proprietário, prevista no Código de Trânsito Brasileiro, abrange o IPVA incidente sobre o veículo automotor, no que se refere ao período posterior à sua alienação.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q60.
+assunto: IPVA: incidência, alíquotas e prescrição | tema_fino: IPVA: incidência, alíquotas e prescrição | tipo_distrator: TROCA_NORMATIVA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Tributário | gabarito: D | anulada: false
+ENUNCIADO: João, domiciliado em Cuiabá (MT), faleceu nesta cidade em 10/02/2023, e seus herdeiros, todos maiores e capazes, optaram por realizar de comum acordo o inventário extrajudicial dos bens deixados em herança em Brasília-DF, cidade em que domiciliados quase todos os herdeiros. Constava dos bens deixados pelo autor da herança: 1. Imóvel localizado em Campo Grande (MS). 2. Joias em cofre no imóvel em Campo Grande (MS). 3. Ações com cotação em bolsa de valores nacional. 4. Automóvel registrado junto ao DETRAN-SP, em uso de herdeiro domiciliado no Estado de SP. Os herdeiros dirigiram-se até um tabelionato de Brasília-DF e lá foram informados de que teriam de recolher o Imposto sobre a Transmissão Causa Mortis e Doação de quaisquer bens ou direitos (ITCD) referente à herança. Acerca de tal cenário, assinale a afirmativa correta.
+A) O ITCD referente ao imóvel localizado em Campo Grande (MS) será devido ao Distrito Federal, local em que será lavrada a escritura pública de inventário extrajudicial.
+B) O ITCD referente ao automóvel registrado junto ao DETRAN-SP será devido ao Estado de SP, onde o veículo está em uso e onde está registrado perante o DETRAN.
+C) O ITCD referente às ações com cotação em bolsa de valores nacional será devido ao Estado de MT, local do falecimento do autor da herança.
+D) O ITCD referente às joias em cofre no imóvel em Campo Grande (MS) será devido ao Distrito Federal, local em que será lavrada a escritura pública de inventário extrajudicial.
+E) O ITCD referente ao automóvel registrado junto ao DETRAN-SP será devido ao Estado do MT, local do falecimento do autor da herança.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q61.
+assunto: ITCD: competência conforme bem e domicílio | tema_fino: ITCD: competência conforme bem e domicílio | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Tributário | gabarito: E | anulada: false
+ENUNCIADO: A sociedade empresária XYZ Ltda. é devedora de tributos federais, estaduais e municipais, respondendo a diversas ações de execução fiscal perante a Justiça Federal e a Justiça Estadual para cobrança de tais valores. Contudo, seu patrimônio não bastará para solver todas as dívidas tributárias com todos os entes federados credores tributários. Diante dessa situação e à luz do entendimento do Supremo Tribunal Federal, assinale a afirmativa correta.
+A) Os créditos tributários do Município terão preferência sobre os créditos tributários do Estado e da União.
+B) Os créditos tributários da União terão preferência sobre os créditos tributários do Estado e do Município.
+C) Os créditos tributários do Estado terão preferência sobre os créditos tributários da União e do Município.
+D) Os créditos tributários da União terão preferência sobre os créditos tributários do Estado e do Município até o limite de 50% do valor executado.
+E) Os créditos tributários dos entes federados não ostentam concurso de preferências entre si em sua cobrança judicial.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q62.
+assunto: Preferência entre créditos tributários de entes federados | tema_fino: Preferência entre créditos tributários de entes federados | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Tributário | gabarito: B | anulada: false
+ENUNCIADO: O Estado Alfa instituiu, por lei estadual, uma taxa de controle, acompanhamento e fiscalização das atividades de pesquisa, lavra, exploração e aproveitamento de recursos minerários pertencentes à União no território estadual. A base de cálculo da referida taxa é a tonelada de minério extraído. Acerca desse cenário, à luz do entendimento do Supremo Tribunal Federal, assinale a afirmativa correta.
+A) O legislador estadual criou uma taxa qualificada como taxa de serviço público, devida pela prestação de serviço público específico e divisível de fiscalização da extração mineral, em razão do volume de minério extraído.
+B) É admissível a utilização, a título de elemento para a quantificação tributária dessa taxa, do volume de minério extraído.
+C) Os recursos minerais sendo de propriedade da União, somente esta, por lei federal, pode instituir a referida taxa em razão do exercício do poder de polícia.
+D) Tal taxa viola a competência privativa da União para legislar sobre tributação de atividade extrativa mineral.
+E) A base de cálculo fixada, isto é, a tonelada de minério extraída, configura base de cálculo idêntica àquela de imposto, sendo indevida tal fixação.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q63.
+assunto: Taxa estadual sobre mineração | tema_fino: Taxa estadual sobre mineração | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: Acerca da incidência do ICMS, analise as hipóteses a seguir. I. Locadora de Veículos 100% S.A., sociedade empresária atuante no setor de locação de veículos, adquire diretamente da montadora os veículos para locação, incorporando-os a seu ativo fixo imobilizado. Antes de que esses completem 12 meses de uso, a empresa os aliena em feirões de veículos seminovos. II. Seguradora Carros 100% S.A., sociedade empresária atuante no setor de seguros de automóveis, quando um sinistro ocorre com perda total do automóvel, aliena os salvados de sinistro como sucata ou ferro velho. III. Empresa Brasileira de Correios e Telégrafos – ECT, empresa pública federal, realiza o serviço de transporte de encomendas em regime de livre concorrência com outras transportadoras. À luz do entendimento do Supremo Tribunal Federal, incide o ICMS nas operações previstas em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) I e III, apenas.
+E) II e III, apenas.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q64.
+assunto: Incidência de ICMS em hipóteses do STF | tema_fino: Incidência de ICMS em hipóteses do STF | tipo_distrator: EXCECAO_REGRA | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

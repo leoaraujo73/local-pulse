@@ -1,0 +1,54 @@
+LOTE lote-31 — Receita Federal (FGV) — todos — Raciocínio Lógico-Matemático e Estatística
+5 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, C, D, C, E
+
+Q1 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Marcelo adora quermesses e costuma arriscar uns trocados no jogo de bola ao cesto. Em média, ele acerta uma bola em cada 5 tentativas. Amanhã, Marcelo vai tentar novamente a sorte, pagando 30 reais para ter 3 chances de acertar uma cesta e ganhar como prêmio uma bola de basquete. A probabilidade de que Marcelo saia vencedor situa-se entre
+A) 30% e 35%.
+B) 35% e 40%.
+C) 40% e 45%.
+D) 45% e 50%.
+E) 50% e 55%.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q19.
+assunto: Probabilidade de ao menos um acerto | tema_fino: Probabilidade de ao menos um acerto | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Considere uma esfera representando o globo terrestre, com 3 círculos de latitude constante e 4 grandes círculos de longitude constante ligando os Polos Norte e Sul. Caminhos admissíveis sobre a esfera são aqueles que podem ou não mudar de direção, mas percorrem sempre partes de círculos de mesma longitude, indo na direção norte, ou partes de círculos de latitude constante, sem jamais passar duas vezes pelo mesmo ponto. O número de caminhos admissíveis ligando o Polo Sul ao Polo Norte é igual a
+A) 18000.
+B) 21000.
+C) 27000.
+D) 32000.
+E) 36000.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q20.
+assunto: Combinatória de caminhos em esfera | tema_fino: Combinatória de caminhos em esfera | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Raciocínio Lógico-Matemático e Estatística | gabarito: D | anulada: false
+ENUNCIADO: Um empréstimo será quitado em 12 prestações mensais e consecutivas, vencendo a primeira delas um mês após a data da contratação. Se o sistema de amortização utilizado fosse o SAC, o valor da 7ª prestação corresponderia a 124% do valor amortizado por esse pagamento. Por outro lado, se o sistema utilizado fosse o francês, o valor de cada uma das prestações seria R$ 6.392,13 e a amortização proporcionada pelo pagamento da 1ª prestação seria de R$ 3.992,13. No entanto, as partes envolvidas acordaram que o sistema utilizado para a quitação desse empréstimo será o misto (SAM). Sendo assim, o valor da 1ª prestação será, aproximadamente, de
+A) R$ 6.589,00.
+B) R$ 6.698,00.
+C) R$ 6.769,00.
+D) R$ 6.896,00.
+E) R$ 6.987,00.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q31.
+assunto: Amortização SAC, Price e SAM | tema_fino: Amortização SAC, Price e SAM | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Raciocínio Lógico-Matemático e Estatística | gabarito: C | anulada: false
+ENUNCIADO: Os Certificados de Depósitos Interbancários (CDI) são títulos que regulam empréstimos entre bancos. Seu prazo de vencimento é de 1 dia útil. Em um período de 42 dias, a taxa média do CDI foi de 0,63% a.m. Considerando o mês comercial, se nesse período houve 28 dias úteis, a taxa mensal efetiva dessa operação foi
+A) 1,00015^20 – 1.
+B) 1,00015^28 – 1.
+C) 1,00021^20 – 1.
+D) 1,00021^28 – 1.
+E) 1,00021^42 – 1.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q32.
+assunto: Taxa efetiva de CDI e dias úteis | tema_fino: Taxa efetiva de CDI e dias úteis | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Raciocínio Lógico-Matemático e Estatística | gabarito: E | anulada: false
+ENUNCIADO: Uma variável aleatória X tem média igual a 2,0 e variância igual a 4,0. Se Y = 2X + 5 é uma nova variável aleatória, obtida a partir de X, então a soma dos valores da média e da variância de Y é igual a
+A) 4,0
+B) 8,0
+C) 16,0
+D) 20,0
+E) 25,0
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q34.
+assunto: Média e variância de variável transformada | tema_fino: Média e variância de variável transformada | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 

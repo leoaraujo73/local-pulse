@@ -1,0 +1,104 @@
+LOTE lote-37 — Receita Federal (FGV) — Auditor-Fiscal — Auditoria
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "Auditor-Fiscal"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: B, B, B, A, D, D, E, B, C, E
+
+Q1 | Auditoria | gabarito: B | anulada: false
+ENUNCIADO: No relatório do auditor independente, uma demonstração contábil deve ser mencionada no parágrafo de Outros Assuntos. Assinale a opção que indica, de acordo com as normas de auditoria, a demonstração contábil e o motivo para a apresentação.
+A) Demonstração do Valor Adicionado, por ter obrigatoriedade recente no Brasil.
+B) Demonstração do Valor Adicionado, por não ser obrigatória de acordo com as normas internacionais.
+C) Demonstração do Resultado Abrangente, por ter obrigatoriedade recente no Brasil.
+D) Demonstração do Resultado Abrangente, por poder ser apresentada em conjunto com outras demonstrações contábeis.
+E) Demonstração dos Fluxos de Caixa, por ter substituído a Demonstração de Origens e Aplicações de Recursos.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q43.
+assunto: Relatório do auditor: DVA em Outros Assuntos | tema_fino: Relatório do auditor: DVA em Outros Assuntos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Auditoria | gabarito: B | anulada: false
+ENUNCIADO: De acordo com a Lei Complementar nº 105/2001, que dispõe sobre o sigilo das operações de instituições financeiras, assinale a opção que não é considerada operação financeira.
+A) As operações de arrendamento mercantil.
+B) A aquisição por sociedade aberta de suas próprias ações.
+C) As aquisições e vendas de títulos de renda fixa ou variável.
+D) As transferências de moeda e outros valores para o exterior.
+E) Os descontos de duplicatas, notas promissórias e outros títulos de crédito.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q44.
+assunto: Sigilo bancário: o que não é operação financeira (LC 105/2001) | tema_fino: Sigilo bancário: o que não é operação financeira (LC 105/2001) | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Auditoria | gabarito: B | anulada: false
+ENUNCIADO: O ceticismo profissional exige estar alerta a uma série de elementos que podem afetar o trabalho de auditoria e a opinião emitida pelo auditor. A NBC TA, que dispõe sobre a estrutura conceitual para trabalhos de asseguração, orienta que a manutenção do ceticismo
+A) é justificável apenas em trabalhos de auditoria não recorrentes.
+B) é necessária para reduzir o risco de negligenciar circunstâncias incomuns.
+C) está fora do escopo da avaliação crítica das evidências.
+D) pode receber atenção secundária ao lidar com evidências consideradas íntegras.
+E) tem maior relevância em contextos de asseguração limitada.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q13.
+assunto: Ceticismo profissional em asseguração | tema_fino: Ceticismo profissional em asseguração | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Auditoria | gabarito: A | anulada: false
+ENUNCIADO: Todo trabalho de auditoria deve considerar o planejamento entre suas etapas, mas há situações em que o auditor não pode aplicar os procedimentos de auditoria definidos a um item selecionado. Segundo a NBC TA 530, assinale a opção que indica um exemplo desse tipo de situação.
+A) A documentação relacionada com o item tiver sido perdida.
+B) A opinião a ser emitida for em formato de relatório direto.
+C) O auditor já tiver indicado uma opinião de natureza adversa.
+D) Alteração no nível de asseguração, de razoável para limitada.
+E) Alteração no escopo do trabalho, motivada pela entidade auditada.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q14.
+assunto: NBC TA 530: impossibilidade de aplicar procedimento | tema_fino: NBC TA 530: impossibilidade de aplicar procedimento | tipo_distrator: FORA_DO_COMANDO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Auditoria | gabarito: D | anulada: false
+ENUNCIADO: Durante os trabalhos de auditoria, é comum a constatação de que a entidade auditada tem um sistema de controle interno excelente apresentado em seu manual de procedimentos, mas, na prática, o cenário é o inverso. Nessas situações, o auditor deve alterar as informações sobre o sistema de controle interno indicadas nos manuais para a situação efetiva. A partir de então, o auditor avaliará o sistema que efetivamente é operado pela entidade para controle dos seus ativos e geração de informações contábeis. Em geral, o auditor cumpre esse procedimento
+A) a partir da elaboração de registros consistentes nos papéis de trabalho.
+B) com a emissão de um relatório com opinião não modificada.
+C) com a realização de testes para superavaliação e subavaliação dos elementos patrimoniais.
+D) mediante observação da execução dos trabalhos e inspeção de documentos e registros.
+E) por meio da realização de procedimentos de revisão analítica na etapa do planejamento.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q15.
+assunto: Controle interno: manual versus prática efetiva | tema_fino: Controle interno: manual versus prática efetiva | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Auditoria | gabarito: D | anulada: false
+ENUNCIADO: Durante um trabalho de auditoria das demonstrações contábeis de uma entidade, um auditor identificou um risco de distorção relevante no nível de afirmações e determinou que tal risco é significativo. Nesse caso, o auditor deve
+A) aumentar o volume e a extensão dos testes de controle.
+B) avaliar se o risco identificado é inerente ou residual.
+C) emitir uma opinião modificada exceto pelo risco identificado.
+D) executar procedimentos substantivos que respondam especificamente a esse risco.
+E) redefinir o nível de asseguração para limitada, quando da emissão do relatório.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q16.
+assunto: Risco significativo de distorção relevante | tema_fino: Risco significativo de distorção relevante | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Auditoria | gabarito: E | anulada: false
+ENUNCIADO: Durante a realização de um trabalho de auditoria, a partir do exame de documentos comprobatórios da conta de despesas logísticas (transporte e hospedagem de empregados que trabalham embarcados) apresentadas no livro razão, um auditor constatou que três notas fiscais de serviços prestados foram provisionadas a maior. Neste caso,
+A) a conta de despesa foi superavaliada e a de passivo, subavaliada.
+B) o teste principal indica a existência de passivos ocultos e o secundário, despesas irregulares.
+C) o teste principal indica superavaliação de passivo e o secundário, subavaliação de despesa.
+D) o teste secundário indica subavaliação da conta de fornecedores de serviço.
+E) tanto o teste principal como o secundário indicam superavaliação.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q17.
+assunto: Superavaliação de despesa e passivo provisionado | tema_fino: Superavaliação de despesa e passivo provisionado | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Auditoria | gabarito: B | anulada: false
+ENUNCIADO: Um auditor, em um trabalho de auditoria, ficou responsável pela análise de documentação relativa a contratos de empréstimos contraídos pela entidade auditada durante o exercício. Para essa análise é importante observar aspectos como autenticidade, normalidade, legitimidade da aprovação e regularidade dos registros. Para o caso narrado, assinale a opção que indica o(s) procedimento(s) mais adequado(s).
+A) circularização externa e correção de documentos.
+B) exame de documentos originais e da escrituração.
+C) inquérito e conferência de cálculos.
+D) investigação minuciosa.
+E) observação e exame da escrituração.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q18.
+assunto: Procedimentos sobre contratos de empréstimo | tema_fino: Procedimentos sobre contratos de empréstimo | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Auditoria | gabarito: C | anulada: false
+ENUNCIADO: Na apresentação das demonstrações contábeis, as provisões devem ser reconhecidas quando atenderem à definição de passivo com prazo ou valor incerto. No contexto de um trabalho de auditoria envolvendo provisões, considere os procedimentos listados a seguir. I. Conferência de cálculos e análise da natureza das provisões constituídas no ano. II. Conferência do saldo no fim do período com o livro razão geral da contabilidade para a mesma data. III. Conferência do saldo no início do período com os papéis de trabalho de auditoria do ano anterior. IV. Inspeção de documentação comprobatória das baixas efetuadas durante o exercício. Assinale a opção que indica a sequência lógica desses procedimentos.
+A) I, II, III e IV.
+B) I, IV, III e II.
+C) III, IV, I e II.
+D) III, II, IV e I.
+E) I, III, II e IV.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q19.
+assunto: Provisões: sequência lógica de procedimentos | tema_fino: Provisões: sequência lógica de procedimentos | tipo_distrator: INVERSAO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Auditoria | gabarito: E | anulada: false
+ENUNCIADO: Para a realização de procedimentos incluídos em um trabalho de auditoria no patrimônio líquido, um auditor deve preparar papéis de trabalho com informações das contas do patrimônio líquido. As opções a seguir apresentam informações que devem estar no escopo do trabalho, à exceção de uma. Assinale-a.
+A) Os ajustes de exercícios anteriores.
+B) As constituições e reversões de ajustes de avaliação patrimonial.
+C) Os dividendos propostos.
+D) O lucro ou o prejuízo do exercício.
+E) As reversões de perdas por redução ao valor recuperável.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q20.
+assunto: Papéis de trabalho do patrimônio líquido | tema_fino: Papéis de trabalho do patrimônio líquido | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

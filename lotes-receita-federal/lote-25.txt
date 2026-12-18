@@ -1,0 +1,280 @@
+LOTE lote-25 — Receita Federal (FGV) — todos — Língua Portuguesa
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: A, D, B, D, E, B, A, C, C, B, C, C, C, E, B, D, D, D, D, A, C, A, C, B, A
+
+Q1 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: Observe o seguinte fragmento descritivo: “De onde eu estava não podia ver todo o quintal, mas dava para ver várias árvores: duas goiabeiras, três jabuticabeiras bastante altas, uma pequena palmeira encostada ao muro e um arbusto próximo que, sendo eu um homem da cidade, não era capaz de identificar”. Sobre esse fragmento, é correto afirmar que:
+A) o observador, em sua tarefa descritiva, sofre limitações em função de seu posicionamento e de seu conhecimento;
+B) os objetos descritos seguiram determinada ordem de aparecimento no texto, dos maiores para os menores;
+C) a estratégia textual utilizada contempla a cena de longe para perto e do todo para as partes;
+D) a finalidade da descrição é indicar a riqueza agrícola do local, já que há atenção especial por árvores frutíferas;
+E) o tom utilizado na descrição é depreciativo, em função das árvores focalizadas e de sua pequena dimensão.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q1.
+assunto: Descrição e limitação do observador | tema_fino: Descrição e limitação do observador | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: D | anulada: false
+ENUNCIADO: Leia com atenção o trecho abaixo, fragmento de uma crônica retirada do Jornal do Comércio, de 3 de junho de 2011: “Desde que me distanciei do Brasil, tenho visto a inteligência dos meus compatriotas cair para níveis que às vezes ameaçam raiar o sub-humano”. Sobre os componentes desse pequeno texto, é correto afirmar que:
+A) a frase “Desde que me distanciei do Brasil” equivale à forma nominal “Desde que houve o meu distanciamento do Brasil”;
+B) a forma verbal “tenho visto” marca uma ação passada anterior a outra ação passada;
+C) o pronome possessivo “meus”, em relação a “compatriotas”, tem o valor de propriedade;
+D) o pronome relativo “que” estabelece relação de coesão com o substantivo “níveis”;
+E) no vocábulo “sub-humano”, o prefixo sub- tem valor pejorativo, equivalente a “pior do que”.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q2.
+assunto: Componentes da frase (crônica) | tema_fino: Componentes da frase (crônica) | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: No sentido de reduzir a extensão física da frase, a substituição de uma palavra de longa extensão por outra menor, de mesmo significado, ocorre de forma NÃO adequada em:
+A) A seleção brasileira não se preparou adequadamente para o jogo contra o Senegal e, por isso, perdeu / bem;
+B) O Brasil exportou enorme quantidade de soja, consequentemente, melhorou sua balança de pagamentos / pois;
+C) Em função do Natal, as vitrines das lojas estão repletas de produtos / cheias;
+D) Nas grandes cidades, a falta de solidariedade é visível / apoio;
+E) Há muito individualismo nas grandes metrópoles / centros.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q3.
+assunto: Substituição por sinônimo mais curto | tema_fino: Substituição por sinônimo mais curto | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: D | anulada: false
+ENUNCIADO: Observe a seguinte frase de um jornalista colombiano: "Um a um somos todos mortais. Juntos, somos eternos”. Sobre a estruturação dessa frase, é correto afirmar que:
+A) a locução “um a um” equivale ao advérbio “unicamente”;
+B) o pronome indefinido “todos” é semanticamente indispensável na frase;
+C) entre os dois períodos que compõem a frase, poderia estar adequadamente a conjunção concessiva “embora”;
+D) o adjetivo “mortais” funciona como antônimo de “eternos”;
+E) o emprego da vírgula no segundo período se deve à elipse do pronome indefinido “todos”.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q5.
+assunto: Estrutura da frase: mortais x eternos | tema_fino: Estrutura da frase: mortais x eternos | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: Observe a seguinte frase, de autor anônimo: “A inteligência é o farol que nos guia, mas é a vontade que nos faz caminhar”. Sobre os componentes estruturais dessa frase, é correto afirmar que:
+A) as duas ocorrências do pronome pessoal oblíquo “nos” exercem a mesma função sintática;
+B) os dois segmentos da frase estão ligados pela conjunção adversativa “mas”, que opõe, nos dois segmentos, respectivamente, as formas verbais “nos guia” e “nos faz caminhar”;
+C) ao dizer que a inteligência é o “farol”, o autor utiliza uma metáfora, indicando um valor negativo da inteligência, já que nos encontramos perdidos como as embarcações no meio do oceano;
+D) nos dois segmentos, a expressão “é que” tem valor expletivo, servindo como elemento de realce;
+E) os dois segmentos da frase podem trocar de posição sem modificação do sentido original: “A vontade é que nos faz caminhar, mas a inteligência é o farol que nos guia”.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q7.
+assunto: Componentes estruturais da frase | tema_fino: Componentes estruturais da frase | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: O adjetivo pode ser substituído por algumas outras palavras ou estruturas de valor equivalente. A frase abaixo em que a adjetivação é realizada por meio de um substantivo, é:
+A) Toda sociedade é um organismo podre;
+B) O menino recebeu muitos presentes aniversários;
+C) O que não serve para o enxame não serve para a abelha;
+D) O que é difícil é ser puro como o arroio e grande como o rio;
+E) Ambiente limpo é o que menos se suja.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q8.
+assunto: Adjetivação por substantivo | tema_fino: Adjetivação por substantivo | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: Todas as frases abaixo mostram um advérbio com o sufixo -mente; a frase em que esse advérbio é de uma classificação diferente das demais, é:
+A) A mediocridade não conhece nada melhor do que ela mesma, mas o talento reconhece instantaneamente o gênio;
+B) O conceito de gênio como semelhante à loucura tem sido cuidadosamente alimentado pelo complexo de inferioridade do público;
+C) Quando a cobra está dentro de casa, não é preciso discutir profundamente a questão;
+D) Se você quer pensar independentemente, você deve me imitar;
+E) Temos que sempre pensar originalmente.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q9.
+assunto: Advérbios em -mente: classificação | tema_fino: Advérbios em -mente: classificação | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: Observe a frase de Thomas Edison: “Talento é 1% inspiração e 99% transpiração”. A frase mostra a opinião de que o talento:
+A) aplica-se sobretudo à poesia;
+B) transparece em todas as ações;
+C) depende sobretudo do trabalho;
+D) está inserido na natureza humana;
+E) aparece em todas as nossas ações.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q10.
+assunto: Interpretação: talento e trabalho | tema_fino: Interpretação: talento e trabalho | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: “A beneficência é sempre feliz e oportuna quando a prudência a dirige e recomenda.” Sobre a estruturação dessa frase do Marquês de Maricá, é correto afirmar que:
+A) as duas ocorrências da conjunção E mostram, respectivamente, valor aditivo e adversativo;
+B) os adjetivos “feliz” e “oportuna” têm valor de estado, referindo-se a “beneficência”;
+C) o pronome oblíquo “a”, em “a dirige e recomenda”, funciona como objeto direto desses dois verbos;
+D) o pronome oblíquo “a” em “a dirige” se refere a “prudência”;
+E) o substantivo “beneficência” está grafado erradamente, sendo correta a forma “beneficiência”.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q12.
+assunto: Estrutura da frase (Marquês de Maricá) | tema_fino: Estrutura da frase (Marquês de Maricá) | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: A guerra nunca deve ser vista como uma solução num problema entre dois países, mas como um fracasso de negociações, porque ela traz prejuízos imensos, mesmo para o vencedor. As consequências tocam em muitos e diversos espaços: não somente há mortes de civis e militares, mas também profundas alterações na situação econômica, política e sanitária de um país por décadas. Trata-se de um texto argumentativo contrário a guerras. O principal argumento do autor é:
+A) sua própria experiência em guerras passadas;
+B) a evidência dos prejuízos causados pela guerra;
+C) a situação atual de países já envolvidos em guerras;
+D) a ausência total de fundamentos éticos para o conflito;
+E) a preferência vantajosa por soluções negociadas.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q16.
+assunto: Argumento principal do texto (guerra) | tema_fino: Argumento principal do texto (guerra) | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: Sobre o tema da desigualdade entre homens e mulheres no espaço do trabalho, um argumentador, que defendia a necessidade de igualdade, apresentou o seguinte argumento: As mulheres devem ser pagas com os mesmos salários dos homens, afinal somos todos iguais. O argumento utilizado nesse trecho se apoia:
+A) numa relação lógica de causa e consequência;
+B) no grande número de pessoas que apoiam a mesma ideia;
+C) no valor ético em que se fundamenta;
+D) na autoridade do argumentador no assunto tratado;
+E) em fatos presentes no momento histórico.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q17.
+assunto: Fundamento do argumento (igualdade salarial) | tema_fino: Fundamento do argumento (igualdade salarial) | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: Em todas as alternativas abaixo há duas palavras com o sufixo -eiro. Esse sufixo mostra o mesmo valor semântico nas duas palavras em:
+A) brasileiro – fuzileiro;
+B) engenheiro – caseiro;
+C) saleiro – cinzeiro;
+D) marinheiro – certeiro;
+E) chaveiro – cozinheiro.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q18.
+assunto: Sufixo -eiro: valor semântico | tema_fino: Sufixo -eiro: valor semântico | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: “A Receita Federal, em conjunto com o Ministério Público do Estado de São Paulo e Polícia Rodoviária Federal, deflagrou na manhã desta segunda-feira (7), a Operação Ceres, que visa combater complexa fraude fiscal promovida por organização criminosa atuante no segmento de produção e distribuição de cervejas.
+
+Houve a identificação da ocorrência de diversos crimes que culminaram em sonegação de tributos federais, tais como falsidade documental, falsidade ideológica e uso de interpostas pessoas jurídicas no intuito de ocultar os reais beneficiários das fraudes combatidas.” (https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2022/novembro/operacao-ceres-receita-federal-executa-operacao-de-combate-a-fraudes-fiscais-estruturadas)
+ENUNCIADO: Esse texto pertence ao gênero informativo, caracterizado predominantemente pela objetividade, que é construída pela estruturação geral do texto, com o objetivo de fornecer claramente dados da realidade. Assinale a opção que apresenta uma informação adequadamente retirada do segmento destacado.
+A) “A Receita Federal, em conjunto com o Ministério Público do Estado de São Paulo e Polícia Rodoviária Federal, deflagrou na manhã desta segunda-feira (7), a Operação Ceres...” / a operação Ceres foi iniciada de forma inesperada, com um aparato de segurança bastante forte, em função da gravidade do crime detectado.
+B) “...a Operação Ceres, que visa combater complexa fraude fiscal promovida por organização criminosa atuante no segmento de produção e distribuição de cervejas.” / o nome mitológico Ceres designa uma deusa mitológica relacionada ao trigo e a cereais, tendo sido escolhido aleatoriamente, sem qualquer relação lógica com os fatos informados.
+C) “A Receita Federal, em conjunto com o Ministério Público do Estado de São Paulo e Polícia Rodoviária Federal...” / a operação realizada envolve investigação de atividades criminosas ligadas a espaços diversos.
+D) “...tais como falsidade documental, falsidade ideológica e uso de interpostas pessoas jurídicas no intuito de ocultar os reais beneficiários das fraudes combatidas.” / o segmento já mostra o resultado da operação deflagrada, com a descoberta de vários tipos de fraudes.
+E) “Houve a identificação da ocorrência de diversos crimes que culminaram em sonegação de tributos federais,” / Foram identificados vários e variados crimes, que encobriam o crime mais grave de sonegação de tributos.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q1.
+assunto: interpretação de texto informativo - inferência | tema_fino: interpretação de texto informativo - inferência | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: Os textos argumentativos podem apoiar-se em tipos diferentes de argumentos. Assinale a opção em que o argumento empregado pelo enunciador é apoiado na intimidação do receptor.
+A) Não deixe para amanhã o que pode fazer hoje.
+B) Ganhe muito e gaste menos.
+C) Trabalhe pouco e ganhe muito.
+D) Conserte seu carro em mecânicos competentes, é mais caro, mas é mais seguro.
+E) Alimente-se de forma saudável e você chegará atrasado à outra vida.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q2.
+assunto: tipos de argumento - intimidação | tema_fino: tipos de argumento - intimidação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: A língua escrita, desde que foi criada, tem uma série de distintas funções. Assim, por exemplo, a língua escrita é o veículo de muitas declarações de renda, que são armazenadas em arquivos especializados na Receita Federal. Nesse caso, a função predominante da escrita é
+A) a de transferência: transferir a realização do ato comunicativo para outro lugar ou momento
+B) a de preservação: armazenar informações para possíveis consultas futuras.
+C) a de memorização: preservar dados para consultas no momento de pagamento.
+D) a sócio-político-cultural: relacionar o pagamento de impostos com dados de uma sociedade civilizada.
+E) a histórica: conservar textos de valor documentativo da evolução dos impostos no país.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q3.
+assunto: funções da língua escrita | tema_fino: funções da língua escrita | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Observe o relato de uma testemunha de um processo de auditoria fiscal, num diálogo com um fiscal: “Aí o empresário tentou misturar o documento falsificado com outros negócios que estavam numa gaveta, mas ele deu azar e o documento caiu e como eu tava lá, pude apanhar o papel no chão, que é esse que tá aí.”
+ENUNCIADO: Tendo esse texto como referência, assinale a opção que marca uma característica da língua culta e não da língua popular.
+A) O emprego de vocábulos de conteúdo geral, como, por exemplo, o vocábulo “negócios”.
+B) O emprego de conectores em lugar de outros de significados mais específicos, como, por exemplo, “Aí”, na frase inicial.
+C) A presença de repetições de palavras em busca de precisão, como, por exemplo, a repetição de “documento”.
+D) A utilização de um hiperônimo para evitar-se a repetição de palavras idênticas, como, por exemplo, “papel”.
+E) A utilização de expressões da linguagem popular, como, por exemplo, “deu azar”.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q4.
+assunto: língua culta x língua popular - hiperônimo | tema_fino: língua culta x língua popular - hiperônimo | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: “Renda é o produto ou resultado do trabalho, do capital ou dos dois. De forma simples, um empregado que trabalha um mês recebe um salário que é o resultado da função que ele exerce. É como se ele “vendesse” sua atividade pelo salário. No caso do emprego do capital, o raciocínio é parecido: quando uma pessoa empresta dinheiro, ela não espera somente o pagamento do empréstimo, no mesmo valor. Ela possui a expectativa de receber os juros deste empréstimo, que são a remuneração do capital aplicado. Da mesma forma, o empresário, ao exercer sua atividade empresarial, não “troca” dinheiro. Ele investe seu capital na expectativa de auferir lucro – que é a remuneração da atividade empresarial, superior ao capital investido.”
+ENUNCIADO: A respeito desse segmento, assinale a afirmativa correta.
+A) Trata-se de um texto jornalístico que procura informar aos leitores as últimas novidades na área do imposto de renda.
+B) Identifica-se como um verbete de dicionário, com a preocupação de definir uma série de termos pertinentes ao mesmo campo semântico.
+C) Faz parte de um texto normativo, pois mostra os princípios legais que regem atividades econômicas.
+D) Aproxima-se de um texto didático que tem a preocupação de simplificar conhecimentos técnicos da área econômica.
+E) Mostra-se como um texto argumentativo, defendendo a tese de tornar os conhecimentos econômicos mais populares.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q5.
+assunto: gênero textual didático | tema_fino: gênero textual didático | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Leia o texto a seguir, adaptado de um site informativo: “Impostos são tributos obrigatórios que o cidadão brasileiro (ou de qualquer outro país) paga para contribuir com as despesas administrativas do Estado. Entre essas despesas estão: saúde, educação, segurança, infraestrutura, alimentação e etc. Como o próprio nome já diz, os pagamentos desses tributos são impostos pelo Governo. Quando o pagamento não é feito, ele pode gerar multas ou punições legais mais graves ao cidadão, como prisão ou congelamento de documentação.”
+ENUNCIADO: Todos os segmentos abaixo, retirados do texto acima, mostram problemas gramaticais ou de expressão. Assinale o único segmento integralmente adequado.
+A) Impostos são tributos obrigatórios que o cidadão brasileiro (ou de qualquer outro país) paga...
+B) ...paga para contribuir com as despesas administrativas do Estado.
+C) Entre essas despesas estão: saúde, educação, segurança, infraestrutura, alimentação e etc.
+D) Como o próprio nome já diz, os pagamentos desses tributos são impostos pelo Governo.
+E) Quando o pagamento não é feito, ele pode gerar multas ou punições legais mais graves...
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q6.
+assunto: adequação gramatical e de expressão | tema_fino: adequação gramatical e de expressão | tipo_distrator: OUTRO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Língua Portuguesa | gabarito: D | anulada: false
+TEXTO_BASE: Leia com atenção o pequeno texto abaixo: “Pagamos mais impostos em remédios do que em revistas e filmes pornográficos - Sim, isso mesmo. Enquanto revistas eróticas sofrem uma taxação de 19%, nossos remédios possuem uma carga tributária de incríveis 34%. Além de dar prioridade ao conteúdo adulto, nosso sistema tributário ainda nos trata pior do que animais: segundo o Instituto Brasileiro de Planejamento e Tributação (IBPT), medicamentos veterinários possuem uma carga tributária de 13%, quase um terço dos impostos embutidos em remédios de uso humano.” (Sete fatos impressionantes sobre os impostos no Brasil – Emanuel Steffen)
+ENUNCIADO: Nesse texto, a crítica realizada é a de que os impostos
+A) demonstram a insanidade do sistema tributário, que incentiva o consumo de revistas e filmes pornográficos.
+B) mostram desequilíbrio na tributação, pois provocam aumento de preços em setores menos importantes.
+C) Indicam a absoluta falta de critério na taxação de produtos mais importantes, em detrimento de outros de menor importância social.
+D) comprovam a ilogicidade da cobrança, já que tributam mais os produtos em que deveriam cobrar menos, em comparação com outros.
+E) privilegiam setores de menor interesse social, ao passo que cobram bastante de outros em que há interesse humano.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q7.
+assunto: interpretação - crítica à carga tributária | tema_fino: interpretação - crítica à carga tributária | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Observe o que nos diz o escritor Lima Barreto sobre o nosso país: “Não há dúvida alguma que o Brasil é um país muito rico. Nós que nele vivemos não nos apercebemos bem disso, e até, ao contrário, o supomos muito pobre, pois a toda hora e a todo instante, estamos vendo o governo lamentar-se que não faz isto ou não faz aquilo por falta de verba.
+
+Nas ruas da cidade, nas mais centrais até, andam pequenos vadios, a cursar a perigosa universidade das sarjetas, aos quais o governo não dá destino, ou os mete num asilo, num colégio profissional qualquer, porque não tem verba, não tem dinheiro.
+
+É o Brasil rico…
+
+Surgem epidemias pasmosas, a matar e a enfermar milhares de pessoas, que vêm mostrar a falta de hospitais na cidade, a má localização dos existentes. Pede-se a construção de outros bem situados; e o governo responde que não pode fazer porque não tem verba, não tem dinheiro. E o Brasil é um país rico.”
+ENUNCIADO: Considerando-se o trecho de Lima Barreto como um exemplo de texto argumentativo, assinale a afirmativa correta sobre sua estrutura.
+A) A tese apresentada é a de que o Brasil é um país rico, mas que, por má administração, se mostra como pobre.
+B) Na defesa da tese apresentada o autor apela para informações presentes na imprensa sobre a nossa realidade cotidiana.
+C) Os argumentos utilizados para o convencimento do público-alvo se apoiam em depoimentos sobre as evidências de pobreza no país.
+D) O texto apresenta sua argumentação com base na ironia, pois apesar de pobre, o Brasil se mostra como rico.
+E) O público-alvo a ser convencido é a imensa população brasileira, que vê o país como rico, mas não nota os frutos dessa riqueza na realidade cotidiana.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q8.
+assunto: estrutura do texto argumentativo - tese | tema_fino: estrutura do texto argumentativo - tese | tipo_distrator: INVERSAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: Numa magnífica crônica intitulada Eu sei, mas não devia, a escritora Marina Colasanti diz o seguinte: A gente se acostuma a pagar por tudo o que deseja e o de que necessita. E a lutar para ganhar o dinheiro com que pagar. E a ganhar menos do que precisa. E a fazer fila para pagar. E a pagar mais do que as coisas valem. E a saber que cada vez vai pagar mais. E a procurar mais trabalho, para ganhar mais dinheiro, para ter com que pagar nas filas em que se cobra.
+ENUNCIADO: Uma das características básicas da textualidade é a necessidade de coesão. Assinale a frase que não mostra relação temática com os segmentos anteriores.
+A) E a lutar para ganhar dinheiro com que pagar.
+B) E a ganhar menos do que precisa.
+C) E a fazer fila para pagar.
+D) E a pagar mais do que as coisas valem.
+E) E a procurar mais trabalho para ganhar mais dinheiro.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q9.
+assunto: coesão e relação temática | tema_fino: coesão e relação temática | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: Todas as frases abaixo têm por tema a economia. Assinale a frase que está integralmente estruturada em linguagem lógica.
+A) Nesse mundo nada é inevitável, exceto a morte e os impostos.
+B) Não importa quem governa, o mercado governa.
+C) Acelerar a economia demais leva a uma derrapagem.
+D) Inflação é a arte de falsificar moeda por conta do Estado.
+E) O rico é o espetáculo predileto dos pobres.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q10.
+assunto: linguagem lógica x linguagem figurada | tema_fino: linguagem lógica x linguagem figurada | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Língua Portuguesa | gabarito: C | anulada: false
+TEXTO_BASE: A economia funciona na base dos incentivos ou dos desincentivos. Por isso, por sua impressionante capacidade de mobilização social, a economia se tornou um instrumento de governo. Se o governo precisa estimular algum comportamento, costuma cortar cobranças ou impostos. Se ele precisa frear algum comportamento, costuma aumentar os impostos naquele segmento ou inventar alguma taxa qualquer. Por exemplo no trânsito: Se o governo não quer que ultrapassemos certo limite de velocidade numa estrada, começa a aplicar multas para quem o ultrapassa. Como o dinheiro é a verdadeira linguagem universal, aquela que todos entendem em qualquer lugar do mundo, então de fato os motoristas começam a respeitar o limite de velocidade.
+
+Sob esse ponto de vista, o imposto de renda é uma grande punição. É um desestímulo ao empregado se esforçar para ganhar bem. Se você ganhar acima da alíquota máxima, ganha uma multa de quase 30% de seu salário. Parece ingenuidade minha, mas o absurdo me soa tão grave, que nem sei se não há nessa cobrança absurda de 27,5% sobre o salário de quem ganha acima de determinado valor, algum estímulo subentendido para que o sujeito largue o emprego e parta para o empreendedorismo. De um certo ponto de vista, o imposto de renda seria um estímulo ao empreendedorismo. Afinal, uma Pessoa Jurídica paga proporcionalmente muito menos imposto do que a Pessoa Física. O imposto de renda é das imposições governamentais mais truculentas e insanamente aceitas pela população que eu já ouvi falar. O imposto de renda é uma multa que se aplica a quem ganha bem.
+
+O imposto de renda e a economia do desincentivo (Ronaud.com)
+ENUNCIADO: O texto acima se insere entre os textos argumentativos. Uma das marcas desses textos é a necessidade de coerência lógica. Assinale a opção em que a frase dada mostra incoerência.
+A) A economia funciona na base dos incentivos ou dos desincentivos. Por isso, por sua impressionante capacidade de mobilização social, a economia se tornou um instrumento de governo.
+B) Se o governo precisa estimular algum comportamento, costuma cortar cobranças ou impostos.
+C) Sob esse ponto de vista, o imposto de renda é uma grande punição. É um desestímulo ao empregado se esforçar para ganhar bem.
+D) Se o governo não quer que ultrapassemos certo limite de velocidade numa estrada, começa a aplicar multas para quem o ultrapassa.
+E) Se ele precisa frear algum comportamento, costuma aumentar os impostos naquele segmento ou inventar alguma taxa qualquer.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q11.
+assunto: coerência lógica do texto argumentativo | tema_fino: coerência lógica do texto argumentativo | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Língua Portuguesa | gabarito: B | anulada: false
+TEXTO_BASE: A economia funciona na base dos incentivos ou dos desincentivos. Por isso, por sua impressionante capacidade de mobilização social, a economia se tornou um instrumento de governo. Se o governo precisa estimular algum comportamento, costuma cortar cobranças ou impostos. Se ele precisa frear algum comportamento, costuma aumentar os impostos naquele segmento ou inventar alguma taxa qualquer. Por exemplo no trânsito: Se o governo não quer que ultrapassemos certo limite de velocidade numa estrada, começa a aplicar multas para quem o ultrapassa. Como o dinheiro é a verdadeira linguagem universal, aquela que todos entendem em qualquer lugar do mundo, então de fato os motoristas começam a respeitar o limite de velocidade.
+
+Sob esse ponto de vista, o imposto de renda é uma grande punição. É um desestímulo ao empregado se esforçar para ganhar bem. Se você ganhar acima da alíquota máxima, ganha uma multa de quase 30% de seu salário. Parece ingenuidade minha, mas o absurdo me soa tão grave, que nem sei se não há nessa cobrança absurda de 27,5% sobre o salário de quem ganha acima de determinado valor, algum estímulo subentendido para que o sujeito largue o emprego e parta para o empreendedorismo. De um certo ponto de vista, o imposto de renda seria um estímulo ao empreendedorismo. Afinal, uma Pessoa Jurídica paga proporcionalmente muito menos imposto do que a Pessoa Física. O imposto de renda é das imposições governamentais mais truculentas e insanamente aceitas pela população que eu já ouvi falar. O imposto de renda é uma multa que se aplica a quem ganha bem.
+
+O imposto de renda e a economia do desincentivo (Ronaud.com)
+ENUNCIADO: Observe o seguinte fragmento: “Por exemplo no trânsito: Se o governo não quer que ultrapassemos certo limite de velocidade numa estrada, começa a aplicar multas para quem o ultrapassa. Como o dinheiro é a verdadeira linguagem universal, aquela que todos entendem em qualquer lugar do mundo, então de fato os motoristas começam a respeitar o limite de velocidade.” Acerca desse segmento textual, assinale a afirmativa correta.
+A) O exemplo dado corresponde literalmente a um argumento em defesa da tese apresentada no texto.
+B) Ao contrário do argumento, que mostra uma ideia geral, o exemplo expõe sempre um caso particular.
+C) Nesse caso, o exemplo dado mostra a impertinência do argumento do texto, servindo de contra-argumento.
+D) O exemplo citado tem uma função explicativa de como funcionam legalmente os incentivos citados no texto.
+E) O exemplo referido tem uma função metalinguística de explicar segmentos textuais anteriores de difícil entendimento.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q12.
+assunto: função do exemplo na argumentação | tema_fino: função do exemplo na argumentação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Língua Portuguesa | gabarito: A | anulada: false
+TEXTO_BASE: Num artigo interessante sobre os impostos no Brasil, intitulado Sete fatos impressionantes sobre os impostos no Brasil, o autor, Emanuel Steffen, cita como um desses fatos: “Não bastasse a complexidade existente, todos os dias são criadas mais 46 leis tributárias - Desde a promulgação da Constituição de 1988, o Brasil criou 320.343 leis tributárias. Sim: trezentos e vinte mil, trezentos e quarenta e três leis tributárias. Levando-se em conta o número de dias úteis no período, foram criadas 46 novas leis todos os dias, segundo um levantamento do IBPT. Se continuarmos nesse ritmo, nossa complexidade tributária só tende a piorar e complicar ainda mais os negócios do país, que já precisam seguir 40.865 artigos legais para poderem funcionar.”
+ENUNCIADO: O fato citado é considerado “impressionante” pelo autor do texto em função
+A) da alta complexidade do sistema tributário, acrescido do grande número de novas leis, criadas diariamente.
+B) do grande número de novas leis diariamente publicadas, o que torna o trabalho dos administradores impossível de ser realizado.
+C) da complicação legal trazida pelas novas leis, que contrariam leis já previamente existentes, fazendo com que o funcionamento de negócios se complique demasiadamente.
+D) do enorme espaço de tempo dispendido no aprendizado das novas leis, que são rapidamente substituídas por outras.
+E) da impossibilidade da criação de novos negócios já que é inexequível a obediência a mais de 40.865 artigos legais.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, manhã Q13.
+assunto: interpretação - complexidade tributária | tema_fino: interpretação - complexidade tributária | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 

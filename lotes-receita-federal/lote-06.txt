@@ -1,0 +1,204 @@
+LOTE lote-06 — Receita Federal (FGV) — todos — Direito Administrativo
+20 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: C, A, E, D, D, A, E, D, E, A, A, B, E, B, C, B, A, A, D, E
+
+Q1 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: O Estado Beta, em caso de comprovado iminente perigo público, consistente em alagamento decorrente de fortes e extraordinárias chuvas, por meio de sua autoridade competente, pretende fazer uso da requisição administrativa de bem imóvel da União, assegurando-lhe indenização ulterior, se houver dano. Com base no texto constitucional e na jurisprudência do Supremo Tribunal Federal, a pretensão do Estado Beta é
+A) viável, diante da narrada situação de emergência pública, mas a indenização deve ser prévia, mediante acordo com a União ou depósito judicial.
+B) viável, diante da narrada situação de emergência pública, desde que haja prévia decisão judicial e depósito em juízo do valor inicialmente estimado para indenização, diante da determinação constitucional de reserva de jurisdição.
+C) inviável, pois ofende o princípio federativo a requisição de bens de um ente federativo por outro, o que somente se admitiria à União, de forma excepcional, durante a vigência das medidas excepcionais de estado de defesa e estado de sítio.
+D) viável, diante da narrada situação de emergência pública, mas a indenização ulterior deve ocorrer independentemente de haver dano ao imóvel e deve ser calculada com base no tempo de utilização do bem da União.
+E) inviável, pois, no tocante aos entes federativos, suas relações se caracterizam pela cooperação e pela horizontalidade, não se admitindo a ente federativo requisitar bem pertencente a outro, sob pena de ferimento da autonomia desse ente e, consequentemente, ofensa ao pacto federativo, mas é possível no caso a requisição administração de serviço público, desde que demonstrada situação de perigo público iminente.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q4.
+assunto: requisição administrativa entre entes federativos | tema_fino: requisição administrativa entre entes federativos | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: A nova lei de licitações estabelece que licitação internacional é aquela processada em território nacional, na qual é admitida a participação de licitantes estrangeiros, ou licitação na qual o objeto contratual pode ou deve ser executado no todo ou em parte em território estrangeiro. Como se sabe, nas licitações de âmbito internacional, o edital deverá ajustar-se às diretrizes da política monetária e do comércio exterior e atender às exigências dos órgãos competentes. Neste contexto, em matéria de licitações internacionais, de acordo com a Lei nº 14.133/2021, é correto afirmar que
+A) os gravames incidentes sobre os preços constarão do edital e serão definidos a partir de estimativas ou médias dos tributos.
+B) o edital não admitirá qualquer previsão de margem de preferência para bens produzidos no País e serviços nacionais que atendam às normas técnicas brasileiras.
+C) o pagamento feito ao licitante brasileiro contratado em virtude de licitação internacional será efetuado em dólar.
+D) o edital poderá prever condições de habilitação, classificação e julgamento que constituam barreiras de acesso ao licitante estrangeiro.
+E) quando for permitido ao licitante estrangeiro cotar preço em moeda estrangeira, o licitante brasileiro não poderá fazê-lo, pois os valores, os preços e os custos utilizados terão como expressão monetária a moeda corrente nacional.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q5.
+assunto: licitação internacional (Lei 14.133/2021) | tema_fino: licitação internacional (Lei 14.133/2021) | tipo_distrator: INVERSAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: A concessionária Gama, após sagrar-se vencedora em licitação, assinou contrato de concessão para prestação do serviço público de manutenção, recuperação e melhoria de determinada rodovia do poder concedente Delta. A autarquia municipal Ômega, que presta os serviços de abastecimento de água potável e esgotamento sanitário, necessita realizar obra para implantação de rede coletora de esgoto, que passaria pela faixa de domínio na citada rodovia, de maneira a levar saneamento básico à área onde se situa importante Universidade pública do ente Delta. No entanto, a concessionária Gama está exigindo que a autarquia Ômega pague certo valor a título de preço público, pela ocupação temporária das faixas laterais da rodovia. No caso em tela, em matéria de serviços públicos e bens públicos, consoante jurisprudência do Superior Tribunal de Justiça, a cobrança promovida pela concessionária de rodovia, em face de autarquia prestadora de serviços de saneamento básico, pelo uso da faixa de domínio da via pública concedida é
+A) devida, porque, no atendimento às peculiaridades do serviço público, pode a concessionária Gama incluir outras fontes provenientes de receitas alternativas, complementares, acessórias ou de projetos associados, com ou sem exclusividade, com vistas a favorecer a modicidade das tarifas.
+B) devida, porque, no atendimento às peculiaridades do serviço público, pode a concessionária Gama exigir a cobrança de receitas alternativas, complementares, acessórias ou de projetos associados, com ou sem exclusividade, com vistas a manter o equilíbrio econômico e financeiro do contrato de concessão.
+C) devida, porque, para assegurar a prestação do serviço público adequado, pode a concessionária Gama exigir dos usuários, incluindo outros concessionários, a cobrança de remuneração módica da faixa de domínio da rodovia a ser ocupada, observados os princípios da proporcionalidade e da eficiência.
+D) indevida, pois, apesar de o bem cedido à concessionária Gama ser classificado como bem público de uso especial, a rodovia permanece afetada à destinação pública, razão pela qual se afigura ilegítimo exigir remuneração da autarquia Ômega pela sua utilização, devendo o valor ser repassado de forma difusa a todos os usuários do serviço, observado o equilíbrio econômico e financeiro do contrato.
+E) indevida, pois, embora cedido à concessionária Gama, o bem público de uso comum do povo não se desnatura, permanecendo afetado à destinação pública, motivo pelo qual se afigura ilegítimo exigir remuneração pela sua utilização, quando voltada a viabilizar a execução de serviço público de saneamento básico prestado pela autarquia Ômega.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q6.
+assunto: cobrança por uso de faixa de domínio | tema_fino: cobrança por uso de faixa de domínio | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: O Código de Trânsito Brasileiro (CTB) prevê que, para a expedição do novo Certificado de Registro de Veículo, serão exigidos alguns documentos, como o comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas. De acordo com a doutrina de Direito Administrativo, em especial em matéria de ato administrativo e poderes administrativos, bem como com base no entendimento do Supremo Tribunal Federal, a norma do CTB acima reproduzida é
+A) inconstitucional, por violação ao princípio da intranscendência subjetiva das sanções, razão pela qual é imprescindível prévio processo administrativo para oportunizar ao administrado o direito de impugnar a autoria da multa de trânsito, com vistas ao regular exercício do poder disciplinar.
+B) inconstitucional, por violação ao atributo do ato administrativo da autoexecutoriedade, pois o Estado não pode adotar sanções políticas, que se caracterizam pela utilização de meios de coerção indireta.
+C) inconstitucional, por violação ao atributo do ato administrativo da exigibilidade, pois o Estado não pode adotar sanções administrativas, que se caracterizam pela utilização de meios de coerção direta que impeçam ou dificultem o direito de propriedade.
+D) constitucional, pois não constitui coação política com o propósito de arrecadar o que é devido, mas trata de exigência relacionada com a fiscalização da circulação dos veículos automotores, matéria afeta ao poder de polícia.
+E) constitucional, pois, apesar de constituir coação política com o propósito de arrecadar o que é devido, trata de exigência relacionada com a fiscalização da circulação dos veículos automotores, matéria afeta ao poder disciplinar.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q7.
+assunto: CRV e quitação de multas (CTB) | tema_fino: CRV e quitação de multas (CTB) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: Em tema de alocação de riscos em contratos administrativos, a nova Lei de Licitações e Contratos estabelece que o contrato poderá identificar os riscos contratuais previstos e presumíveis e prever matriz de alocação de riscos, alocando-os entre contratante e contratado, mediante indicação daqueles a serem assumidos pelo setor público ou pelo setor privado ou daqueles a serem compartilhados. Nesse contexto, de acordo com a Lei nº 14.133/2021, sempre que atendidas as condições do contrato e da matriz de alocação de riscos, será considerado mantido o equilíbrio econômico-financeiro,
+A) desde que observada a vedação de que os riscos que tenham cobertura oferecida por seguradoras sejam transferidos ao contratado.
+B) observando-se, na alocação de riscos, a necessária obrigação legal de adoção de métodos e padrões usualmente utilizados por entidades públicas e, ao tratar de riscos relacionados à arrecadação tributária, a prévia manifestação da Receita Federal.
+C) uma vez que a alocação de riscos deve considerar, em compatibilidade com as obrigações e os encargos atribuídos às partes no contrato, a natureza do risco, mas não o beneficiário das prestações a que se vincula e a capacidade de cada setor para melhor gerenciá-lo, para se evitar vantagem excessiva a uma dessas partes do contrato.
+D) renunciando as partes aos pedidos de restabelecimento do equilíbrio relacionados aos riscos assumidos, exceto no que se refere às alterações unilaterais determinadas pela Administração, nas hipóteses indicadas na lei, e ao aumento ou à redução, por legislação superveniente, dos tributos diretamente pagos pelo contratado em decorrência do contrato.
+E) quando, na alocação de riscos, for observada a obrigatoriedade legal de adoção de métodos e padrões usualmente utilizados por entidades públicas, mas não por privadas, e os ministérios e secretarias supervisores dos órgãos e das entidades da Administração Pública definirem os parâmetros e o detalhamento dos procedimentos necessários a sua identificação, alocação e quantificação financeira, mediante autorização do Tribunal de Contas.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q8.
+assunto: matriz de alocação de riscos (Lei 14.133/2021) | tema_fino: matriz de alocação de riscos (Lei 14.133/2021) | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: João, Secretário de Fazenda do Estado Alfa, por estar sobrecarregado de trabalho, deseja delegar sua competência para José, Auditor Fiscal de Tributos Estaduais, para praticar determinado ato administrativo de competência privativa de João, que não consiste em edição de ato normativo ou decisão de recurso hierárquico. Sabe-se que a legislação do Estado Alfa, em matéria de delegação de competência, possui o mesmo teor da legislação federal sobre processo administrativo. Nesse contexto, a delegação pretendida por João é
+A) lícita, diante da inexistência de vedação legal de delegação de competência para prática de ato administrativo de competência privativa do agente.
+B) ilícita, haja vista que apenas atos administrativos enunciativos podem ser objeto de delegação, desde que atendido o interesse público.
+C) ilícita, porque a legislação de regência veda expressamente a delegação de competência para prática de ato administrativo de competência privativa do agente.
+D) ilícita, pois a legislação de regência veda expressamente a delegação de competência para prática de todos os atos administrativos, em razão da hierarquia vertical da administração pública.
+E) lícita, eis que, apesar da vedação legal de delegação de competência para prática de ato administrativo de competência privativa do agente, João pode justificar o ato para atendimento ao interesse público.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q41.
+assunto: Delegação de competência privativa (Lei 9.784/1999) | tema_fino: Delegação de competência privativa (Lei 9.784/1999) | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: De acordo com a jurisprudência do Supremo Tribunal Federal com repercussão geral, em matéria de controle da Administração Pública, a inscrição de entes federados em cadastro de inadimplentes (ou outro que dê causa à negativa de realização de convênios, acordos, ajustes ou outros instrumentos congêneres que impliquem transferência voluntária de recursos), pressupõe o respeito aos princípios do contraditório, da ampla defesa e do devido processo legal, somente reconhecido em algumas hipóteses, como após
+A) o julgamento de tomada de contas especial necessariamente perante o Poder Judiciário, nos casos de descumprimento parcial ou total de convênio, prestação de contas rejeitada, ou existência de débito decorrente de ressarcimento de recursos de natureza contratual (inclusive os de conta não prestada).
+B) o trânsito em julgado de processo judicial de ação de improbidade administrativa, no bojo da qual tenha sido condenado o gestor público ordenador de despesas do ente federativo por conceder benefício administrativo ou fiscal sem a observância das formalidades legais ou regulamentares aplicáveis à espécie.
+C) o trânsito em julgado de processo judicial de ação civil pública pela prática de atos lesivos à administração pública, com base na Lei Anticorrupção, no bojo da qual tenha sido condenado o gestor público ordenador de despesas do ente federativo por realizar operação financeira sem observância das normas legais e regulamentares ou aceitar garantia insuficiente ou inidônea.
+D) o trânsito em julgado administrativo, perante o Tribunal de Contas competente, de processo que tenha reconhecido a existência de impropriedades em tomada de contas, desde que o atual gestor tenha sido pessoalmente notificado para sanar as ilegalidades e não tenha cumprido a decisão, no prazo de 30 (trinta) dias.
+E) a devida notificação do ente faltoso e o decurso do prazo nela previsto (conforme constante em lei, regras infralegais ou em contrato), independentemente de tomada de contas especial, nos casos de não prestação de contas, não fornecimento de informações, débito decorrente de conta não prestada, ou quaisquer outras hipóteses em que incabível a tomada de contas especial.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q42.
+assunto: Cadastro de inadimplentes de ente federado (STF, repercussão geral) | tema_fino: Cadastro de inadimplentes de ente federado (STF, repercussão geral) | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: A Assembleia Legislativa do Estado Alfa descumpriu os limites de gastos com seu pessoal. Diante disso, a União proibiu o Estado Alfa de realizar operações de crédito e de receber transferências de recursos federais, com base na Lei de Responsabilidade Fiscal. De acordo com a jurisprudência do Supremo Tribunal Federal sobre a matéria, a União agiu
+A) corretamente, pois o ente federativo Estado Alfa (representado pelo Poder Executivo) é a pessoa jurídica de direito público interno a que pertence o Poder Legislativo estadual.
+B) corretamente, pois o Governo do Estado (Poder Executivo), no regular exercício do controle externo, deveria ter sustado os efeitos dos atos do Legislativo que afrontaram a Lei de Responsabilidade Fiscal.
+C) corretamente, com base nos princípios da transcendência subjetiva das sanções e da unidade institucional, pois o Governador do Estado Alfa (na qualidade de chefe do Poder Executivo) representa o Estado em nível nacional.
+D) incorretamente, por violação ao princípio da intranscendência subjetiva das sanções, na medida em que o Governo do Estado (Poder Executivo) não tem competência para intervir na esfera orgânica do Legislativo, que dispõe de plena autonomia institucional outorgada pela Constituição.
+E) incorretamente, por violação ao princípio da continuidade dos serviços públicos, para cuja manutenção é imprescindível a realização de operações de crédito e o recebimento de transferências de recursos federais, sob pena de colapsar as contas públicas estaduais.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q43.
+assunto: Intranscendência subjetiva das sanções e LRF | tema_fino: Intranscendência subjetiva das sanções e LRF | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: De acordo com o texto da nova Lei de Licitações (Lei nº 14.133/2021), é dispensável a licitação para
+A) objetos que devam ou possam ser contratados por meio de credenciamento.
+B) aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.
+C) aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos.
+D) contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.
+E) contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q44.
+assunto: Licitação dispensável x inexigível (Lei 14.133/2021) | tema_fino: Licitação dispensável x inexigível (Lei 14.133/2021) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: João, Auditor Fiscal de Tributos Estaduais do Estado do Amazonas, casado com Maria, assistente administrativo da Fazenda Estadual do mesmo ente federativo, faleceu em março de 2022 e Maria, que ainda está em atividade, pretende obter sua pensão. Em tema de regime jurídico dos servidores públicos civis do Estado do Amazonas, de acordo com o entendimento do Supremo Tribunal Federal sobre a matéria, o teto constitucional remuneratório do funcionalismo público previsto no Art. 37, inciso XI, da Constituição Federal de 1988, incide
+A) sobre o somatório da remuneração de Maria com a pensão de seu falecido marido João.
+B) isoladamente sobre a remuneração de Maria e a pensão de seu falecido marido João.
+C) isoladamente sobre a remuneração de Maria e a pensão de seu falecido marido João, mas que Maria deve escolher apenas uma das fontes de renda.
+D) sobre o somatório da remuneração de Maria com a pensão de seu falecido marido João, apenas quando Maria se aposentar.
+E) isoladamente sobre a remuneração de Maria e a pensão de seu falecido marido João, enquanto Maria estiver na ativa, e após sua aposentadoria não poderá acumular os proventos.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q45.
+assunto: Teto remuneratório: remuneração e pensão acumuladas | tema_fino: Teto remuneratório: remuneração e pensão acumuladas | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: O Estado X, após regular licitação, celebrou com a concessionária Beta contrato de concessão para prestação do serviço público de transporte intermunicipal de passageiros. Durante a execução contratual, o poder concedente verificou uma série de irregularidades graves que estavam comprometendo a adequada prestação do serviço. Assim, o Estado X decretou ontem a intervenção no contrato de concessão, com o fim de assegurar a adequação na prestação do serviço, bem como o fiel cumprimento das normas contratuais, regulamentares e legais pertinentes. Inconformada, a concessionária Beta impetrou mandado de segurança, hoje, pleiteando a nulidade da intervenção, diante da inexistência de contraditório e a ampla defesa, mediante a instauração de processo administrativo prévio à intervenção. No caso em tela, de acordo com o texto da Lei nº 8.987/95 e a jurisprudência do Superior Tribunal de Justiça,
+A) não há ilegalidade, pois, declarada a intervenção, o poder concedente deverá, no prazo de trinta dias, instaurar procedimento administrativo para comprovar as causas determinantes da medida e apurar responsabilidades, assegurado o direito de ampla defesa.
+B) não há ilegalidade, pois não há necessidade de processo administrativo antes ou depois de declarada a intervenção, haja vista que a concessionária, se assim desejar, poderá ajuizar ação ordinária, na qual, mediante ampla produção probatória, poderá questionar a intervenção judicialmente.
+C) há ilegalidade, porque a Constituição da República de 1988 e a lei que dispõe sobre o regime de concessão da prestação de serviços públicos exigem instauração de processo administrativo, assegurados o contraditório e a ampla defesa, antes do decreto da intervenção.
+D) há ilegalidade, pois a lei que dispõe sobre o regime de concessão da prestação de serviços públicos exige instauração de processo administrativo, assegurados o contraditório e a ampla defesa, antes do decreto da intervenção, que é uma modalidade de encampação.
+E) há ilegalidade, pois a lei que dispõe sobre o regime de concessão da prestação de serviços públicos exige instauração de processo administrativo, assegurados o contraditório e a ampla defesa, antes da declaração de caducidade, não havendo previsão legal para intervenção em contratos de concessão.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q46.
+assunto: Intervenção em concessão (Lei 8.987/1995) | tema_fino: Intervenção em concessão (Lei 8.987/1995) | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: Ressalvada a ordem de polícia, em relação à possibilidade de delegação do poder de polícia, por meio de lei, as pessoas jurídicas de direito privado integrantes da Administração Pública indireta de capital social majoritariamente público, que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial, o Supremo Tribunal Federal entende que é
+A) inconstitucional, porque não integram a Administração Direta.
+B) constitucional, inclusive no que tange à fase do ciclo de polícia de sanção de polícia.
+C) inconstitucional, porque não ostentam personalidade jurídica de direito público.
+D) constitucional, apenas no que tange à fase do ciclo de consentimento e fiscalização de polícia.
+E) constitucional, apenas no que tange à fase do ciclo de polícia do consentimento de polícia, razão pela qual não podem aplicar multas.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q48.
+assunto: Delegação do poder de polícia a estatal (STF) | tema_fino: Delegação do poder de polícia a estatal (STF) | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: Em matéria de licitações, observe que, na execução indireta de obras e serviços, são admitidos alguns regimes, como: I. empreitada por preço unitário; II. empreitada por preço global; III. empreitada integral. De acordo com a nova Lei de Licitações (Lei nº 14.133/2021), assinale a opção que indica o(s) regime(s) compatível(is) com a execução indireta de obras e serviços de engenharia.
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q49.
+assunto: Regimes de execução indireta de obras e serviços de engenharia | tema_fino: Regimes de execução indireta de obras e serviços de engenharia | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: Fernando, profissional da imprensa, foi ferido por agentes policiais durante cobertura jornalística, em manifestação em que houve tumulto e conflitos entre policiais e manifestantes. Os policiais que atuaram no evento portavam câmeras que filmaram o tumulto, restando comprovado que Fernando descumpriu ostensiva e clara advertência sobre acesso a áreas delimitadas, em que havia grave risco à sua integridade física. No caso em tela, de acordo com a jurisprudência do Supremo Tribunal Federal, aplica-se a responsabilidade civil
+A) subjetiva do Estado, mas incide a excludente da responsabilidade da culpa exclusiva da vítima.
+B) objetiva do Estado, mas incide a excludente da responsabilidade da culpa exclusiva da vítima.
+C) objetiva do Estado, e não incide a excludente da responsabilidade do caso fortuito, em razão da imprevisibilidade dos danos sofridos por Fernando.
+D) objetiva do Estado, e não incide a excludente da responsabilidade da culpa exclusiva da vítima, em razão da relevante função desempenhada pelo profissional de imprensa.
+E) subjetiva do Estado, e não incide a excludente da responsabilidade da culpa exclusiva da vítima, em razão da relevante função desempenhada pelo profissional de imprensa.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q50.
+assunto: Responsabilidade civil do Estado: imprensa ferida em manifestação | tema_fino: Responsabilidade civil do Estado: imprensa ferida em manifestação | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Direito Administrativo | gabarito: C | anulada: false
+ENUNCIADO: João, fiscal de Tributos Estaduais do Mato Grosso, no exercício da função, prejudicou deliberadamente a reputação de outros servidores públicos lotados no mesmo setor onde trabalha. De acordo com o Código de Ética Funcional do Servidor Público Civil do Estado de Mato Grosso, seguindo o procedimento previsto na Lei Complementar Estadual nº 112/2002, pela violação de norma estipulada no citado Código, João está sujeito à cominação de
+A) censura, reservadamente, aplicada pelo Governador do Estado, após parecer exarado pela Procuradoria-Geral do Estado.
+B) suspensão por até 30 (trinta) dias, aplicada pelo Secretário de Estado de Administração, após parecer exarado pela Comissão de Ética.
+C) advertência, que é aplicável aos servidores públicos no exercício do cargo efetivo ou em comissão, emprego público ou função de confiança.
+D) suspensão por até 90 (noventa) dias, que é aplicável aos servidores públicos no exercício do cargo efetivo, e não aos ocupantes de cargo em comissão, que podem ser exonerados ad nutum.
+E) advertência, que é aplicável aos servidores públicos no exercício do cargo efetivo, e não aos ocupantes de cargo em comissão, que podem ser exonerados ad nutum.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q41.
+assunto: Código de Ética de MT: sanção por prejudicar reputação | tema_fino: Código de Ética de MT: sanção por prejudicar reputação | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Direito Administrativo | gabarito: B | anulada: false
+ENUNCIADO: Em tema de regras deontológicas, consoante dispõe o Código de Ética Funcional do Servidor Público Civil do Estado de Mato Grosso, o exercício da função pública exige conduta compatível com os preceitos deste Código e com os demais princípios aplicáveis. Nesse sentido, assinale a opção que não contém uma dessas regras.
+A) O servidor público não poderá jamais desprezar o elemento ético de sua conduta. Assim, não terá que decidir somente entre o legal e o ilegal, o justo e o injusto, o conveniente e o inconveniente, o oportuno e o inoportuno, mas principalmente entre o honesto e o desonesto.
+B) A função pública exercida pelo servidor deve ser objeto de permanente avaliação de produtividade, mas não se integra na vida particular de cada servidor público. Assim, os fatos e atos verificados na conduta do dia-a-dia em sua vida privada não poderão, em qualquer hipótese, acrescer ou diminuir o seu bom conceito na vida funcional.
+C) A remuneração do servidor público é custeada pelos tributos pagos direta ou indiretamente por todos, até por ele próprio, e por isso se exige, como contrapartida, que a moralidade administrativa se integre no Direito, como elemento indissociável de sua aplicação e de sua finalidade, erigindo-se, como consequência, em fator de legalidade.
+D) A moralidade da Administração Pública Estadual não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. O equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a moralidade do ato administrativo.
+E) Toda pessoa tem direito à verdade. O servidor público não pode omiti-la ou falseá-la, ainda que contrária aos interesses da própria pessoa interessada ou da Administração Pública Estadual. O Estado de Mato Grosso não pode crescer ou estabilizar-se sobre o poder corruptivo do hábito do erro, da opressão, ou da mentira, que sempre aniquila a dignidade humana.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q42.
+assunto: Regras deontológicas do Código de Ética de MT | tema_fino: Regras deontológicas do Código de Ética de MT | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: Maria, fiscal de Tributos Estaduais do Mato Grosso, em abril de 2023, agiu negligentemente na arrecadação de tributo. De acordo com o atual texto da Lei de Improbidade Administrativa, em tese, Maria
+A) não praticou ato de improbidade, mas é correto afirmar que agir ilicitamente na arrecadação de tributo, em tese, constitui ato de improbidade administrativa que causa prejuízo ao erário.
+B) não praticou ato de improbidade, pois houve revogação do dispositivo legal que previa como conduta ímproba agir ilicitamente na arrecadação de tributo.
+C) praticou ato de improbidade, entre cujas sanções está o pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente.
+D) praticou ato de improbidade, entre cujas sanções está a suspensão dos direitos políticos por até 12 (doze) anos.
+E) praticou ato de improbidade, entre cujas sanções está a perda da função pública.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q43.
+assunto: Improbidade: negligência na arrecadação de tributo | tema_fino: Improbidade: negligência na arrecadação de tributo | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Direito Administrativo | gabarito: A | anulada: false
+ENUNCIADO: De acordo com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), o tratamento de dados pessoais somente poderá ser realizado em algumas hipóteses previstas na citada LGPD. Assinale a opção que contém uma dessas hipóteses.
+A) Para a proteção do crédito, inclusive quanto ao disposto na legislação pertinente.
+B) Para a realização de estudos por órgão de pesquisa, vedada, em qualquer caso, a anonimização dos dados pessoais.
+C) Para o cumprimento de obrigação legal ou regulatória pelo controlador, desde que mediante prévia e indispensável autorização judicial.
+D) Quando necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular, a pedido de qualquer cidadão.
+E) Pela administração pública, para o tratamento e uso compartilhado de dados necessários à execução de políticas públicas previstas em leis e regulamentos ou respaldadas em contratos, convênios ou instrumentos congêneres, desde que mediante prévia e indispensável autorização da autoridade fazendária competente.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q44.
+assunto: LGPD: hipóteses de tratamento de dados | tema_fino: LGPD: hipóteses de tratamento de dados | tipo_distrator: ABSOLUTO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Direito Administrativo | gabarito: D | anulada: false
+ENUNCIADO: A União proibiu o Estado Alfa de realizar operações de crédito e de receber transferências de recursos federais, com base na Lei de Responsabilidade Fiscal, haja vista que o Tribunal de Contas do Estado Alfa descumpriu os limites legais de gastos com o seu pessoal. De acordo com a jurisprudência do Supremo Tribunal Federal, a União agiu
+A) corretamente, pois o ente federativo responsável pela arrecadação tributária e o repasse dos duodécimos é o Estado Alfa.
+B) corretamente, pelo princípio da separação dos poderes, haja vista que o Tribunal de Contas não é órgão do Poder Judiciário.
+C) erradamente, por violação ao princípio da continuidade, uma vez que os serviços públicos, mormente os essenciais, não devem ser interrompidos por má gestão do Administrador Público.
+D) erradamente, por violação ao princípio da intranscendência subjetiva das sanções, haja vista que o Governo do Estado Alfa não tem competência para intervir na esfera orgânica do TCE, que é uma instituição autônoma.
+E) corretamente, com base no princípio da impessoalidade, haja vista que todos os órgãos e entes estaduais devem observar a legislação de regência orçamentária, e o Estado Alfa é o ente federativo com representatividade e personalidade jurídica de direito público interno.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q45.
+assunto: LRF: sanção ao Estado por gasto de pessoal do TCE | tema_fino: LRF: sanção ao Estado por gasto de pessoal do TCE | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Direito Administrativo | gabarito: E | anulada: false
+ENUNCIADO: O Município Delta editou lei municipal concedendo pensão especial não decorrente do regime geral de previdência social a dependentes de prefeito e vice-prefeito falecidos no exercício do mandato. De acordo com a jurisprudência do Supremo Tribunal Federal, a previsão é
+A) objeto de interpretação conforme à Constituição, pois foi firmado entendimento de que apenas os dependentes do prefeito podem usufruir do benefício.
+B) objeto de interpretação conforme à Constituição, pois foi firmado entendimento de que apenas é constitucional tal pensão se houver autorização expressa na Constituição do Estado, em paralelismo com o Executivo Estadual.
+C) constitucional, porque o Município ostenta autonomia administrativa, orçamentária e financeira, mas é imprescindível que haja indicação da fonte de custeio.
+D) inconstitucional, por paralelismo com o nível federal, eis que a Constituição Federal apenas garante tal benefício a Presidente da República que tenha exercido mandatos eletivos diversos por, no mínimo, quinze anos.
+E) inconstitucional, por se tratar de benefício incompatível com a sistemática previdenciária constitucional e com os princípios republicano e da igualdade.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q46.
+assunto: Pensão municipal a dependentes de prefeito | tema_fino: Pensão municipal a dependentes de prefeito | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

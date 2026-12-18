@@ -1,0 +1,104 @@
+LOTE lote-28 — Receita Federal (FGV) — todos — Processo Administrativo-Tributário
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: B, A, D, C, E, D, C, A, B, E
+
+Q1 | Processo Administrativo-Tributário | gabarito: B | anulada: false
+ENUNCIADO: É necessário que o peticionamento seja realizado de forma adequada nos procedimentos e nos processos administrativo-tributários no Município do Rio de Janeiro, de modo que os pleitos dos postulantes possam ser devidamente analisados. Acerca desse tema, à luz do Decreto municipal nº 14.602/1996, é correto afirmar que:
+A) o erro na indicação da autoridade ou do órgão competente a quem se dirige a petição torna-a inepta, devendo ser liminarmente indeferida sem resolução do mérito, sem prejuízo de que o postulante protocole nova petição contendo o mesmo pedido;
+B) faculta-se ao interessado a apresentação de documentos em formato PDF, com o uso de assinatura digital, que deverão ser transmitidos exclusivamente por meio de carregamento no Portal Carioca Digital, não sendo admitida a utilização de correio eletrônico;
+C) a apresentação de documentos em forma eletrônica poderá ocorrer até as 24h00 (vinte e quatro horas) do último dia do prazo previsto para a prática do ato, no horário oficial de Brasília;
+D) os documentos que acompanham uma petição podem ser apresentados por cópia reprográfica permanente, podendo ser exigida, por parte da autoridade municipal, a conferência com o original apenas no ato do recebimento dos documentos;
+E) a aposição de assinatura digital deverá ser feita por certificado digital, emitido por Autoridade Certificadora integrante da Infraestrutura da Chave Pública Brasileira, que não tenha sido revogado e que esteja dentro de seu prazo de validade, ou por meio de junção de imagem escaneada da assinatura física do postulante grafada em tinta azul ou preta.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q51.
+assunto: Peticionamento no PAT municipal (Decreto 14.602/1996) | tema_fino: Peticionamento no PAT municipal (Decreto 14.602/1996) | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Processo Administrativo-Tributário | gabarito: A | anulada: false
+ENUNCIADO: José, contribuinte de IPTU, em 2023, protocolou petição em face da Notificação de Lançamento do IPTU, buscando impugnar o valor venal de imóvel atribuído pelo Município do Rio de Janeiro para fins de cobrança de tal tributo. Ao analisar o processo, a autoridade administrativa indicou a José que deveria produzir certas provas que julgava indispensáveis à formação de seu convencimento, deferindo-lhe prazo para esse fim. Decorrido o prazo sem o cumprimento da exigência, o titular do órgão lançador negou seguimento à impugnação, por falta de provas técnicas que a justifiquem. À luz do Decreto municipal nº 14.602/1996, desta última decisão caberá recurso à autoridade julgadora de primeira instância no prazo de:
+A) dez dias;
+B) quinze dias;
+C) trinta dias;
+D) quarenta e cinco dias;
+E) sessenta dias.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q52.
+assunto: Impugnação de IPTU: prazo de recurso | tema_fino: Impugnação de IPTU: prazo de recurso | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Processo Administrativo-Tributário | gabarito: D | anulada: false
+ENUNCIADO: Informática Legal Ltda., empresa prestadora de serviços na área de informática sediada no Município do Rio de Janeiro e contribuinte de ISS apurado pelo Sistema da Nota Fiscal de Serviços Eletrônica – NFS-e – NOTA CARIOCA, não estando sob ação fiscal, compareceu ao órgão fazendário municipal apresentando solicitação relacionada a suas obrigações tributárias. Em exame daí decorrente, ficou constatada a existência de débito de ISS, por falta de pagamento oriunda de erro de cálculo na apuração do imposto a ser pago. Acerca desse cenário e à luz do Decreto municipal nº 14.602/1996, é correto afirmar que:
+A) na falta de pagamento do ISS apurado pelo Sistema da NFS-e – NOTA CARIOCA, a Coordenadoria do ISS e Taxas cientificará a empresa da obrigatoriedade da quitação mediante publicação de edital no portal da NFS-e – NOTA CARIOCA na internet, dispensada a publicação no Diário Oficial do Município;
+B) a Gerência de Fiscalização competente fará publicar edital de intimação do auto de infração eletrônico à empresa, para pagamento ou impugnação da exigência fiscal no prazo de sessenta dias, a contar de sua publicação;
+C) o inteiro teor do auto de infração será publicado no Diário Oficial do Município, assim como disponibilizado à empresa pelo Sistema da NFS-e – NOTA CARIOCA;
+D) não efetuado pela empresa o recolhimento espontâneo, será lavrado auto de infração eletrônico, ficando dispensada a multa imposta caso a empresa, no prazo de trinta dias a partir da ciência do auto de infração, pague o débito com a devida atualização e com os acréscimos moratórios;
+E) efetuada a revisão de ofício do auto de infração eletrônico, a empresa será cientificada da alteração do lançamento por meio de publicação de edital no Diário Oficial do Município, sendo-lhe devolvido o prazo de sessenta dias para impugnação ou pagamento do crédito tributário com o benefício, quando cabível, da redução das penalidades previstas em lei.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q53.
+assunto: ISS na NFS-e: débito e auto de infração eletrônico | tema_fino: ISS na NFS-e: débito e auto de infração eletrônico | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Processo Administrativo-Tributário | gabarito: C | anulada: false
+ENUNCIADO: Entidade beneficente de assistência social portadora do Certificado de Entidade Beneficente de Assistência Social (Cebas), em 2023, impugnou lançamento administrativo de IPTU, no valor atualizado de duzentos mil reais, feito contra si pelo Município do Rio de Janeiro, referente a imóvel de sua propriedade. A entidade não efetua o depósito do valor impugnado e alega fazer jus à imunidade constitucional tributária do IPTU, razão pela qual a cobrança seria indevida. O litígio está para ser julgado em primeira instância administrativo-tributária acerca da presença ou não da imunidade alegada pela entidade. Diante desse cenário e à luz do Decreto municipal nº 14.602/1996, é correto afirmar que:
+A) por envolver alegação constitucional, o litígio será julgado em primeira instância pelo Conselho de Contribuintes do Município do Rio de Janeiro, em razão da cláusula de reserva de Plenário;
+B) por se tratar de alegação em matéria constitucional, da decisão de primeira instância contrária aos interesses da entidade caberá recurso especial ao secretário municipal de Fazenda;
+C) se a decisão de primeira instância exonerar totalmente a entidade do pagamento desse crédito tributário, não será interposto recurso de ofício mediante declaração na própria decisão;
+D) caso a decisão de primeira instância seja contrária aos interesses da entidade, caberá pedido de reconsideração ao titular da Coordenadoria de Revisão e Julgamento Tributários;
+E) se a entidade interpuser recurso voluntário contra decisão de primeira instância contrária a seus interesses, tal interposição suspenderá o curso da mora.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q54.
+assunto: Imunidade de IPTU no PAT: instância e recursos | tema_fino: Imunidade de IPTU no PAT: instância e recursos | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Processo Administrativo-Tributário | gabarito: E | anulada: false
+ENUNCIADO: A Instância Especial no processo contencioso administrativo-tributário do Município do Rio de Janeiro é uma via recursal excepcional, em que a autoridade competente para julgar o recurso será o próprio secretário municipal de Fazenda. Naturalmente, suas hipóteses de cabimento são bastante restritas. A esse respeito e à luz do Decreto municipal nº 14.602/1996, a única hipótese listada abaixo em que a decisão final não unânime do Conselho de Contribuintes poderá ser objeto de recurso especial é a decisão que:
+A) verse sobre valor venal de imóveis;
+B) seja relativa a pedidos de diligência ou perícia e a propostas de conversão do julgamento em diligência;
+C) adote entendimento de súmula administrativa com efeito vinculante do Conselho de Contribuintes do Município do Rio de Janeiro;
+D) adote entendimento de Parecer Normativo da Procuradoria Geral do Município;
+E) apresente valor do crédito tributário em litígio entre R$ 300.000,00 e R$ 500.000,00.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q55.
+assunto: Instância Especial: hipóteses de recurso especial | tema_fino: Instância Especial: hipóteses de recurso especial | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Processo Administrativo-Tributário | gabarito: D | anulada: false
+ENUNCIADO: Uma associação civil sem fins lucrativos, que atua como órgão de classe representante de certa categoria profissional, resolveu protocolar, perante a Secretaria de Fazenda do Município do Rio de Janeiro, uma petição consultando sobre a interpretação da legislação tributária municipal em um tema de ISS que afetava diretamente seus representados. Diante desse cenário e à luz do Decreto municipal nº 14.602/1996, é correto afirmar que:
+A) a consulta formulada por tal órgão de classe, visando à orientação a ser adotada por seus representados, alcança todos os que nela estejam identificados, inclusive aqueles que, na data da apresentação da consulta, estejam submetidos à ação fiscal;
+B) para que a consulta seja analisada, não basta a apresentação de autorização expressa dos associados em estatuto para representá-los administrativamente, devendo o órgão de classe convocar assembleia específica da categoria com o fim de autorizar expressamente tal consulta;
+C) a resposta à consulta formulada por tal órgão de classe, em nome de seus representados, fica condicionada à aprovação do auditor chefe da Receita Municipal;
+D) é definitiva a solução dada à consulta pelo secretário municipal de Fazenda e Planejamento no caso desta consulta formulada por órgão de classe representante de categoria profissional, em nome de seus representados;
+E) como requisito de admissibilidade da petição de consulta, o órgão de classe representante de certa categoria profissional necessita comprovar a filiação de ao menos vinte associados.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q56.
+assunto: Consulta tributária por órgão de classe | tema_fino: Consulta tributária por órgão de classe | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Processo Administrativo-Tributário | gabarito: C | anulada: false
+ENUNCIADO: Partido político requereu administrativamente o reconhecimento da imunidade tributária de IPTU de prédio de sua propriedade alugado a terceiros, no Centro da Cidade do Rio de Janeiro. Já constava contra este imóvel uma série de Notificações de lançamentos tributários não pagos até a data do protocolo do pedido de reconhecimento da imunidade. Ademais, o representante legal do partido não chegou a protocolar pedido administrativo de reconhecimento de imunidade de um terreno vazio, com matrícula imobiliária própria, de propriedade do mesmo partido, ao lado da sua sede regional carioca, usado como estacionamento gratuito de seus funcionários e políticos a ele filiados. Diante desse cenário e à luz do Decreto municipal nº 14.602/1996, é correto afirmar que:
+A) a existência de Notificação de Lançamento do IPTU sem o devido pagamento obsta o exame do pedido de reconhecimento de imunidade deste partido político;
+B) ao procedimento que versar sobre reconhecimento de imunidade de IPTU não se aplica o disposto na Seção sobre Consulta Tributária do Decreto municipal nº 14.602/1996;
+C) a autoridade lançadora, no caso do IPTU, poderá determinar a abertura de procedimento de ofício para reconhecimento da imunidade do terreno vazio usado como estacionamento gratuito;
+D) a decisão de primeira instância sobre o reconhecimento da imunidade do prédio cabe ao auditor chefe da Receita Municipal;
+E) a decisão final de reconhecimento de imunidade no procedimento administrativo-tributário não é vinculante para os órgãos julgadores do contencioso administrativo quando as respectivas questões forem suscitadas como causa de pedir no seio de impugnação a Auto de Infração ou Nota de Lançamento.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q57.
+assunto: Reconhecimento de imunidade de IPTU (partido político) | tema_fino: Reconhecimento de imunidade de IPTU (partido político) | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Processo Administrativo-Tributário | gabarito: A | anulada: false
+ENUNCIADO: A quantia recolhida indevidamente aos cofres municipais em pagamento de crédito tributário é considerada indébito tributário, sendo cabível sua restituição ao sujeito passivo. Sobre esse tema e à luz do Decreto municipal nº 14.602/1996, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s). ( ) O sujeito passivo tem direito à restituição do pagamento do IPTU incidente sobre imóvel parcialmente desapropriado, proporcionalmente à área objeto da desapropriação, relativo ao período compreendido entre o exercício seguinte ao do ato declaratório de utilidade pública e o da efetivação da desapropriação. ( ) A restituição total ou parcial do tributo dá lugar à restituição, na mesma proporção, dos acréscimos legais, salvo os referentes à infração de caráter formal não prejudicada pela causa da restituição. ( ) No caso de indébito decorrente de pagamento dividido em cotas, o prazo para o exercício do direito de pleitear a restituição será contado a partir da data de recolhimento de cada cota. A sequência correta é:
+A) V, V, V;
+B) V, F, V;
+C) F, V, F;
+D) F, F, V;
+E) F, F, F.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q58.
+assunto: Restituição de indébito tributário municipal | tema_fino: Restituição de indébito tributário municipal | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Processo Administrativo-Tributário | gabarito: B | anulada: false
+ENUNCIADO: Clínica de Bons Olhos Ltda., prestadora de serviços médicos na área de oftalmologia no Município do Rio de Janeiro, tem um valor atualizado de quarenta mil reais referente a ISS pago a maior indevidamente aos cofres municipais. Por isso, a clínica efetuou lançamento em seus livros fiscais, para fins de amortização de débitos futuros, desses pagamentos realizados indevidamente. Diante desse cenário e à luz do Decreto municipal nº 14.602/1996, assinale a única condição cujo cumprimento é dispensado para que a clínica possa realizar tal lançamento:
+A) condição de a amortização se referir ao mesmo tributo em relação ao qual o contribuinte tenha realizado o pagamento indevido, a saber, o próprio ISS;
+B) condição de, nos casos em que o ônus tributário do ISS não tenha sido repassado ao consumidor, apresentar autorização deste, outorgando poderes à clínica para pleitear devolução do valor pago indevidamente;
+C) condição de a entrada em receita dos valores pagos ser confirmada mediante certidão expedida pela Coordenadoria do ISS e Taxas;
+D) condição de que haja observância do prazo de cinco anos, contados da data do pagamento indevido, para sua utilização na amortização de créditos tributários;
+E) condição de comprovação do pagamento indevido, através de guias devidamente autenticadas pela rede bancária arrecadadora, para posterior exame da fiscalização.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q59.
+assunto: Amortização de ISS pago a maior: condições | tema_fino: Amortização de ISS pago a maior: condições | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Processo Administrativo-Tributário | gabarito: E | anulada: false
+ENUNCIADO: O Decreto municipal nº 14.602/1996 regulamenta os meios pelos quais o sujeito passivo poderá proceder ao depósito total ou parcial do crédito tributário impugnado, administrativa ou judicialmente, ou referente à questão tributária sob exame em procedimento de consulta, pedido de reconhecimento de imunidade, não incidência ou isenção. Acerca do tema do depósito administrativo e à luz do Decreto municipal nº 14.602/1996, analise as afirmativas a seguir. I. O depósito será efetuado na Subsecretaria de Tributação e Fiscalização da Secretaria Municipal de Fazenda. II. O depósito poderá ser levantado a qualquer momento pela simples manifestação de vontade do depositante. III. Quando a lei estabelecer a possibilidade de o tributo ser pago em quotas, o depósito de cada uma delas até a data de seu vencimento suspende a exigibilidade do crédito desde que as demais parcelas sejam também depositadas tempestivamente. Está correto somente o que se afirma em:
+A) I;
+B) II;
+C) III;
+D) I e III;
+E) II e III.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q60.
+assunto: Depósito administrativo (Decreto 14.602/1996) | tema_fino: Depósito administrativo (Decreto 14.602/1996) | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

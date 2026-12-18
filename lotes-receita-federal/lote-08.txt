@@ -1,0 +1,104 @@
+LOTE lote-08 — Receita Federal (FGV) — todos — Direito Civil e Empresarial
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: A, C, A, D, E, B, E, B, B, B
+
+Q1 | Direito Civil e Empresarial | gabarito: A | anulada: false
+ENUNCIADO: A empresa P, situada em Mônaco, contrata a empresa R, com sede no Rio de Janeiro, para representá-la no território nacional, oferecendo seus serviços de engenharia civil para clientes brasileiros. A empresa C, domiciliada em Recife, contratou, com a intermediação de R, os serviços de P. O negócio foi fechado em Niterói, para a montagem, pela empresa P, de uma complexa estrutura na cidade de Ospedaletti – Itália, e posterior remessa a Niterói, onde seria instalada. A cláusula 18 do contrato prevê o seguinte: “o preço dos serviços será calculado pela conversão do valor de referência para a moeda do país do contratante, observada a soma com a carga tributária do local onde se constituir a obrigação”. Nesse caso, à luz da Lei de Introdução às Normas do Direito Brasileiro, é correto afirmar que a carga tributária a ser considerada é a de:
+A) Mônaco;
+B) Rio de Janeiro;
+C) Recife;
+D) Niterói;
+E) Ospedaletti.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q51.
+assunto: LINDB: lei do local da constituição da obrigação | tema_fino: LINDB: lei do local da constituição da obrigação | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Civil e Empresarial | gabarito: C | anulada: false
+ENUNCIADO: A sociedade X devia cinco milhões de reais à sociedade Y. Como não dispunha do dinheiro para quitar a dívida, deu em pagamento uma fazenda de sua propriedade, na qual existia uma vasta plantação de árvores destinadas ao corte. Nesse caso, é correto afirmar que, na falta de cláusula contratual específica, as árvores:
+A) apesar de poderem configurar bens móveis por antecipação, não estão abrangidas pela dação em pagamento do imóvel;
+B) compreendidas como pertenças, não estão abrangidas pela dação em pagamento do imóvel;
+C) apesar de poderem configurar bens móveis por antecipação, estão abrangidas pela dação em pagamento do imóvel, por força do princípio da gravitação jurídica;
+D) apesar de poderem configurar acessões naturais, estão abrangidas pela dação em pagamento do imóvel, por força do princípio da gravitação jurídica;
+E) por estarem incorporadas ao solo, são consideradas parte do imóvel, independentemente de sua finalidade econômica, razão pela qual estão contempladas pela dação em pagamento do imóvel.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q52.
+assunto: Dação em pagamento e árvores (bem imóvel) | tema_fino: Dação em pagamento e árvores (bem imóvel) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Civil e Empresarial | gabarito: A | anulada: false
+ENUNCIADO: O banco XYV ajuíza demanda de cobrança em face da sociedade W1S Ltda. e de seu diretor e sócio, Ataulfo. Pede a desconsideração da personalidade jurídica da sociedade, sob o fundamento de que Ataulfo agiu com excesso de poderes, assumindo compromissos financeiros que iam além dos poderes de gestão outorgados a ele pelo contrato social e pela lei. Nesse caso, é correto afirmar que:
+A) é desnecessária a desconsideração da personalidade jurídica para cobrar diretamente de Ataulfo a dívida assumida;
+B) o banco XYV invoca a teoria menor da personalidade jurídica, aplicável ao caso;
+C) o banco XYV invoca a teoria maior da personalidade jurídica, aplicável ao caso;
+D) o banco XYV deverá cobrar a dívida exclusivamente em face da sociedade W1S que, posteriormente, terá direito de regresso em face de Ataulfo;
+E) o banco XYV deverá cobrar a dívida exclusivamente em face da sociedade W1S, sem possibilidade de direito de regresso em face de Ataulfo, por força da teoria da aparência.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q53.
+assunto: Excesso de poderes x desconsideração da personalidade | tema_fino: Excesso de poderes x desconsideração da personalidade | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Civil e Empresarial | gabarito: D | anulada: false
+ENUNCIADO: A sociedade KJL tinha por objeto social o comércio eletrônico de eletrodomésticos e desenvolvia sua empresa exclusivamente pelo sítio eletrônico. Ocorre que, tendo contraído uma dívida com a sociedade MDMD, sofreu a penhora do nome de domínio, o qual, posteriormente, foi arrematado, em leilão judicial, pela sociedade MDQEM. Nesse caso, é correto afirmar que:
+A) à luz da definição do Art. 1.142 do Código Civil (“[c]onsidera-se estabelecimento todo complexo de bens organizado, para exercício da empresa, por empresário, ou por sociedade empresária”), não é possível reconhecer a existência, no direito brasileiro, de estabelecimentos empresariais exclusivamente virtuais;
+B) embora seja possível o reconhecimento, no direito brasileiro, de estabelecimentos empresariais exclusivamente virtuais, não se pode conceber um trespasse de tal espécie de estabelecimento, por ser inaplicável a disciplina do Código Civil ao ambiente eletrônico;
+C) é possível o reconhecimento, no direito brasileiro, de estabelecimentos empresariais exclusivamente virtuais, sendo certo que, no caso concreto, ocorreu o trespasse, para todos os efeitos legais;
+D) embora seja possível o reconhecimento, no direito brasileiro, de estabelecimentos empresariais exclusivamente virtuais, não se verifica, no caso concreto, um trespasse, mas uma aquisição originária do nome de domínio, por meio da arrematação judicial;
+E) embora seja possível o reconhecimento, no direito brasileiro, de estabelecimentos empresariais exclusivamente virtuais, não se verifica, no caso concreto, um trespasse, mas uma aquisição derivada do nome de domínio, por meio da arrematação judicial.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q54.
+assunto: Estabelecimento virtual e nome de domínio | tema_fino: Estabelecimento virtual e nome de domínio | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Civil e Empresarial | gabarito: E | anulada: false
+ENUNCIADO: NÃO conta com a proteção ao bem de família o imóvel:
+A) adquirido após a consolidação da dívida, quando já há demanda executiva em curso;
+B) dado em caução de locação comercial;
+C) do condômino, para pagamento de dívida decorrente de responsabilidade civil do condomínio insolvente em relação a terceiro;
+D) em construção, no qual, por ora, só exista o terreno;
+E) alugado a terceiros, quando o saldo da locação é revertido em favor da unidade familiar.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q55.
+assunto: Bem de família: hipóteses sem proteção | tema_fino: Bem de família: hipóteses sem proteção | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Civil e Empresarial | gabarito: B | anulada: false
+ENUNCIADO: A sociedade SSS contratou os serviços de armazenagem da sociedade JJJ. Entregou, então, dez caixas de material químico, a serem conservadas e mantidas pelo período de um ano. Chegado o termo final, a sociedade SSS notifica a sociedade JJJ para que lhe devolva as caixas. Considerando essa dinâmica obrigacional, vê-se que há duas principais prestações a cargo da sociedade JJJ. Sobre os regimes da mora relativos a essas prestações, é correto afirmar que são:
+A) idênticos, notadamente porque, em caso de injusta recusa da sociedade SSS (mora accipiendi), permitem que o devedor se exonere pela consignação em pagamento;
+B) idênticos, notadamente porque admitem que, em caso de inadimplemento relativo da sociedade JJJ (mora solvendi), permitem, à luz da disciplina do Código Civil, que o trabalho seja executado por terceiros às custas da devedora;
+C) diversos, na medida em que só a obrigação de devolver as caixas admite, à luz da disciplina do Código Civil, a consignação em pagamento em caso de injusta recusa da sociedade SSS (mora accipiendi);
+D) diversos, na medida em que só a obrigação de devolver as caixas admite, à luz da disciplina do Código Civil, o cumprimento por terceiros às custas da devedora em caso de inadimplemento relativo da sociedade JJJ (mora solvendi);
+E) diversos, na medida em que só a obrigação de conservar e manutenir as caixas admite, à luz da disciplina do Código Civil, a consignação em pagamento em caso de injusta recusa da sociedade SSS (mora accipiendi).
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q56.
+assunto: Mora nas obrigações de conservar e devolver | tema_fino: Mora nas obrigações de conservar e devolver | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Civil e Empresarial | gabarito: E | anulada: false
+ENUNCIADO: Uma das obrigações legais aplicáveis aos empresários e sociedades empresárias é a realização da escrituração contábil nos instrumentos autorizados para este fim e com autenticação perante a Junta Comercial. Acerca dessa obrigação e desse tema, analise as afirmativas a seguir. I. Em matéria de escrituração contábil, aplica-se a regra de indivisibilidade segundo a qual se dos fatos que resultam dos lançamentos, uns são favoráveis ao interesse do proprietário dos livros e outros lhe são contrários, ambos serão considerados em conjunto, como unidade. Tal regra é excepcionada nos casos de falência, dissolução judicial e desconsideração da personalidade jurídica. II. As restrições estabelecidas no Código Civil quanto ao exame da escrituração do empresário por terceiros, em parte ou por inteiro, não se aplicam às autoridades fazendárias, no exercício da fiscalização do pagamento de impostos, nos termos estritos das respectivas leis especiais. III. O juiz só poderá autorizar a exibição integral dos livros e papéis de escrituração quando necessária para resolver questões relativas à sucessão empresarial, sociedade, administração, mandato ou gestão à conta de outrem, ou nos casos de falência, recuperação judicial ou extrajudicial. Está correto o que se afirma em:
+A) somente I;
+B) somente II;
+C) somente I e III;
+D) somente II e III;
+E) I, II e III.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q57.
+assunto: Escrituração contábil do empresário | tema_fino: Escrituração contábil do empresário | tipo_distrator: EXCECAO_REGRA | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Civil e Empresarial | gabarito: B | anulada: false
+ENUNCIADO: A Lei nº 6.404/1976 (Lei das Sociedades por Ações) contém deveres para o acionista controlador e, nesse sentido, é correto afirmar que:
+A) todo acionista controlador, seja o controle exercido de forma unitária ou compartilhada, e os acionistas ou grupo de acionistas que elegerem membro do conselho de administração, devem informar à CVM, em até cinco dias, as modificações verificadas em sua posição acionária na companhia, nas condições e na forma determinadas pela autarquia;
+B) o acionista controlador de companhia aberta, empresa pública e sociedade de economia mista deverá informar à CVM e às Bolsas de Valores, em até quarenta e oito horas, as modificações em sua posição acionária na companhia, nas condições e na forma determinadas pela autarquia e pelas Bolsas de Valores;
+C) o acionista controlador de companhia aberta e de capital autorizado deverá informar imediatamente à CVM e às entidades do mercado de balcão organizado, nas quais os valores mobiliários de emissão da companhia estejam admitidos à negociação, as modificações em sua posição acionária na companhia;
+D) o acionista controlador de companhia aberta que eleger membro do conselho de administração ou da diretoria deve informar à CVM e às Bolsas de Valores ou entidades do mercado de balcão organizado, nas quais os valores mobiliários de emissão da companhia estejam admitidos à negociação, em até cinco dias úteis, as modificações em sua posição acionária na companhia, nas condições e na forma determinadas pela autarquia e pelas Bolsas de Valores;
+E) o acionista controlador de companhia aberta e os acionistas ou grupo de acionistas que elegerem membro do conselho de administração ou do conselho fiscal deverão informar imediatamente à CVM e às Bolsas de Valores ou entidades do mercado de balcão organizado, nas quais os valores mobiliários de emissão da companhia estejam admitidos à negociação, as modificações em sua posição acionária na companhia, nas condições e na forma determinadas pela autarquia.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q58.
+assunto: Lei 6.404/1976: dever de informar do controlador | tema_fino: Lei 6.404/1976: dever de informar do controlador | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Direito Civil e Empresarial | gabarito: B | anulada: false
+ENUNCIADO: Em 31 de dezembro de 2015, a sociedade Doutor Loretti, distribuidora de veículos automotores Ltda., celebrou com Nuages S/A (produtora) contrato de concessão comercial, ajustado por prazo determinado de sete anos. Em março de 2022, o concessionário notificou por escrito, com aviso de recebimento, o concedente de que não pretendia renovar o contrato por desinteresse. Considerada a narrativa dos fatos e as disposições legais sobre a concessão comercial entre produtores e distribuidores de veículos automotores de via terrestre, é correto afirmar que:
+A) a concessão comercial entre produtor e distribuidor de veículos automotores será ajustada por prazo indeterminado e só pode cessar nas hipóteses legais, dentre as quais não se encontra a denúncia imotivada;
+B) o concessionário notificou por escrito e com aviso de recebimento o concedente antes de cento e oitenta dias do termo final, estando, desta forma, o contrato extinto;
+C) como o concessionário notificou o concedente do desinteresse na prorrogação do contrato em março de 2022, após sessenta meses de sua vigência, o contrato foi prorrogado por prazo indeterminado;
+D) diante de a notificação ao concedente ter sido feita nos doze meses do último ano do contrato e por escrito, o contrato estará de pleno direito encerrado a partir de janeiro de 2023;
+E) diante da tempestividade da notificação, feita de forma correta, o contrato está extinto e o concedente é obrigado a readquirir o estoque de veículos novos pelo preço de venda à rede de distribuição vigente na data de reaquisição.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q59.
+assunto: Concessão comercial de veículos: prazo e denúncia | tema_fino: Concessão comercial de veículos: prazo e denúncia | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Direito Civil e Empresarial | gabarito: B | anulada: false
+ENUNCIADO: A Fazenda Pública do Município do Rio de Janeiro foi intimada eletronicamente pelo Juízo da X Vara Empresarial para, no prazo legal, apresentar diretamente ao administrador judicial da massa falida da Livraria Santo Antônio de Sá S/A a relação completa de seus créditos referentes a tributos municipais inscritos em dívida ativa. A intimação determinou que os valores apresentados estejam acompanhados dos cálculos, da classificação e das informações sobre a situação atual. Consideradas tal informação e as disposições da legislação falimentar, é correto afirmar que:
+A) caso a Fazenda Pública do Município do Rio de Janeiro não atenda à intimação para participar do incidente de classificação de crédito público, perderá a prioridade legal em relação aos créditos tributários extraconcursais, que serão pagos na ordem de pagamento prevista para os créditos tributários concursais;
+B) havendo objeção a algum crédito da Fazenda Pública, se o juiz rejeitar os esclarecimentos dela, determinará a reserva integral até o julgamento definitivo; ademais, antes da homologação do quadro de credores, o juiz concederá prazo comum de dez dias para que o administrador judicial e a Fazenda Pública manifestem-se sobre a situação atual do crédito;
+C) apresentada a relação completa dos créditos referentes a tributos municipais, o falido, os demais credores, o representante do Ministério Público e o administrador judicial disporão do prazo comum de dez dias para manifestar objeções, versando essas, limitadamente, sobre os cálculos e a classificação do crédito na falência;
+D) caso seja oferecida alguma objeção sobre o cálculo apresentado ou a classificação do crédito na falência, a Fazenda Municipal será intimada para prestar, no prazo de cinco dias, eventuais esclarecimentos a respeito das manifestações dos opoentes;
+E) se os créditos apresentados pela Fazenda Pública do Município do Rio de Janeiro forem incontroversos e exigíveis, o juiz determinará ao administrador judicial que os inclua no quadro geral de credores como créditos extraconcursais, na última posição da ordem legal desses créditos.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q60.
+assunto: Falência: incidente de classificação de crédito público | tema_fino: Falência: incidente de classificação de crédito público | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,134 @@
+LOTE lote-21 — Receita Federal (FGV) — todos — Legislação Específica do Amazonas
+13 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: C, D, B, C, D, A, E, E, C, A, A, E, A
+
+Q1 | Legislação Específica do Amazonas | gabarito: C | anulada: false
+ENUNCIADO: Eduardo Pereira, adquiriu um veículo e fez o licenciamento numa unidade da Federação diferente de Amazonas, embora sempre tenha residido em Manaus. Agora tomou conhecimento que as alíquotas do IPVA daquele Estado são mais altas do que as do Amazonas. Assinale a opção que indica, corretamente, onde deve recolher tal tributo.
+A) Ele pode escolher o Estado da Federação onde recolher.
+B) No Estado onde fez o licenciamento.
+C) No Estado do Amazonas, por ser o local de sua residência.
+D) Durante 5 anos tem que recolher no Estado do licenciamento e, depois, pode fazer a transferência.
+E) Está isento de IPVA.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q57.
+assunto: IPVA devido ao Estado de residência (AM) | tema_fino: IPVA devido ao Estado de residência (AM) | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Legislação Específica do Amazonas | gabarito: D | anulada: false
+ENUNCIADO: Os benefícios fiscais no Amazonas somente são concedidos aos produtos resultantes de atividades consideradas de fundamental interesse para o desenvolvimento do Estado e quando atender a determinadas condições, sendo imprescindível que
+A) contribuam para o incremento do volume de produção industrial, agroindustrial e florestal do Estado e promovam investimento em pesquisa e desenvolvimento de tecnologia de processo e/ou produto.
+B) promovam a interiorização de desenvolvimento econômico e social do Estado e contribuam para o aumento da exportação para os mercados nacional e internacional.
+C) possuam capital social compatível com o seu volume de produção, faturamento bruto e ativo imobilizado constantes do projeto técnico-econômico.
+D) contribuam para substituir importações nacionais e/ou estrangeiras e gerem empregos diretos e/ou indiretos no Estado.
+E) promovam atividades ligadas à indústria do turismo e estimule a atividade de reciclagem de material e ou resíduo sólido a ser utilizado como matéria prima na atividade industrial.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q58.
+assunto: Benefícios fiscais do AM: condição imprescindível | tema_fino: Benefícios fiscais do AM: condição imprescindível | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Legislação Específica do Amazonas | gabarito: B | anulada: false
+ENUNCIADO: Sobre o ICMS no Estado do Amazonas, é correto afirmar que não há fato gerador do tributo
+A) na transmissão a terceiro de mercadoria depositada em armazém geral ou em depósito fechado, localizados no Estado.
+B) nas operações com ouro, quando definido em lei como ativo financeiro ou instrumento cambial.
+C) no ato final do transporte iniciado no exterior.
+D) na transmissão de propriedade ou de título que a represente, quando a mercadoria não tiver transitado pelo estabelecimento transmitente.
+E) no fornecimento de alimentação, bebidas e outras mercadorias por qualquer estabelecimento.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q59.
+assunto: ICMS/AM: hipóteses sem fato gerador | tema_fino: ICMS/AM: hipóteses sem fato gerador | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Legislação Específica do Amazonas | gabarito: C | anulada: false
+ENUNCIADO: A Zona Franca de Manaus é uma área de livre comércio de importação e exportação e de incentivos fiscais especiais, estabelecida com a finalidade de criar no interior da Amazônia um centro industrial, comercial e agropecuário dotado de condições econômicas que permitam seu desenvolvimento. Assinale a opção que indica os produtos que estão isentos, quando provenientes do exterior.
+A) Automóveis de passageiros.
+B) De perfumaria.
+C) De pesca.
+D) Bebidas alcóolicas.
+E) Armas e munição.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q60.
+assunto: Zona Franca de Manaus: produtos isentos do exterior e exceções | tema_fino: Zona Franca de Manaus: produtos isentos do exterior e exceções | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Legislação Específica do Amazonas | gabarito: D | anulada: false
+ENUNCIADO: O Estado do Amazonas tem incentivos fiscais e incentivos extrafiscais para as sociedades empresárias que cumprirem as condições propostas nas normas correspondentes. A sociedade empresária XYZ deseja incentivo extrafiscal e um destes é
+A) o diferimento.
+B) o crédito estímulo.
+C) a isenção.
+D) a concessão de financiamentos diferenciados.
+E) o crédito fiscal presumido de regionalização e a redução de base de cálculo do ICMS.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q61.
+assunto: Incentivo extrafiscal do AM: financiamentos diferenciados | tema_fino: Incentivo extrafiscal do AM: financiamentos diferenciados | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Legislação Específica do Amazonas | gabarito: A | anulada: false
+ENUNCIADO: O Estado do Amazonas limita a concessão de benefícios fiscais a algumas atividades. Assinale a opção que apresenta a atividade que poderá ter direito aos benefícios fiscais.
+A) Fabricação de bebidas alcoólicas industrializadas no interior do Estado, em zonas definidas como prioritárias pelo Poder Executivo, desde que utilizem insumos produzidos no Estado.
+B) Fabricação de fumo e seus derivados.
+C) Fabricação de bens que, devido ao seu processo produtivo, causem, de forma mediata ou imediata, impactos nocivos ao meio ambiente.
+D) Produção, geração e distribuição de energia elétrica.
+E) Beneficiamento de sal.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q62.
+assunto: Atividades com direito a benefícios fiscais no AM | tema_fino: Atividades com direito a benefícios fiscais no AM | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Legislação Específica do Amazonas | gabarito: E | anulada: false
+ENUNCIADO: O governo federal resolve criar uma universidade federal no Amazonas, e o faz, tornando-a uma autarquia. Em relação ao IPVA, assinale a opção que indica a situação tributária dos veículos utilizados nas atividades essenciais desta universidade.
+A) Pagam normalmente o IPVA.
+B) Têm isenção de IPVA.
+C) Se os veículos tiverem mais de 5 anos, estarão isentos.
+D) Pagam, mas com um desconto de 50% (cinquenta por cento).
+E) Não há incidência de IPVA.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q63.
+assunto: IPVA de autarquia federal: imunidade/não incidência | tema_fino: IPVA de autarquia federal: imunidade/não incidência | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Legislação Específica do Amazonas | gabarito: E | anulada: false
+ENUNCIADO: A empresa Alpha requereu na Receita Estadual a restituição de ICMS referente aos últimos 5 anos, valores que entende terem sido recolhidos além dos devidos, e este requerimento foi indeferido na seara administrativa. Assinale a opção que indica o prazo para a ação judicial que visa anular este indeferimento.
+A) O prazo decadencial é de 5 anos, a partir do indeferimento administrativo.
+B) O prazo é prescricional de 3 anos, admitindo uma interrupção.
+C) O prazo é decadencial de 3 anos, não admitindo interrupção.
+D) O prazo é prescricional de 5 anos, admitindo uma interrupção.
+E) O prazo é prescricional e de 2 anos.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q64.
+assunto: Restituição de ICMS: ação anulatória e prescrição | tema_fino: Restituição de ICMS: ação anulatória e prescrição | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Legislação Específica do Amazonas | gabarito: C | anulada: false
+ENUNCIADO: A sociedade empresária Forget All tem débito de ICMS apurado, resultante de operação não escriturada em livros fiscais. Por esse motivo, é multada pela Receita Estadual. Assinale a opção que apresenta o percentual dessa multa sobre o valor do imposto devido.
+A) 50% (cinquenta por cento).
+B) 75% (setenta e cinco por cento).
+C) 100% (cem por cento).
+D) 150% (cento e cinquenta por cento).
+E) 200% (duzentos por cento).
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q65.
+assunto: Multa de ICMS por operação não escriturada (AM) | tema_fino: Multa de ICMS por operação não escriturada (AM) | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Legislação Específica do Amazonas | gabarito: A | anulada: false
+ENUNCIADO: Antônio Loureiro resolve investir parte de seu patrimônio na compra de 4 (quatro) taxis e obteve o licenciamento de todos. Sobre a possibilidade de Antônio Loureiro ter isenção de IPVA, assinale a afirmativa correta.
+A) Terá isenção apenas em relação a um dos veículos licenciados.
+B) Terá isenção em relação aos 4 taxis.
+C) Não terá isenção, pois claramente cobrará diárias de pelo menos três taxis.
+D) Não terá isenção, pois taxi não tem isenção de IPVA.
+E) Terá isenção apenas em relação a dois taxis.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q66.
+assunto: Isenção de IPVA para táxi: um veículo | tema_fino: Isenção de IPVA para táxi: um veículo | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Legislação Específica do Amazonas | gabarito: A | anulada: false
+ENUNCIADO: Determinada sociedade empresária resolve passar a produzir bens na Zona Franca de Manaus, que serão destinados a comercialização no território nacional e busca informações sobre as isenções a que terá direito. Assinale a opção que indica as isenções a que terá direito.
+A) do IPI.
+B) do IPI e do ICMS.
+C) do IPI e do Imposto de Importação integral.
+D) do Imposto de Exportação.
+E) do Imposto de Importação e do ICMS.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q67.
+assunto: Zona Franca de Manaus: isenção de IPI da produção local | tema_fino: Zona Franca de Manaus: isenção de IPI da produção local | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Legislação Específica do Amazonas | gabarito: E | anulada: false
+ENUNCIADO: A sociedade empresária Gama comparece à Receita Estadual discordando de que o cálculo do ICMS devido tenha sido feito por estimativa, alegando que o fundamento de ter recolhido valores menores que a média do setor em que atua, a título do referido tributo, não pode justificar tamanha violação. Sobre a legalidade da atitude do Fisco Estadual, assinale a afirmativa correta.
+A) É ilegal, pois cabe à Receita fiscalizar qualquer omissão de recolhimento do ICMS e não presumir.
+B) Não é ilegal, é possível esta estimativa por parte da Receita Estadual, sendo uma das hipóteses de desempenho de recolhimento do ICMS inferior à média do setor, só podendo ser discutido judicialmente tal postura.
+C) É ilegal, pela vedação do confisco.
+D) É ilegal, por não ser possível ICMS por estimativa.
+E) Não é ilegal, mas o contribuinte pode impugnar seu enquadramento, inclusive com a obtenção de efeito suspensivo.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q69.
+assunto: ICMS por estimativa e impugnação do enquadramento | tema_fino: ICMS por estimativa e impugnação do enquadramento | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Legislação Específica do Amazonas | gabarito: A | anulada: false
+ENUNCIADO: A indústria XYZ adquire uma máquina para seu processo produtivo, não recolhendo o ICMS por esta aquisição para seu ativo permanente imobilizado. Três anos depois compra uma máquina mais moderna e vende aquela. Sobre o recolhimento do ICMS sobre a primeira máquina adquirida, assinale a afirmativa correta.
+A) Sim, na proporção de 40% (quarenta por cento), por faltarem 2 anos para a manutenção do bem no estabelecimento.
+B) Não, por se tratar de máquinas essenciais para seu processo produtivo.
+C) Não, só tendo que recolher o ICMS integral da nova máquina.
+D) Sim, terá que recolher o ICMS integral da primeira máquina adquirida.
+E) Não, por já ter cumprido o prazo mínimo de três anos da máquina no seu estabelecimento.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q70.
+assunto: ICMS do ativo imobilizado alienado antes de 5 anos | tema_fino: ICMS do ativo imobilizado alienado antes de 5 anos | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,262 @@
+LOTE lote-36 — Receita Federal (FGV) — Auditor-Fiscal — Auditoria
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "Auditor-Fiscal"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: A, C, D, B, E, C, E, D, B, B, B, E, C, D, A, E, C, E, E, C, D, C, A, A, D
+
+Q1 | Auditoria | gabarito: A | anulada: false
+ENUNCIADO: O Sistema Público de Escrituração Digital (Sped) foi instituído para unificar as atividades de recepção, validação, armazenamento e autenticação de livros e documentos que integram a escrituração contábil e fiscal dos empresários e das pessoas jurídicas, mediante fluxo único, computadorizado, de informações. Acerca do Sped, à luz do Decreto nº 6.022/2007, é correto afirmar que:
+A) o Sped manterá funcionalidades de uso exclusivo dos órgãos de registro para as atividades de autenticação de livros mercantis;
+B) as entidades imunes não se submetem ao Sped, mas a sistema próprio de escrituração contábil e fiscal denominado Sistema Público de Escrituração Digital de Entidades Imunes (Sped-Imune);
+C) as Secretarias de Fazenda de Municípios com menos de dez mil habitantes ficam dispensadas de celebrar convênios com a Secretaria Especial da Receita Federal do Brasil para se tornarem usuárias do Sped;
+D) a Secretaria Especial da Receita Federal do Brasil deve indicar representantes dos empresários, das pessoas jurídicas e de entidades de âmbito nacional representativas dos profissionais da área contábil para participar nas atividades relacionadas ao Sped;
+E) a Secretaria Especial da Receita Federal do Brasil deverá, de modo centralizado, estabelecer a obrigatoriedade, periodicidade e prazos de apresentação dos livros e documentos a serem exigidos por todos os entes federados, por intermédio do Sped.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q71.
+assunto: Sped (Decreto 6.022/2007) | tema_fino: Sped (Decreto 6.022/2007) | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Auditoria | gabarito: C | anulada: false
+ENUNCIADO: A Instrução Normativa nº 2.003/2021, da Secretaria Especial da Receita Federal do Brasil, dispõe sobre a Escrituração Contábil Digital (ECD). Nos termos dessa Instrução, deverão apresentar a ECD as pessoas jurídicas obrigadas a manter escrituração contábil nos termos da legislação comercial. Contudo, excepcionalmente, essa obrigação não se aplica a certas pessoas jurídicas. Dentre as pessoas jurídicas abaixo listadas, a única que está obrigada a apresentar a ECD é o(a):
+A) Zoológico do Município Alfa, fundação pública de direito público;
+B) entidade binacional “Itaipu Binacional”;
+C) Sindicato dos Trabalhadores da Construção Civil do Município Alfa, que auferiu, no ano-calendário, receitas no valor de cinco milhões;
+D) ABC Máquinas Ltda., pessoa jurídica inativa, por não ter efetuado qualquer atividade operacional, não operacional, patrimonial ou financeira, inclusive aplicação no mercado financeiro ou de capitais, durante todo o ano-calendário;
+E) ABC Clínica Ltda. ME, pessoa jurídica optante pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional) e que não recebeu aporte de capital.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q72.
+assunto: ECD: obrigatoriedade e exceções (IN RFB 2.003/2021) | tema_fino: ECD: obrigatoriedade e exceções (IN RFB 2.003/2021) | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Auditoria | gabarito: D | anulada: false
+ENUNCIADO: A Lei nº 5.098/2009, que institui a Nota Fiscal de Serviços Eletrônica (NFS–e) do Município do Rio de Janeiro, estabelece também que o Poder Executivo, no interesse da política fiscal de tributação, arrecadação e fiscalização, poderá conceder incentivos em favor de tomadores de serviços que receberem a NFS-e dos respectivos prestadores estabelecidos no Município do Rio de Janeiro. Acerca desses incentivos e à luz da Lei nº 5.098/2009, é correto afirmar que:
+A) a ABC Ltda., tomadora de serviços, poderá participar de sorteio de prêmios entre tomadores que receberem a NFS-e, como forma de incentivo;
+B) o prefeito do Município do Rio de Janeiro pode suspender a concessão de incentivos por ato próprio, desde que haja prévia autorização da Câmara Municipal;
+C) o crédito de percentual do valor do ISS a ser abatido do IPTU sofrerá redução de 50% quando o pagamento do ISS se der após inscrição em dívida ativa;
+D) José, tomador de serviço, poderá aproveitar o crédito correspondente a percentual do valor do ISS relativo a cada NFS-e recebida por ele para abater do IPTU a pagar em cada exercício quanto a imóvel de seu vizinho Marcos;
+E) a CDE Ltda., pessoa jurídica estabelecida no Município de Duque de Caxias (RJ), poderá fazer jus ao crédito de incentivo quando tomar serviços de prestadores de serviços situados no Município do Rio de Janeiro.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q73.
+assunto: NFS-e Rio: incentivos ao tomador (Lei 5.098/2009) | tema_fino: NFS-e Rio: incentivos ao tomador (Lei 5.098/2009) | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Auditoria | gabarito: B | anulada: false
+ENUNCIADO: Acerca das informações que devem estar contidas na NFS-e – NOTA CARIOCA quanto à identificação do tomador do serviço, à luz do Decreto nº 32.250/2010, obrigatoriamente deverá conter:
+A) e-mail, quando o tomador do serviço for pessoa jurídica;
+B) endereço, quando o tomador do serviço for pessoa jurídica;
+C) e-mail, quando o tomador do serviço for pessoa natural;
+D) endereço, quando o tomador do serviço for pessoa natural;
+E) inscrição no Cadastro Nacional de Pessoas Físicas (CPF), quando o tomador do serviço for pessoa natural.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q74.
+assunto: NFS-e NOTA CARIOCA: identificação do tomador | tema_fino: NFS-e NOTA CARIOCA: identificação do tomador | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Auditoria | gabarito: E | anulada: false
+ENUNCIADO: Na impossibilidade de conexão imediata com o sistema para emissão da NFS-e – NOTA CARIOCA, o prestador de serviços deverá emitir Recibo Provisório de Serviços (RPS), cujas informações serão posteriormente transmitidas ao sistema para conversão em NFS-e – NOTA CARIOCA. Acerca do RPS e à luz do Decreto nº 32.250/2010, é correto afirmar que:
+A) o RPS terá formato determinado por ato do secretário municipal de Fazenda;
+B) a conversão do RPS em NFS-e – NOTA CARIOCA deverá ser efetivada até o vigésimo dia seguinte ao da sua emissão, não podendo, entretanto, ultrapassar o dia 8 do mês seguinte ao mês de competência;
+C) o RPS será confeccionado pelo prestador de serviços mediante autorização prévia da Secretaria Municipal de Fazenda;
+D) o RPS será emitido em três vias de igual teor, sendo a primeira entregue ao tomador do serviço, a segunda mantida pelo prestador até a conversão em NFS-e – NOTA CARIOCA e a terceira enviada à Secretaria Municipal de Fazenda;
+E) ato do secretário municipal de Fazenda poderá determinar ou autorizar a utilização, como RPS, de documentos com modelos admitidos anteriormente à obrigatoriedade da NFS-e – NOTA CARIOCA.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q75.
+assunto: RPS: conversão em NFS-e | tema_fino: RPS: conversão em NFS-e | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Auditoria | gabarito: C | anulada: false
+ENUNCIADO: A Resolução SMF nº 2.617/2010 veicula algumas exigências específicas para certos setores de prestação de serviços. Acerca de tais exigências, à luz da Resolução SMF nº 2.617/2010, é correto afirmar que:
+A) a concessionária e as permissionárias de serviços funerários no Município deverão incluir, no campo “discriminação dos serviços” da NFS-e – NOTA CARIOCA, a informação da causa mortis constante da certidão de óbito do falecido;
+B) a NFS-e – NOTA CARIOCA emitida deverá ser impressa em via única e entregue ao tomador do serviço ou ser enviada a este por e-mail, a seu critério, na veiculação de publicidade na internet contratada por pessoas naturais;
+C) será admitida a emissão da NFS-e – NOTA CARIOCA pelo valor total cobrado do cliente, informando-se como dedução a parcela que não corresponder a serviços sujeitos à incidência de ISS, na prestação de serviços de hospedagem;
+D) na prestação de serviços de construção civil, a NFS-e – NOTA CARIOCA deverá conter a indicação da matrícula no Cadastro Específico do INSS – CEI ou, não sendo tal matrícula obrigatória, do número do registro profissional do engenheiro ou arquiteto responsável pela obra;
+E) será emitida uma NFS-e – NOTA CARIOCA para cada serviço prestado, de acordo com o código de serviço definido em ato do titular da Coordenadoria do ISS e Taxas, quando se tratar da prestação de serviços de disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem ou texto por meio da internet, para pessoas naturais.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q77.
+assunto: NFS-e: exigências por setor (Resolução SMF 2.617/2010) | tema_fino: NFS-e: exigências por setor (Resolução SMF 2.617/2010) | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Auditoria | gabarito: E | anulada: false
+ENUNCIADO: Acerca da sistemática da emissão de Recibo Provisório de Serviços (RPS) prevista na Resolução SMF nº 2.617/2010, analise as afirmativas a seguir. I. A data de emissão do RPS será a da efetiva prestação do serviço ou do recebimento por adiantamento, sinal ou pagamento antecipados, inclusive em bens ou direitos. II. Os RPS cancelados deverão ser guardados por três anos contados da data de sua emissão. III. Será admitida a emissão de RPS quando se tratar de utilização de nota fiscal estadual como RPS, referente aos serviços sujeitos ao ISS nela incluídos, desde que contenha as informações necessárias à conversão em NFS-e – NOTA CARIOCA, mantendo-se, para o RPS, a numeração da nota estadual. Está correto somente o que se afirma em:
+A) I;
+B) II;
+C) III;
+D) I e II;
+E) I e III.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q78.
+assunto: RPS na Resolução SMF 2.617/2010 | tema_fino: RPS na Resolução SMF 2.617/2010 | tipo_distrator: NUMERO_ALTERADO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Auditoria | gabarito: D | anulada: false
+ENUNCIADO: A NFS-e – NOTA CARIOCA já emitida pode ser objeto de cancelamento, substituição, consulta e reimpressão. Acerca desses temas, à luz da Resolução SMF nº 2.617/2010, é correto afirmar que:
+A) o cancelamento da NFS-e – NOTA CARIOCA poderá ser solicitado pelo emitente apenas mediante o e-mail institucional da Coordenadoria do ISS e Taxas;
+B) a NFS-e – NOTA CARIOCA poderá ser consultada e impressa a qualquer tempo, observado o prazo máximo de três anos contados da data da emissão;
+C) transcorrido o prazo máximo para consulta por meio eletrônico, a consulta às NFS-e – NOTAS CARIOCAS somente poderá ser realizada mediante solicitação de cópias impressas ao órgão responsável pela administração do ISS;
+D) ato do coordenador da Coordenadoria do ISS e Taxas disporá sobre as condições em que a solicitação de cancelamento de NFS-e – NOTA CARIOCA poderá ser atendida automaticamente;
+E) ato do secretário municipal de Fazenda disporá sobre as condições em que a solicitação de substituição de NFS-e – NOTA CARIOCA poderá ser submetida à prévia análise da autoridade fiscal competente, que decidirá pelo deferimento ou pelo indeferimento da solicitação.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q79.
+assunto: NFS-e: cancelamento, substituição e consulta | tema_fino: NFS-e: cancelamento, substituição e consulta | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Auditoria | gabarito: B | anulada: false
+ENUNCIADO: Acerca do cálculo e pagamento do ISS por meio do sistema NFS-e – NOTA CARIOCA, à luz da Resolução SMF nº 2.617/2010, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s). ( ) Os optantes pelo regime do Simples Nacional não calcularão o valor do ISS a ser pago relativo a cada período pelo somatório dos valores do imposto referentes a cada NFS-e – NOTA CARIOCA emitida nesse período. ( ) Ato do titular da Coordenadoria do ISS e Taxas definirá o limite, os critérios e a forma para a utilização de indébitos fiscais para fins de amortização de débitos futuros no sistema da NFS-e – NOTA CARIOCA. ( ) Na hipótese de retenção do ISS na fonte por órgãos da administração pública direta da União, dos Estados, do Distrito Federal e do Município, deverá ser utilizado o Documento de Arrecadação de Receitas Municipais (DARM) emitido através do sistema da NFS-e – NOTA CARIOCA. A sequência correta é:
+A) V, V, V;
+B) V, V, F;
+C) V, F, V;
+D) F, V, V;
+E) F, F, F.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q80.
+assunto: ISS na NFS-e: cálculo e pagamento | tema_fino: ISS na NFS-e: cálculo e pagamento | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Auditoria | gabarito: B | anulada: false
+ENUNCIADO: Ao determinar o tamanho da amostra para os testes de detalhes, o auditor pode levar em consideração alguns fatores que influenciam na escolha do tamanho da amostra. Nesse contexto, analise os fatores a seguir.
+I. Aumento na avaliação do risco de distorção relevante do auditor.
+II. Aumento no uso de outros procedimentos substantivos direcionados à mesma afirmação.
+III. Aumento no valor da distorção que o auditor espera encontrar na população.
+IV. Quantidade de unidades de amostragem na população. De acordo com a NBC TA 530, assinale a opção que indica os fatores que têm como efeito um aumento no tamanho da amostra.
+A) I e II, apenas.
+B) I e III, apenas.
+C) II e III, apenas.
+D) III e IV, apenas.
+E) I, II e IV, apenas.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q55.
+assunto: amostragem NBC TA 530: tamanho da amostra | tema_fino: amostragem NBC TA 530: tamanho da amostra | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Auditoria | gabarito: B | anulada: false
+ENUNCIADO: Durante um trabalho de auditoria financeira, ao analisar a conta de despesa com manutenção de equipamentos industriais, o auditor observou que o valor com a aquisição de uma máquina embaladora havia sido debitado nessa conta. Nessa situação, são aplicáveis
+A) um teste principal de ativo para superavaliação e um teste secundário de despesa para subavaliação.
+B) um teste principal de despesa para superavaliação e um teste secundário de ativo para subavaliação.
+C) um teste secundário de ativo para superavaliação e um teste principal de despesa para subavaliação.
+D) um teste secundário de despesa para subavaliação e um teste principal de ativo para superavaliação.
+E) um teste secundário de despesa para superavaliação e um teste principal de ativo para subavaliação.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q56.
+assunto: teste principal/secundário super/subavaliação | tema_fino: teste principal/secundário super/subavaliação | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Auditoria | gabarito: E | anulada: false
+ENUNCIADO: No decorrer da realização de um trabalho de auditoria, um auditor estava analisando o saldo de contas a receber da entidade auditada. Diante da necessidade de confirmar a existência de um débito com um devedor, o auditor deve
+A) aplicar procedimentos de conciliação bancária com contas a receber.
+B) examinar evidências internas da firma.
+C) examinar os registros contábeis e a documentação hábil.
+D) realizar procedimentos analíticos nos saldos de contas a receber e de créditos de liquidação duvidosa.
+E) solicitar confirmação positiva para obter evidência de melhor qualidade.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q57.
+assunto: confirmação de contas a receber | tema_fino: confirmação de contas a receber | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Auditoria | gabarito: C | anulada: false
+ENUNCIADO: Os passivos fictícios são associados à falta de escrituração de pagamentos efetuados e admitem a presunção de omissão de receitas. Uma maneira de identificar esse artifício é
+A) aplicar testes para subavaliação de passivos e contas a receber.
+B) buscar evidências a partir de procedimentos de indagação escrita.
+C) comparar o saldo da conta fornecedores, existente na data do balanço, com as duplicatas representativas deste saldo.
+D) examinar a documentação de suporte aos registros contábeis relativos ao período coberto pelas demonstrações contábeis.
+E) realizar conciliação bancária conjuntamente com a razão analítica do passivo.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q58.
+assunto: passivos fictícios | tema_fino: passivos fictícios | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Auditoria | gabarito: D | anulada: false
+ENUNCIADO: Um auditor estava elaborando o planejamento de um trabalho de auditoria do ativo imobilizado. A análise do relatório de auditoria do ano anterior indicou a necessidade de analisar esse grupo do ativo. Por isso, nesse trabalho, um dos objetivos foi verificar se a despesa de depreciação do ativo imobilizado fora corretamente registrada e feita em uma base consistente. Um procedimento substantivo que pode ser aplicado para atingir esse objetivo é
+A) analisar a documentação de aquisição de itens registrados no imobilizado.
+B) aplicar testes de existência e propriedade dos ativos adquiridos no exercício de referência.
+C) examinar as normas e as políticas da entidade para controle de ativos.
+D) realizar testes preditivos da despesa de depreciação no período de referência.
+E) examinar os registros de perdas por redução ao valor recuperável ocorridas no período.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q59.
+assunto: procedimento substantivo: depreciação | tema_fino: procedimento substantivo: depreciação | tipo_distrator: FORA_DO_COMANDO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Auditoria | gabarito: A | anulada: false
+ENUNCIADO: Uma equipe de auditoria foi designada para um trabalho em uma sociedade empresária fabricante de equipamentos eletrodomésticos. Um dos auditores ficou responsável por apresentar uma minuta de planejamento de procedimentos para auditoria dos estoques de produtos acabados. O objetivo era gerar evidências quanto à integridade dos custos de produção alocados no período em análise. O auditor indicou na minuta os seguintes procedimentos substantivos:
+I. Procedimentos analíticos.
+II. Inspeção física dos estoques de produtos acabados.
+III. Circularização junto a fornecedores de matérias-primas.
+IV. Teste de corte (cutoff) do custo de produtos acabados. Os procedimentos adequados ao referido objetivo de auditoria são apenas
+A) I e IV.
+B) II e III.
+C) II e IV.
+D) I, III e IV.
+E) II, III e IV.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q60.
+assunto: procedimentos: integridade de custos de estoque | tema_fino: procedimentos: integridade de custos de estoque | tipo_distrator: FORA_DO_COMANDO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Auditoria | gabarito: E | anulada: false
+ENUNCIADO: Como parte das atividades de planejamento de um trabalho de auditoria de demonstrações contábeis orientadas pela NBC TA 300 (R1), o auditor deve planejar a natureza, a época e a extensão do direcionamento e supervisão da equipe de trabalho e a revisão do seu trabalho. O planejamento desses elementos
+A) deve ser considerado inclusive quando a auditoria é realizada integralmente pelo sócio do trabalho.
+B) é indiferente ao porte e à complexidade da entidade.
+C) independe da área em que o trabalho de auditoria é realizado.
+D) tem extensão inversa ao nível de risco de distorções relevantes.
+E) varia conforme a capacidade e a competência dos membros individuais da equipe que realiza o trabalho.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q61.
+assunto: planejamento NBC TA 300 (R1) | tema_fino: planejamento NBC TA 300 (R1) | tipo_distrator: ABSOLUTO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Auditoria | gabarito: C | anulada: false
+ENUNCIADO: Um elemento importante nos trabalhos de auditoria, que inclusive afeta o planejamento e a extensão dos procedimentos de auditoria é o risco de distorção relevante. De acordo com a NBC TA 315 (R2), esse tipo de risco precisa ser adequadamente identificado e avaliado nos trabalhos de auditoria e
+A) depende majoritariamente do risco de controle.
+B) deve ser identificado antes da realização dos testes dos controles internos.
+C) inclui tanto aqueles causados por erro como aqueles causados por fraude.
+D) não deve ser influenciado pelo entendimento do auditor sobre o ambiente em que a entidade opera.
+E) requer um maior ceticismo profissional no início do trabalho de auditoria em uma entidade.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q62.
+assunto: risco de distorção relevante NBC TA 315 (R2) | tema_fino: risco de distorção relevante NBC TA 315 (R2) | tipo_distrator: ABSOLUTO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Auditoria | gabarito: E | anulada: false
+ENUNCIADO: Com base na NBC TA 530 – Amostragem em Auditoria, assinale a afirmativa correta.
+A) Na definição da amostra, o auditor deve determinar o tamanho suficiente para eliminar o risco de amostragem.
+B) Ao definir uma amostra de auditoria, o auditor deve considerar a finalidade do procedimento de auditoria e o orçamento planejado.
+C) A decisão quanto ao uso de abordagem de amostragem estatística ou não estatística é baseada no tamanho da amostra.
+D) O auditor deve selecionar itens para a amostragem de forma que as unidades consideradas mais representativas tenham mais chance de serem selecionadas.
+E) Quanto menor o risco de amostragem que o auditor está disposto a aceitar, maior deve ser o tamanho da amostra.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q35.
+assunto: Amostragem em auditoria (NBC TA 530) | tema_fino: Amostragem em auditoria (NBC TA 530) | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Auditoria | gabarito: E | anulada: false
+ENUNCIADO: Os procedimentos da Auditoria Interna constituem exames e investigações, incluindo testes de observância e testes substantivos. Em relação aos testes de observância, analise os procedimentos a seguir. I. Inspeção: verificação de registros, documentos e ativos tangíveis. II. Observação: acompanhamento de processo ou procedimento quando de sua execução. III. Investigação e confirmação: obtenção de informações perante pessoas físicas ou jurídicas conhecedoras das transações e das operações, dentro ou fora da entidade. Na avaliação dos testes de observância, está correto o que se afirma em
+A) I, somente.
+B) I e II, somente.
+C) I e III, somente.
+D) II e III, somente.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q36.
+assunto: Testes de observância da auditoria interna | tema_fino: Testes de observância da auditoria interna | tipo_distrator: OUTRO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Auditoria | gabarito: C | anulada: false
+ENUNCIADO: De acordo com a NBC TI 01 – Da Auditoria Interna, os testes substantivos visam à obtenção de evidência quanto à suficiência, exatidão e validade dos dados produzidos pelos sistemas de informação da entidade. No processo de obtenção de informações sobre os assuntos relacionados aos objetivos e ao alcance da Auditoria Interna, devem ser observados os procedimentos a seguir, à exceção de um. Assinale-o.
+A) A informação útil auxilia a entidade a atingir as suas metas.
+B) A informação relevante dá suporte às conclusões e às recomendações da Auditoria Interna.
+C) A informação tempestiva é conservadora e livre de erros.
+D) A informação suficiente é factual e convincente, de tal forma que uma pessoa prudente e informada possa entendê-la da mesma forma que o auditor interno.
+E) A informação adequada, sendo confiável, propicia a melhor evidência alcançável, por meio do uso apropriado das técnicas de Auditoria Interna.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q37.
+assunto: Auditoria interna: atributos da informação (NBC TI 01) | tema_fino: Auditoria interna: atributos da informação (NBC TI 01) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Auditoria | gabarito: D | anulada: false
+ENUNCIADO: De acordo com a NBC TA 500 (R1) – Evidência de Auditoria, o auditor deve definir e executar procedimentos que sejam apropriados às circunstâncias, com o objetivo de obter evidência de auditoria
+A) inédita e relevante.
+B) tempestiva e relevante.
+C) neutra e livre de erros.
+D) apropriada e suficiente.
+E) completa e verificável.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q38.
+assunto: Evidência de auditoria apropriada e suficiente (NBC TA 500 R1) | tema_fino: Evidência de auditoria apropriada e suficiente (NBC TA 500 R1) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Auditoria | gabarito: C | anulada: false
+ENUNCIADO: De acordo com a NBC TA 500 (R1) – Evidência de Auditoria, a maior parte do trabalho do auditor para formar a sua opinião consiste na obtenção e avaliação da evidência de auditoria. Nesse sentido, em relação à indagação e suas respostas, assinale a afirmativa correta.
+A) Devem ser formais e por escrito.
+B) São utilizadas somente em pontos específicos da auditoria.
+C) A avaliação das respostas às indagações é parte integral do processo de indagação.
+D) As respostas às indagações devem fornecer informações convergentes com as obtidas pelo auditor.
+E) Costumam fornecer, sozinhas, evidências de auditoria suficientes sobre a ausência de distorção relevante no nível da afirmação.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q39.
+assunto: Indagação como procedimento de auditoria (NBC TA 500 R1) | tema_fino: Indagação como procedimento de auditoria (NBC TA 500 R1) | tipo_distrator: ABSOLUTO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Auditoria | gabarito: A | anulada: false
+ENUNCIADO: De acordo com a NBC TA 520 – Procedimentos Analíticos, se os procedimentos analíticos executados identificam flutuações ou relações que são inconsistentes com outras informações relevantes ou que diferem dos valores esperados de maneira significativa, o auditor deve examinar essas diferenças por meio de
+A) indagação à administração e da obtenção de evidência de auditoria apropriada e relevante para as respostas da administração.
+B) avaliação das informações obtidas por meio de estudos das relações plausíveis entre os dados obtidos e os valores esperados.
+C) verificação de procedimentos e controles que foram originalmente realizados como parte do controle interno da entidade.
+D) revisão do trabalho executado, reaplicação dos procedimentos efetuados anteriormente e investigação das flutuações identificadas que se desviem significativamente dos valores previstos.
+E) obtenção de confirmação externa, representada por evidência de auditoria obtida pelo auditor como resposta escrita de terceiro ao auditor, em forma escrita ou eletrônica.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q40.
+assunto: Procedimentos analíticos: flutuações inconsistentes (NBC TA 520) | tema_fino: Procedimentos analíticos: flutuações inconsistentes (NBC TA 520) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Auditoria | gabarito: A | anulada: false
+ENUNCIADO: Ao realizar a auditoria das demonstrações contábeis de uma sociedade empresária relativa ao exercício de 2020, o auditor independente constatou que em 2019, o contador havia avaliado todos os ativos imobilizados, que eram constituídos por móveis e utensílios, a valor de mercado, que eram maiores do que os valores contábeis. Em 2020, a sociedade empresária vendeu à vista todos os móveis que eram utilizados em seu escritório com lucro e que estes foram substituídos por móveis novos, adquiridos a prazo. O auditor pode concluir que nas demonstrações contábeis de 31/12/2020, o seguinte grupo estava subavaliado:
+A) Patrimônio Líquido.
+B) Ativo Circulante.
+C) Passivo Circulante.
+D) Ativo Imobilizado.
+E) Passivo Não Circulante.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q41.
+assunto: Imobilizado reavaliado a mercado: grupo subavaliado | tema_fino: Imobilizado reavaliado a mercado: grupo subavaliado | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Auditoria | gabarito: D | anulada: false
+ENUNCIADO: Um auditor realiza a auditoria do ativo imobilizado de uma sociedade empresária. Assinale a opção que indica o fator que deve receber maior atenção do auditor independente, pois influencia no cálculo do resultado.
+A) Qual é a procedência do ativo.
+B) Como é utilizado o caixa gerado com o seu uso.
+C) Se os ativos foram comprados novos ou usados.
+D) Como são estimados a vida útil e o valor residual.
+E) Qual foi o modo de pagamento utilizado na compra do ativo.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q42.
+assunto: Auditoria do imobilizado: vida útil e valor residual | tema_fino: Auditoria do imobilizado: vida útil e valor residual | tipo_distrator: FORA_DO_COMANDO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

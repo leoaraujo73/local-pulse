@@ -1,0 +1,104 @@
+LOTE lote-32 — Receita Federal (FGV) — todos — Simples Nacional
+10 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, A, B, C, B, A, E, E, C, D
+
+Q1 | Simples Nacional | gabarito: D | anulada: false
+ENUNCIADO: O único tributo e respectivo fato gerador abarcado pelo regime do Simples Nacional indicado abaixo é:
+A) o Imposto de Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente;
+B) a Contribuição para manutenção da Seguridade Social, relativa ao trabalhador;
+C) o IPI incidente na importação de bens;
+D) a Contribuição Social sobre o Lucro Líquido (CSLL);
+E) o ISS devido em relação aos serviços sujeitos à substituição tributária ou retenção na fonte.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q61.
+assunto: Simples Nacional: tributos abrangidos | tema_fino: Simples Nacional: tributos abrangidos | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Simples Nacional | gabarito: A | anulada: false
+ENUNCIADO: Acerca do microempreendedor individual (MEI) e sua sistemática prevista na Lei Complementar nº 123/2006, é correto afirmar que:
+A) a tributação municipal do IPTU deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir;
+B) poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, com dois empregados que recebam exclusivamente um salário mínimo ou o piso salarial da categoria profissional;
+C) o MEI constituído na forma de startup pode optar pela sistemática de recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês;
+D) a opção pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta auferida no mês pelo MEI, poderá ser alterada dentro do mesmo ano-calendário;
+E) o MEI poderá ter sua inscrição automaticamente cancelada somente após o período de 24 meses consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q62.
+assunto: MEI na LC 123/2006 | tema_fino: MEI na LC 123/2006 | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Simples Nacional | gabarito: B | anulada: false
+ENUNCIADO: A opção pelo Simples Nacional implica aceitação de sistema de comunicação eletrônica, destinado, dentre outras finalidades, a cientificar o sujeito passivo de quaisquer tipos de atos administrativos, incluídos os relativos ao indeferimento de opção, à exclusão do regime e a ações fiscais; a encaminhar notificações e intimações; e a expedir avisos em geral. Acerca de tal sistema eletrônico e à luz da Lei Complementar nº 123/2006, é correto afirmar que:
+A) as comunicações serão feitas, por meio eletrônico, em portal próprio, seguindo-se a sua imprescindível publicação no Diário Oficial, mas dispensado o envio por via postal;
+B) a comunicação feita pelo sistema de comunicação eletrônica será considerada pessoal para todos os efeitos legais;
+C) por se tratar de sistema eletrônico, considerar-se-á realizada a comunicação no mesmo dia em que o sujeito passivo efetivar a consulta eletrônica ao teor da comunicação, inclusive se esta ocorrer em dia não útil;
+D) ocorrerá a intimação tácita se a consulta não for feita em até trinta dias contados da data da disponibilização da comunicação no portal, ou em prazo superior estipulado pelo Comitê Gestor do Simples Nacional;
+E) a ciência por meio do sistema de comunicação eletrônica do Simples Nacional deverá ser feita apenas mediante utilização de certificação digital, não sendo possível o uso de código de acesso.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q63.
+assunto: Comunicação eletrônica do Simples Nacional | tema_fino: Comunicação eletrônica do Simples Nacional | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Simples Nacional | gabarito: C | anulada: false
+ENUNCIADO: Acerca da retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional que observam o disposto no Art. 3º da Lei Complementar nº 116/2003, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s). ( ) A alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação. ( ) Na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, caberá a retenção na fonte pela alíquota efetiva de 2%. ( ) Não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município. A sequência correta é:
+A) V, V, V;
+B) V, V, F;
+C) V, F, V;
+D) F, V, F;
+E) F, F, V.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q64.
+assunto: Retenção de ISS no Simples Nacional | tema_fino: Retenção de ISS no Simples Nacional | tipo_distrator: NUMERO_ALTERADO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Simples Nacional | gabarito: B | anulada: false
+ENUNCIADO: A Lei Complementar nº 123/2006 veicula algumas situações que, caso presentes, impedem a microempresa ou empresa de pequeno porte de recolher os impostos e contribuições na forma do Simples Nacional. A única situação que não impede a adesão ao Simples Nacional por parte de tais empresas é:
+A) possuir débito de foro com a União cuja exigibilidade não esteja suspensa;
+B) prestar serviço de transporte intermunicipal de passageiros por via fluvial;
+C) exercer atividade de produção de munição;
+D) exercer atividade de produção de cervejas sem álcool por cervejaria de grande porte;
+E) realizar cessão de mão de obra.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q65.
+assunto: Impedimentos ao Simples Nacional | tema_fino: Impedimentos ao Simples Nacional | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Simples Nacional | gabarito: A | anulada: false
+ENUNCIADO: Nos termos da Resolução CGSN nº 140/2018, compõe(m) a receita bruta para fins de enquadramento da microempresa (ME) ou empresa de pequeno porte (EPP) no Simples Nacional:
+A) as verbas de patrocínio;
+B) a venda de bens do ativo imobilizado;
+C) os juros moratórios auferidos em decorrência do atraso no pagamento de operações ou prestações;
+D) os valores recebidos a título de multa por rescisão contratual que não corresponda à parte executada do contrato;
+E) os rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q66.
+assunto: Receita bruta no Simples (Resolução CGSN 140/2018) | tema_fino: Receita bruta no Simples (Resolução CGSN 140/2018) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Simples Nacional | gabarito: E | anulada: false
+ENUNCIADO: O cálculo do valor devido na forma prevista no Simples Nacional deverá ser efetuado por meio da declaração gerada pelo “Programa Gerador do Documento de Arrecadação do Simples Nacional – Declaratório (PGDAS-D)”, disponível no Portal do Simples Nacional na internet. Por sua vez, a alteração das informações prestadas no PGDAS-D será efetuada por meio de retificação relativa ao respectivo período de apuração. À luz da Resolução CGSN nº 140/2018, analise as afirmativas a seguir acerca da retificação via PGDAS-D. I. O direito de a microempresa (ME) ou a empresa de pequeno porte (EPP) retificar as informações prestadas no PGDAS-D extingue-se em cinco anos contados a partir do 1º dia do exercício seguinte àquele ao qual se refere a declaração. II. A alteração das informações prestadas no PGDAS-D será efetuada por meio de retificação relativa ao respectivo período de apuração, e terá a mesma natureza da declaração originariamente apresentada, substituindo-a integralmente, servindo para declarar novos débitos e aumentar ou reduzir os valores de débitos já informados. III. A retificação não produzirá efeitos quando tiver por objeto reduzir débitos relativos aos períodos de apuração cujos saldos a pagar tenham sido objeto de pedido de parcelamento deferido ou já tenham sido enviados à Procuradoria-Geral da Fazenda Nacional (PGFN) para inscrição em Dívida Ativa da União (DAU). Está correto o que se afirma em:
+A) somente I;
+B) somente II;
+C) somente III;
+D) somente I e II;
+E) I, II e III.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q67.
+assunto: Retificação do PGDAS-D | tema_fino: Retificação do PGDAS-D | tipo_distrator: NUMERO_ALTERADO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Simples Nacional | gabarito: E | anulada: false
+ENUNCIADO: Os débitos tributários apurados no Simples Nacional poderão ser objeto de parcelamento, na forma e condições previstas pelo Comitê Gestor do Simples Nacional (CGSN). Acerca desse tipo de parcelamento tributário, de acordo com a Resolução CGSN nº 140/2018, é correto afirmar que:
+A) o prazo máximo de parcelamento será de até noventa parcelas mensais e sucessivas;
+B) no caso de parcelamento de débito inscrito em dívida ativa, o devedor será liberado do pagamento de custas e emolumentos, mas não dos demais encargos legais;
+C) é permitida a concessão de parcelamento para sujeitos passivos com falência decretada;
+D) o parcelamento dos tributos no Simples Nacional aplica-se às multas por descumprimento de obrigação acessória;
+E) as multas de ofício vinculadas a débitos já vencidos poderão ser parceladas antes da data de vencimento.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q68.
+assunto: Parcelamento no Simples Nacional | tema_fino: Parcelamento no Simples Nacional | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Simples Nacional | gabarito: C | anulada: false
+ENUNCIADO: As ações fiscais referentes ao Simples Nacional serão registradas no Sistema Único de Fiscalização, Lançamento e Contencioso (Sefisc) e, caso verificada infração à legislação tributária por microempresa (ME) ou empresa de pequeno porte (EPP) optante pelo Simples Nacional, deverá ser lavrado o respectivo Auto de Infração e Notificação Fiscal (AINF), emitido por meio do Sefisc. Acerca dos temas do registro da ação fiscal, do auto de infração e notificação fiscal, à luz da Resolução CGSN nº 140/2018, é correto afirmar que:
+A) o mesmo ente federado que abrir a ação fiscal deverá encerrá-la, observado o prazo específico previsto na Lei Complementar nº 123/2006;
+B) para a apuração do crédito tributário, deverão ser consideradas as receitas de cada estabelecimento da ME ou da EPP;
+C) a ação fiscal relativa ao Simples Nacional poderá ser realizada por estabelecimento, porém o AINF deverá ser lavrado sempre com o CNPJ da matriz;
+D) o AINF é o documento único de autuação, a ser utilizado por todos os entes federados, nos casos de inadimplemento das obrigações tributárias principais e acessórias relacionadas ao Simples Nacional;
+E) é obrigatório o registro no Sefisc da autuação por descumprimento de obrigação acessória por parte da administração tributária perante a qual a obrigação deveria ter sido cumprida.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q69.
+assunto: Sefisc e AINF no Simples Nacional | tema_fino: Sefisc e AINF no Simples Nacional | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Simples Nacional | gabarito: D | anulada: false
+ENUNCIADO: ABC Ltda. EPP (empresa de pequeno porte), prestadora de serviços optante pelo Simples Nacional com sede no Município do Rio de Janeiro, foi excluída de ofício de tal regime tributário especial. Por essa razão, protocolou impugnação contra a decisão administrativa de sua exclusão. Nos termos do Decreto Rio nº 39.733/2015, acerca de tal impugnação, é correto afirmar que:
+A) desta decisão de exclusão cabe impugnação ao titular da Gerência de Fiscalização do ISS competente;
+B) o prazo para tal impugnação é de até quinze dias;
+C) o prazo para tal impugnação conta-se da data da juntada aos autos do comprovante de intimação do Termo de Exclusão;
+D) tal impugnação deverá ser apresentada à Gerência de Fiscalização do ISS a que estiver vinculado o contribuinte;
+E) da decisão da impugnação caberá recurso ao subsecretário de Tributação e Fiscalização.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q70.
+assunto: Exclusão de ofício do Simples: impugnação no Rio | tema_fino: Exclusão de ofício do Simples: impugnação no Rio | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

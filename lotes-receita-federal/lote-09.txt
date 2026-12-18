@@ -1,0 +1,265 @@
+LOTE lote-09 — Receita Federal (FGV) — todos — Direito Constitucional
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: C, B, C, D, B, C, B, C, E, C, D, A, C, E, E, D, B, B, A, A, E, E, D, D, B
+
+Q1 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: O Partido Político Alfa, com representação no Congresso Nacional, foi instado, por seus correligionários, a ajuizar arguição de descumprimento de preceito fundamental (ADPF), considerando três situações que alegadamente eram colidentes com normas estruturantes da Constituição da República de 1988. Almejava-se o ajuizamento da ADPF para: (1) insurgir-se contra veto a projeto de lei ordinária aprovado pela Assembleia Legislativa, aposto por governador do Estado, que invocara argumentos descabidos para sustentar a inconstitucionalidade do projeto; (2) reconhecer a constitucionalidade da Lei estadual nº X, que não vinha sendo cumprida pelas estruturas orgânicas dos distintos Poderes sob o argumento de ser incompatível com a Constituição da República de 1988; e (3) impugnar decreto presidencial que concedera graça a um condenado em particular, por razões tidas como contrárias aos princípios regentes da atividade estatal. Ao ser consultada, a assessoria de Alfa respondeu, corretamente, em relação à possibilidade de as situações descritas serem objeto de ADPF, que:
+A) todas podem ser objeto de ADPF;
+B) nenhuma delas pode ser objeto de ADPF;
+C) apenas as situações 2 e 3 podem ser objeto de ADPF;
+D) apenas as situações 1 e 2 podem ser objeto de ADPF;
+E) apenas a situação 3 pode ser objeto de ADPF.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q1.
+assunto: ADPF: objeto (veto, lei estadual, graça) | tema_fino: ADPF: objeto (veto, lei estadual, graça) | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Em razão de sucessivos conflitos deflagrados em condomínios edilícios que contavam com um único hidrômetro, de modo que o valor a ser pago em razão do fornecimento de água deveria ser rateado entre os condôminos, o Município Alfa editou a Lei nº X, dispondo que somente seria concedido habite-se, às construções iniciadas após a sua publicação, caso contassem com hidrômetros individuais para cada unidade autônoma. Irresignado com o teor da Lei municipal nº X, a associação das empresas de construção consultou a sua assessoria jurídica em relação à compatibilidade desse diploma normativo com a Constituição da República de 1988, sendo-lhe corretamente respondido que:
+A) a Lei municipal nº X afrontou a livre iniciativa, o que decorreu da oneração excessiva das empresas de construção;
+B) o Município Alfa tinha competência para legislar sobre a matéria, em razão do preponderante interesse local;
+C) somente a União poderia legislar sobre a matéria, que incursiona nos direitos dos usuários dos serviços públicos;
+D) o serviço de fornecimento de água, ainda que delegado aos Municípios, é tipicamente estadual, logo, somente o Estado poderia legislar sobre a matéria;
+E) a Lei municipal nº X poderia ter incursionado na temática, desde que essa competência tenha sido reconhecida pelas normas gerais editadas pela União.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q2.
+assunto: Competência municipal: hidrômetros individuais | tema_fino: Competência municipal: hidrômetros individuais | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: O chefe do Poder Executivo do Estado Alfa encaminhou à Assembleia Legislativa projeto de lei dispondo sobre determinada política pública de cunho assistencial direcionada à população idosa. Por entender que a iniciativa era muito positiva, a proposição foi aprovada, mas com as modificações introduzidas por três emendas: (1ª) a configuração da política pública proposta foi alterada, de modo a aumentar a transparência das medidas adotadas; (2ª) a criação de uma segunda política pública, direcionada às crianças e adolescentes, espelhando os balizamentos da outra política pública proposta pelo Poder Executivo; e (3ª) a criação de uma estrutura orgânica com atribuição para fiscalizar as políticas públicas estaduais, com o objetivo de zelar pela eficiência das medidas adotadas. À luz da sistemática estabelecida na Constituição da República de 1988, é correto afirmar, em relação às emendas aprovadas, com a abstração de aspectos não abordados na narrativa, que:
+A) todas são constitucionais;
+B) todas são inconstitucionais;
+C) apenas a 1ª é constitucional;
+D) apenas a 1ª e a 2ª são constitucionais;
+E) apenas a 2ª e a 3ª são constitucionais.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q3.
+assunto: Emendas parlamentares a projeto do Executivo | tema_fino: Emendas parlamentares a projeto do Executivo | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: O presidente da República editou a Medida Provisória nº X, com base nos referenciais de relevância e urgência, estabelecendo os requisitos para a criação de Territórios Federais. Após a tramitação constitucional, com a realização de calorosos debates no âmbito do Poder Legislativo, o texto da lei de conversão foi aprovado com modificações substanciais em relação à proposta apresentada, vindo a ser, ato contínuo, promulgado pelo presidente do Congresso Nacional, daí advindo a Lei federal nº Y. Nesse caso, à luz da sistemática constitucional, é correto afirmar que a narrativa acima:
+A) não apresenta qualquer irregularidade;
+B) somente apresenta irregularidade em relação à matéria objeto da medida provisória;
+C) somente apresenta irregularidade em relação à aprovação de modificações à medida provisória;
+D) somente apresenta irregularidade em relação à matéria objeto da medida provisória e ao não encaminhamento da proposição à sanção presidencial;
+E) somente apresenta irregularidade em relação à aprovação de modificações à medida provisória e ao não encaminhamento da proposição à sanção presidencial.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q4.
+assunto: Medida provisória: matéria vedada e lei de conversão | tema_fino: Medida provisória: matéria vedada e lei de conversão | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: O secretário de Fazenda do Município Alfa proferiu decisão no sentido de que a majoração da alíquota do imposto sobre serviços de qualquer natureza, promovida pela Lei municipal nº 123, publicada em 20 de dezembro do ano X, terá eficácia a partir de 1º de janeiro do ano subsequente. Irresignada com o teor dessa decisão, a sociedade empresária Delta, que terá sua carga tributária aumentada, impetrou mandado de segurança perante o Tribunal de Justiça, o qual, a teor da Constituição Estadual, tinha competência originária para processar e julgar a causa. O mandado de segurança foi denegado sob o argumento de que a decisão do secretário se harmonizava com a ordem constitucional, o que não foi alterado após o exaurimento dos recursos no âmbito do Tribunal. À luz da narrativa, é correto afirmar que a decisão:
+A) observou o princípio da anterioridade, estando em harmonia com a ordem constitucional;
+B) afrontou a anterioridade nonagesimal, podendo ser impugnada via recurso ordinário;
+C) afrontou a anterioridade nonagesimal, podendo ser impugnada via recurso especial;
+D) afrontou a reserva de lei complementar federal, podendo ser objeto de reclamação constitucional;
+E) afrontou a anterioridade nonagesimal, podendo ser impugnada via recurso extraordinário.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q5.
+assunto: Anterioridade do ISS e recurso cabível | tema_fino: Anterioridade do ISS e recurso cabível | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: A União almejava celebrar com o Município Alfa um convênio visando à construção de unidade de acolhimento para crianças e adolescentes que não estivessem amparados por seus familiares. Nesse ajuste, caberia à União repassar os recursos a serem utilizados na construção, enquanto Alfa deveria disponibilizar um terreno de sua propriedade, no qual seria realizada a referida construção. O órgão federal responsável pelas tratativas iniciais consultou a Advocacia-Geral da União (AGU) a respeito da inserção de uma cláusula prevendo que, caso os recursos federais não fossem aplicados da forma alvitrada, os respectivos valores seriam descontados do montante que a União deveria repassar a Alfa de acordo com a sistemática constitucional. A AGU, à luz da Constituição da República de 1988, respondeu, corretamente, que a cláusula alvitrada:
+A) deve ser inserida no convênio, caso os valores repassados pela União sejam superiores a 1% da receita corrente líquida de Alfa;
+B) não pode ser inserida no convênio, considerando a superioridade política e econômica da União, o que esvazia o poder negocial de Alfa;
+C) deve ser inserida no convênio, mas o seu alcance ficará restrito ao montante correspondente às cotas de Alfa nos Fundos de Participação ou aos precatórios federais;
+D) pode ser inserida no convênio caso seja livremente pactuada com Alfa, sendo que o seu alcance pode se estender a qualquer crédito deste ente federativo com a União;
+E) pode ser inserida no convênio caso seja livremente pactuada com Alfa, mas somente pode alcançar os valores correspondentes aos impostos federais que a ordem constitucional atribui a este ente federativo.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q6.
+assunto: Convênio União-Município: retenção de repasses | tema_fino: Convênio União-Município: retenção de repasses | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: João, vereador no Município Alfa, solicitou que o chefe do Poder Executivo do respectivo Município encaminhasse um detalhamento dos custos realizados com determinado programa social direcionado ao idoso, o que foi feito sem que a Mesa Diretora da Câmara Municipal de Alfa tivesse conhecimento da solicitação. A solicitação foi indeferida pelo prefeito do Município Alfa sob o argumento de que João não tinha legitimidade para apresentá-la, o que resultou na impetração de mandado de segurança pelo solicitante visando à sua obtenção. À luz da sistemática constitucional, o pedido formulado no mandado de segurança deve ser julgado:
+A) improcedente, considerando que o instrumento adequado é o habeas data;
+B) procedente, considerando que João, embora ocupe o cargo eletivo de vereador, não deixa de ser cidadão;
+C) improcedente, considerando que as prerrogativas dos parlamentares não se confundem com as da Casa Legislativa;
+D) improcedente, considerando que João não tem o poder de representação da Casa Legislativa, salvo se sua solicitação for ratificada a posteriori;
+E) procedente, considerando que cada parlamentar está apto a exercer a integralidade dos poderes da Casa Legislativa, os quais instrumentalizam as funções dessa estrutura orgânica.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q7.
+assunto: Vereador: pedido de informações e mandado de segurança | tema_fino: Vereador: pedido de informações e mandado de segurança | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: O prefeito do Município Beta, após a adoção dos procedimentos necessários, almejava criar duas empresas públicas, sendo uma delas destinada a desempenhar atividade econômica em sentido amplo, e a outra, a desempenhar atividade econômica em sentido estrito. Ao questionar sua assessoria a respeito dessa possibilidade, foi-lhe corretamente respondido que a atividade econômica em sentido:
+A) estrito, bem como a atividade econômica em sentido amplo, podem ser desempenhadas por empresa pública, sendo que, no exercício da última, terá os mesmos direitos e obrigações das empresas privadas;
+B) estrito, bem como a atividade econômica em sentido amplo, podem ser desempenhadas por empresa pública, sendo que, no exercício da primeira, terá direitos e obrigações diferenciados em relação às empresas privadas;
+C) estrito, bem como a atividade econômica em sentido amplo, podem ser desempenhadas por empresa pública, sendo que, no exercício da última, terá direitos e obrigações diferenciados em relação às empresas privadas;
+D) amplo é privativa dos particulares, logo, só é possível a criação de empresa pública para desempenhar atividade econômica em sentido estrito, tendo os mesmos direitos e obrigações que as empresas privadas;
+E) estrito é privativa dos particulares, logo, só é possível a criação de empresa pública para desempenhar atividade econômica em sentido amplo, tendo direitos e obrigações diferenciados em relação às empresas privadas.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q8.
+assunto: Empresa pública e atividade econômica (sentido amplo/estrito) | tema_fino: Empresa pública e atividade econômica (sentido amplo/estrito) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: João, deputado federal, solicitou que sua assessoria iniciasse estudos com o objetivo de subsidiar futuro projeto de lei visando à instituição de uma nova contribuição destinada ao custeio da seguridade social, diversa daquelas previstas expressamente na ordem constitucional. Após a realização dos estudos necessários, a assessoria informou, corretamente, que as contribuições destinadas à finalidade almejada por João:
+A) podem ser instituídas por lei ordinária ou lei complementar, sendo vedada a utilização de medida provisória;
+B) são apenas aquelas referidas na Constituição da República de 1988, sendo vedada a instituição de outras mais;
+C) podem ser instituídas por lei complementar, sendo possível a utilização de medida provisória;
+D) podem ser instituídas por lei ordinária, sendo possível a utilização de medida provisória;
+E) podem ser criadas apenas por lei complementar.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q9.
+assunto: Contribuição residual para a seguridade social | tema_fino: Contribuição residual para a seguridade social | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: Marta e Ana entenderam que os direitos dos trabalhadores, incluindo os seus, foram prejudicados em razão da organização das contas do Fundo de Garantia do Tempo de Serviço (FGTS), o que ocorrera, a seu ver, com a unificação das contas fundiárias dos trabalhadores. Por esse motivo, decidiram apresentar uma representação ao Ministério Público para que fosse ajuizada a medida judicial cabível, de modo que fosse reconhecida a irregularidade dessa situação, com a sua correlata correção. À luz da sistemática constitucional, é correto afirmar que o Ministério Público:
+A) não tem legitimidade para ajuizar qualquer ação, considerando que os beneficiários são indeterminados, podendo dispor livremente sobre o seu direito, além de se tratar de interesses individuais homogêneos sem natureza consumerista;
+B) somente tem legitimidade para ajuizar uma ação penal, de modo que incidentalmente seja reconhecida a injuridicidade do tratamento dispensado às contas do FGTS, com a correlata determinação de sua regularização;
+C) tem legitimidade para ajuizar a ação civil pública, considerando a elevada conotação social do direito envolvido, ainda que os beneficiários possam ser individualmente determinados;
+D) tem legitimidade para ajuizar a ação civil pública, desde que as medidas a serem adotadas não tenham reflexos diretos na esfera jurídica individual, considerando a disponibilidade dos interesses envolvidos;
+E) não tem legitimidade para ajuizar qualquer ação, já que o objeto diria respeito a contribuições sociais, que têm natureza tributária, em relação às quais a instituição não pode atuar.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q10.
+assunto: Ministério Público: legitimidade para ACP (FGTS) | tema_fino: Ministério Público: legitimidade para ACP (FGTS) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: A Lei Federal nº X, de inciativa do Presidente da República, criou determinada estrutura orgânica colegiada, no âmbito do Poder Executivo federal, e lhe atribuiu competência para alterar a alíquota do imposto de exportação, observados os limites e os critérios ali estabelecidos. Irresignada com o teor desse diploma normativo, a sociedade empresária Delta solicitou que seu advogado analisasse sua compatibilidade com a Constituição da República de 1988, sendo-lhe corretamente respondido que a Lei Federal nº X é
+A) inconstitucional, por afrontar o princípio da reserva legal.
+B) inconstitucional, por importar em delegação legislativa vedada pela ordem constitucional.
+C) inconstitucional, por outorgar a órgão do Poder Executivo competência privativa do Presidente da República.
+D) constitucional, considerando a não incidência do princípio da reserva legal e a observância da competência do Poder Executivo.
+E) constitucional, na medida em que a alteração da alíquota, de competência do Poder Legislativo, pode ser delegada a órgão do Poder Executivo.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q1.
+assunto: reserva legal e alteração de alíquota do imposto de exportação | tema_fino: reserva legal e alteração de alíquota do imposto de exportação | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Maria, Deputada Federal, durante o processo legislativo que elabora a lei orçamentária anual do exercício financeiro X, apresentou uma emenda individual impositiva ao respectivo projeto. Por tal razão, questionou sua assessoria sobre a possibilidade de, valendo-se da sistemática da emenda individual, direcionar recursos ao seu Estado de origem, de modo que passassem a pertencer a este ente federativo no ato da transferência financeira. A assessoria respondeu corretamente que o objetivo de Maria
+A) pode ser alcançado por meio de transferência especial, que não depende da celebração de convênio ou instrumento congênere.
+B) pode ser alcançado por meio de transferência voluntária, conforme ajuste a ser celebrado entre a União e o Estado destinatário dos recursos.
+C) será alcançado por meio de transferência obrigatória, de modo que os recursos serão aplicados nas áreas de competência constitucional da União.
+D) não pode ser alcançado, pois as emendas individuais impositivas alocam recursos no orçamento da União, não no orçamento de outros entes federativos.
+E) pode ser alcançado por meio de transferência com finalidade definida, sendo que os recursos ficarão vinculados à programação estabelecida na emenda parlamentar.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q2.
+assunto: emenda individual impositiva - transferência especial | tema_fino: emenda individual impositiva - transferência especial | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Direito Constitucional | gabarito: C | anulada: false
+ENUNCIADO: O Estado Alfa, com o objetivo de estimular a frequência dos adolescentes no Ensino Médio, editou a Lei nº X, criando um programa assistencial direcionado às famílias de baixa renda. De acordo com o Art. 1º desse diploma normativo, as famílias que decidissem que os adolescentes com idade superior a 16 (dezesseis) anos não frequentariam o ensino médio, optando pelo exercício de atividade laborativa, seriam acompanhadas por profissional habilitado, de modo a convencê-las da importância da formação escolar. O Art. 2º dispôs que o Estado zelaria pela progressiva universalização do Ensino Médio. O Art. 3º, por sua vez, ressaltou que deveria ser assegurada a oferta gratuita da educação básica a todos os que a ela não tiveram acesso na idade própria. É correto afirmar, a partir do cotejo dos Artigos da Lei nº X com a Constituição da República de 1988, que
+A) todos são constitucionais.
+B) apenas o Artigo 2º é constitucional.
+C) apenas os Artigos 2º e 3º são constitucionais.
+D) apenas os Artigos 1º e 3º são constitucionais.
+E) apenas os Artigos 1º e 2º são constitucionais.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q3.
+assunto: educação na CF/88 - cotejo de artigos de lei estadual | tema_fino: educação na CF/88 - cotejo de artigos de lei estadual | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Em razão de uma crise de saúde pública de âmbito nacional, o Presidente da República recebeu sugestão de um assessor no sentido de que a melhor opção seria a decretação do estado de calamidade pública de âmbito nacional previsto na Constituição da República de 1988. De acordo com o referido assessor, essa medida:
+1. é decretada pelo Presidente da República, com posterior apreciação do Congresso Nacional;
+2. durante a vigência dessa medida, todos os entes federativos devem adotar regime extraordinário fiscal; e
+3. durante a integralidade do exercício financeiro em que vigore essa medida, podem ser realizadas operações de crédito que excedam o montante das despesas de capital.
+Considerando os balizamentos oferecidos pela Constituição da República de 1988, é correto afirmar, em relação às assertivas do assessor, que
+A) todas são compatíveis com a ordem constitucional.
+B) apenas as assertivas 1 e 2 são compatíveis com a ordem constitucional.
+C) apenas as assertivas 2 e 3 são compatíveis com a ordem constitucional.
+D) apenas a assertiva 1 é compatível com a ordem constitucional.
+E) apenas a assertiva 3 é compatível com a ordem constitucional.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q4.
+assunto: calamidade pública e regime extraordinário fiscal | tema_fino: calamidade pública e regime extraordinário fiscal | tipo_distrator: TROCA_NORMATIVA | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: João, servidor público federal ocupante de cargo de provimento efetivo, preencheu os requisitos para a aposentadoria voluntária previstos na legislação de regência. Por tal razão, requereu o benefício previdenciário, o que foi deferido pelo órgão competente do Poder Executivo. Decorridos seis anos desde a concessão de sua aposentadoria, João constatou que o Tribunal de Contas da União (TCU) ainda não tinha examinado a legalidade do ato para fins de registro. À luz da sistemática vigente, é correto afirmar que
+A) como já decorreram mais de cinco anos desde a concessão inicial da aposentadoria de João, o TCU não mais pode insurgir-se contra a legalidade do ato, aperfeiçoando-se o prazo decadencial para a sua revisão.
+B) o TCU pode examinar a qualquer tempo o ato de concessão inicial da aposentadoria de João, não sendo necessário assegurar o contraditório e a ampla defesa caso seja detectada alguma irregularidade.
+C) o registro do ato de aposentadoria, no âmbito do TCU, ocorre de imediato, mas pode ser desconstituído por decisão colegiada, a partir de iniciativa de qualquer Ministro, conforme as informações do corpo técnico.
+D) o TCU pode examinar a qualquer tempo o ato de concessão inicial da aposentadoria de João, mas, como já decorreram mais de cinco anos, deve assegurar o contraditório e a ampla defesa caso seja detectada alguma irregularidade.
+E) caso tenham decorridos mais de cinco anos desde a chegada ao TCU do processo administrativo concernente à aposentadoria de João, aquele órgão não pode mais insurgir-se contra a legalidade do ato, devendo ser considerado registrado.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q5.
+assunto: TCU - registro de aposentadoria e contraditório após 5 anos | tema_fino: TCU - registro de aposentadoria e contraditório após 5 anos | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: O Município Pi celebrou um ajuste com o Organismo Internacional Delta, por meio do qual este último se comprometeu a repassar recursos para o aprimoramento das vias e equipamentos públicos da área urbana, o que seria feito por Pi de acordo com o projeto elaborado por renomados arquitetos. Na medida em que Pi não teria aplicado os recursos da forma pactuada, Delta decidiu ingressar com uma ação judicial perante a Justiça brasileira. Considerando as regras de competência estabelecidas pela Constituição da República de 1988, é correto afirmar que a referida causa
+A) deve ser processada e julgada originariamente pelo Supremo Tribunal Federal.
+B) deve ser processada e julgada originariamente pelo Superior Tribunal de Justiça.
+C) pode vir a ser examinada pelo Supremo Tribunal Federal em sede de recurso constitucional de fundamentação livre.
+D) pode vir a ser examinada pelo Superior Tribunal de Justiça em sede de recurso constitucional de fundamentação livre.
+E) pode vir a ser examinada pelo Supremo Tribunal Federal e pelo Superior Tribunal de Justiça em sede de recurso constitucional de fundamentação vinculada.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q6.
+assunto: competência jurisdicional - organismo internacional | tema_fino: competência jurisdicional - organismo internacional | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Ana, servidora de certo Ministério Público, recebeu três expedientes com a incumbência de realizar uma verificação preliminar em relação àqueles em que a Instituição, por imposição constitucional, deveria atuar. O expediente 1 versava sobre a necessidade de se proibir o despejo de resíduos sólidos, por uma indústria, em um rio. O expediente 2 versava sobre o desvio de recursos públicos em determinado órgão federal, o que exigia a punição dos responsáveis na esfera cível, pois a responsabilização penal e o ressarcimento do dano já foram promovidos. Por fim, o expediente 3 dizia respeito à emissão de sons, em nível superior ao permitido, em determinada residência situada na área urbana de certo Município, o que vinha causando grande incômodo ao único morador confrontante, de modo que deveriam ser adotadas medidas cabíveis para a cessação dessa emissão. Em relação às atribuições constitucionais do Ministério Público, Ana concluiu corretamente que a Instituição deveria atuar
+A) nos três expedientes, considerando a natureza dos bens jurídicos a serem tutelados, atuando como substituto processual dos respectivos titulares.
+B) apenas nos expedientes 1 e 2, sendo possível que o particular, preenchidos os requisitos constitucionais exigidos, também ajuíze uma ação para perquirir o objetivo do expediente 1.
+C) apenas os expedientes 1 e 3, considerando a natureza difusa dos bens jurídicos tutelados, o que caracteriza uma situação de atribuição do Ministério Público, não sendo possível que o particular busque a sua tutela em juízo.
+D) apenas o expediente referido em 1, considerando a natureza coletiva do respectivo bem jurídico, sendo possível que o particular, preenchidos os requisitos constitucionais exigidos, também ajuíze uma ação com o mesmo objetivo.
+E) apenas o expediente referido em 2, considerando a natureza difusa do bem jurídico tutelado, podendo a atuação se estender ao expediente 1 caso seja demonstrado que há relevância social, afetando o abastecimento de água da cidade lindeira ou comprometendo a fauna aquática.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q7.
+assunto: atribuições do Ministério Público | tema_fino: atribuições do Ministério Público | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: Joana, ao assumir a chefia do órgão de controle interno da autarquia federal Delta, buscou se inteirar de seus deveres funcionais, conforme os balizamentos oferecidos pela Constituição da República de 1988, considerando a interação com o Tribunal de Contas da União. Em uma primeira análise, concluiu que deveria:
+1. avaliar os resultados da gestão orçamentária, financeira e patrimonial, na perspectiva da eficácia e da eficiência;
+2. cumprir as determinações exaradas pelo controle externo no exercício de sua missão institucional;
+3. sustar, se não atendida a orientação de regularização, a execução do ato impugnado, comunicando a decisão ao Congresso Nacional.
+Considerando as competências do controle interno e a forma de interação com o controle externo estabelecidas na Constituição da República de 1988, é correto afirmar, em relação às conclusões de Joana, que
+A) todas estão certas.
+B) apenas a conclusão 1 está certa.
+C) apenas a conclusão 2 está certa.
+D) apenas as conclusões 1 e 3 estão certas.
+E) apenas as conclusões 2 e 3 estão certas.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q8.
+assunto: controle interno x controle externo | tema_fino: controle interno x controle externo | tipo_distrator: TROCA_NORMATIVA | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Ana, servidora ocupante de cargo de provimento efetivo no âmbito do Poder Executivo da União, também tem ocupado, por cerca de uma década, cargo em comissão no âmbito desse ente federativo. Para se inteirar de sua situação funcional, Ana questionou o departamento de recursos humanos a respeito da possibilidade de os respectivos valores serem permanentemente integrados aos seus estipêndios regulares, mesmo que deixe de ocupar o referido cargo em comissão. Foi corretamente esclarecido a Ana, à luz da Constituição da República de 1988, que o objetivo almejado
+A) é expressamente vedado.
+B) somente é permitido para aqueles que recebam remuneração, mas o permissivo constitucional deve ser integrado por lei complementar.
+C) é expressamente permitido para aqueles que recebam remuneração ou subsídio, mas o permissivo constitucional deve ser integrado por lei ordinária.
+D) é expressamente permitido para aqueles que recebam remuneração ou subsídio, mas o permissivo constitucional deve ser integrado por lei complementar.
+E) somente é permitido para aqueles que recebam remuneração, mas o permissivo constitucional deve ser integrado pelo regime jurídico da categoria.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q9.
+assunto: vedação à incorporação de cargo em comissão | tema_fino: vedação à incorporação de cargo em comissão | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Direito Constitucional | gabarito: A | anulada: false
+ENUNCIADO: Um grupo de policiais alcançou a inferência lógica de que estariam sendo praticados crimes no interior de certa residência familiar. Esses policiais formaram o seu raciocínio a partir da constatação de que, de tempos em tempos, ali ingressavam pessoas que, pela sua aparência física e pelas roupas que utilizavam, muito provavelmente estariam envolvidas na prática de crimes. Por tal razão, decidiram ingressar no local, contra a vontade dos moradores, e ali encontraram centenas de quilos de substâncias entorpecentes de uso proibido. Considerando a sistemática constitucional, é correto afirmar que o ingresso na residência foi
+A) ilícito, considerando a inexistência de ordem judicial e em razão da ausência de qualquer indício prévio de flagrante delito no local.
+B) lícito, embora inexistisse ordem judicial, o que decorria da situação de flagrante delito, podendo ter sido efetivado durante o dia ou durante a noite.
+C) ilícito, considerando que os policiais, em nenhuma hipótese, podem ingressar na residência alheia sem ordem judicial e contra a vontade dos moradores.
+D) lícito, embora inexistisse ordem judicial, o que decorria da situação de flagrante delito, cuja ocorrência deveria ser demonstrada em juízo em momento posterior.
+E) lícito, considerando que o flagrante delito legitima o ingresso na casa alheia ainda que sua descoberta seja fortuita, pois a sua existência excepciona a inviolabilidade do domicílio.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q10.
+assunto: inviolabilidade do domicílio e flagrante delito | tema_fino: inviolabilidade do domicílio e flagrante delito | tipo_distrator: ABSOLUTO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: Em uma gincana jurídica, os grupos participantes deveriam se posicionar a respeito das características essenciais, à luz da ordem constitucional brasileira, da “emenda constitucional” e da “revisão constitucional”. O grupo Alfa argumentou que ambas deveriam ser aprovadas em sessões bicamerais, de modo que cada Casa Legislativa deveria analisá-las isoladamente. O grupo Beta sustentou que o quórum de aprovação da emenda e da revisão era diferenciado. O grupo Gama, por sua vez, defendeu que somente a emenda conta com limites materiais expressos, o que não se verificava em relação à revisão. Ao fim da gincana, os jurados concluíram corretamente, em relação às afirmações dos grupos participantes, que
+A) todas estavam certas.
+B) apenas a do grupo Alfa estava certa.
+C) apenas as dos grupos Alfa e Beta estavam certas.
+D) apenas as dos grupos Alfa e Gama estavam certas.
+E) apenas as dos grupos Beta e Gama estavam certas.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q11.
+assunto: emenda constitucional x revisão constitucional | tema_fino: emenda constitucional x revisão constitucional | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Direito Constitucional | gabarito: E | anulada: false
+ENUNCIADO: O Partido Político Zeta ajuizou Ação Direta de Inconstitucionalidade (ADI) almejando que fosse reconhecida a incompatibilidade formal e material da Lei nº X com a Constituição da República de 1988. Em razão dos interesses envolvidos, questionou o seu advogado em relação aos efeitos de eventual decisão que julgasse procedente o pedido, a ser proferida pelo Supremo Tribunal Federal (STF). O advogado respondeu corretamente que a referida decisão
+A) produzirá efeitos ex tunc, caso seja formada a maioria de dois terços dos membros do STF nesse sentido.
+B) em regra, produz efeitos ex nunc, ressalvada a modulação de efeitos pelo voto da maioria absoluta dos membros do STF.
+C) não apresenta efeitos pré-estabelecidos, o que deve ser objeto de pronunciamento expresso do STF por ocasião do julgamento.
+D) produzirá efeitos ex nunc, caso a decisão seja proferida pela totalidade dos Ministros presentes à sessão, que não pode ser inferior ao quantitativo de 8 (oito).
+E) em regra, produz efeitos ex tunc, sendo que a decisão de procedência do pedido, no julgamento da ADI, deve contar com o voto de pelo menos seis Ministros.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q12.
+assunto: ADI - efeitos da decisão e modulação | tema_fino: ADI - efeitos da decisão e modulação | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: Em determinado País, o grupo político que assumiu o poder com o uso da força solicitou que uma comissão de notáveis elaborasse um projeto de Constituição. Ato contínuo, após realizar os ajustes que lhe pareciam necessários, submeteu-o a um plebiscito, com o objetivo de lhe conferir uma aparente legitimidade, o que resultou na sua aprovação popular. Ato contínuo à aprovação, o texto constitucional foi publicado e sua observância se tornou obrigatória. Essa Constituição, no entanto, foi moldada pelo grupo político dominante com o intuito de atender aos seus objetivos. A Constituição do referido País se compatibiliza com a classificação como
+A) dogmática e compromissória.
+B) promulgada e plebiscitária.
+C) heterodoxa e normativa.
+D) cesarista e semântica.
+E) outorgada e nominal.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q13.
+assunto: classificação das constituições - cesarista e semântica | tema_fino: classificação das constituições - cesarista e semântica | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Direito Constitucional | gabarito: D | anulada: false
+ENUNCIADO: Determinado legitimado à deflagração do controle concentrado de constitucionalidade ingressou com Ação Direta de Inconstitucionalidade, perante o Supremo Tribunal Federal (STF), com o objetivo de que fosse declarada a inconstitucionalidade da Lei nº X/1987, do Município Alfa, considerando a manifesta afronta às normas da Constituição da República. À luz da sistemática vigente, é correto afirmar que o STF
+A) deve processar e julgar o feito como ação direta de inconstitucionalidade.
+B) deve remeter os autos ao Tribunal de Justiça do Estado em cujo território esteja situado o Município Alfa.
+C) deve processar e julgar o feito caso a relevância social assumida pela Lei nº X/1987 assim o aconselhe.
+D) pode receber a ação como arguição de descumprimento de preceito fundamental, caso sejam preenchidos os requisitos exigidos.
+E) pode receber a ação como reclamação constitucional, considerando a transcendência dos motivos adotados em outra causa, com objeto similar.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Analista-Tributário, tarde Q14.
+assunto: controle concentrado - lei municipal anterior à CF e ADPF | tema_fino: controle concentrado - lei municipal anterior à CF e ADPF | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Direito Constitucional | gabarito: B | anulada: false
+ENUNCIADO: O Prefeito do Município Alfa decidiu iniciar estudos para a promoção de uma ampla reestruturação administrativa no âmbito do Poder Executivo. Entre as medidas cogitadas, estavam as seguintes:
+1. unificação, na mesma carreira jurídica, dos cargos de consultor, competente para a orientação jurídica interna e que corresponderia à classe inicial, e de procurador, competente para a orientação jurídica interna e a representação externa, e que corresponderia à classe subsequente, com a aplicação imediata dessa sistemática aos atuais ocupantes dos cargos;
+2. nas carreiras existentes no âmbito do funcionalismo público municipal, a movimentação da classe inferior para a classe superior seria feita por progressão funcional, conforme critérios de merecimento e antiguidade, e o servidor teria o seu cargo alterado ao ascender à classe superior;
+3. os servidores aprovados em concurso público que exigia a formação de nível médio, cujos cargos venham a ser extintos, podem ser aproveitados em cargos que exijam nível superior, desde que preencham esse requisito. A assessoria do Prefeito do Município Alfa, ao se manifestar sobre a compatibilidade dessas propostas com a Constituição da República, concluiu corretamente que
+A) apenas as propostas 2 e 3 são inconstitucionais.
+B) apenas as propostas 1 e 3 são inconstitucionais.
+C) todas as propostas são inconstitucionais.
+D) apenas a proposta 1 é inconstitucional.
+E) apenas a proposta 2 é inconstitucional.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q9.
+assunto: carreiras e provimento derivado | tema_fino: carreiras e provimento derivado | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

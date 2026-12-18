@@ -1,0 +1,214 @@
+LOTE lote-33 — Receita Federal (FGV) — todos — Tecnologia da Informação
+21 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: C, B, E, C, D, B, A, B, C, A, E, D, A, E, C, D, E, D, A, D, B
+
+Q1 | Tecnologia da Informação | gabarito: C | anulada: false
+ENUNCIADO: Em bancos de dados relacionais, os relacionamentos entre entidades identificadas na modelagem de dados são explicitados no SQL por meio de:
+A) Cláusulas Check;
+B) Cláusulas Unique;
+C) Foreign keys;
+D) Primary keys;
+E) Views.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q64.
+assunto: Banco de dados: relacionamentos e foreign keys | tema_fino: Banco de dados: relacionamentos e foreign keys | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Tecnologia da Informação | gabarito: B | anulada: false
+ENUNCIADO: João abriu uma nova planilha no MS Excel e executou os seguintes passos: digitou na célula A1 o valor 0; digitou na célula A2 o valor 1; digitou na célula A3 a fórmula “=A1 + A2”; selecionou a célula A3; digitou a combinação Ctrl-C no teclado; selecionou a área A4:A12; digitou a combinação Ctrl-V no teclado. Ao final dessas operações, o valor exibido na célula A12 é:
+A) 144
+B) 89
+C) 55
+D) 2
+E) 1
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q65.
+assunto: Excel: fórmula copiada (sequência de Fibonacci) | tema_fino: Excel: fórmula copiada (sequência de Fibonacci) | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Tecnologia da Informação | gabarito: E | anulada: false
+ENUNCIADO: No ambiente de Data Warehousing da SMFP/RJ, os dados são extraídos de diversas fontes e integrados para apoiar a fiscalização de rendas por meio do desenvolvimento de diversos artefatos de dados. Antes de começar as análises nesse ambiente, o fiscal de rendas Inácio fez consultas sobre o seu conteúdo, por exemplo: • DW_Tributos, banco de dados analítico do tipo Data Warehouse que integra dados sobre os tributos arrecadados do Município do Rio de Janeiro. • TP_EMPRESA, Caractere, 1, atributo que descreve o tipo da empresa contendo os seguintes valores: M - MEI ou S - Simples Nacional, e faz parte da tabela TB_EMPRESA. • RL_Sit_Fiscal, relatório sobre a situação fiscal das empresas do Município do Rio de Janeiro. O componente do ambiente de Data Warehousing, utilizado por Inácio, que foi desenvolvido para apoiar consultas sobre a descrição de cada artefato de dado, é:
+A) ETL;
+B) Métricas;
+C) Dashboard;
+D) Dimensões de Dados;
+E) Repositório de Metadados.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q66.
+assunto: Data Warehouse: repositório de metadados | tema_fino: Data Warehouse: repositório de metadados | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Tecnologia da Informação | gabarito: C | anulada: false
+ENUNCIADO: No contexto de Big Data, para armazenar petabytes de dados não estruturados, semiestruturados e estruturados, com alto nível de heterogeneidade, é necessário um banco de dados que:
+A) use SQL como padrão;
+B) garanta as propriedades ACID;
+C) tenha esquemas de dados dinâmicos;
+D) utilize um SBGD central e local com estrutura sequencial de processamento;
+E) persista dados em tabelas relacionais como estrutura única de armazenamento.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q68.
+assunto: Big Data: banco para dados heterogêneos | tema_fino: Big Data: banco para dados heterogêneos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Tecnologia da Informação | gabarito: D | anulada: false
+ENUNCIADO: O fiscal de rendas Renan está explorando a base de dados sobre a situação fiscal de empresas que atuam no Rio de Janeiro, e encontrou os seguintes padrões: • TIPO_EMPRESA="MEI", RENDA_ANO=”NIVEL A” -> QUANTIDADE_SOCIOS=1, SITUACAO_FISCAL="INADIMPLENTE" (suporte = 50%, confiança = 70%) • TIPO_EMPRESA="Simples", RENDA_ANO=”NIVEL B” -> QUANTIDADE_SOCIOS=2, SITUACAO_FISCAL="REGULAR” (suporte = 30%, confiança = 80%) A técnica de Mineração de dados que Renan aplicou para descobrir elementos que ocorrem em comum dentro de um determinado conjunto de dados foi:
+A) análise de cluster;
+B) modelos preditivos;
+C) árvores de decisão;
+D) regras de associação;
+E) técnicas de amostragem.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q69.
+assunto: Mineração de dados: regras de associação | tema_fino: Mineração de dados: regras de associação | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Tecnologia da Informação | gabarito: B | anulada: false
+ENUNCIADO: A notação BPMN, versão 2.0.2, oferece um conjunto de elementos gráficos para especificar o comportamento de um processo de negócio. Sobre esta notação, assinale a afirmativa correta.
+A) Uma tarefa é uma etapa do processo que pode ser atômica ou decomposta em subprocessos.
+B) Os gateways são usados para controlar a divergência e a convergência de fluxos de sequência em um processo.
+C) Eventos são objetos de conexão que representam a colaboração entre participantes e etapas do processo.
+D) Os swimlanes preocupam-se em desfazer etapas que já foram concluídas, pois seus resultados não são mais desejados.
+E) Associações são elementos que armazenam ou transmitem dados durante a instanciação do processo.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q21.
+assunto: BPMN 2.0.2: elementos do processo | tema_fino: BPMN 2.0.2: elementos do processo | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Tecnologia da Informação | gabarito: A | anulada: false
+ENUNCIADO: De acordo com o Guia PMBOK, 6ª edição, os componentes de um plano de gerenciamento do escopo incluem
+A) o processo que possibilita a criação da estrutura analítica do projeto a partir da declaração do escopo detalhada.
+B) as atividades dos requisitos que serão planejadas, acompanhadas e reportadas.
+C) as solicitações de mudança ao longo do projeto que devem ser formalmente autorizadas e incorporadas.
+D) os critérios e as atividades para desenvolvimento, monitoramento e controle do cronograma.
+E) as políticas da qualidade, metodologias e padrões da organização que devem ser implementados no projeto.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q22.
+assunto: PMBOK 6: plano de gerenciamento do escopo | tema_fino: PMBOK 6: plano de gerenciamento do escopo | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Tecnologia da Informação | gabarito: B | anulada: false
+ENUNCIADO: De acordo com o ITIL, 4ª edição, a prática de service desk requer uma equipe tangível que
+A) atue simplesmente em questões técnicas, fomentando condições que podem levar a possíveis falhas ou incidentes.
+B) possua excelentes habilidades de atendimento ao cliente, como empatia, análise e priorização de incidentes.
+C) trabalhe fisicamente em um único local para deliberar sobre compra, reutilização, retirada e alienação de ativos.
+D) seja profundamente técnica e neutra para evitar interferir na forma como o provedor de serviço é percebido pelos clientes.
+E) compreenda os objetivos estratégicos da empresa e crie produtos para o portfólio e utilizáveis pelos clientes.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q23.
+assunto: ITIL 4: prática de service desk | tema_fino: ITIL 4: prática de service desk | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Tecnologia da Informação | gabarito: C | anulada: false
+ENUNCIADO: A DMN (Decision Model and Notation) permite representar de forma inteligível as regras e decisões de negócios. Segundo a notação DMN, versão 1.3, uma decisão é representada graficamente por
+A) um triângulo de cantos arredondados.
+B) um colchete seguido por um texto explicativo.
+C) um retângulo desenhado com linhas sólidas.
+D) uma forma com três lados retos e um ondulado.
+E) uma elipse desenhada com uma linha tracejada.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q24.
+assunto: DMN 1.3: símbolo gráfico de decisão | tema_fino: DMN 1.3: símbolo gráfico de decisão | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Tecnologia da Informação | gabarito: A | anulada: false
+ENUNCIADO: Pedro está trabalhando em um projeto de software orientado a objetos e especificou a classe Manage Schedules Handler que representa um tratador artificial de todos os eventos de sistema referente ao caso de uso Gerenciar Horários. Ao atribuir à classe Manage Schedules Handler essa responsabilidade, Pedro aplicou o princípio GRASP denominado
+A) controller.
+B) creator.
+C) inheritance.
+D) flyweight.
+E) template method.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q25.
+assunto: GRASP: princípio controller | tema_fino: GRASP: princípio controller | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Tecnologia da Informação | gabarito: E | anulada: false
+ENUNCIADO: Muitas organizações aplicam os princípios e práticas de gestão com Kanban para alcançar os objetivos de seus projetos de desenvolvimento de software. Sobre Kanban, assinale a afirmativa correta.
+A) Incentiva ciclos anuais de feedbacks porque cadências de reuniões e revisões recorrentes criam muitas interrupções e impactam o tempo de entrega.
+B) É um método de gestão baseado no Kaizen e que valoriza entrega de software funcional completo, sem entregas parciais, trabalhos inacabados e débitos técnico.
+C) Fomenta uma cultura organizacional que privilegia o indivíduo em relação à coletividade, orientada ao cliente e sem compartilhar propósitos e metas.
+D) Pressupõe que o escopo do projeto é sempre estável e o desenvolvimento de software precisa seguir de modo linear para garantir a produtividade.
+E) Permite visualizar o processo e o fluxo de trabalho de projetos, programas e portfólios por meio de um conjunto de quadros interconectados.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q26.
+assunto: Kanban: princípios e visualização do fluxo | tema_fino: Kanban: princípios e visualização do fluxo | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Tecnologia da Informação | gabarito: D | anulada: false
+ENUNCIADO: A quebra de controle de acesso é um dos principais riscos de segurança nas aplicações web. Para prevenir-se desta vulnerabilidade, segundo o OWASP, é recomendado
+A) permitir, por padrão, o acesso a todos os recursos da aplicação, ocultando apenas os recursos de configuração.
+B) certificar-se de que a aplicação mantenha válidos os tokens JWT no servidor após o logout do usuário.
+C) habilitar o recurso de listagem de diretórios e arquivos do servidor web para que terceiros possam auditar o site.
+D) implementar mecanismos de controle de acesso uma vez e reutilizá-los em toda aplicação.
+E) manter presente no diretório raiz da aplicação web os metadados dos arquivos e os dados de backups.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q27.
+assunto: OWASP: quebra de controle de acesso | tema_fino: OWASP: quebra de controle de acesso | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Tecnologia da Informação | gabarito: A | anulada: false
+ENUNCIADO: A estratégia de teste software cujo objetivo principal é verificar como um dado software se comporta em um cenário que exige recursos computacionais em quantidades, frequência ou volumes anormais é o teste de
+A) estresse.
+B) integração.
+C) regressão.
+D) unidade.
+E) usabilidade.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q28.
+assunto: Teste de estresse de software | tema_fino: Teste de estresse de software | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Tecnologia da Informação | gabarito: E | anulada: false
+ENUNCIADO: O Power BI é uma coleção de serviços de software, aplicativos e conectores que trabalham juntos para transformar suas fontes de dados não relacionadas em informações coerentes. Sobre o Power BI, assinale a afirmativa correta.
+A) Deployment Pipeline é um recurso disponível no Power BI Desktop que permite testar relatórios antes do lançamento para os usuários.
+B) Paginated Reports são relatórios criados no Power BI Service para serem exibidos em dispositivos com limitação de memória, como celulares e tablets.
+C) Power Query Editor permite conectar a uma ampla variedade de tipos de fontes de dados, porém, é necessário usar a linguagem OQL para acesso aos dados.
+D) Fluxos de dados são criados e gerenciados em workspaces no Power BI Desktop e são armazenados como entidades privadas para uso exclusivo do proprietário.
+E) Direct Query permite criar visualizações de conjuntos de dados muito grandes, nos casos em que seria impraticável importar todos os dados com pré-agregação.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q30.
+assunto: Power BI: Direct Query e componentes | tema_fino: Power BI: Direct Query e componentes | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Tecnologia da Informação | gabarito: C | anulada: false
+ENUNCIADO: A normalização das estruturas de dados é uma etapa importante do processo de modelagem relacional para eliminar distorções ou anomalias no modelo. Diz-se que uma tabela está na segunda forma normal, de acordo com as regras de normalização, se ela está na primeira forma normal e
+A) as linhas da tabela são unívocas, sem chaves compostas e todos os seus atributos são atômicos.
+B) as linhas não contêm itens repetitivos, atributos com valores nulos e nem multidimensionais.
+C) cada uma das colunas não pertencentes à chave primária não for dependente parcialmente dessa chave.
+D) contém apenas chaves externas e conecta-se a outras tabelas por múltiplas junções.
+E) as colunas não pertencentes à chave primária ficam determinadas transitivamente por esta.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q31.
+assunto: Normalização: segunda forma normal | tema_fino: Normalização: segunda forma normal | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Tecnologia da Informação | gabarito: D | anulada: false
+ENUNCIADO: Sobre algoritmos de clusterização, analise as afirmativas a seguir. I. Os resultados de um algoritmo de clusterização baseados em grafo são normalmente mostrados como um dendrograma. II. Os métodos baseados em densidade são adequados para descobrir clusters com forma arbitrária, tais como elíptica, cilíndrica ou espiralada. III. K-Means e K-Medoids são algoritmos de clusterização aglomerativa que dividem a base de dados em k-grupos, onde o número k é dado pelo usuário. Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) I e II, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q32.
+assunto: Algoritmos de clusterização | tema_fino: Algoritmos de clusterização | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Tecnologia da Informação | gabarito: E | anulada: false
+ENUNCIADO: Em modelos de regressão linear, afirma-se que há heterocedasticidade quando
+A) os valores dos critérios de informação BIC e AIC são exatamente iguais.
+B) a medida da influência de uma observação calculada por meio da distância de Cook é igual a zero.
+C) a ausência de pontos aberrantes, de pontos de alavanca e de pontos influentes é percebida.
+D) os parâmetros do modelo estatístico são estimados por máxima verossimilhança.
+E) a variância dos erros não é a mesma em todas as observações feitas.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q33.
+assunto: Heterocedasticidade em regressão linear | tema_fino: Heterocedasticidade em regressão linear | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Tecnologia da Informação | gabarito: D | anulada: false
+ENUNCIADO: Algoritmos de ciframento são frequentemente utilizados para proteger informações, transações comerciais e financeiras realizadas por meio de meios eletrônicos, em particular, pela Internet. Sobre esses algoritmos, assinale a afirmativa correta.
+A) 3DES é uma função de espalhamento unidirecional.
+B) ElGamal é um algoritmo de chave privada.
+C) AES é um algoritmo assimétrico com chaves de tamanho fixo.
+D) Blowfish é uma cifra simétrica de blocos.
+E) SHA é um algoritmo de chave pública de tamanho variável.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q34.
+assunto: Algoritmos de ciframento e hash | tema_fino: Algoritmos de ciframento e hash | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Tecnologia da Informação | gabarito: A | anulada: false
+ENUNCIADO: A Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018, foi promulgada para proteger os direitos fundamentais de liberdade e de privacidade e a livre formação da personalidade de cada indivíduo. No âmbito da LGPD, assinale a afirmativa correta.
+A) O compartilhamento dentro da administração pública, no âmbito da execução de políticas públicas, é previsto na lei e dispensa o consentimento específico.
+B) O encarregado é a pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador.
+C) O tratamento dos dados pessoais pode ser realizado por dois agentes de tratamento, o controlador e a autoridade nacional de proteção de dados.
+D) A lei engloba um amplo conjunto de operações que podem ocorrer em meios digitais, sem impor regras ao tratamento de dados dispostos em meio físico.
+E) Informações protegidas por sigilo passam a ser de domínio público quando disponibilizadas aos agentes de tratamento de dados pessoais.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q35.
+assunto: LGPD: agentes e compartilhamento de dados | tema_fino: LGPD: agentes e compartilhamento de dados | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Tecnologia da Informação | gabarito: D | anulada: false
+ENUNCIADO: No contexto da concessão de privilégios/permissões na administração de bancos de dados relacionais, assinale a opção que indica dois dos comandos básicos disponíveis na maior parte dos SGDB.
+A) ADD e DELETE.
+B) ALLOW e CONSTAINT.
+C) ATTACH e DETACH.
+D) GRANT e REVOKE.
+E) INSERT e REMOVE.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q36.
+assunto: SGBD: comandos de privilégios GRANT e REVOKE | tema_fino: SGBD: comandos de privilégios GRANT e REVOKE | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Tecnologia da Informação | gabarito: B | anulada: false
+ENUNCIADO: O Mongo DB é citado frequentemente como um dos bancos de dados não relacionais (NoSQL) mais utilizados no mundo. Assinale a opção que apresenta o elemento disponível nesse sistema que mais se assemelha à ideia de tabela relacional.
+A) Cluster.
+B) Collection.
+C) Database.
+D) Document.
+E) Index.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q38.
+assunto: MongoDB: collection como tabela relacional | tema_fino: MongoDB: collection como tabela relacional | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 

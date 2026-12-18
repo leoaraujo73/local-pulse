@@ -1,0 +1,210 @@
+LOTE lote-41 — Receita Federal (FGV) — Auditor-Fiscal — Economia e Finanças Públicas
+20 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "Auditor-Fiscal"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: B, E, D, B, C, A, B, E, D, E, B, C, A, E, C, D, D, C, E, A
+
+Q1 | Economia e Finanças Públicas | gabarito: B | anulada: false
+ENUNCIADO: Relacione cada estrutura de mercado com suas respectivas características. 1. Perfeitamente competitivo 2. Oligopolista 3. Monopolista 4. Concorrência monopolística ( ) Mercado atomizado, produtos homogêneos e livre entrada e saída de empresas no mercado. ( ) Não há produtos substitutos próximos, existência de barreiras à entrada de empresas concorrentes e oferta da empresa é igual à oferta de mercado. ( ) Muitas empresas produtoras, livre entrada e saída de empresas no mercado e produtos diferenciados, mas com substitutos próximos. ( ) Existência de empresas dominantes que fixam o preço, existência de barreiras à entrada de novas empresas e produtos que podem ser homogêneos ou diferenciados. A relação correta, de cima para baixo, é:
+A) 1, 2, 3 e 4;
+B) 1, 3, 4 e 2;
+C) 2, 1, 3 e 4;
+D) 4, 3, 1 e 2;
+E) 4, 3, 2 e 1.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q31.
+assunto: Estruturas de mercado | tema_fino: Estruturas de mercado | tipo_distrator: CONCEITO_VIZINHO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Economia e Finanças Públicas | gabarito: E | anulada: false
+ENUNCIADO: Existem duas formas de se medir o produto de uma economia: pelas óticas do dispêndio e da renda. A partir do uso de uma dessas óticas ou de ambas, é correto afirmar que:
+A) a demanda final iguala a soma de lucros, juros e aluguéis;
+B) o valor agregado do produto iguala a soma do consumo e do investimento;
+C) a igualdade entre produto e dispêndio vem do conceito de produto, que engloba todos os destinos possíveis do produto;
+D) o produto iguala a renda que iguala o dispêndio dos salários;
+E) o conceito de renda se refere à remuneração dos fatores de produção.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q32.
+assunto: Produto pelas óticas do dispêndio e da renda | tema_fino: Produto pelas óticas do dispêndio e da renda | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Economia e Finanças Públicas | gabarito: D | anulada: false
+ENUNCIADO: De acordo com o modelo keynesiano, a função consumo deve apresentar as seguintes propriedades, com exceção de:
+A) o consumo ser diretamente proporcional à renda;
+B) a propensão marginal a consumir variar entre 0 e 1;
+C) a propensão média a consumir ser decrescente em relação à renda;
+D) a taxa de juros e o estoque de riqueza afetarem o consumo;
+E) o consumo ser uma função estável da renda.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q33.
+assunto: Função consumo keynesiana | tema_fino: Função consumo keynesiana | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Economia e Finanças Públicas | gabarito: B | anulada: false
+ENUNCIADO: Em relação à Teoria da Inflação Inercial, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s). ( ) Inflação tende a decorrer das práticas contratuais que repunham a inflação passada a cada data-base. ( ) Tentativa dos agentes econômicos de repor sua remuneração de pico, como uma atitude defensiva. ( ) Existência de contratos com cláusulas de indexação, com sincronia dos picos no tempo, de forma a manter o poder de compra dos trabalhadores. A sequência correta é:
+A) V, V, V;
+B) V, V, F;
+C) V, F, F;
+D) F, V, V;
+E) F, F, F.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q34.
+assunto: Teoria da inflação inercial | tema_fino: Teoria da inflação inercial | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Economia e Finanças Públicas | gabarito: C | anulada: false
+ENUNCIADO: Considere o Modelo IS-LM-BP e uma economia com mobilidade perfeita de capital e câmbio fixo. A estática comparativa correta é:
+A) o BC, ao expandir a base monetária, eleva a taxa de juros e gera uma saída de capital, elevando a renda final de equilíbrio;
+B) a expansão monetária desloca a curva LM para a direita, e o déficit comercial desloca as curvas IS e BP para a direita, elevando a renda;
+C) o governo expande os gastos públicos, com juros subindo acima dos juros externos, gerando entrada de capitais, expandindo o estoque monetário e, assim, elevando mais ainda a renda de equilíbrio;
+D) a expansão fiscal eleva a renda, gerando déficit do governo, incorrendo em depreciação cambial temporária, elevando ainda mais o déficit público e a renda de equilíbrio;
+E) o aumento das tarifas de importação gera superávit da balança de pagamentos, mas as curvas BP e IS retornam ao ponto de equilíbrio original.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q35.
+assunto: Modelo IS-LM-BP, câmbio fixo, mobilidade perfeita | tema_fino: Modelo IS-LM-BP, câmbio fixo, mobilidade perfeita | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Economia e Finanças Públicas | gabarito: A | anulada: false
+ENUNCIADO: Considerando o modelo de Solow, um aumento na taxa de poupança:
+A) leva a um estoque de capital por trabalhador mais alto em estado estacionário;
+B) leva a um aumento imediato da renda per capita no estado estacionário;
+C) faz com que o investimento fique temporariamente abaixo da depreciação;
+D) eleva o crescimento da renda per capita que cai com o tempo porque a produtividade marginal do capital é crescente;
+E) gera aumento permanente na taxa de crescimento do produto per capita.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q36.
+assunto: Modelo de Solow: taxa de poupança | tema_fino: Modelo de Solow: taxa de poupança | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Economia e Finanças Públicas | gabarito: B | anulada: false
+ENUNCIADO: A elaboração da Lei de Diretrizes Orçamentárias (LDO) requer a disponibilidade de informações confiáveis e uma equipe técnica bem qualificada, em decorrência da complexidade de alguns conceitos e conteúdos envolvidos no instrumento. Como a LDO é um dos instrumentos de transparência fiscal, o seu conteúdo deve contemplar:
+A) atualizações quadrimestrais, junto à publicação do relatório de gestão fiscal;
+B) condições para transferências de recursos do orçamento a entidades públicas e privadas;
+C) critérios para aprovação e execução de emendas parlamentares ao orçamento;
+D) indicação da fonte de recursos para cobertura de alterações na proposta orçamentária do exercício seguinte;
+E) limites para aplicação de recursos da reserva de contingência em despesas correntes e de capital.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q37.
+assunto: Conteúdo da LDO (transparência fiscal) | tema_fino: Conteúdo da LDO (transparência fiscal) | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Economia e Finanças Públicas | gabarito: E | anulada: false
+ENUNCIADO: Um Município recebeu recursos decorrentes de uma emenda parlamentar apresentada ao orçamento federal por um deputado eleito com apoio daquela unidade da federação. Os recursos da emenda foram alocados por meio de transferência especial e, nesse caso, o Município:
+A) deve aplicar os recursos recebidos em área de competência do ente transferidor;
+B) deve aplicar os recursos recebidos em investimentos da área de saúde e educação;
+C) deve executar rigorosamente a programação estabelecida na emenda parlamentar;
+D) é vedado de aplicar os recursos em ações executadas por meio de consórcios públicos;
+E) pode firmar contratos de cooperação técnica para subsidiar o acompanhamento da aplicação dos recursos.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q38.
+assunto: Emenda parlamentar: transferência especial | tema_fino: Emenda parlamentar: transferência especial | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Economia e Finanças Públicas | gabarito: D | anulada: false
+ENUNCIADO: Ao final de um exercício financeiro em um dado Município, foi verificado que a dotação de uma programação de despesa autorizada por meio de crédito adicional à LOA do exercício não tinha sido integralmente empenhada, restando 50% do saldo a empenhar. O gestor comunicou que gostaria de reabrir o saldo no exercício seguinte, mas foi alertado de que só será possível caso o crédito:
+A) seja do tipo extraordinário, aberto ao longo do exercício;
+B) seja do tipo suplementar ou especial, com autorização na LDO;
+C) seja do tipo suplementar, para cobertura de investimentos não concluídos no final do exercício;
+D) tenha sido aberto nos últimos quatro meses do exercício e seja especial ou extraordinário;
+E) tenha sido aberto para a cobertura de despesas extraordinárias, sem comprometimento da meta fiscal.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q39.
+assunto: Créditos adicionais: reabertura de saldo | tema_fino: Créditos adicionais: reabertura de saldo | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Economia e Finanças Públicas | gabarito: E | anulada: false
+ENUNCIADO: Um Município iniciou um projeto de requalificação de suas áreas urbanas, parte por investimentos próprios e parte em regime de concessão à iniciativa privada. Há uma série de externalidades geradas por programas dessa natureza, e a classificação da despesa pública indica o efeito econômico da aplicação desses recursos por meio da análise das categorias que envolvem:
+A) a descrição dos objetos do gasto;
+B) o detalhamento dos grupos de natureza de despesa;
+C) as fontes de recursos para custeio do programa;
+D) a forma de aplicação dos recursos;
+E) os montantes de despesas correntes e de capital.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, manhã Q40.
+assunto: Classificação da despesa pública | tema_fino: Classificação da despesa pública | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Economia e Finanças Públicas | gabarito: B | anulada: false
+ENUNCIADO: Considere uma economia com apenas dois bens, sendo esses substitutos perfeitos. Uma das características dos bens substitutos perfeitos é que
+A) a taxa marginal de substituição é igual a –1.
+B) podem ser representados por uma função utilidade linear.
+C) uma unidade adicional de um dos bens só tem utilidade quando combinada com x unidades do outro bem.
+D) podem ser representados por uma função utilidade do tipo min{.,.}.
+E) a taxa marginal de substituição é nula ou infinita.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q33.
+assunto: bens substitutos perfeitos | tema_fino: bens substitutos perfeitos | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Economia e Finanças Públicas | gabarito: C | anulada: false
+ENUNCIADO: Considere o problema de maximização de uma sociedade empresária em um mercado em que ela é a única firma – portanto, é monopolista. Logo, no nível ótimo,
+A) essa sociedade empresária produz no ponto em que o custo marginal iguala o preço.
+B) essa sociedade empresária produz no ponto em que a derivada da receita marginal em relação ao produto é maior que a derivada do custo marginal.
+C) o preço será cada vez maior do que o custo marginal, quanto mais inelástica for a demanda.
+D) o preço será igual a zero quando a demanda for perfeitamente elástica.
+E) a sociedade empresária opera na parte inelástica da demanda.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q34.
+assunto: monopólio e elasticidade | tema_fino: monopólio e elasticidade | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Economia e Finanças Públicas | gabarito: A | anulada: false
+ENUNCIADO: Suponha que duas pessoas joguem o seguinte jogo: ambos devem escolher simultaneamente um número real (x ∈ R), que satisfaça duas condições: x ≥ 0 e x ≤ 100. Se o número escolhido por um dos jogadores for igual à metade da média entre os dois números escolhidos por ambos, esse jogador ganha o jogo. Assuma que o par (x1, x2) representa os números escolhidos pelos jogadores 1 e 2, respectivamente. Logo, o equilíbrio de Nash será dado por
+A) (0,0).
+B) (50,50).
+C) (25,50).
+D) (50,25).
+E) (100,100).
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q35.
+assunto: equilíbrio de Nash | tema_fino: equilíbrio de Nash | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Economia e Finanças Públicas | gabarito: E | anulada: false
+ENUNCIADO: Considere as seguintes siglas: PIB = Produto Interno Bruto, PIL = Produto Interno Líquido, PNB = Produto Nacional Bruto, PNL = Produto Nacional Líquido, II = Impostos Indiretos, ID = Impostos Diretos, Subs = Subsídios, RLEE = Renda Líquida Enviada ao Exterior, RP = Renda Pessoal, RN = Renda Nacional, RPD = Renda Pessoal Disponível, Transf = Transferências do governo para as famílias, Sp = Poupança Privada, Sg = Poupança do Governo, Se = Poupança Externa. Ademais, considere que o subscrito cf representa “a custo de fatores” e o subscrito pm representa “a preços de mercado”. Assim, avalie se as seguintes expressões relacionam corretamente os agregados macroeconômicos.
+I. PNLcf = PIBpm – depreciação – II + Subs. – RLEE.
+II. RPD = RP – ID sobre famílias.
+III. Se = RLEE – Exportações + Importações. Está correto o que se afirma em
+A) I, apenas.
+B) I e II, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q36.
+assunto: agregados macroeconômicos | tema_fino: agregados macroeconômicos | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Economia e Finanças Públicas | gabarito: C | anulada: false
+ENUNCIADO: Seja NFSP = Necessidades de Financiamento do Setor Público, G = Gastos Públicos Não Financeiros, T = Arrecadação Não Financeira, i = taxa nominal de juros, r = taxa real de juros, B = estoque de títulos públicos, π = taxa de inflação. Em relação aos conceitos de déficit fiscal ou dívida pública, não é correto afirmar que
+A) NFSP nominal = G – T + iB.
+B) NFSP operacional = G – T + rB.
+C) NFSP nominal = Variação de B – Emissão Monetária.
+D) NFSP primário = G – T + iB – [(1+r)∙(1+ π) – 1]B.
+E) NFSP primário = Gastos Públicos Não Financeiros – Arrecadação Não Financeira.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q37.
+assunto: NFSP e déficit fiscal | tema_fino: NFSP e déficit fiscal | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Economia e Finanças Públicas | gabarito: D | anulada: false
+ENUNCIADO: Em relação aos ingressos públicos, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).
+( ) Transferências do Imposto sobre a Renda e sobre Produtos Industrializados estão inseridos no Grupo da Fonte de Recursos do Tesouro, tanto do exercício corrente como dos exercícios anteriores.
+( ) A classificação da receita por natureza é utilizada por todos os entes da Federação e visa identificar a origem do recurso segundo o fato gerador.
+( ) Segundo a classificação pela origem, a Receita Corrente inclui a Receita Patrimonial, esta sendo proveniente da fruição de patrimônio pertencente ao ente público, tais como as decorrentes de aluguéis, dividendos, compensações financeiras/royalties, concessões, entre outras. As afirmativas são, respectivamente,
+A) V, V e V.
+B) V, V e F.
+C) V, F e F.
+D) F, V e V.
+E) F, F e F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, manhã Q38.
+assunto: classificação de ingressos/receitas públicas | tema_fino: classificação de ingressos/receitas públicas | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Economia e Finanças Públicas | gabarito: D | anulada: false
+ENUNCIADO: Considere o Manual de Balanços de Pagamentos do FMI, 5ª edição (BPM5). Se a conta da Balança de Transações Correntes está deficitária, isso não indica a necessidade de
+A) investimentos de estrangeiros no país, via aquisição de empresas de residentes.
+B) contratação de empréstimos no exterior, elevando o endividamento do país.
+C) redução das reservas nacionais de divisas internacionais.
+D) aumento do controle do país sobre empreendimentos no exterior.
+E) entrada de fluxos de capital estrangeiro, pela aquisição de ações e títulos de renda fixa de emissão local.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q35.
+assunto: Balanço de pagamentos e transações correntes (BPM5) | tema_fino: Balanço de pagamentos e transações correntes (BPM5) | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Economia e Finanças Públicas | gabarito: C | anulada: false
+ENUNCIADO: Em relação aos impostos progressivos e regressivos, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Um imposto regressivo é aquele que implica uma contribuição maior da parcela da população de alta renda vis a vis a parcela de baixa renda. ( ) Pelo conceito de progressividade, cada contribuinte deve contribuir com uma parcela “justa” para cobrir os custos do governo, sendo que essa parcela pode ser definida como a quantia proporcional aos benefícios gerados pelo consumo do bem público. ( ) O Imposto sobre a Renda de Pessoa Física (IRPF) é um imposto que atende aos princípios de progressividade e equidade, permitindo uma discriminação entre os contribuintes no que diz respeito à capacidade de pagamento de cada um. As afirmativas são, respectivamente,
+A) V – V – V.
+B) V – F – F.
+C) F – F – V.
+D) F – V – F.
+E) F – F – F.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q36.
+assunto: Impostos progressivos e regressivos | tema_fino: Impostos progressivos e regressivos | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Economia e Finanças Públicas | gabarito: E | anulada: false
+ENUNCIADO: A função demanda apresenta a propriedade de homogeneidade de grau zero. Assinale a opção que apresenta uma consequência dessa propriedade.
+A) Quando a renda triplica, a demanda por cada bem também triplica.
+B) A soma ponderada das elasticidades-renda da demanda de cada bem é igual à unidade.
+C) O efeito de mudança no preço na demanda pode ser decomposto em efeitos substituição e renda.
+D) As escolhas do consumidor revelam informação sobre suas preferências.
+E) A mudança percentual no consumo de um bem é obtida pela soma das mudanças percentuais na renda e nos preços em cada bem.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q37.
+assunto: Homogeneidade de grau zero da demanda | tema_fino: Homogeneidade de grau zero da demanda | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Economia e Finanças Públicas | gabarito: A | anulada: false
+ENUNCIADO: Em relação à situação de monopólio natural, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Um setor é caracterizado por um monopólio natural quando o produto total desse setor é obtido a um custo médio menor quando apenas uma empresa esteja operando. ( ) Uma indústria opera em situação de monopólio natural se a empresa monopolista operar com lucros negativos e, caso mais uma entre, não seja possível que ambas operem com lucro negativo. ( ) Caracteriza-se pela situação em que a curva de demanda cruza a curva de custo médio em seu trecho descendente. As afirmativas são, respectivamente,
+A) V – V – V.
+B) V – V – F.
+C) V – F – V.
+D) F – V – V.
+E) F – F – F.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q38.
+assunto: Monopólio natural | tema_fino: Monopólio natural | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 

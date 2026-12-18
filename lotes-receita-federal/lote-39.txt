@@ -1,0 +1,54 @@
+LOTE lote-39 — Receita Federal (FGV) — Auditor-Fiscal — Contabilidade Avançada
+5 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "Auditor-Fiscal"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, C, E, C, D
+
+Q1 | Contabilidade Avançada | gabarito: D | anulada: false
+ENUNCIADO: Uma sociedade empresária apresentava o seguinte balanço patrimonial em 31/12/X0: Ativo Circulante 110.000 Caixa 80.000 Estoques 30.000 Ativo não Circulante 100.000 Patrimônio Líquido 210.000 Imobilizado Capital Social 200.000 Terrenos 100.000 Reserva de Lucros 10.000 Ativo Total 210.000 Passivo + PL 210.000 A sociedade empresária avaliava o estoque de acordo com o método PEPS (primeiro que entra, primeira que sai). No ano, os contadores constataram que a informação contábil seria mais relevante ao avaliar o estoque pelo método do custo médio ponderado móvel, procedendo com a modificação. Além disso, foi constatado que a conta Caixa não havia considerado a compra de estoques e foi realizado o reconhecimento contábil para ajustar o efeito no período em que a aplicação prática foi possível. Assinale a opção que indica a demonstração contábil em que deverão ser contabilizados, respectivamente, os efeitos decorrentes da mudança do método de avaliação do estoque e da diminuição na conta Caixa.
+A) Demonstração do Resultado do Exercício e Demonstração do Resultado do Exercício.
+B) Demonstração do Resultado do Exercício e Demonstração dos Resultados Abrangentes.
+C) Demonstração do Resultado do Exercício e Demonstração das Mutações do Patrimônio Líquido.
+D) Demonstração das Mutações do Patrimônio Líquido e Demonstração das Mutações do Patrimônio Líquido.
+E) Demonstração das Mutações do Patrimônio Líquido e Demonstração do Resultado do Exercício.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q9.
+assunto: Mudança de política contábil x correção de erro (CPC 23) | tema_fino: Mudança de política contábil x correção de erro (CPC 23) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Contabilidade Avançada | gabarito: C | anulada: false
+ENUNCIADO: Em relação à taxa aplicada para fins de desconto a valor presente de ativos e passivos, de acordo com o Pronunciamento Técnico CPC 12 - Ajuste a Valor Presente, assinale a afirmativa correta.
+A) Deve ser líquida de efeitos fiscais.
+B) É calculada antes dos tributos diretos.
+C) É calculada antes dos tributos sobre os lucros.
+D) É calculada com base na taxa dos empréstimos subsidiados.
+E) Deve seguir a mesma diretriz da taxa de desconto do valor justo.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q13.
+assunto: Ajuste a valor presente: taxa de desconto (CPC 12) | tema_fino: Ajuste a valor presente: taxa de desconto (CPC 12) | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Contabilidade Avançada | gabarito: E | anulada: false
+ENUNCIADO: Uma sociedade empresária comercial tem ativo total de R$400 milhões. No ano de X1, ela resolve começar a atuar no comércio eletrônico, efetuando o arrendamento de um galpão, que será usado entre os meses de junho a dezembro. O valor do arrendamento é de R$1 milhão e a taxa de desconto, utilizada no período, é de 5%. A sociedade empresária avalia o melhor modo de contabilização do galpão em suas demonstrações contábeis, seguindo as diretrizes do Pronunciamento Técnico CPC 06 (R2)- Arrendamentos, ponderadas com a restrição de custo prevista no Pronunciamento Técnico CPC 00 (R2)- Estrutura Conceitual para Relatório Financeiro. De acordo com o Pronunciamento Técnico CPC 06 (R2) – Arrendamentos, assinale a opção que indica a contabilização do galpão e sua respectiva justificativa.
+A) Ativo, com base na continuidade.
+B) Ativo, com base no prazo de duração do contrato.
+C) Passivo, com base na continuidade.
+D) Despesa, com base na atividade fim.
+E) Despesa, com base no prazo de duração do contrato.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q14.
+assunto: Arrendamento de curto prazo: isenção de reconhecimento (CPC 06 R2) | tema_fino: Arrendamento de curto prazo: isenção de reconhecimento (CPC 06 R2) | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Contabilidade Avançada | gabarito: C | anulada: false
+ENUNCIADO: De acordo com o Pronunciamento Técnico CPC 46 - Mensuração do Valor Justo, a mensuração do valor justo presume que a transação para a venda do ativo ocorre no mercado principal para o ativo ou, em sua ausência,
+A) em fatos históricos mais recentes.
+B) no mercado mais similar para o ativo.
+C) no mercado mais vantajoso para o ativo.
+D) com base nos preços cotados no mercado internacional.
+E) no mercado em que a empresa comprou o bem no passado.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q15.
+assunto: Valor justo: mercado principal ou mais vantajoso (CPC 46) | tema_fino: Valor justo: mercado principal ou mais vantajoso (CPC 46) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Contabilidade Avançada | gabarito: D | anulada: false
+ENUNCIADO: De acordo com o Pronunciamento Técnico CPC 07 (R1) Subvenção e Assistência Governamentais, a subvenção governamental relacionada a um ativo não monetário mensurado ao valor justo, deve ser apresentada no balanço patrimonial do seguinte modo:
+A) redutor da conta do ativo relacionado, apenas.
+B) receita diferida no passivo, apenas.
+C) reserva de subvenção no patrimônio líquido, apenas.
+D) redutor da conta do ativo relacionado ou da receita diferida no passivo.
+E) receita diferida no passivo ou na reserva de subvenção no patrimônio líquido.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q16.
+assunto: Subvenção governamental de ativo não monetário (CPC 07 R1) | tema_fino: Subvenção governamental de ativo não monetário (CPC 07 R1) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 

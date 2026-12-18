@@ -1,0 +1,204 @@
+LOTE lote-16 — Receita Federal (FGV) — todos — Direito Tributário e Crimes Contra a Ordem Tributária
+20 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: A, E, C, B, E, A, D, C, E, D, B, D, D, A, B, E, A, B, D, C
+
+Q1 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: A | anulada: false
+ENUNCIADO: Projeto de lei ordinária do Município Alfa, de iniciativa de vereador, pretende criar duas novas modalidades de extinção de crédito tributário, a saber, por meio da dação em pagamento de bens imóveis e da dação em pagamento de bens móveis. Em ambos os casos, o projeto de lei municipal prevê que o bem, objeto da dação em pagamento, deve se enquadrar em uma das hipóteses de dispensa de licitação previstas na Lei de Licitações. Diante desse cenário, à luz da jurisprudência do Supremo Tribunal Federal, é correto afirmar que:
+A) ambas as modalidades de extinção de crédito tributário são passíveis de criação por esse projeto de lei municipal;
+B) tal projeto de lei apresenta vício formal, uma vez que se reserva a uma lei complementar nacional a criação de novas hipóteses de extinção do crédito tributário;
+C) tal projeto de lei poderia prever apenas a dação em pagamento em bens imóveis como modalidade de extinção do crédito tributário, mas não em bens móveis;
+D) o referido projeto de lei apresenta vício de iniciativa, uma vez que projetos de lei em matéria tributária devem ser apresentados privativamente pelo chefe do Poder Executivo;
+E) nenhuma das modalidades previstas é possível de ser criada, pois o tributo deve ser adimplido apenas mediante prestação pecuniária.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q11.
+assunto: Extinção do crédito: dação em pagamento por lei municipal | tema_fino: Extinção do crédito: dação em pagamento por lei municipal | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: E | anulada: false
+ENUNCIADO: A Companhia de Limpeza Urbana do Município Alfa, sociedade de economia mista municipal responsável pela limpeza urbana e coleta de lixo no território municipal, recebeu por lei municipal de iniciativa do prefeito a atribuição de fiscalizar e arrecadar a taxa de coleta de lixo proveniente de imóveis residenciais e comerciais, para custeio desta atividade específica. Dessa forma, aqueles que não pagavam a referida taxa começaram a sofrer cobranças judiciais de tais valores por parte do corpo de advogados da referida empresa estatal (selecionados por concurso público, porém contratados no regime CLT). Diante desse cenário e à luz do entendimento dos Tribunais Superiores, é correto afirmar que:
+A) a lei não poderia atribuir a função de fiscalização e arrecadação dessa taxa, por ser um tributo, a uma pessoa jurídica de direito privado, mas somente a pessoas jurídicas de direito público;
+B) a lei poderia atribuir a função de fiscalização e arrecadação dessa taxa a uma empresa pública, uma vez que seu capital social é integralmente titularizado por pessoas jurídicas de direito público, mas não a uma sociedade de economia mista;
+C) a atribuição da função de fiscalização dessa taxa a tal empresa estatal não é possível, pois permitiria que o lançamento tributário fosse realizado por empregados que não são agentes da Administração Tributária Municipal;
+D) a atribuição da função de arrecadação dessa taxa a tal empresa estatal não retira a condição de dívida ativa tributária desses débitos, não podendo ser cobrados judicialmente pelos advogados dessa empresa estatal;
+E) a lei poderia atribuir a função de fiscalização e arrecadação dessa taxa a essa pessoa jurídica de direito privado, ainda que se configure como uma sociedade de economia mista.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q12.
+assunto: Delegação de fiscalização/arrecadação de taxa a estatal | tema_fino: Delegação de fiscalização/arrecadação de taxa a estatal | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: C | anulada: false
+ENUNCIADO: Maria e seu pai José pretendem constituir uma sociedade limitada cuja finalidade será fazer a gestão, por meio de contratos de locação, do patrimônio imobiliário de ambos, composto por vinte imóveis. Para tanto, pretendem transferir, em realização de capital, todos os vinte imóveis de sua propriedade para a nova empresa, a qual passará a figurar como locadora nos contratos de locação. Diante desse cenário e à luz da Constituição da República de 1988 e do entendimento dominante dos Tribunais Superiores, é correto afirmar que:
+A) o ITBI não incidirá sobre essas transferências imobiliárias, por se tratar de transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital;
+B) o ITBI incidirá sobre essas transferências imobiliárias, sendo seu fato gerador a lavratura da escritura pública do negócio jurídico de transmissão;
+C) o ITBI incidirá sobre essas transferências imobiliárias, sendo seu fato gerador a transcrição da propriedade realizada no registro de imóveis;
+D) dado o caráter gratuito dessas transferências, incidirá sobre tais transmissões o ITCMD, sendo seu fato gerador a lavratura da escritura pública do negócio jurídico de transmissão;
+E) dado o caráter gratuito dessas transferências, incidirá sobre tais transmissões o ITCMD, sendo seu fato gerador a transcrição da propriedade realizada no registro de imóveis.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q13.
+assunto: ITBI na integralização de capital (atividade imobiliária) | tema_fino: ITBI na integralização de capital (atividade imobiliária) | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: B | anulada: false
+ENUNCIADO: De modo a tutelar a função social da propriedade urbana, a Constituição da República de 1988, em seu Art. 182, §4º, prevê a possibilidade de cobrança de IPTU progressivo no tempo. São requisitos para a instituição dessa cobrança progressiva no tempo, EXCETO:
+A) deve-se atender ao previsto no Estatuto da Cidade;
+B) a previsão em lei complementar específica do Município da cobrança progressiva do IPTU no tempo;
+C) a área sobre a qual recairá a cobrança progressiva do IPTU no tempo deve estar incluída no plano diretor;
+D) é necessário que o proprietário do solo urbano não tenha edificado ou esteja subutilizando ou não utilizando seu imóvel;
+E) é necessária a prévia notificação do proprietário para parcelamento ou edificação compulsórios de seu imóvel.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q14.
+assunto: IPTU progressivo no tempo: requisitos | tema_fino: IPTU progressivo no tempo: requisitos | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: E | anulada: false
+ENUNCIADO: João, solteiro, pretende constituir hipoteca quanto a imóvel de sua propriedade em favor de Mário, em razão de vultoso empréstimo que contraiu com este último. Em razão disso, foi, então, informado por seu contador de que teria que separar recursos para recolher o ITBI e o ITCMD incidentes sobre tal constituição de hipoteca. Acerca desse cenário, é correto afirmar que sobre tal constituição de hipoteca:
+A) incidem tanto o ITBI como o ITCMD, à razão de 50% cada sobre o valor do empréstimo, por se tratar de hipótese de repartição de receita tributária constitucionalmente prevista;
+B) incide o ITBI, à razão de 70% do valor do empréstimo, bem como o ITCMD, à razão de 30% do valor do empréstimo, por se tratar de hipótese de repartição de receita tributária constitucionalmente prevista;
+C) incide apenas o ITCMD, dado o seu caráter não oneroso;
+D) incide apenas o ITBI, dada a sua onerosidade e sua natureza de direito real celebrado inter vivos;
+E) não podem incidir o ITBI nem o ITCMD.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q15.
+assunto: Hipoteca: não incidência de ITBI/ITCMD | tema_fino: Hipoteca: não incidência de ITBI/ITCMD | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: A | anulada: false
+ENUNCIADO: Na seção “DA REPARTIÇÃO DAS RECEITAS TRIBUTÁRIAS” da Constituição da República de 1988, estão previstas regras sobre a distribuição, retenção ou restrição à entrega e ao emprego dos recursos atribuídos, nesta mesma seção, aos Municípios. A esse respeito, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s). ( ) Os Estados podem condicionar a entrega de recursos atribuídos aos Municípios na seção “DA REPARTIÇÃO DAS RECEITAS TRIBUTÁRIAS” da Constituição da República de 1988 ao pagamento dos créditos de suas autarquias estaduais. ( ) A União pode condicionar a entrega de recursos atribuídos aos Municípios na seção “DA REPARTIÇÃO DAS RECEITAS TRIBUTÁRIAS” da Constituição da República de 1988 ao cumprimento pelos Municípios dos percentuais mínimos de recursos constitucionalmente afetados à área da saúde. ( ) As renegociações de débitos tributários dos Municípios com a União conterão cláusulas para autorizar a dedução dos valores devidos dos montantes a serem repassados, nos termos da seção “DA REPARTIÇÃO DAS RECEITAS TRIBUTÁRIAS” da Constituição da República de 1988, relacionados às respectivas cotas no Fundo de Participação dos Municípios ou aos precatórios federais. A sequência correta é:
+A) V, V, V;
+B) V, F, F;
+C) F, V, V;
+D) F, V, F;
+E) F, F, F.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q16.
+assunto: Repartição das receitas tributárias | tema_fino: Repartição das receitas tributárias | tipo_distrator: EXCECAO_REGRA | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: D | anulada: false
+ENUNCIADO: Suponha que o Arquipélago de Fernando de Noronha voltou a ser qualificado legalmente como Território Federal não dividido em Municípios. Diante dessa situação e à luz da Constituição da República de 1988 acerca da tributação em hipótese semelhante, é correto afirmar que:
+A) ausente a divisão em Municípios, em tal Território Federal não poderá se realizar a cobrança de IPTU, mas sim de ISS e ITBI;
+B) por não ser um Estado, em tal Território Federal a cobrança de ICMS deve ser feita em favor do ente federado estadual mais próximo geograficamente;
+C) em tal Território Federal não dividido em Municípios, a União exercerá as competências tributárias federais e estaduais, mas não as municipais;
+D) os projetos de lei sobre matéria tributária atinentes a tal Território Federal são de iniciativa privativa do presidente da República;
+E) as alíquotas de ICMS a serem aplicadas nas operações realizadas em tal Território Federal deverão ser previstas em Resolução do Senado Federal.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q17.
+assunto: Território Federal não dividido em Municípios: competência tributária | tema_fino: Território Federal não dividido em Municípios: competência tributária | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: C | anulada: false
+ENUNCIADO: O princípio tributário da capacidade contributiva é previsto no Art. 145, §1º, da Constituição da República de 1988, ao estabelecer que: “Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte [...]”. Acerca desse princípio e sua aplicação aos impostos previstos na Constituição da República de 1988, à luz do atual entendimento dominante sumulado do Supremo Tribunal Federal, o único imposto abaixo elencado que NÃO admite alíquotas progressivas é:
+A) Imposto sobre a Renda e Proventos de Qualquer Natureza;
+B) Imposto sobre a Propriedade Territorial Rural;
+C) Imposto sobre a Transmissão Onerosa de Bens Imóveis Inter Vivos;
+D) Imposto sobre a Transmissão Causa Mortis e Doações;
+E) Imposto sobre a Propriedade Predial e Territorial Urbana.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q18.
+assunto: Progressividade de impostos (capacidade contributiva) | tema_fino: Progressividade de impostos (capacidade contributiva) | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: E | anulada: false
+ENUNCIADO: Suponha que nova lei complementar federal, publicada em setembro de 2023, trouxe a previsão de que, a partir de outubro de 2023, o prazo geral de decadência tributária no país seria de três anos. Em sua justificativa, a lei afirma que, em razão das inovações tecnológicas dos últimos anos, não seria necessário manter prazos decadenciais tributários para além de três anos, devendo a Administração Tributária ser diligente na constituição do crédito tributário. Acerca desse cenário, é correto afirmar que:
+A) não é possível a fixação desse prazo em três anos, por violar o prazo geral previsto no Código Tributário Nacional;
+B) não é possível a fixação desse prazo em três anos, por violar o prazo geral previsto na Constituição da República de 1988;
+C) embora fosse possível que tal lei fixasse esse prazo em três anos, somente poderia produzir seus efeitos noventa dias após sua publicação;
+D) embora fosse possível que tal lei fixasse esse prazo em três anos, somente poderia produzir seus efeitos a partir de 01/01/2024;
+E) é possível a fixação desse prazo em três anos, inclusive produzindo seus efeitos a partir de outubro de 2023.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q19.
+assunto: Decadência tributária por lei complementar | tema_fino: Decadência tributária por lei complementar | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: D | anulada: false
+ENUNCIADO: O Código Tributário Nacional (CTN), recepcionado como lei complementar pela Constituição da República de 1988, veicula requisitos a serem cumpridos para que certas pessoas jurídicas de direito privado possam gozar da imunidade tributária de impostos constitucionalmente prevista. Um desses requisitos é justamente o de aplicar integralmente, no Brasil, os seus recursos na manutenção dos seus objetivos institucionais. Acerca desta regra legal, a única pessoa jurídica abaixo que, à luz do texto do CTN, NÃO se submete a esse requisito é:
+A) partido político;
+B) fundação partidária de partido político;
+C) entidade sindical de trabalhadores;
+D) organização religiosa;
+E) entidade beneficente de assistência social.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q20.
+assunto: Imunidade: requisitos do art. 14 do CTN | tema_fino: Imunidade: requisitos do art. 14 do CTN | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: B | anulada: false
+ENUNCIADO: Um terreno de 200 m² no Município Alfa está localizado em perímetro urbano definido em lei municipal. O terreno é utilizado exclusivamente para o cultivo de cogumelos orgânicos realizado apenas por Mateus, possuidor do imóvel (mas que também é proprietário de outro imóvel no mesmo bairro). Mateus comercializa tais cogumelos em Feiras de Orgânicos promovidas ao redor da Cidade com as devidas autorizações da Prefeitura. Acerca desse cenário e à luz do entendimento dos Tribunais Superiores, é correto afirmar que:
+A) a venda dos cogumelos em Feiras de Orgânicos configura fato gerador do ISS;
+B) sobre o imóvel onde os cogumelos são cultivados incide o Imposto sobre a Propriedade Territorial Rural;
+C) a licença municipal para o funcionamento da barraca de Feira de Orgânicos pode ser remunerada pela espécie tributária de taxa de serviço;
+D) o mero possuidor de imóvel não é constitucionalmente considerado contribuinte de imposto incidente sobre a propriedade imobiliária;
+E) a exploração desse diminuto imóvel apenas por Mateus garante a imunidade de imposto incidente sobre a propriedade imobiliária.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q21.
+assunto: IPTU x ITR em área urbana com cultivo | tema_fino: IPTU x ITR em área urbana com cultivo | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: D | anulada: false
+ENUNCIADO: No Município Alfa, a contagem de prazos tributários se dá na mesma forma prevista pelo Código Tributário Nacional. Nesse Município, o dia do padroeiro, em 20 de janeiro de 2023 (uma sexta-feira), é feriado municipal. Um prazo tributário municipal de sete dias, cujo início se dê em 19 de janeiro de 2023, terá como vencimento o dia:
+A) 25 de janeiro de 2023;
+B) 26 de janeiro de 2023;
+C) 29 de janeiro de 2023;
+D) 30 de janeiro de 2023;
+E) 31 de janeiro de 2023.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q22.
+assunto: Contagem de prazo tributário (CTN) | tema_fino: Contagem de prazo tributário (CTN) | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: D | anulada: false
+ENUNCIADO: No Município Alfa, localizado no Estado Beta, não existe lei municipal específica para parcelamento de débitos tributários de devedor em recuperação judicial. Existe apenas uma lei municipal geral de parcelamento de débitos tributários, mas o Estado Beta já conta com lei estadual específica para parcelamento de débitos tributários de devedor em recuperação judicial. A empresa ABC Serviços de Consertos Domiciliares (em recuperação judicial), devedora de ISS e IPTU, pretende parcelar seus débitos perante o Município. À luz do texto do Código Tributário Nacional, ausente lei municipal específica para parcelamento de débitos tributários do devedor em recuperação judicial, a empresa poderá requerer tal parcelamento aplicando-se a lei:
+A) específica do Estado Beta para parcelamento de devedor em recuperação judicial, não podendo, neste caso, ser o prazo de parcelamento inferior ao concedido pela lei municipal geral de parcelamento;
+B) específica do Estado Beta para parcelamento de devedor em recuperação judicial, não podendo, neste caso, ser o prazo de parcelamento inferior ao concedido pela lei federal específica de parcelamento de devedor em recuperação judicial;
+C) municipal geral de parcelamento, não podendo, neste caso, ser o prazo de parcelamento inferior ao concedido pela lei específica do Estado Beta para parcelamento de devedor em recuperação judicial;
+D) municipal geral de parcelamento, não podendo, neste caso, ser o prazo de parcelamento inferior ao concedido pela lei federal específica de parcelamento de devedor em recuperação judicial;
+E) federal específica para parcelamento de devedor em recuperação judicial, não podendo, neste caso, ser o prazo de parcelamento inferior ao concedido pela lei específica do Estado Beta para parcelamento de devedor em recuperação judicial.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q23.
+assunto: Parcelamento em recuperação judicial: lei aplicável | tema_fino: Parcelamento em recuperação judicial: lei aplicável | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: A | anulada: false
+ENUNCIADO: As obrigações tributárias acessórias ou instrumentais têm por objeto as prestações, positivas ou negativas, nelas previstas no interesse da arrecadação ou da fiscalização dos tributos. Acerca dessa modalidade especial de obrigações tributárias, é correto afirmar que:
+A) a fixação do prazo para seu cumprimento independe de previsão em lei;
+B) aplica-se o princípio de que a obrigação acessória segue a obrigação principal;
+C) interpreta-se extensivamente a legislação tributária que disponha sobre dispensa do cumprimento de obrigações tributárias acessórias;
+D) a concessão de isenção dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja excluído, ou dela consequente;
+E) a criação da obrigação acessória depende de previsão em lei.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q24.
+assunto: Obrigação tributária acessória | tema_fino: Obrigação tributária acessória | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: B | anulada: false
+ENUNCIADO: Mário, administrador não sócio da empresa XYZ Ltda., prestadora de serviços, com o consentimento dos sócios, alterou o endereço de funcionamento da empresa sem notificar ao Fisco municipal. Em razão disso, quando o Fisco ajuizou execução fiscal para cobrar dívidas de ISS, não obteve sucesso em citar a empresa, tampouco tendo sido encontrados bens penhoráveis. Diante desse cenário e à luz do Código Tributário Nacional e da jurisprudência dos Tribunais Superiores, é correto afirmar que:
+A) como a empresa não deixou de funcionar, mas simplesmente mudou de endereço, não está caracterizada a dissolução irregular;
+B) Mário, mesmo não ostentando a condição de sócio, pode ser responsabilizado tributariamente por eventual irregularidade que tenha cometido na gestão da empresa;
+C) Mário, ao contar com o consentimento dos sócios para alterar o endereço, só responde subsidiariamente por eventuais débitos da empresa;
+D) a hipótese configura mero inadimplemento tributário, razão pela qual não se admite o redirecionamento da execução fiscal nem para Mário, nem para os sócios;
+E) a responsabilidade pessoal de Mário e dos sócios exclui a possibilidade de cobrança dos débitos diretamente da empresa.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q25.
+assunto: Responsabilidade do administrador e dissolução irregular | tema_fino: Responsabilidade do administrador e dissolução irregular | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: E | anulada: false
+ENUNCIADO: O Município Alfa realizou lançamento de ofício para cobrança de IPTU referente a imóveis de propriedade da União, sob gestão da Infraero, arrendados para atividades comerciais de funcionamento de hangares. Acerca desse cenário e à luz do entendimento dos Tribunais Superiores, é correto afirmar que:
+A) em razão de a União, proprietária do imóvel, ser entidade imune, não pode incidir IPTU sobre esses hangares;
+B) em razão de a Infraero, gestora do imóvel, ser empresa estatal imune, não pode incidir IPTU sobre esses hangares;
+C) o arrendamento para fins comerciais impede o gozo da imunidade, de modo que o Município poderia cobrar o IPTU da União;
+D) o arrendamento para fins comerciais impede o gozo da imunidade, de modo que o Município poderia cobrar o IPTU da Infraero;
+E) o Município poderia cobrar esse IPTU dos arrendatários dos hangares, em razão de sua atividade comercial, na condição de possuidores a qualquer título.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q26.
+assunto: Imunidade de IPTU: imóvel da União arrendado (hangares) | tema_fino: Imunidade de IPTU: imóvel da União arrendado (hangares) | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: A | anulada: false
+ENUNCIADO: No lançamento por homologação, caso o sujeito passivo declare a menor e pague a menor o valor devido de tributo, mas havendo fraude comprovada, o prazo para realizar o lançamento de ofício da parcela suplementar será:
+A) decadencial, contado do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
+B) decadencial, contado da ocorrência do fato gerador;
+C) prescricional, contado do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
+D) prescricional, contado da ocorrência do fato gerador;
+E) prescricional, contado da entrega da declaração.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q27.
+assunto: Lançamento por homologação com fraude: decadência | tema_fino: Lançamento por homologação com fraude: decadência | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: B | anulada: false
+ENUNCIADO: João percebeu que lhe foi indevidamente cobrada certa taxa estadual. Irresignado, requereu administrativamente a restituição do indébito tributário. Contudo, na via administrativa, tal direito de restituição foi-lhe negado. Diante disso, optou por promover uma ação para anular a decisão administrativa que denegou a restituição do indébito tributário. O prazo prescricional para que João promova a ação anulatória da decisão administrativa que denegou a restituição do indébito tributário é de:
+A) um ano;
+B) dois anos;
+C) três anos;
+D) quatro anos;
+E) cinco anos.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q28.
+assunto: Prescrição da ação anulatória (restituição denegada) | tema_fino: Prescrição da ação anulatória (restituição denegada) | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: D | anulada: false
+ENUNCIADO: Buscando ampliar a arrecadação tributária, lei ordinária municipal concedeu anistia de multas referentes a ISS não pago no momento devido, abarcando expressamente também a anistia de multas decorrentes de infrações tributárias resultantes de conluio entre duas ou mais pessoas naturais ou jurídicas. Para fazer jus a essa anistia, o sujeito passivo deveria pagar o tributo no prazo fixado pela lei que a concedeu. Acerca desse cenário, à luz do Código Tributário Nacional, é correto afirmar que:
+A) esta anistia concedida pelo Município configura uma anistia concedida em caráter geral;
+B) a anistia configura uma causa de extinção do crédito tributário;
+C) a anistia abrange exclusivamente as infrações cometidas anteriormente à vigência da lei que a concede, não sendo possível à lei aplicá-la às infrações resultantes de conluio entre duas ou mais pessoas naturais ou jurídicas;
+D) caso haja expressa disposição legal, apesar do desvalor da ação ínsito no conluio, lei municipal pode anistiar as infrações resultantes de conluio entre duas ou mais pessoas naturais ou jurídicas;
+E) a anistia pode abranger tanto as infrações cometidas anteriormente à vigência da lei que a concede como infrações posteriores, desde que a lei preveja efeitos anistiadores pro futuro.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q29.
+assunto: Anistia e infrações por conluio | tema_fino: Anistia e infrações por conluio | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Direito Tributário e Crimes Contra a Ordem Tributária | gabarito: C | anulada: false
+ENUNCIADO: José, detentor de cargo de livre nomeação que nunca foi servidor público ocupante de cargo de provimento efetivo, chefia repartição pública municipal responsável pelos pagamentos dos servidores públicos. Nessa qualidade, José vem retendo para si o valor descontado no contracheque dos servidores referente à parcela das contribuições previdenciárias devidas por aqueles ao Regime Próprio dos Servidores. Diante desse cenário, é correto afirmar que José cometeu o delito de:
+A) sonegação previdenciária, previsto no Código Penal;
+B) sonegação previdenciária, previsto na Lei de Crimes contra a Ordem Tributária;
+C) apropriação indébita previdenciária, previsto no Código Penal;
+D) apropriação indébita previdenciária, previsto na Lei de Crimes contra a Ordem Tributária;
+E) apropriação indébita, previsto no Código Penal, por não ostentar a condição de servidor público ocupante de cargo efetivo.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q30.
+assunto: Apropriação indébita previdenciária | tema_fino: Apropriação indébita previdenciária | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

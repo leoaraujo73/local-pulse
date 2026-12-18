@@ -1,0 +1,204 @@
+LOTE lote-20 — Receita Federal (FGV) — todos — Legislação Específica
+20 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: C, E, A, C, E, B, D, E, B, D, C, A, E, A, B, B, A, D, D, B
+
+Q1 | Legislação Específica | gabarito: C | anulada: false
+ENUNCIADO: Dentre as pessoas e atividades abaixo elencadas, aquela que NÃO é isenta de ISS, à luz da atual redação do Código Tributário do Município do Rio de Janeiro (CTM-RJ), é a dos:
+A) profissionais ambulantes;
+B) espetáculos circenses nacionais e teatrais;
+C) bancos de leite humano;
+D) serviços de conservação de prédios de interesse histórico, desde que respeitem integralmente as características arquitetônicas das fachadas;
+E) professores de educação física e recreação, possuidores de Alvará de Autorização Transitória, que prestam serviços de assessoria esportiva nos espaços públicos da orla do Município.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q31.
+assunto: Isenções de ISS no CTM-RJ | tema_fino: Isenções de ISS no CTM-RJ | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Legislação Específica | gabarito: E | anulada: false
+ENUNCIADO: Acerca da base de cálculo do ISS no Município do Rio de Janeiro, à luz do Código Tributário do Município do Rio de Janeiro (CTM-RJ), é correto afirmar que:
+A) não integram o preço do serviço, para efeitos de base de cálculo, os descontos ou abatimentos concedidos sob condição;
+B) na prestação do serviço de reforma de edifícios, inclui-se na base de cálculo do ISS o valor dos materiais fornecidos pelo prestador;
+C) nas demolições, não se inclui no preço dos serviços o montante dos recebimentos em dinheiro ou em materiais provenientes do desmonte;
+D) nos serviços típicos de editoras de música, a base de cálculo do ISS será igual ao total da receita auferida pela editora;
+E) quando se tratar de organização de viagens, as agências poderão deduzir do preço contratado os valores relativos às passagens aéreas, terrestres e marítimas, bem como a hospedagem dos viajantes.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q32.
+assunto: Base de cálculo do ISS no CTM-RJ | tema_fino: Base de cálculo do ISS no CTM-RJ | tipo_distrator: INVERSAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Legislação Específica | gabarito: A | anulada: false
+ENUNCIADO: Em 2005, o Código Tributário do Município do Rio de Janeiro (CTM-RJ) estabeleceu alíquota específica de ISS inferior a 2% para o serviço de erguimento de edificação para utilização como hotel, quando componente de obra licenciada. À luz da legislação nacional tributária atualmente em vigor, tal alíquota prevista no CTM-RJ:
+A) é ainda aplicável atualmente;
+B) viola a alíquota mínima tributária de ISS atualmente prevista na Constituição da República de 1988;
+C) viola a alíquota mínima tributária de ISS atualmente prevista na Lei Complementar nº 123/2006;
+D) apenas poderia ser aplicada atualmente em Municípios com menos de vinte mil habitantes;
+E) apenas poderia ser aplicada atualmente em Municípios com menos de cinquenta mil habitantes.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q33.
+assunto: Alíquota mínima do ISS | tema_fino: Alíquota mínima do ISS | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Legislação Específica | gabarito: C | anulada: false
+ENUNCIADO: O Código Tributário do Município do Rio de Janeiro (CTM-RJ) autoriza que a base de cálculo do ISS seja calculada, em certas situações, por meio de estimativa. Dentre os casos abaixo elencados, aquele em que a base de cálculo NÃO poderá ser objeto de estimativa, à luz da atual redação do CTM-RJ, é:
+A) quando se tratar de atividade exercida em caráter provisório;
+B) quando se tratar de contribuinte de rudimentar organização;
+C) quando o contribuinte for profissional autônomo estabelecido;
+D) quando o contribuinte não tiver condições de emitir documentos fiscais ou deixar de cumprir com regularidade as obrigações acessórias previstas na legislação;
+E) quando se tratar de contribuinte ou grupo de contribuintes cuja espécie, modalidade ou volume de negócios ou atividades aconselhem, a exclusivo critério da autoridade competente, tratamento fiscal específico.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q34.
+assunto: ISS por estimativa no CTM-RJ | tema_fino: ISS por estimativa no CTM-RJ | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Legislação Específica | gabarito: E | anulada: false
+ENUNCIADO: ABC Ltda., contribuinte de ISS no Município do Rio de Janeiro, deixou de realizar o pagamento do ISS devido, uma vez que iniciou suas atividades de prestação de serviços antes da inscrição junto ao órgão competente. Em virtude dessa infração e à luz do Código Tributário do Município do Rio de Janeiro (CTM-RJ), poderá ser-lhe aplicada uma multa punitiva tributária de:
+A) 50% sobre o imposto apurado;
+B) 60% sobre o imposto apurado;
+C) 80% sobre o imposto apurado;
+D) 100% sobre o imposto apurado;
+E) 250% sobre o imposto apurado.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q35.
+assunto: Multa do ISS: início de atividade sem inscrição | tema_fino: Multa do ISS: início de atividade sem inscrição | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Legislação Específica | gabarito: B | anulada: false
+ENUNCIADO: José, de 99 anos, é ex-combatente brasileiro da 2ª Guerra Mundial, tendo participado de operações bélicas na Itália. Ele é domiciliado e residente em imóvel na orla de Ipanema (Avenida Vieira Souto), no Município do Rio de Janeiro, pertencente a seu filho Mateus, que constituiu usufruto vitalício desse imóvel em favor de seu pai. No imóvel, reside também Maria, a companheira de José, com quem vive em união estável reconhecida por escritura pública há quinze anos e que foi designada como sua dependente e beneficiária regularmente inscrita perante o órgão previdenciário a que está vinculado José. Em agosto de 2023, José falece, e Maria, com a concordância de Mateus, continua a residir no imóvel. Diante desse cenário e à luz do Código Tributário do Município do Rio de Janeiro (CTM-RJ), o referido imóvel:
+A) era isento de IPTU enquanto José era vivo e nele residia, por sua condição de ex-combatente, deixando de ser isento após sua morte;
+B) era isento de IPTU enquanto José era vivo e nele residia, por sua condição de ex-combatente, e continua a ser isento após sua morte, por ser a residência de Maria;
+C) não era isento de IPTU enquanto José era vivo e nele residia, uma vez que não era seu proprietário, mas mero usufrutuário;
+D) não era isento de IPTU enquanto José era vivo e nele residia, pois não se pode conceder tal isenção de IPTU a ex-combatentes, por violar o princípio da isonomia tributária;
+E) não era isento de IPTU enquanto José era vivo e nele residia, pois situado em área nobre da cidade, qualificada como orla da Região C.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q36.
+assunto: Isenção de IPTU de ex-combatente e usufruto | tema_fino: Isenção de IPTU de ex-combatente e usufruto | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Legislação Específica | gabarito: D | anulada: false
+ENUNCIADO: As normas para a determinação da base de cálculo do IPTU no Município do Rio de Janeiro seguem regras específicas presentes no Código Tributário do Município do Rio de Janeiro (CTM-RJ) e muito mais detalhadas que a estrutura básica fixada pelo Código Tributário Nacional. Acerca da fixação da base de cálculo do IPTU, à luz do CTM-RJ, é correto afirmar que:
+A) na determinação do valor venal considera-se o valor dos bens móveis mantidos no imóvel em caráter permanente;
+B) a área, para fins de apuração da base de cálculo, no caso de piscinas, será obtida através da medição dos contornos externos das paredes;
+C) no caso de edificação com frente e numeração para mais de um logradouro, a base de cálculo para tributação corresponderá àquela do logradouro onde se situe a entrada principal da edificação;
+D) no caso de terreno com mais de uma frente, será adotada, para efeito de tributação, a testada que corresponder à frente voltada para o logradouro que resulte no imposto de valor mais elevado;
+E) nos imóveis ocupados por cinemas em atividade regular de funcionamento, a área a ser considerada na apuração da base de cálculo será a da sala de exibição, desde que nesses cinemas seja ultrapassado o número de dias de exibição de filmes brasileiros fixado por ato do Poder Executivo da União e o número de dias de exibição seja comprovado por certidão expedida pela Agência Nacional do Cinema (Ancine).
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q37.
+assunto: Base de cálculo do IPTU no CTM-RJ | tema_fino: Base de cálculo do IPTU no CTM-RJ | tipo_distrator: INVERSAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Legislação Específica | gabarito: E | anulada: false
+ENUNCIADO: Acerca do pagamento do IPTU, à luz do texto expresso do Código Tributário do Município do Rio de Janeiro (CTM-RJ), é correto afirmar que:
+A) o pagamento de cada cota mensal do IPTU somente será admitido se estiverem pagas as cotas anteriores;
+B) o IPTU será pago de uma só vez ou em até dez cotas mensais, na forma e nos prazos fixados por ato do Poder Executivo;
+C) por ato do prefeito, o Poder Executivo poderá autorizar desconto de até 7% para pagamento integral e antecipado do tributo;
+D) por ato do prefeito, poderá ser instituído bônus fixo de incentivo à adimplência contínua das obrigações, principais e acessórias, relativas ao IPTU e à Taxa de Coleta Domiciliar de Lixo;
+E) o atraso no cumprimento de qualquer obrigação acarretará a perda total dos bônus acumulados em decorrência de incentivo à adimplência contínua das obrigações relativas ao IPTU e à Taxa de Coleta Domiciliar de Lixo.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q38.
+assunto: Pagamento do IPTU: cotas e desconto | tema_fino: Pagamento do IPTU: cotas e desconto | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Legislação Específica | gabarito: B | anulada: false
+ENUNCIADO: A fim de que a Administração Tributária do Município do Rio de Janeiro possa exercer devidamente a fiscalização do IPTU, o Código Tributário do Município do Rio de Janeiro (CTM-RJ) estabelece uma série de deveres instrumentais relativos a esse tributo. Acerca de tais deveres, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s). ( ) Os terrenos de titularidade desconhecida que sejam objeto de posse poderão ser inscritos a título precário, mediante processo e exclusivamente para efeitos fiscais, devendo ser aposto ao nome do titular a palavra "posse". ( ) A inscrição imobiliária importa presunção, por parte do Município, da legitimidade da propriedade, do domínio útil ou da posse do imóvel. ( ) Os prédios não legalizados poderão, a critério da autoridade administrativa, ser inscritos a título precário, exclusivamente para efeitos fiscais. A sequência correta é:
+A) V, V, V;
+B) V, F, V;
+C) F, V, V;
+D) F, V, F;
+E) F, F, F.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q39.
+assunto: Inscrição imobiliária e deveres instrumentais do IPTU | tema_fino: Inscrição imobiliária e deveres instrumentais do IPTU | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Legislação Específica | gabarito: D | anulada: false
+ENUNCIADO: O Estado do Rio de Janeiro pretende alienar área no bairro de Copacabana remanescente de obra pública, que se tornou inaproveitável isoladamente, a José, proprietário de imóvel lindeiro. O preço a ser cobrado não é inferior ao de avaliação feita dentro da média do mercado imobiliário na região, nem superior a 50% do valor máximo permitido para dispensa de licitação de bens e serviços previsto na Lei de Licitações e Contratos Administrativos, de modo a possibilitar a investidura. Contudo, segundo o serviço de “Simulação de Valor” no Portal Carioca Digital, o valor venal dessa área remanescente, para efeitos de ITBI, era superior àquele da avaliação feita pelo Estado do Rio de Janeiro. A respeito desse cenário e levando em consideração a Lei municipal nº 1.364/1988 e o entendimento do Superior Tribunal de Justiça, é correto afirmar que:
+A) o Município do Rio de Janeiro não poderia cobrar tal ITBI em razão de que o alienante é ente federado imune;
+B) o Município do Rio de Janeiro poderia cobrar 50% do valor do ITBI do adquirente José;
+C) a alíquota de ITBI a ser aplicada sobre tal transmissão imobiliária é reduzida para 2% do valor venal do imóvel;
+D) tal imóvel, a ser alienado a José, proprietário de imóvel lindeiro, pode se beneficiar de isenção tributária de ITBI na transmissão imobiliária;
+E) deve prevalecer, como base de cálculo desse ITBI, o valor venal definido pela “Simulação de Valor” no Portal Carioca Digital, por gozar de presunção absoluta de certeza e liquidez.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q40.
+assunto: ITBI na investidura: isenção e base de cálculo | tema_fino: ITBI na investidura: isenção e base de cálculo | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Legislação Específica | gabarito: C | anulada: false
+ENUNCIADO: A base de cálculo do ITBI, no Município do Rio de Janeiro, poderá variar de acordo com a modalidade de transmissão da propriedade ou de direitos reais sobre imóveis, ou cessões de direitos relativas a tais transmissões. Acerca desse tema, à luz da Lei municipal nº 1.364/1988, tomar-se-á como base de cálculo do ITBI:
+A) na instituição de usufruto, 70% do valor do bem;
+B) na extinção de usufruto, 25% do valor do bem;
+C) na aquisição da nua-propriedade, 50% do valor do bem ou direito;
+D) na aquisição da nua-propriedade, 75% do valor do bem ou direito;
+E) na permuta, 50% do valor do bem.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q41.
+assunto: Base de cálculo do ITBI: usufruto e nua-propriedade | tema_fino: Base de cálculo do ITBI: usufruto e nua-propriedade | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Legislação Específica | gabarito: A | anulada: false
+ENUNCIADO: Os titulares de serventias extrajudiciais (tabeliães e oficiais de registro), por força de previsões expressas na Lei municipal nº 1.364/1988, também possuem obrigações acessórias relativas ao ITBI. Acerca desse tema e à luz do CTM-RJ, NÃO corresponde a uma obrigação acessória dos titulares de serventias extrajudiciais:
+A) quando tiverem de lavrar instrumento translativo de imóveis ou de direito sobre imóveis, de que resulte obrigação de pagar o imposto, os tabeliães deverão conferir todos os elementos do documento de arrecadação do imposto e transcrever para o referido instrumento todos os elementos constantes do documento de arrecadação do imposto;
+B) nos casos de imunidade, não incidência, isenção ou suspensão de exigibilidade do imposto, deverão ser conferidos todos os elementos constantes do certificado declaratório de reconhecimento do direito emitido pela autoridade municipal competente, e transcritos para o instrumento o seu respectivo número e a existência de condição, se for o caso;
+C) os tabeliães ficarão obrigados à verificação da autenticidade do documento de arrecadação ou do certificado declaratório de reconhecimento de imunidade, não incidência, isenção ou suspensão de exigibilidade do imposto, nos termos a serem definidos em Regulamento;
+D) os oficiais de Registro de Distribuição deverão enviar à Secretaria Municipal de Fazenda informações sobre instrumentos de transmissão de imóveis e de direitos a eles relativos que tenham sido lavrados, nos prazos e na forma a serem definidos em Regulamento;
+E) sempre que tiverem de efetuar o registro, a transcrição, a averbação ou a inscrição do imóvel ou do direito, os oficiais de Registro de Imóveis deverão conferir todos os elementos do documento de arrecadação do imposto e transcrever o seu respectivo número, ou o número do certificado declaratório de reconhecimento de imunidade, não incidência, isenção ou suspensão de exigibilidade do imposto, e a eventual condição suspensiva dele constante.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q42.
+assunto: Obrigações acessórias das serventias (ITBI) | tema_fino: Obrigações acessórias das serventias (ITBI) | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Legislação Específica | gabarito: E | anulada: false
+ENUNCIADO: Para substituir a Taxa de Iluminação Pública, declarada inconstitucional pelo Supremo Tribunal Federal, a Constituição da República de 1988 foi emendada, passando a prever, em seu Art. 149-A, a possibilidade de que os Municípios e o Distrito Federal instituam, na forma das respectivas leis, contribuição para o custeio do serviço de iluminação pública (Cosip). No Município do Rio de Janeiro, a Cosip foi instituída por meio da Lei municipal nº 5.132/2009. À luz da referida lei municipal, sobre a Cosip no Município do Rio de Janeiro, é correto afirmar que:
+A) aplica-se o IGP-M para atualização monetária dos débitos de Cosip do sujeito passivo tributário;
+B) os imóveis destinados ao uso de templos religiosos de qualquer culto são imunes da cobrança da Cosip;
+C) o montante arrecadado da Cosip será destinado ao Fundo Especial de Iluminação Pública, vinculado à Secretaria Municipal de Fazenda;
+D) na hipótese de adimplemento parcial da fatura de energia elétrica, a imputação do respectivo pagamento deve-se dar em partes proporcionais entre o crédito da concessionária de energia elétrica e o débito da Cosip;
+E) o recolhimento da Cosip fora do prazo não acarretará ao contribuinte a incidência de quaisquer acréscimos legais desde que efetuado antes do encaminhamento, à Secretaria Municipal de Fazenda, da relação de inadimplentes pela concessionária de energia elétrica.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q43.
+assunto: Cosip no Rio (Lei 5.132/2009) | tema_fino: Cosip no Rio (Lei 5.132/2009) | tipo_distrator: TROCA_NORMATIVA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Legislação Específica | gabarito: A | anulada: false
+ENUNCIADO: Acerca da modalidade de lançamento da Taxa de Fiscalização de Transportes Coletivos e da Taxa de Fiscalização de Cemitérios, conforme previsto no Código Tributário do Município do Rio de Janeiro (CTM-RJ), é correto afirmar que:
+A) ambas as taxas se submetem a lançamento por homologação;
+B) ambas as taxas se submetem a lançamento por declaração;
+C) a Taxa de Fiscalização de Transportes Coletivos submete-se a lançamento por homologação, e a Taxa de Fiscalização de Cemitérios se submete a lançamento por declaração;
+D) a Taxa de Fiscalização de Transportes Coletivos submete-se a lançamento de ofício, e a Taxa de Fiscalização de Cemitérios se submete a lançamento por homologação;
+E) a Taxa de Fiscalização de Transportes Coletivos submete-se a lançamento por homologação, e a Taxa de Fiscalização de Cemitérios se submete a lançamento de ofício.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q44.
+assunto: Lançamento das taxas de fiscalização (CTM-RJ) | tema_fino: Lançamento das taxas de fiscalização (CTM-RJ) | tipo_distrator: INVERSAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Legislação Específica | gabarito: B | anulada: false
+ENUNCIADO: À luz do Código Tributário do Município do Rio de Janeiro (CTM-RJ), os prazos de pagamento dos tributos devidos ao Município do Rio de Janeiro são fixados:
+A) por ato do Poder Executivo, em trinta dias, contados a partir da notificação do sujeito passivo, para todos os tributos;
+B) por ato do Poder Executivo, em ato publicado até 30 de dezembro de cada ano, podendo ser alterados por superveniência de fatos que o justifiquem;
+C) no Código Tributário do Município do Rio de Janeiro em trinta dias, contados a partir da notificação do sujeito passivo, para todos os tributos;
+D) no Código Tributário do Município do Rio de Janeiro em trinta dias, contados a partir da notificação do sujeito passivo para impostos, e em sessenta dias, contados a partir da notificação do sujeito passivo para taxas e contribuições de melhoria;
+E) no Código Tributário do Município do Rio de Janeiro em quarenta e cinco dias, contados a partir da notificação do sujeito passivo para impostos, e em trinta dias, contados a partir da notificação do sujeito passivo para taxas e contribuições de melhoria.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q45.
+assunto: Prazos de pagamento dos tributos municipais | tema_fino: Prazos de pagamento dos tributos municipais | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Legislação Específica | gabarito: B | anulada: false
+ENUNCIADO: Acerca das multas moratórias tributárias, à luz do texto do Código Tributário do Município do Rio de Janeiro (CTM-RJ), os tributos municipais não pagos no vencimento ficam sujeitos à multa moratória de:
+A) 6%, se o pagamento for efetuado até o último dia útil do mês de vencimento;
+B) 8%, se o pagamento for efetuado do primeiro ao décimo quinto dia do mês seguinte ao do vencimento;
+C) 10%, se o pagamento for efetuado do dia dezesseis ao último dia útil do mês seguinte ao do vencimento;
+D) 14%, se o pagamento for efetuado do primeiro ao último dia útil do segundo mês seguinte ao do vencimento;
+E) 18%, se o pagamento for efetuado a partir do primeiro dia do terceiro mês seguinte ao do vencimento até a data do pagamento.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q46.
+assunto: Multa moratória no CTM-RJ | tema_fino: Multa moratória no CTM-RJ | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Legislação Específica | gabarito: A | anulada: false
+ENUNCIADO: Prevendo que uma série de créditos tributários iriam prescrever dentro do prazo de 10 dias, o Município do Rio de Janeiro imediatamente inscreveu-os todos em dívida ativa (antes que se passassem os 10 dias), propondo a execução fiscal destes créditos 140 dias após sua inscrição em dívida ativa. Acerca desse cenário, não obstante a previsão contida no Código Tributário do Município do Rio de Janeiro (CTM-RJ), considerando exclusivamente o entendimento dominante dos Tribunais Superiores, tais créditos objeto dessa execução fiscal:
+A) estão prescritos, pois tal inscrição em dívida ativa não suspende nem interrompe a prescrição;
+B) não estão prescritos, pois tal inscrição em dívida ativa suspende a prescrição por 180 dias;
+C) estão prescritos, pois tal inscrição em dívida ativa suspende a prescrição por 120 dias;
+D) não estão prescritos, pois tal inscrição em dívida ativa interrompe a prescrição por 180 dias;
+E) estão prescritos, pois tal inscrição em dívida ativa interrompe a prescrição por 120 dias.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q47.
+assunto: Prescrição e inscrição em dívida ativa | tema_fino: Prescrição e inscrição em dívida ativa | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Legislação Específica | gabarito: D | anulada: false
+ENUNCIADO: Acerca do depósito administrativo tributário, é correto afirmar que, de acordo com o previsto no Código Tributário do Município do Rio de Janeiro (CTM-RJ):
+A) o depósito parcial não poderá ser utilizado para amortização do valor total do tributo devido;
+B) no caso de devolução do depósito, por ter sido reconhecido o direito do depositante, será o seu valor acrescido de juros de cinco décimos por cento ao mês, calculados esses acréscimos entre a data do depósito e a data de sua devolução;
+C) no caso de devolução do depósito, por ter sido reconhecido o direito do depositante, o seu valor será atualizado pelo IGP-M entre a data do depósito e a de sua devolução;
+D) a importância depositada deverá ser devolvida ao contribuinte no prazo de quinze dias contados da data em que for requerida sua devolução;
+E) com exceção das demais hipóteses de suspensão de exigibilidade previstas no Código Tributário Nacional, somente o depósito integral do crédito tributário suspende sua exigibilidade, inclusive o depósito com desconto previsto para pagamento de tributos em cota única.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q48.
+assunto: Depósito administrativo no CTM-RJ | tema_fino: Depósito administrativo no CTM-RJ | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Legislação Específica | gabarito: D | anulada: false
+ENUNCIADO: Acerca das penalidades tributárias previstas no Código Tributário do Município do Rio de Janeiro (CTM-RJ), analise as afirmativas a seguir. I. Não será considerado infrator aquele que se encontrar na pendência de consulta, regularmente apresentada. II. As infrações de caráter formal somente serão apenadas quando não concorrerem para o agravamento de infração relativa à obrigação principal. III. É fixado em 1 (uma) UNIF o valor mínimo das multas aplicáveis pelos órgãos municipais. Está correto o que se afirma em:
+A) somente I;
+B) somente II;
+C) somente III;
+D) somente I e II;
+E) I, II e III.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q49.
+assunto: Penalidades tributárias no CTM-RJ | tema_fino: Penalidades tributárias no CTM-RJ | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Legislação Específica | gabarito: B | anulada: false
+ENUNCIADO: No Município do Rio de Janeiro, a atualização monetária dos créditos não tributários é feita, nos termos da Lei municipal nº 3.145/2000, pelo(a):
+A) Índice Nacional de Preços ao Consumidor (INPC);
+B) Índice de Preços ao Consumidor Amplo Especial (IPCA-E);
+C) Índice Geral de Preços do Mercado (IGP-M);
+D) Índice Geral de Preços - Disponibilidade Interna (IGP-DI);
+E) Taxa Selic.
+EXPLICACAO: Questão real FGV — ISS-RJ 2023 — Fiscal de Rendas, tarde Q50.
+assunto: Atualização de créditos não tributários (Lei 3.145/2000) | tema_fino: Atualização de créditos não tributários (Lei 3.145/2000) | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 

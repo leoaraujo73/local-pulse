@@ -1,0 +1,261 @@
+LOTE lote-14 — Receita Federal (FGV) — todos — Direito Tributário
+25 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: E, A, B, D, A, E, C, D, C, B, D, B, E, D, A, B, A, E, D, E, A, A, D, E, A
+
+Q1 | Direito Tributário | gabarito: E | anulada: false
+ENUNCIADO: Instituição financeira pública que atua em regime de livre concorrência, estruturada como empresa pública federal, foi surpreendida com a cobrança feita diretamente a ela, por parte do Município Alfa, de IPTU e de taxa de coleta domiciliar de lixo sobre imóvel de propriedade da União arrendado por tal empresa pública e onde se encontra sua sede nacional. Acerca desse cenário, assinale a afirmativa correta.
+A) O IPTU não poderia ser cobrado diretamente de tal empresa, em razão da imunidade tributária recíproca de que gozam as empresas públicas federais.
+B) O IPTU não poderia ser cobrado diretamente de tal empresa, uma vez que a União, proprietária do imóvel, é ente federado que goza de imunidade tributária.
+C) O IPTU poderia ser cobrado diretamente de tal empresa, desde que mediante previsão no contrato de arrendamento celebrado entre a União e a empresa pública federal.
+D) A taxa de coleta de lixo domiciliar não poderia ser cobrada diretamente de tal empresa, por ser a União, proprietária do imóvel, ente federado que goza de imunidade tributária.
+E) A taxa de coleta de lixo domiciliar poderia ser cobrada diretamente da União, proprietária do imóvel.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q25.
+assunto: imunidade recíproca: IPTU e taxa de lixo | tema_fino: imunidade recíproca: IPTU e taxa de lixo | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: Por meio de Decreto, o Presidente da República ampliou o prazo de pagamento de certo tributo federal de 30 para 45 dias, determinando que tal Decreto produziria efeitos imediatamente a contar da data da publicação no Diário Oficial da União. Diante desse cenário, assinale a afirmativa correta.
+A) Tal Decreto é ato normativo apto para realizar essa alteração de prazo.
+B) Tal Decreto não poderia contrariar a previsão do Código Tributário Nacional de prazo de pagamento em 30 dias para tributos federais.
+C) Tal Decreto viola o princípio da anterioridade tributária nonagesimal.
+D) A alteração do prazo de pagamento de tributos federais somente pode ser feita mediante lei ordinária.
+E) A alteração do prazo de pagamento de tributos federais somente pode ser feita mediante lei complementar.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q26.
+assunto: decreto e prazo de pagamento de tributo | tema_fino: decreto e prazo de pagamento de tributo | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Tributário | gabarito: B | anulada: false
+ENUNCIADO: Lei federal instituidora do Conselho Federal de certa profissão regulamentada estatuiu que a Diretoria da entidade poderia fixar o valor a ser cobrado a título de anuidades a serem pagas pelos profissionais vinculados a tal Conselho, limitado a um teto de até R$ 500,00. Também estabeleceu que a fiscalização e a arrecadação de tais anuidades seriam feitas pelos próprios funcionários deste Conselho, contratados pelo regime da CLT. Acerca desse cenário, é correto afirmar que tal lei federal
+A) violou o princípio da legalidade tributária ao conferir à Diretoria deste Conselho Profissional o poder de fixar o valor das anuidades.
+B) consubstancia o fenômeno da parafiscalidade, admitido no ordenamento jurídico nacional.
+C) não poderia ter atribuído a tal Conselho, que não é parte da administração tributária federal, nem a fiscalização nem a cobrança destas anuidades.
+D) poderia ter atribuído a tal Conselho, apesar de não ser parte da administração tributária federal, a cobrança de tais anuidades, mas não sua fiscalização.
+E) não poderia ter atribuído a funcionários de tal Conselho, regidos pela CLT, a fiscalização e cobrança destas anuidades, uma vez que não são agentes da Secretaria Especial da Receita Federal do Brasil.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q27.
+assunto: parafiscalidade: anuidade de conselho profissional | tema_fino: parafiscalidade: anuidade de conselho profissional | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Tributário | gabarito: D | anulada: false
+ENUNCIADO: Auditores-fiscais da Secretaria Especial da Receita Federal do Brasil (SERFB) dirigem-se até certo terreno de marinha situado em área urbana, mas dedicado ao cultivo de hortaliças orgânicas, em uma ação de fiscalização tributária acerca da cobrança do ITR. Ao chegarem lá, são desacatados no exercício de sua função fiscal pelo foreiro José, que impede seu ingresso no imóvel. Diante desse cenário, assinale a afirmativa correta.
+A) Por ser de propriedade da União, não incide o ITR sobre o imóvel dado em contrato de aforamento.
+B) Por estar o imóvel localizado em área urbana, deve sobre ele incidir o IPTU, e não o ITR.
+C) O mero foreiro não pode ser contribuinte de ITR.
+D) Os auditores-fiscais da SERFB poderiam requisitar o auxílio da guarda municipal do local em que está situado o imóvel.
+E) A fiscalização do ITR compete aos agentes tributários municipais, e não aos federais.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q28.
+assunto: ITR em terreno de marinha aforado | tema_fino: ITR em terreno de marinha aforado | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: Acerca do instituto do parcelamento tributário, à luz do Código Tributário Nacional (CTN), assinale a afirmativa correta.
+A) Lei específica pode excluir a incidência de juros em caso de parcelamento do crédito tributário.
+B) Ao parcelamento não se aplicam, subsidiariamente, as disposições do Código Tributário Nacional (CTN) relativas à moratória.
+C) A inexistência de lei específica local dispondo sobre as condições de parcelamento dos créditos tributários do devedor em recuperação judicial importa aplicação da lei geral federal de parcelamento.
+D) O parcelamento é modalidade de exclusão do crédito tributário.
+E) O parcelamento é modalidade de extinção do crédito tributário.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q29.
+assunto: parcelamento no CTN | tema_fino: parcelamento no CTN | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Tributário | gabarito: E | anulada: false
+ENUNCIADO: A sociedade empresária Sigma Ltda. incorretamente declarou a menor, pagando também a menor, ainda que dentro do prazo previsto na legislação tributária, seus débitos referentes ao IPI. Assim, quanto à parte remanescente que não foi declarada nem paga, a Secretaria Especial da Receita Federal do Brasil (SERFB) disporá, para lançar a parcela restante do tributo, de
+A) prazo prescricional de 5 anos, contados da data da constituição definitiva do crédito tributário.
+B) prazo prescricional de 5 anos, contados da data do fato gerador da obrigação tributária.
+C) prazo prescricional de 5 anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado.
+D) prazo decadencial de 5 anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado.
+E) prazo decadencial de 5 anos, contados da data do fato gerador da obrigação tributária.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q30.
+assunto: decadência: IPI declarado e pago a menor | tema_fino: decadência: IPI declarado e pago a menor | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Tributário | gabarito: C | anulada: false
+ENUNCIADO: Acerca dos crimes contra a ordem tributária e à luz da jurisprudência dos Tribunais Superiores, assinale a afirmativa incorreta.
+A) Incide o princípio da insignificância quanto a crimes tributários federais quando o débito tributário verificado não ultrapassar o limite de R$ 20.000,00 (vinte mil reais).
+B) O delito de falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável é considerado crime material ou de resultado.
+C) O delito de apropriação indébita tributária consiste em o contribuinte deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos.
+D) Patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público, constitui crime próprio.
+E) Não se tipifica o delito de prestar declaração falsa às autoridades fazendárias antes do lançamento definitivo do tributo.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q31.
+assunto: crimes contra a ordem tributária | tema_fino: crimes contra a ordem tributária | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Tributário | gabarito: D | anulada: false
+ENUNCIADO: A sociedade empresária DEF Ltda. foi autuada e apenada com multa pela Secretaria Especial da Receita Federal do Brasil (SERFB) por descumprimento de obrigação tributária acessória prevista em Instrução Normativa da SERFB. Inconformada, impugnou tal lançamento, mas não obteve decisão favorável na 1ª. instância administrativa. Após recorrer administrativamente, também ingressou com ação anulatória fiscal contra o lançamento, mas a sentença foi desfavorável a seus interesses. DEF Ltda. apelou e, antes do julgamento do recurso, nova Instrução Normativa da SERFB deixou de prever aquela obrigação tributária acessória cujo descumprimento ensejara o auto de infração original. Diante desse cenário, assinale a afirmativa correta.
+A) Sendo concomitantes as tramitações do recurso administrativo-tributário e da ação judicial, prevalecerá a decisão que se tornar definitiva em primeiro lugar.
+B) A Instrução Normativa da SERFB não poderia criar obrigação tributária acessória, sob pena de violar o princípio da legalidade tributária.
+C) a nova Instrução Normativa que deixou de prever aquela obrigação tributária acessória não poderá ser levada em conta pelo julgador após já ter havido decisões administrativa e judicial de 1ª. instância.
+D) O ingresso com ação judicial anulatória deverá conduzir à extinção do processo na via administrativa.
+E) Pelo princípio do tempus regit actum (a lei vigente ao tempo rege o ato), tal multa aplicada sob a vigência de Instrução Normativa que exigia certa obrigação acessória deve ser mantida.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q32.
+assunto: concomitância processo administrativo e ação judicial | tema_fino: concomitância processo administrativo e ação judicial | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Direito Tributário | gabarito: C | anulada: false
+ENUNCIADO: A sociedade empresária Delta Ltda. teve sua falência decretada judicialmente. Ao realizar, por ser necessária, a classificação dos créditos na falência, para definir sua ordem de preferência de pagamento, foi constatado que havia a serem pagos:
+I. créditos tributários anteriores ao início do curso do processo de falência;
+II. crédito decorrente de acidente de trabalho no valor de 200 salários-mínimos;
+III. créditos com garantia real, no limite do valor do bem gravado;
+IV. multas tributárias. Assinale a opção que indica a devida ordem de pagamento de tais créditos, partindo do crédito de maior preferência para o de menor preferência.
+A) I – IV – II – III
+B) I – III – II – IV
+C) II – III – I – IV
+D) III – II – I – IV
+E) II – I – IV – III
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q33.
+assunto: ordem de preferência de créditos na falência | tema_fino: ordem de preferência de créditos na falência | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Direito Tributário | gabarito: B | anulada: false
+ENUNCIADO: Acerca da medida cautelar fiscal e à luz da Lei nº 8.397/1992, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+( ) Na decretação da medida cautelar fiscal contra pessoa jurídica, a indisponibilidade sobre os bens próprios desta recairá somente sobre os bens do ativo permanente.
+( ) A medida cautelar fiscal decretada poderá ser substituída, a qualquer tempo, pela prestação de seguro garantia, ouvida necessariamente a Fazenda Pública sobre o pedido de substituição.
+( ) O indeferimento da medida cautelar fiscal obsta a que a Fazenda Pública intente a execução judicial da Dívida Ativa. As afirmativas são, respectivamente,
+A) V, V e V.
+B) V, V e F.
+C) F, V e V.
+D) F, F e V.
+E) F, F e F.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q34.
+assunto: medida cautelar fiscal (Lei 8.397/1992) | tema_fino: medida cautelar fiscal (Lei 8.397/1992) | tipo_distrator: ABSOLUTO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Direito Tributário | gabarito: D | anulada: false
+ENUNCIADO: Em relação ao ICMS, os Estados e o Distrito Federal podem celebrar convênio sobre remissão de créditos tributários decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos em desacordo com a Lei Complementar exigida pela Constituição Federal de 1988. Sobre o tema, assinale a afirmativa correta.
+A) Só podem tratar de créditos tributários devidamente constituídos.
+B) Necessitam ter a participação de metade das unidades federadas.
+C) Tem que ser aprovados pelo CONFAZ no prazo de 120 dias.
+D) Necessitam da participação de 1/3 das unidades federadas de cada uma das 5 regiões do país (SE, NE, N, S e CO).
+E) Não precisam ser publicados em seus Diários Oficiais.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q45.
+assunto: ICMS: convênio de remissão de benefícios irregulares (LC 160/2017) | tema_fino: ICMS: convênio de remissão de benefícios irregulares (LC 160/2017) | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Direito Tributário | gabarito: B | anulada: false
+ENUNCIADO: O Imposto sobre a Renda é um tributo de arrecadação essencial para o Fisco, tanto pelo montante arrecadado como pela fiscalização decorrente dele. O produto da arrecadação do Imposto sobre a Renda será
+A) repartido pela União com os Estados e Distrito Federal no percentual de 22% (vinte e dois por cento).
+B) repartido pela União no percentual de 25,5% (vinte e cinco inteiros e cinco décimos por cento) com o Fundo de Participação dos Municípios.
+C) repartido pela União no percentual de 50% (cinquenta por cento) apenas com os Estados, o Distrito Federal e os municípios por meio de seus Fundos de Participação.
+D) repartido pela União com os Municípios no percentual de 50% (cinquenta por cento).
+E) Exclusivamente da União.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q46.
+assunto: Repartição do IR: FPE e FPM | tema_fino: Repartição do IR: FPE e FPM | tipo_distrator: NUMERO_ALTERADO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q13 | Direito Tributário | gabarito: E | anulada: false
+ENUNCIADO: A sociedade empresária Beta alterou sua sede para uma cidade extremamente distante a qual só é possível chegar de barco e gastando mais de um dia de viagem, mas deixou filiais na Capital do Estado. A sociedade empresária impugnou autuações recebidas nas filiais em que ocorreram os fatos que deram origem à obrigação, por não ser o seu domicilio tributário. Sobre a posição da sociedade empresária Beta, assinale a afirmativa correta.
+A) Assiste razão à sociedade empresária, pois a Receita Estadual não pode discriminar a sede da empresa.
+B) A Receita Estadual só pode mandar as autuações para outros endereços, após 3 tentativas de encontrar os responsáveis pela sociedade empresária.
+C) A Receita Estadual está errada, não podendo atribuir à sociedade empresária, sua falta de estrutura.
+D) Não assiste razão à sociedade empresária, pois a Receita Estadual pode, ao seu arbítrio, escolher qual o domicilio tributário da sociedade empresária.
+E) Não assiste razão à sociedade empresária, pois a autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a fiscalização do tributo.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q47.
+assunto: Domicílio tributário recusado pela autoridade (CTN art. 127) | tema_fino: Domicílio tributário recusado pela autoridade (CTN art. 127) | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q14 | Direito Tributário | gabarito: D | anulada: false
+ENUNCIADO: A pessoa jurídica Espectro, em processo de falência, foi alienada judicialmente para a sociedade empresária Ômega, que manteve o mesmo nome e as mesmas lojas daquela. Em relação aos tributos devidos, a empresa Ômega
+A) responderá integralmente, por ter adquirido o fundo de comércio e os estabelecimentos.
+B) Responderá subsidiariamente com o alienante.
+C) Só responderá se o alienante não continuar no mesmo ramo de comércio.
+D) Não responderá, por ter havido alienação judicial em processo de falência.
+E) Não responderá, mesmo que um de seus sócios seja sócio da sociedade empresária Espectro.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q48.
+assunto: Sucessão tributária em alienação judicial na falência (CTN art. 133) | tema_fino: Sucessão tributária em alienação judicial na falência (CTN art. 133) | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q15 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: Um importante tributo da competência dos Estados é o Imposto sobre Propriedade de Veículos Automotores (IPVA ). Sobre o IPVA, assinale a afirmativa correta.
+A) A alíquota mínima será fixada pelo Senado Federal.
+B) A alíquota máxima será fixada pelo Senado Federal e a mínima por cada Estado.
+C) Não pode ter alíquota diferenciada, em razão do tipo e da utilização.
+D) A diferença entre alíquota mínima e máxima não pode exceder 100% (cem por cento.
+E) As alíquotas máximas e mínimas serão fixadas pelo próprio Estado.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q49.
+assunto: IPVA: alíquota mínima fixada pelo Senado | tema_fino: IPVA: alíquota mínima fixada pelo Senado | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q16 | Direito Tributário | gabarito: B | anulada: false
+ENUNCIADO: O Imposto sobre a Renda das Pessoas Jurídicas – IRPJ, e a Contribuição Social sobre o Lucro Líquido – CSLL, são tributos muito semelhantes, inclusive sendo tratados na mesma lei (Lei nº 9430/1996). Assinale a opção que apresenta uma diferença entre eles.
+A) O IRPJ pode ser sobre o lucro real e o lucro presumido, já a CSLL só sobre o lucro real.
+B) A destinação da CSLL é para a Seguridade Social, enquanto a do IRPJ pode ser utilizada para qualquer despesa do Fisco, após a repartição com Estados e Municípios.
+C) A arrecadação do IRPJ é toda da União e a da CSLL é dividida com os Estados e os Municípios para estruturar a seguridade dos servidores destes entes.
+D) A arrecadação do IRPJ é repartida entre os Estados e os Municípios e, a da CSLL, só com os Estados.
+E) As sociedades empresárias que pagam um tributo não precisam pagar o outro, para evitar bis in idem.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q50.
+assunto: IRPJ x CSLL: destinação da arrecadação | tema_fino: IRPJ x CSLL: destinação da arrecadação | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q17 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: Sobre a contribuição do trabalhador e dos demais segurados da Previdência Social, prevista no Artigo 195, inciso II, da Constituição Federal de 1988, assinale a afirmativa correta.
+A) A contribuição previdenciária custeia unicamente a Previdência Social.
+B) A contribuição previdenciária custeia apenas a Previdência e a Assistência Social.
+C) A contribuição previdenciária é cobrada sobre aposentadorias e pensões.
+D) A contribuição previdenciária custeia a Seguridade Social, que engloba Saúde, Previdência Social e Assistência Social.
+E) A contribuição previdenciária, ao contrário da que é paga pelos servidores públicos, não tem alíquotas progressivas.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q51. Observação: a alternativa correta restringe o custeio à Previdência Social, leitura que foge do senso doutrinário comum; vale o gabarito oficial da banca.
+assunto: Contribuição do segurado e custeio da Seguridade Social | tema_fino: Contribuição do segurado e custeio da Seguridade Social | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q18 | Direito Tributário | gabarito: E | anulada: false
+ENUNCIADO: Determinado município aprovou uma lei para passar a cobrar um tributo dos moradores dos bairros próximos às novas estações de metrô, para custear as obras e considerando a valorização dos imóveis neles situados. Assinale a opção que o indica.
+A) Contribuição Social.
+B) CIDE – Contribuição de Intervenção no Domínio Econômico.
+C) Imposto sobre Grandes Fortunas.
+D) Empréstimo Compulsório.
+E) Contribuição de Melhoria.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q52.
+assunto: Contribuição de melhoria por valorização imobiliária | tema_fino: Contribuição de melhoria por valorização imobiliária | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q19 | Direito Tributário | gabarito: D | anulada: false
+ENUNCIADO: Aluísio Soares importou uma guitarra do exterior para sua coleção e se revoltou ao ter que pagar o ICMS. Ele alega que o instrumento não tem fins comerciais porque ele não toca em público e não aufere nenhuma renda com este hobby. Avalie se Aloísio terá direito a não pagar o tributo e assinale a afirmativa correta.
+A) O imposto não pode ser cobrado, uma vez provada a falta de intuito comercial da mercadoria importada.
+B) O imposto pode ser cobrado, porque a Receita Estadual não tem certeza de que ele nunca usará para fins comerciais.
+C) O imposto não pode ser cobrado, já que não aufere renda ou presta serviços com tal instrumento.
+D) O imposto pode ser cobrado, pois é contribuinte mesmo sem habitualidade ou intuito comercial, quem importa bens do exterior.
+E) O imposto não pode ser cobrado, desde que ele se comprometa a permanecer com o instrumento por cinco anos.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q53.
+assunto: ICMS na importação por pessoa física sem intuito comercial | tema_fino: ICMS na importação por pessoa física sem intuito comercial | tipo_distrator: EXCECAO_REGRA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q20 | Direito Tributário | gabarito: E | anulada: false
+ENUNCIADO: Na ausência de disposição expressa, a autoridade competente, para aplicar a legislação tributária utilizará, segundo a ordem indicada, sucessivamente,
+A) analogia, equidade, princípios gerais de Direito Público e princípios gerais de Direito Tributário.
+B) princípios gerais de Direito Tributário, analogia, princípios gerais de Direito Público e equidade.
+C) analogia, princípios gerais de Direito Público, princípios gerais de Direito Tributário e equidade.
+D) equidade, analogia, princípios gerais de Direito Tributário e princípios gerais de Direito Público.
+E) analogia, princípios gerais de Direito Tributário, princípios gerais de Direito Público e equidade.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q54.
+assunto: Integração da legislação tributária: ordem do CTN art. 108 | tema_fino: Integração da legislação tributária: ordem do CTN art. 108 | tipo_distrator: INVERSAO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q21 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: José Sena procura a Receita Estadual após um inventário realizado no Amazonas, para sanar dúvidas sobre o pagamento do Imposto de Transmissão Causa Mortis e Doação. Sobre tal tributo, é correto afirmar que
+A) relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem ou ao Distrito Federal.
+B) relativamente a bens móveis, títulos e créditos, compete ao Estado da situação do bem.
+C) relativamente a bens imóveis e respectivos direitos, compete ao Estado do domicílio do doador.
+D) relativamente a bens imóveis e respectivos direitos, compete ao Estado em que se processar o inventário ou arrolamento ou tiver domicílio o doador, ou ao Distrito Federal.
+E) terá competência para sua instituição regulada por lei ordinária se o doador tiver domicilio ou residência no exterior.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q55.
+assunto: ITCMD: competência sobre bens imóveis | tema_fino: ITCMD: competência sobre bens imóveis | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q22 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: O ICMS é uma grande fonte de receita dos Estados da Federação, sendo normal que estes busquem sempre mais arrecadação para custear os serviços oferecidos à população. Sobre o ICMS, é correto afirmar que ele não incide sobre
+A) as operações interestaduais relativas à energia elétrica e ao petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando destinados à industrialização ou à comercialização.
+B) as operações interestaduais relativas à energia elétrica e ao petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, destinados a qualquer fim.
+C) o fornecimento de mercadorias com prestação de serviços não compreendidos na competência tributária dos Municípios.
+D) as operações relativas à circulação de mercadorias, inclusive o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares.
+E) a entrada de mercadoria ou bens importados do exterior, por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q56.
+assunto: ICMS: não incidência interestadual de petróleo e energia | tema_fino: ICMS: não incidência interestadual de petróleo e energia | tipo_distrator: EXCECAO_REGRA | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q23 | Direito Tributário | gabarito: D | anulada: false
+ENUNCIADO: Acerca da Resolução nº 13/2012 do Senado Federal, que estabelece alíquotas do ICMS nas operações interestaduais com bens e mercadorias importados do exterior, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) A alíquota do ICMS, nas operações interestaduais com bens e mercadorias importados do exterior, será de 7% (sete por cento). ( ) O Conteúdo de Importação, para os fins da Resolução nº 13/2012, é o percentual correspondente ao quociente entre o valor da parcela importada do exterior e o valor total da operação de saída interestadual da mercadoria ou bem. ( ) A Câmara de Comércio Exterior (Camex) poderá baixar normas para fins de definição dos critérios e procedimentos a serem observados no processo de Certificação de Conteúdo de Importação (CCI). As afirmativas são, respectivamente,
+A) V – V – F.
+B) V – F – V.
+C) V – F – F.
+D) F – V – F.
+E) F – F – V.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q53.
+assunto: ICMS interestadual de importados: Resolução 13/2012 | tema_fino: ICMS interestadual de importados: Resolução 13/2012 | tipo_distrator: NUMERO_ALTERADO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q24 | Direito Tributário | gabarito: E | anulada: false
+ENUNCIADO: Servidor público do Estado de Mato Grosso (MT) verificou em seu contracheque que estavam sendo feitas retenções indevidas pelo órgão pagador estadual, a título de Imposto sobre a Renda. Inconformado, procurou seu advogado para ajuizar ação pedindo a restituição dos valores indevidamente retidos. Sabendo-se que o Imposto sobre a Renda é federal, à luz das normas constitucionais sobre a repartição das receitas tributárias e do entendimento dos Tribunais Superiores, a restituição de tais valores deverá ser feita
+A) somente pela União.
+B) pela União e pelo Estado de MT, solidariamente.
+C) pela União, com direito de pedir ressarcimento ao Estado de MT.
+D) pelo Estado de MT, com direito de pedir ressarcimento à União.
+E) somente pelo Estado de MT.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q54.
+assunto: Restituição de IR retido e repartição de receitas | tema_fino: Restituição de IR retido e repartição de receitas | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q25 | Direito Tributário | gabarito: A | anulada: false
+ENUNCIADO: Considere hipoteticamente que a União, por meio de nova lei federal ordinária publicada em 15/11/2022, delegou a todos os Serviços Sociais Autônomos (Sistema “S”) as funções de arrecadação e fiscalização das contribuições especiais federais em favor de tais entidades. Acerca desse tema e à luz do entendimento dos Tribunais Superiores, assinale a afirmativa correta.
+A) Existem contribuições ao Sistema “S” que são classificadas como contribuição de intervenção no domínio econômico (CIDE).
+B) Sendo os Serviços Sociais Autônomos pessoas jurídicas de direito privado, lei que pretendesse delegar as funções de arrecadação e fiscalização das contribuições especiais federais em seu favor seria inconstitucional.
+C) A espécie normativa adequada para tal delegação seria a lei complementar.
+D) Em obediência ao princípio da anterioridade tributária anual, os Serviços Sociais Autônomos somente poderiam exercer as funções de arrecadação e fiscalização das contribuições especiais federais em seu favor a partir de 01/01/2023.
+E) Em obediência ao princípio da anterioridade tributária nonagesimal, os Serviços Sociais Autônomos somente poderiam exercer as funções de arrecadação e fiscalização das contribuições especiais federais em seu favor a partir de fevereiro de 2023.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q55.
+assunto: Contribuições ao Sistema S e delegação de arrecadação | tema_fino: Contribuições ao Sistema S e delegação de arrecadação | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 

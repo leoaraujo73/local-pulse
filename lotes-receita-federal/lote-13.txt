@@ -1,0 +1,87 @@
+LOTE lote-13 — Receita Federal (FGV) — todos — Direito Previdenciário
+8 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, C, B, A, B, B, E, A
+
+Q1 | Direito Previdenciário | gabarito: D | anulada: false
+ENUNCIADO: Humberto, empresário do setor educacional, procura orientações de forma a regularizar seus recolhimentos previdenciários. Diante da situação hipotética narrada, assinale a afirmativa correta.
+A) Humberto, por ser empresário, deve ser qualificado como contribuinte individual, efetuando recolhimentos mensais necessariamente sobre o limite máximo do salário-de-contribuição.
+B) Humberto, por ser desprovido de vínculo empregatício, é caracterizado como segurado facultativo, o que lhe permite realizar recolhimentos sobre quaisquer valores entre os limites mínimo e máximo do salário-de-contribuição.
+C) Humberto é considerado trabalhador autônomo, na modalidade empresário, o que torna seu recolhimento previdenciário opcional, salvo se existir vinculação como microempreendedor individual – MEI.
+D) Humberto, tendo em vista sua atividade remunerada, é qualificável como segurado obrigatório do Regime Geral de Previdência Social e, a depender da forma de sua atuação, seus recolhimentos podem ser de responsabilidade da fonte pagadora.
+E) Humberto é qualificável como trabalhador avulso, sendo os recolhimentos previdenciários encargo do próprio segurado, a ser realizado mensalmente, variando de acordo com a remuneração mensal obtida pela atividade profissional.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q17.
+assunto: segurado obrigatório: empresário | tema_fino: segurado obrigatório: empresário | tipo_distrator: CONCEITO_VIZINHO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Previdenciário | gabarito: C | anulada: false
+ENUNCIADO: A sociedade empresária XPTO, empregadora de centenas de pessoas no setor têxtil, é autuada sob a alegação fiscal de enquadramento e recolhimento equivocado de contribuição previdenciária para fins de financiamento dos benefícios concedidos em razão do grau de incidência de incapacidade laborativa decorrente dos riscos ambientais do trabalho. Em relação ao cenário hipotético narrado, é correto afirmar que
+A) o crédito tributário apontado carece de avaliação de condições ambientais do trabalho, o que escapa às competências do Auditor-Fiscal da Receita Federal do Brasil, carecendo de suporte da Fiscalização Federal do Trabalho.
+B) a autuação referida sempre demandará avaliação física, no local de trabalho, pela autoridade fiscal competente, não sendo possíveis emissões de lançamentos fiscais de ofício sem a diligência fiscal prévia.
+C) o enquadramento da atividade econômica do sujeito passivo na Classificação Nacional de Atividades Econômicas (CNAE) representa aspecto relevante para fins de avaliação da correta conduta do contribuinte.
+D) a autuação somente poderia tomar lugar na hipótese de atividades insalubres no ambiente de trabalho, pois a aludida contribuição é restrita à remuneração de empregados.
+E) o lançamento fiscal é de responsabilidade do Instituto Nacional de Seguro Social – INSS, pois a referida autarquia é a competente para a análise do meio-ambiente do trabalho no bojo da análise previdenciária.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q18.
+assunto: contribuição RAT e CNAE | tema_fino: contribuição RAT e CNAE | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Previdenciário | gabarito: B | anulada: false
+ENUNCIADO: O equilíbrio financeiro e atuarial da Previdência Social brasileira é mandamento constitucional, na forma do Art. 201, caput, da Constituição da República de 1988. Tendo em vista a necessidade de prévio financiamento frente às prestações previdenciárias, é correto afirmar que
+A) a majoração de contribuições previdenciárias pode tomar lugar por decretos, com aplicabilidade imediata, desde que precedida de avaliação atuarial que assim a justifique.
+B) a necessidade do equilíbrio financeiro e atuarial é um comando constitucional de especial importância para o legislador ordinário, de forma a direcionar e limitar alterações no plano de benefícios.
+C) o princípio da seguridade social brasileira é também estampado em normas infraconstitucionais, o qual, todavia, não se estende a assistência social.
+D) na hipótese de desequilíbrio do sistema previdenciário nacional, o plano de custeio vigente já prevê, automaticamente, majorações pontuais dos aportes dos empregadores.
+E) o equilíbrio atuarial reflete a necessidade de que toda e qualquer prestação previdenciária seja passível de concessão a todo e qualquer segurado, desde que previamente filiado ao regime protetivo.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q19.
+assunto: equilíbrio financeiro e atuarial | tema_fino: equilíbrio financeiro e atuarial | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Previdenciário | gabarito: A | anulada: false
+ENUNCIADO: Em 24 de janeiro de 2023, a Previdência Social brasileira comemorou 100 anos de existência. Do ponto de vista da origem e da evolução da previdência brasileira, avalie se as afirmativas a seguir estão corretas.
+I. A chamada “Lei Eloy Chaves” não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais.
+II. As Caixas de Aposentadorias e Pensões, na forma original, perduraram no Brasil até a criação do Instituto Nacional do Seguro Social – INSS.
+III. O modelo original da “Lei Eloy Chaves” era especialmente voltado aos trabalhadores da indústria têxtil, sem outras categorias envolvidas. Está correto apenas o que se afirma em
+A) I.
+B) II.
+C) I e II.
+D) I e III.
+E) II e III.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q20.
+assunto: história: Lei Eloy Chaves | tema_fino: história: Lei Eloy Chaves | tipo_distrator: CONCEITO_VIZINHO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Previdenciário | gabarito: B | anulada: false
+ENUNCIADO: Acerca do salário de contribuição previdenciário, na forma da Lei nº 8.212/91, é correto afirmar que
+A) é composto por quaisquer rendimentos do trabalhador, do trabalho ou do capital, de forma análoga ao imposto sobre a renda.
+B) possui diversas parcelas não integrantes, expressamente referidas, como, por exemplo, prêmios e abonos.
+C) não inclui benefícios da previdência social, com exceção do salário-família.
+D) somente considera, para efetiva inclusão, rubricas salariais que sejam assim denominadas por livre escolha do empregador.
+E) não permite a exclusão dos pagamentos de lucros e resultados, salvo para trabalhadores avulsos.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q21.
+assunto: salário de contribuição (Lei 8.212/91) | tema_fino: salário de contribuição (Lei 8.212/91) | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Previdenciário | gabarito: B | anulada: false
+ENUNCIADO: Paulo, professor empregado de determinada Universidade privada, deseja obter aposentadoria junto ao INSS. Todavia, algumas dificuldades surgiram em virtude de falhas de recolhimento no vínculo empregatício referido. Nesse contexto hipotético, é correto afirmar que
+A) os recolhimentos previdenciários de Paulo, como professor empregado, são de sua responsabilidade, cabendo ao empregador auxiliá-lo.
+B) o vínculo empregatício de Paulo e suas remunerações devem ser informados à previdência social pelo empregador, na forma da legislação.
+C) não é atribuição da Receita Federal do Brasil identificar eventual ausência de recolhimento previdenciário de segurados empregados.
+D) Paulo deve ingressar com demanda judicial frente a seu empregador de forma a coagi-lo a verter contribuições devidas.
+E) eventual ausência de recolhimento da cota patronal previdenciária, por parte do empregador, poderá afastar o direito de Paulo à aposentadoria.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q22.
+assunto: recolhimento do segurado empregado | tema_fino: recolhimento do segurado empregado | tipo_distrator: INVERSAO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Previdenciário | gabarito: E | anulada: false
+ENUNCIADO: Em relação às responsabilidades das sociedades empresárias e dos empregadores domésticos, no âmbito da Previdência Social brasileira, é correto afirmar que
+A) as contribuições devidas por sociedades empresárias e empregadores domésticos são dimensionadas de forma idêntica, na forma da Lei nº 8.212/91.
+B) o empregador doméstico é qualificado como segurado obrigatório do Regime Geral de Previdência Social.
+C) todas as sociedades empresárias nacionais, na forma da Lei nº 8.212/91, efetuam recolhimentos da cota patronal previdenciária de forma análoga.
+D) a contribuição do empregador doméstico deve ser recolhida até o dia 30 do mês subsequente.
+E) pessoas físicas, na forma da Lei nº 8.212/91, podem equiparar-se a sociedades empresárias, submetendo-se a encargos tributários análogos.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q23.
+assunto: empregador doméstico e equiparação a empresa | tema_fino: empregador doméstico e equiparação a empresa | tipo_distrator: ABSOLUTO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Previdenciário | gabarito: A | anulada: false
+ENUNCIADO: Sobre o financiamento dos benefícios concedidos em razão do grau de incidência de incapacidade laborativa decorrente dos riscos ambientais do trabalho, é correto afirmar que
+A) a incidência da contribuição recai sobre a totalidade da remuneração de segurados empregados e avulsos da empresa.
+B) a fixação da alíquota correta deve ser feita mediante a avaliação do risco preponderante da empresa, somados todos os estabelecimentos.
+C) a atribuição da disciplina particular da contribuição ao regulamento, especialmente a discriminação dos graus de risco, viola o princípio da legalidade tributária.
+D) a contribuição não existe para empregadores rurais e agroindústrias, em virtude da dinâmica de incidência particular.
+E) a concessão de benefícios acidentários, por parte do INSS, é condicionada ao correto recolhimento das contribuições pelos empregadores.
+EXPLICACAO: Questão real FGV — Receita Federal 2022/2023 — Auditor-Fiscal, tarde Q24.
+assunto: financiamento RAT/GIILDRAT | tema_fino: financiamento RAT/GIILDRAT | tipo_distrator: EXCECAO_REGRA | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 

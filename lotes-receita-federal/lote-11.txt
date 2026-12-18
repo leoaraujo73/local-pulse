@@ -1,0 +1,84 @@
+LOTE lote-11 — Receita Federal (FGV) — todos — Direito Empresarial
+8 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, C, E, A, D, B, B, E
+
+Q1 | Direito Empresarial | gabarito: D | anulada: false
+ENUNCIADO: A companhia fechada Careiro da Várzea Fertilizantes S/A, por meio de seu conselho de administração, aprovou o contrato de consórcio formada pela companhia com cinco outras sociedades, liderado pela Tratores Audazes S/A. O documento de constituição do consórcio, dentre outras estipulações, definiu as obrigações e responsabilidade de cada sociedade consorciada, das prestações específicas para a realização do empreendimento comum, sem solidariedade entre elas. Um dos acionistas de Careiro da Várzea Fertilizantes S/A suscitou a ilegalidade da deliberação por faltar competência ao Conselho de Administração para a aprovação do contrato, diante da omissão do estatuto social. Considerados estes fatos, assinale a afirmativa correta.
+A) O acionista tem razão porque a competência para aprovar o contrato de consórcio, nas companhias fechadas, é da Assembleia Geral e, nas companhias abertas, é do Conselho de Administração.
+B) O acionista não tem razão porque o Conselho de Administração é competente para aprovar o contrato de consórcio haja vista que esse contrato não cria uma nova pessoa jurídica.
+C) O acionista tem razão quanto à ilegalidade, porém o argumento correto é a dispensa de aprovação do contrato de consórcio por qualquer órgão da sociedade anônima.
+D) O acionista não tem razão porque o Conselho de Administração é competente para aprovar o contrato, pois cabe a ele autorizar a alienação de bens do ativo não circulante, diante da omissão do estatuto.
+E) O acionista tem razão porque o Conselho de Administração invadiu a competência privativa da Assembleia Geral, que deve, em qualquer sociedade anônima, deliberar sobre a aprovação do contrato de consórcio.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q65. Observação: gabarito oficial D atribui a aprovação do contrato de consórcio ao conselho de administração, leitura que foge do senso doutrinário comum; vale o gabarito oficial da banca.
+assunto: Consórcio: órgão competente para aprovar o contrato (Lei 6.404/1976) | tema_fino: Consórcio: órgão competente para aprovar o contrato (Lei 6.404/1976) | tipo_distrator: TROCA_NORMATIVA | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Direito Empresarial | gabarito: C | anulada: false
+ENUNCIADO: Gabriel Tefé e Paulo de Olivença são sócios minoritários da sociedade Hotelaria Maués Ltda., possuindo, juntos, 23% (vinte e três por cento) do capital social. A sócia Isabel Amarutá é titular de quotas que representam o restante do capital. Em reunião com a presença de todos os sócios foi aprovada, com o voto contrário de Gabriel Tefé e Paulo de Olivença, a inserção no contrato de cláusula estabelecendo a dissolução da sociedade em caso de falecimento ou incapacidade da sócia Isabel Amarutá. Você foi consultado(a) sobre a validade da deliberação quanto ao quórum obtido e quanto à cláusula de dissolução. Assinale a opção que indica a resposta correta à consulta.
+A) A deliberação não foi regular quanto ao quórum, eis que a deliberação deveria ter sido aprovada pela unanimidade dos sócios; já quanto a inserção da cláusula houve legalidade, porque o contrato pode prever outras causas de dissolução.
+B) A deliberação foi regular apenas quanto ao quórum, eis que superou 3/4 (três quartos) do capital social; já em relação à inserção da cláusula inserida houve ilegalidade, porque a sociedade limitada somente se dissolve pelas causas legais ou de pleno direito.
+C) A deliberação foi regular tanto quanto ao quórum, eis que superou ¾ (três quartos) do capital social, como em relação à cláusula inserida, porque o contrato pode prever outras causas de dissolução.
+D) A deliberação não foi regular nem quanto ao quórum, eis que não foi atingido o mínimo de 4/5 (quatro quintos) do capital social, nem em relação à cláusula inserida, porque o falecimento da sócia acarretaria a resolução da sociedade em relação a ela e não sua dissolução.
+E) A deliberação foi regular quanto ao quórum, eis que esse superou a maioria absoluta do capital social; em relação à inserção da cláusula houve ilegalidade, porque seu teor fere o princípio da preservação da empresa, privilegiando a dissolução em detrimento da resolução da sociedade.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q66.
+assunto: Limitada: quórum de 3/4 e cláusula de dissolução | tema_fino: Limitada: quórum de 3/4 e cláusula de dissolução | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Direito Empresarial | gabarito: E | anulada: false
+ENUNCIADO: Em observância a dispositivos constitucionais que determinam a concessão de tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte, foi promulgada a Lei Complementar nº 123, em 2006. Este diploma legal contém normas que disciplinam tal tratamento especial no que se refere à apuração e ao recolhimento dos impostos e das contribuições da União, dos Estados, do Distrito Federal e dos Municípios, mediante regime único de arrecadação, inclusive obrigações acessórias – o Simples Nacional. No que se refere às Obrigações Fiscais Acessórias previstas na Lei Complementar nº 123, analise as afirmativas a seguir. I. As microempresas e empresas de pequeno porte optantes pelo Simples Nacional são obrigadas a manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos e das contribuições devidos. II. O microempreendedor individual (MEI) deverá comprovar a receita bruta mediante apresentação do registro de vendas ou de prestação de serviços, na forma estabelecida pelo Comitê Gestor do Simples Nacional (CGSN). III. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional deverão manter o livro-caixa em que será escriturada sua movimentação financeira e bancária. Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q67.
+assunto: Simples Nacional: obrigações acessórias (LC 123/2006) | tema_fino: Simples Nacional: obrigações acessórias (LC 123/2006) | tipo_distrator: OUTRO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Direito Empresarial | gabarito: A | anulada: false
+ENUNCIADO: A concessionária de veículos Boca do Acre Ltda., de modalidade unipessoal, foi constituída no dia 7 de março de 2022 por Eva Figueiredo, sendo o documento de constituição assinado no mesmo dia. Não obstante, a instituidora da sociedade somente encaminhou o documento para arquivamento na Junta Comercial no dia 5 de abril de 2022. O documento foi arquivado no dia 7 de mesmo mês. Entre a data da assinatura do documento e a do seu arquivamento, Eva, na condição de administradora, empregou o nome empresarial da sociedade em negócios jurídicos necessários para seu funcionamento regular. Considerados estes dados, assinale a afirmativa correta.
+A) Como o documento de constituição da sociedade foi apresentado à Junta Comercial dentro de 30 (trinta) dias contados de sua assinatura, com efeito retroativo, não houve irregularidade nos negócios realizados nem no emprego do nome empresarial.
+B) Como o documento de constituição da sociedade foi apresentado à Junta Comercial além dos 15 (quinze) dias contados de sua assinatura, não haverá efeito retroativo, de modo que houve irregularidade nos negócios realizados e no emprego do nome empresarial.
+C) Como o documento de constituição da sociedade foi apresentado ao órgão incompetente para proceder ao arquivamento, a sociedade será reputada em comum ou irregular e Eva responderá ilimitadamente pelos negócios que praticou pela sociedade.
+D) Como o documento de constituição da sociedade foi apresentado à Junta Comercial dentro de 60 (sessenta) dias contados de sua assinatura, a sociedade adquiriu personalidade jurídica, mas Eva não poderia ter celebrado nenhum negócio antes do arquivamento, de modo que os atos por ela praticados são irregulares.
+E) Como o documento de constituição da sociedade foi assinado apenas por Eva, não poderia ter sido arquivado por faltar a pluralidade de sócios, verificando-se uma irregularidade que torna a sociedade em comum, sem personalidade jurídica, e Eva responderá ilimitadamente pelos negócios que praticou pela sociedade.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q68.
+assunto: Arquivamento na Junta em 30 dias com efeito retroativo | tema_fino: Arquivamento na Junta em 30 dias com efeito retroativo | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Direito Empresarial | gabarito: D | anulada: false
+ENUNCIADO: No dia 9 de setembro de 2021, o empresário individual Ramsés Borba alienou para Silves Modas Ltda. o estabelecimento empresarial situado em Itacoatiara, sendo o contrato referente ao negócio jurídico arquivado na Junta Comercial do Estado do Amazonas, no dia 11 de setembro de 2021, e publicado, na imprensa oficial, no dia 30 de setembro do mesmo ano. Dentre os credores do alienante, cujos créditos estão regularmente contabilizados, destacam-se Fiação Anori Ltda. e Cooperativa do Vale do Solimões. O crédito da Fiação Anori Ltda. em face de Ramsés Borba, no valor de R$ 15.500,00 (quinze mil e quinhentos reais) já estava vencido na data da alienação do estabelecimento e o crédito da Cooperativa do Vale do Solimões, no valor de R$ 19.000,00 (dezenove mil reais), terá vencimento no dia 31 de agosto de 2022. Considerando a solidariedade legal entre o adquirente do estabelecimento e o alienante em relação ao pagamento dos débitos anteriores à transferência, assinale a afirmativa correta.
+A) Ramsés Borba permanece responsável pelo pagamento perante Fiação Anori Ltda. pelo prazo de 6 (seis) meses, a contar de 30 de setembro de 2021, e pelo prazo de 1 (um) ano, a contar também de 30 de setembro de 2021, perante a Cooperativa do Vale do Solimões;
+B) Ramsés Borba permanece responsável pelo pagamento perante Fiação Anori Ltda. pelo prazo de 6 (seis) meses, a contar de 11 de setembro de 2021 e pelo prazo de 1 (um) ano, a contar de 31 de agosto de 2022, perante a Cooperativa do Vale do Solimões;
+C) Ramsés Borba permanece responsável pelo pagamento perante Fiação Anori Ltda. pelo prazo de 1 (um) ano, a contar de 9 de setembro de 2021, e pelo prazo de 6 (seis) meses, a contar de 30 de setembro de 2021, perante a Cooperativa do Vale do Solimões;
+D) Ramsés Borba permanece responsável pelo pagamento perante Fiação Anori Ltda. pelo prazo de 1 (um) ano, a contar de 30 de setembro de 2021, e também pelo prazo de 1 (um) ano, a contar de 31 de agosto de 2022, perante a Cooperativa do Vale do Solimões;
+E) Ramsés Borba permanece responsável pelo pagamento perante Fiação Anori Ltda. pelo prazo de 6 (seis) meses, a contar de 31 de agosto de 2022, e também pelo prazo de 6 (seis) meses, a contar de 11 de setembro de 2021, perante a Cooperativa do Vale do Solimões.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q69.
+assunto: Trespasse: responsabilidade solidária do alienante e prazos | tema_fino: Trespasse: responsabilidade solidária do alienante e prazos | tipo_distrator: NUMERO_ALTERADO | formato: CASO_PRATICO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Direito Empresarial | gabarito: B | anulada: false
+ENUNCIADO: A sociedade empresária pode sofrer alterações em sua estrutura, desde a simples mudança do tipo, chegando até mesmo a ser extinta pela versão total ou parcial do patrimônio em outra(s) sociedades(s). Das operações de reorganização societária apresentadas a seguir, assinale a opção que apresenta aquelas em que não há possibilidade de criação de sociedade nova ao final da operação.
+A) Fusão, incorporação e cisão.
+B) Transformação e incorporação.
+C) Fusão e incorporação.
+D) Transformação e cisão.
+E) Transformação, fusão e cisão.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, manhã Q70.
+assunto: Reorganização societária sem criação de sociedade nova | tema_fino: Reorganização societária sem criação de sociedade nova | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Direito Empresarial | gabarito: B | anulada: false
+ENUNCIADO: Assinale a opção que apresenta o arquivamento que está sujeito ao regime de decisão colegiada pelas juntas comerciais.
+A) O dos atos de constituição das sociedades por ações e das atas de suas assembleias gerais.
+B) O dos atos referentes à transformação, incorporação, fusão e cisão de sociedades empresárias.
+C) O dos atos de constituição de sociedades dos tipos anônima e limitada, exceto unipessoal.
+D) O dos atos de constituição e alterações de consórcios e de sociedades de propósito específico.
+E) O dos atos de constituição de sociedades cooperativas, exceto as de crédito, e de sociedades dependentes de autorização para funcionar.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q77.
+assunto: Juntas comerciais: decisão colegiada | tema_fino: Juntas comerciais: decisão colegiada | tipo_distrator: CONCEITO_VIZINHO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Direito Empresarial | gabarito: E | anulada: false
+ENUNCIADO: As sociedades enquadradas como microempresas ou empresas de pequeno porte podem receber contribuições estranhas ao capital social, prestadas por pessoas físicas, pessoas jurídicas ou fundos de investimento. Tais investidores são denominados “investidores-anjos” e o aporte de recursos por eles realizados é fundamental para a inovação e investimentos produtivos. Sobre a figura do investidor-anjo, prevista na Lei Complementar nº 123/2006 e suas alterações, assinale a afirmativa correta.
+A) O investidor-anjo somente poderá exercer o direito de resgate depois de decorridos, no mínimo, 5 (cinco) anos do aporte de capital, salvo prazo inferior estabelecido no contrato de participação entre ele e a sociedade.
+B) O investidor-anjo poderá examinar, a qualquer tempo, os documentos e o estado do caixa e, trimestralmente, os livros e a carteira da sociedade, exceto se houver disposição contratual que determine época própria para isso.
+C) Os haveres do investidor-anjo serão pagos em dinheiro ou em participação societária, no prazo de 30 (trinta) dias da liquidação, não sendo permitido ultrapassar o valor investido devidamente corrigido por índice previsto em contrato.
+D) O investidor-anjo não será considerado sócio e nem terá qualquer direito à administração ou voto nas deliberações, resguardada a possibilidade de veto a certas deliberações, nos termos do pactuado no contrato de participação.
+E) As atividades de fomento à inovação e investimentos produtivos deverão constar do contrato de participação e o investidor-anjo será remunerado por seus aportes nos termos do contrato pelo prazo máximo de 7 (sete) anos.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q78.
+assunto: Investidor-anjo na LC 123/2006 | tema_fino: Investidor-anjo na LC 123/2006 | tipo_distrator: NUMERO_ALTERADO | formato: LEI_SECA_LITERAL | tipo_linha: PROPRIA | armadilha: 

@@ -1,0 +1,124 @@
+LOTE lote-40 — Receita Federal (FGV) — Auditor-Fiscal — Contabilidade de Custos
+12 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "Auditor-Fiscal"; ano e concurso_ano 2022/2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: D, E, E, C, B, A, B, E, C, D, E, B
+
+Q1 | Contabilidade de Custos | gabarito: D | anulada: false
+ENUNCIADO: Uma sociedade empresária produz e vende shampoos. Em janeiro de X0, ela reconheceu os seguintes gastos: • Matéria prima consumida: R$40.000. • Salários: R$130.000, sendo R$50.000 no pessoal da fábrica e R$80.000 do pessoal administrativo. • Depreciação: R$60.000, sendo R$35.000 das máquinas e R$25.000 dos móveis e equipamentos do escritório. • Custos e Despesas Gerais: R$60.000, sendo R$32.000 da fábrica e R$28.000 do escritório. • Despesas de venda dos shampoos: R$30.000, sendo R$20.000 de comissão dos vendedores e R$10.000 de gastos com a entrega. Assinale a opção que indica os custos contabilizados, em janeiro de X0.
+A) R$85.000.
+B) R$125.000.
+C) R$135.000.
+D) R$157.000.
+E) R$187.000.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q17.
+assunto: Custos de produção x despesas do período | tema_fino: Custos de produção x despesas do período | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Contabilidade de Custos | gabarito: E | anulada: false
+ENUNCIADO: Em consideração ao custo padrão corrente de um produto, assinale a afirmativa correta.
+A) Deve partir da média do passado e introduzir algumas modificações esperadas para o período.
+B) Representa uma situação almejada no longo prazo, com o uso de toda a capacidade da empresa.
+C) Representa o valor conseguido com o uso dos melhores materiais e considerando a máxima eficiência.
+D) Diz respeito ao custo observado no período anterior e é utilizado como exemplo para os períodos seguintes.
+E) Diz respeito ao valor que a empresa fixa como meta para o próximo período, levando em consideração as deficiências existentes.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q18.
+assunto: Custo padrão corrente | tema_fino: Custo padrão corrente | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Contabilidade de Custos | gabarito: E | anulada: false
+ENUNCIADO: Uma fábrica produzia chapéus e bonés. Em janeiro de X0, a produção de chapéus e de bonés consumiu, respectivamente, R$30.000 e R$20.000 em matéria prima. Além disso, os gastos com mão de obra direta foram de R$45.000, sendo que R$18.000 diziam respeito à produção dos chapéus e, R$27.000, à produção dos bonés. Ainda, os gastos com depreciação da máquina e energia elétrica foram de R$60.000. Estes são alocados proporcionalmente entre os dois produtos, com base no consumo de mão de obra. Assinale a opção que indica o custo com a produção dos bonés em janeiro de X0.
+A) R$47.000.
+B) R$71.000.
+C) R$76.684.
+D) R$77.000.
+E) R$83.000.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q19.
+assunto: Rateio de custos indiretos pela mão de obra direta | tema_fino: Rateio de custos indiretos pela mão de obra direta | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Contabilidade de Custos | gabarito: C | anulada: false
+ENUNCIADO: Uma sociedade empresária produz e vende colares. Cada colar é vendido por R$300,00, sendo que os vendedores recebem uma comissão de 10% sobre o preço de venda. Além disso, os custos variáveis de cada colar são de R$50,00. O salário mensal dos empregados é de R$80.000 e as despesas gerais são de R$40.000 por mês. Ainda, no processo produtivo, é utilizada uma máquina que foi comprada por R$300.000 e tem vida útil estimada em cinco anos, sendo esta depreciada linearmente, sem o reconhecimento de valor residual. Assinale a opção que indica o ponto de equilíbrio financeiro no mês da fábrica, em unidades, considerando que todas as receitas, despesas e custos são realizados à vista.
+A) 480.
+B) 500.
+C) 546.
+D) 568.
+E) 818.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q20.
+assunto: Ponto de equilíbrio financeiro em unidades | tema_fino: Ponto de equilíbrio financeiro em unidades | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Contabilidade de Custos | gabarito: B | anulada: false
+ENUNCIADO: Uma sociedade empresária que fabricava e vendia bonecas apresenta em determinado ano alavancagem operacional de 5,00. Isso significa que
+A) a receita aumenta em 5% a cada aumento de 1% nas vendas.
+B) o lucro aumenta em 5% a cada aumento de 1% nas vendas.
+C) a receita aumenta em 1% a cada aumento de 5% nas vendas.
+D) o lucro aumenta em 1% a cada aumento de 5% nas vendas.
+E) o caixa aumenta em 5% a cada aumento de 1% na receita.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q21.
+assunto: Alavancagem operacional de 5,00 | tema_fino: Alavancagem operacional de 5,00 | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Contabilidade de Custos | gabarito: A | anulada: false
+ENUNCIADO: Uma fábrica produz e vende bicicletas. Cada bicicleta é vendida por R$1.000 e incorre em custos de R$400. Ainda, a fábrica reconhece mensalmente custos e despesas fixas de, respectivamente, R$90.000 e R$30.000. Em dezembro de X0, a fábrica produziu e vendeu 240 bicicletas. Assinale a opção que indica a margem de segurança da fábrica neste mês.
+A) 16,67%.
+B) 20,00%.
+C) 25,00%.
+D) 37,50%.
+E) 40,00%.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q22.
+assunto: Margem de segurança | tema_fino: Margem de segurança | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Contabilidade de Custos | gabarito: B | anulada: false
+ENUNCIADO: Ao analisar uma situação, uma entidade usa, como base de comparação, os custos médios passados com melhorias introduzidas em função de determinadas expectativas em relação ao futuro. Estes são denominados custos
+A) padrão.
+B) estimados.
+C) controláveis.
+D) não controláveis.
+E) por responsabilidade.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q23.
+assunto: Custos padrão: definição por custos médios passados melhorados | tema_fino: Custos padrão: definição por custos médios passados melhorados | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q8 | Contabilidade de Custos | gabarito: E | anulada: false
+ENUNCIADO: Assinale a opção que indica o critério de apropriação de custos que é utilizado, respectivamente, pela Contabilidade Financeira na elaboração de suas Demonstrações Contábeis e, pela Contabilidade Tributária, para o cálculo de impostos.
+A) Custeio Variável e Custeio Padrão.
+B) Custeio Padrão e Custeio Padrão.
+C) Custeio Variável e Custeio Variável.
+D) Custo por Absorção e Custeio Variável.
+E) Custeio por Absorção e Custeio por Absorção.
+EXPLICACAO: Questão real FGV — SEFAZ-AM 2022 — Auditor Fiscal de Tributos Estaduais, tarde Q24.
+assunto: Custeio por absorção na contabilidade financeira e tributária | tema_fino: Custeio por absorção na contabilidade financeira e tributária | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q9 | Contabilidade de Custos | gabarito: C | anulada: false
+ENUNCIADO: Com relação à departamentalização para a contabilidade de custos em uma indústria que fabrica diferentes produtos, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Departamento é a unidade mínima administrativa e nele se desenvolvem atividades homogêneas. ( ) Um departamento deve ser constituído por pessoas e máquinas. ( ) Os custos dos departamentos de produção não são apropriados diretamente aos produtos, já que estes nem sempre passam por eles. As afirmativas são, respectivamente,
+A) V – V – V.
+B) V – F – V.
+C) V – F – F.
+D) F – V – F.
+E) F – F – V.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q8.
+assunto: Departamentalização de custos | tema_fino: Departamentalização de custos | tipo_distrator: INVERSAO | formato: AFIRMATIVAS | tipo_linha: PROPRIA | armadilha: 
+
+Q10 | Contabilidade de Custos | gabarito: D | anulada: false
+ENUNCIADO: Os executivos de uma fábrica de cosméticos trabalham com uma taxa de aplicação dos custos indiretos de produção. Eles estimavam que, em janeiro de 2023, incorreriam em custos indiretos de produção de R$800.000 e produziriam 500.000 unidades de cosméticos. Em 31/01/23, foi constatado que os custos indiretos de produção foram de R$840.000 e que foram produzidas 480.000 unidades. Assinale a opção que indica a variação total dos custos indiretos de produção em valor absoluto.
+A) R$32.000.
+B) R$35.000.
+C) R$40.000.
+D) R$72.000.
+E) R$75.000.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q9.
+assunto: Taxa de aplicação e variação de custos indiretos | tema_fino: Taxa de aplicação e variação de custos indiretos | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 
+
+Q11 | Contabilidade de Custos | gabarito: E | anulada: false
+ENUNCIADO: Assinale a opção que indica uma diferença entre o custo padrão ideal e o custo padrão corrente em uma sociedade empresária.
+A) O ideal representa uma meta de curto e médio prazos e o corrente, uma de longo prazo.
+B) O ideal é aquele em que a sociedade empresária deveria alcançar, e o corrente, o que deverá de fato obter.
+C) O ideal utiliza aspectos teóricos e práticos da produção, e o corrente só leva em conta os práticos.
+D) O ideal é mais elaborado e estudado, e o corrente parte da hipótese de que a média do passado é um número válido para o período.
+E) O ideal leva em consideração os melhores fatores de produção que a sociedade empresária deveria ter, e o corrente leva em conta os fatores de produção que a sociedade empresária têm à sua disposição ou pode obter no período.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q10.
+assunto: Custo padrão ideal versus corrente | tema_fino: Custo padrão ideal versus corrente | tipo_distrator: INVERSAO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q12 | Contabilidade de Custos | gabarito: B | anulada: false
+ENUNCIADO: Um curso de inglês consegue oferecer aulas para até 400 alunos por mês. O curso tem uma unidade que funciona em um andar de um prédio comercial. O aluguel mensal é de R$4.000, mas como foi pago o aluguel anual de modo antecipado, o valor caiu para R$45.600 ao ano. Ainda, a depreciação anual dos móveis e equipamentos é de R$27.600. A mensalidade é de R$300,00, por aluno. A cada mês, o curso incorre em despesas de salários com o pessoal administrativo de R$8.000. Além disso, paga aos professores R$240,00 por aluno matriculado. No mês de janeiro de X0, havia 360 alunos matriculados e frequentando as aulas. Assinale a opção que indica a margem de segurança do curso, em janeiro de X0, considerando o seu ponto de equilíbrio contábil.
+A) 33,80%.
+B) 34,72%.
+C) 40,42%.
+D) 41,25%.
+E) 45,37%.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, tarde Q12.
+assunto: Margem de segurança e ponto de equilíbrio contábil | tema_fino: Margem de segurança e ponto de equilíbrio contábil | tipo_distrator: NUMERO_ALTERADO | formato: CALCULO | tipo_linha: PROPRIA | armadilha: 

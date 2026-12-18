@@ -1,0 +1,74 @@
+LOTE lote-27 — Receita Federal (FGV) — todos — Língua Portuguesa
+7 questões. Importar exatamente como está abaixo, uma questão por bloco.
+CAMPOS FIXOS deste lote: banca "FGV"; orgao "Receita Federal"; cargo "todos"; ano e concurso_ano 2023 (ano original da prova real, ver explicacao de cada questão); esfera Federal; escolaridade Superior; edital_numero VAZIO; tipo "Múltipla escolha"; tipo_linha PROPRIA; ativo true; anulada VAZIO; explicacao no bloco de cada questão.
+Gabaritos em ordem: C, A, A, E, E, B, D
+
+Q1 | Língua Portuguesa | gabarito: C | anulada: false
+ENUNCIADO: “Trabalhar pelo preço oferecido por outro e para o lucro deste, sem interesse algum pelo trabalho – sendo o preço do trabalho ajustado pela competição hostil, com um lado pedindo o mais possível e o outro pagando o menos que puder –, não é, mesmo quando os salários são elevados, um estado satisfatório para seres humanos de inteligência cultivada, que deixaram de julgar-se inferiores àqueles a quem servem.” John Stuart Mill (1848) No fragmento acima, Stuart Mill afirma que
+A) todos os que trabalham para outros julgam-se inferiores a eles.
+B) o preço do trabalho é fruto de uma disputa legal entre patrões e empregados.
+C) a competição citada é hostil porque cada um só enxerga os seus interesses.
+D) os salários pagos nunca são satisfatórios para seres humanos de inteligência cultivada.
+E) as relações trabalhistas tendem a se tornar mais problemáticas em um futuro próximo.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q4.
+assunto: Interpretação de fragmento de Stuart Mill | tema_fino: Interpretação de fragmento de Stuart Mill | tipo_distrator: ABSOLUTO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q2 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: “As pessoas hoje em dia vivem mais seguras, são mais saudáveis, bem alimentadas e longevas do que em qualquer período da história. Porém, não passamos a vida dando pulos de alegria, e presumivelmente nossos ancestrais não viviam cronicamente deprimidos. Não é reacionário salientar que muitos pobres nos países ocidentais da atualidade vivem em condições com as quais os aristocratas de outrora nem teriam sonhado. As pessoas em diferentes classes e países muitas vezes se contentam com sua sorte até que se comparam aos mais ricos.” Steven Pinker (1997) Sobre os significados contidos nesse fragmento textual, assinale a afirmativa correta.
+A) Todas as pessoas parecem sentir-se felizes até terem noção da vida vivida pelos mais ricos.
+B) As melhores condições de vida na atualidade trazem uma alegria constante aos nossos afazeres diários.
+C) Os aristocratas de outrora não ficavam deprimidos pelo fato de terem consciência de uma melhor vida futura.
+D) Muitos pobres nos países ocidentais de hoje vivem como os aristocratas de outrora.
+E) As pessoas nunca se contentam com sua sorte, o que faz com que sempre se busque o progresso.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q5.
+assunto: Interpretação de fragmento de Steven Pinker | tema_fino: Interpretação de fragmento de Steven Pinker | tipo_distrator: RECORTE_EXTRAPOLACAO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q3 | Língua Portuguesa | gabarito: A | anulada: false
+ENUNCIADO: “Se um país é regido pelos princípios da razão, a pobreza e a miséria são objeto de vergonha. Se um país não é regido pelos princípios da razão, a riqueza e as honras são objeto de vergonha.” Confúcio (séc. V a. C.) Sobre a estruturação lógica desse pensamento, assinale a afirmativa correta.
+A) Os dois períodos que compõem o texto estão estruturados com base em uma comparação.
+B) Cada um dos períodos do texto mostra inicialmente uma causa seguida de sua consequência.
+C) As frases iniciais de cada período são produzidas como condições potenciais e, por isso, são falsas.
+D) Como as condições indicadas em cada oração inicial foram construídas na voz passiva, referem-se ao passado.
+E) Os períodos do texto mostram uma diferença do ponto de vista social e econômico.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q6.
+assunto: Estrutura lógica de pensamento de Confúcio | tema_fino: Estrutura lógica de pensamento de Confúcio | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
+
+Q4 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: Nas opções a seguir há segmentos contínuos de um mesmo texto. Assinale a opção que mostra o segmento bem pontuado.
+A) Hoje em dia, quando a educação mais elaborada, e o gosto mais cultivado reduziram a um conjunto de regras a arte de agradar aos demais, nossa conduta é governada por uma servilidade baixa e enganosa, de modo que todo preceito de polidez exige constante obediência.
+B) As boas maneiras nos são ditadas, e, devemos sempre seguir seus comandos, nunca nossa própria natureza.
+C) Sob essa incessante restrição, já não ousamos parecer, como de fato, somos.
+D) Naquele rebanho de ovelhas, a que chamamos sociedade, cada homem, em situação semelhante, faz exatamente as mesmas coisas que os outros.
+E) Assim, não há mais nenhuma amizade sincera, nenhuma estima, nenhuma confiança segura.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q7.
+assunto: Pontuação de segmentos contínuos | tema_fino: Pontuação de segmentos contínuos | tipo_distrator: CONCEITO_VIZINHO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q5 | Língua Portuguesa | gabarito: E | anulada: false
+ENUNCIADO: Todas as frases a seguir foram escritas em segunda pessoa do singular. Assinale a opção que indica a frase que está corretamente modificada para a terceira pessoa.
+A) Tu te entretiveste toda a manhã com as crianças. / Você se entreteu toda a manhã com as crianças.
+B) Faz de conta que o dinheiro é teu e gasta-o como queiras. / Faça de conta que o dinheiro é seu e gasta-o como queira.
+C) Tu intervieste no momento certo. / Você interviu no momento certo.
+D) Ri livremente porque o riso é sinal de felicidade. / Rias livremente porque o riso é sinal de felicidade.
+E) Sê feliz com os teus. / Seja feliz com os seus.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q8.
+assunto: Transposição de segunda para terceira pessoa | tema_fino: Transposição de segunda para terceira pessoa | tipo_distrator: CONCEITO_VIZINHO | formato: OUTRO | tipo_linha: PROPRIA | armadilha: 
+
+Q6 | Língua Portuguesa | gabarito: B | anulada: false
+ENUNCIADO: Assinale a opção em que a segunda oração do período indica uma consequência.
+A) Já que todos estavam dormindo, a festa acabou.
+B) A música era tão alta, que ninguém conseguiu dormir.
+C) Dormir à tarde é muito bom, pois ficamos mais espertos.
+D) Consultava os dicionários porque assim conseguia ler.
+E) Decidiu viajar para a Europa, ainda que custasse caro.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q9.
+assunto: Oração subordinada consecutiva | tema_fino: Oração subordinada consecutiva | tipo_distrator: CONCEITO_VIZINHO | formato: CONCEITUAL | tipo_linha: PROPRIA | armadilha: 
+
+Q7 | Língua Portuguesa | gabarito: D | anulada: false
+ENUNCIADO: As opções a seguir mostram frases de campanhas publicitárias cuja argumentação se apoia em um valor social qualquer. Assinale a opção que apresenta a frase em que esse valor social está corretamente identificado.
+A) Tenha sucesso na vida! Estude na UFMT e ganhe os melhores salários! / vaidade.
+B) Faça amizade com seus vizinhos: você e eles podem precisar de ajuda amanhã. / compreensão.
+C) Escute seus avós: eles não estudaram na universidade, mas possuem experiência. / tradição.
+D) Não deixe para amanhã o que pode fazer hoje: pague hoje mesmo o seu imposto sobre a renda! / prudência.
+E) Faça o que fez Cabral: descubra coisas novas! / coragem.
+EXPLICACAO: Questão real FGV — SEFAZ-MT 2023 — Fiscal de Tributos Estaduais, manhã Q10.
+assunto: Valor social em frase publicitária | tema_fino: Valor social em frase publicitária | tipo_distrator: CONCEITO_VIZINHO | formato: INTERPRETACAO | tipo_linha: PROPRIA | armadilha: 
